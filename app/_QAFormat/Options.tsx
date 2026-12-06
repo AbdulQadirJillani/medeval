@@ -106,7 +106,8 @@ const Options = ({ options, clickedOption, setClickedOption, questionIndex, scor
                 <span aria-hidden="true" className={cn("shrink-0 mt-0.5 grid place-items-center size-6 rounded-md bg-background/80 text-xs font-semibold text-muted-foreground", struck && "opacity-50")}>
                   {letter}
                 </span>
-                <span className={cn(struck && "line-through opacity-50")}>
+                {/* min-w-0 + break-words: a long unbroken word ("phosphoribosyltransferase") wraps instead of running under the × */}
+                <span className={cn("min-w-0 break-words", struck && "line-through opacity-50")}>
                   {val.option}
                   <span className={cn("hidden px-5 text-sm", reveal && val.bool && "block", picked && "block")}>
                     {val.explanation}
@@ -116,13 +117,15 @@ const Options = ({ options, clickedOption, setClickedOption, questionIndex, scor
               {
                 canCrossOut && !picked
                   ? (
+                    // after:-inset-2 widens the tap target to 48px without changing the look:
+                    // a near miss would otherwise land on the option and answer it for good
                     <button
                       type="button"
                       onClick={() => toggleCross(optionIndex)}
                       aria-pressed={crossed.has(optionIndex)}
                       aria-label={crossed.has(optionIndex) ? `Restore option ${letter}` : `Cross out option ${letter}`}
                       title={crossed.has(optionIndex) ? "Restore" : "Cross out"}
-                      className="absolute top-2 right-2 grid place-items-center size-8 rounded-full text-muted-foreground hover:bg-input cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                      className="absolute top-2 right-2 grid place-items-center size-8 rounded-full after:absolute after:-inset-2 text-muted-foreground hover:bg-input cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                     >
                       <X className="h-4 w-4" />
                     </button>
