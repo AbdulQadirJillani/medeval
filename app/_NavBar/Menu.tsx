@@ -22,23 +22,23 @@ const Menu = ({ className, setOpen }: Props) => {
   return (
     <div className={className}>
 
-      <Link className="px-4 lg:px-2 xl:px-4 py-1 text-lg whitespace-nowrap rounded-md hover:bg-input lg:focus:bg-input lg:focus:outline-none" href="/BookBank" onClick={close}>
+      <Link prefetch={false} className="px-4 lg:px-2 xl:px-4 py-1 text-lg whitespace-nowrap rounded-md hover:bg-input lg:focus:bg-input lg:focus:outline-none" href="/BookBank" onClick={close}>
         Book Bank
       </Link>
 
-      <Link className="px-4 lg:px-2 xl:px-4 py-1 text-lg whitespace-nowrap rounded-md hover:bg-input lg:focus:bg-input lg:focus:outline-none" href="/Maps" onClick={close}>
+      <Link prefetch={false} className="px-4 lg:px-2 xl:px-4 py-1 text-lg whitespace-nowrap rounded-md hover:bg-input lg:focus:bg-input lg:focus:outline-none" href="/Maps" onClick={close}>
         Maps
       </Link>
 
-      {/* <Link className="px-4 lg:px-2 xl:px-4 py-1 text-lg whitespace-nowrap rounded-md hover:bg-input lg:focus:bg-input lg:focus:outline-none" href="/SystemReview" onClick={close}>
+      {/* <Link prefetch={false} className="px-4 lg:px-2 xl:px-4 py-1 text-lg whitespace-nowrap rounded-md hover:bg-input lg:focus:bg-input lg:focus:outline-none" href="/SystemReview" onClick={close}>
         System Review
       </Link> */}
 
-      <Link className="px-4 lg:px-2 xl:px-4 py-1 text-lg whitespace-nowrap rounded-md hover:bg-input lg:focus:bg-input lg:focus:outline-none" href="/Performance" onClick={close}>
+      <Link prefetch={false} className="px-4 lg:px-2 xl:px-4 py-1 text-lg whitespace-nowrap rounded-md hover:bg-input lg:focus:bg-input lg:focus:outline-none" href="/Performance" onClick={close}>
         Performance
       </Link>
 
-      <Link className="px-4 lg:px-2 xl:px-4 py-1 text-lg whitespace-nowrap rounded-md hover:bg-input lg:focus:bg-input lg:focus:outline-none" href="/Saved" onClick={close}>
+      <Link prefetch={false} className="px-4 lg:px-2 xl:px-4 py-1 text-lg whitespace-nowrap rounded-md hover:bg-input lg:focus:bg-input lg:focus:outline-none" href="/Saved" onClick={close}>
         Saved
         {
           bookmarks.length > 0 &&
@@ -49,7 +49,7 @@ const Menu = ({ className, setOpen }: Props) => {
         }
       </Link>
 
-      <Link className="px-4 lg:px-2 xl:px-4 py-1 text-lg whitespace-nowrap rounded-md hover:bg-input lg:focus:bg-input lg:focus:outline-none" href="/Sync" onClick={close}>
+      <Link prefetch={false} className="px-4 lg:px-2 xl:px-4 py-1 text-lg whitespace-nowrap rounded-md hover:bg-input lg:focus:bg-input lg:focus:outline-none" href="/Sync" onClick={close}>
         Sync
       </Link>
 
@@ -64,7 +64,7 @@ const Menu = ({ className, setOpen }: Props) => {
                 {
                   YEARS.map((y) => (
                     <li key={y}>
-                      <Link className="flex gap-1 items-center px-2 py-1 rounded-md hover:bg-input lg:focus:bg-input lg:focus:outline-none" href={`/PastPapers/${y}`} onClick={close}>
+                      <Link prefetch={false} className="flex gap-1 items-center px-2 py-1 rounded-md hover:bg-input lg:focus:bg-input lg:focus:outline-none" href={`/PastPapers/${y}`} onClick={close}>
                         <LucideDiamond size={10} />
                         {y.split('-').join(' ')}
                       </Link>

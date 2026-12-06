@@ -11,7 +11,7 @@ function LinkGrid({ items, basePath }: Props) {
   return (
     <TileGrid>
       {items.map((s) => (
-        <Link key={s} href={`${basePath}/${s}`} className={styles.modulewrapper}>
+        <Link prefetch={false} key={s} href={`${basePath}/${s}`} className={styles.modulewrapper}>
           <h1 className="font-medium text-lg capitalize">
             {s.split('-').join(' ')}
           </h1>

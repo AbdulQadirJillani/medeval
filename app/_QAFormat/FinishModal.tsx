@@ -71,7 +71,7 @@ const FinishModal = ({ finishModal, setFinishModal, score, totalQuestions, Retak
                 next &&
                 // Long system names would otherwise widen the whole dialog on phones
                 <Button asChild variant="brand" className="whitespace-normal h-auto min-h-9 py-2 text-center">
-                  <Link href={next.href} onClick={() => setFinishModal(false)}>
+                  <Link prefetch={false} href={next.href} onClick={() => setFinishModal(false)}>
                     {next.label}
                     <ArrowRight className="h-4 w-4" />
                   </Link>
@@ -83,7 +83,7 @@ const FinishModal = ({ finishModal, setFinishModal, score, totalQuestions, Retak
               {
                 back &&
                 <Button asChild variant="outline">
-                  <Link href={back.href} onClick={() => setFinishModal(false)}>
+                  <Link prefetch={false} href={back.href} onClick={() => setFinishModal(false)}>
                     {back.label}
                   </Link>
                 </Button>

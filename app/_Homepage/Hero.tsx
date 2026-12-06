@@ -43,7 +43,7 @@ export default function Hero() {
           <div id="years" className="mt-6 flex flex-wrap gap-2 justify-center md:justify-start scroll-mt-24">
             {YEARS.map(y => (
               <Button key={y} asChild variant="brand">
-                <Link href={`/PastPapers/${y}`}>
+                <Link prefetch={false} href={`/PastPapers/${y}`}>
                   {y.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ')}
                 </Link>
               </Button>
@@ -70,7 +70,7 @@ export default function Hero() {
           features.map(i => {
             const Icons = i.icon
             return (
-              <Link key={i.heading} href={i.href} className="block rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+              <Link prefetch={false} key={i.heading} href={i.href} className="block rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand">
                 <Card className="h-full rounded-2xl shadow-accent shadow-md hover:shadow-lg hover:-translate-y-1 transition">
                   <CardContent className="p-6 flex flex-col items-center text-center">
                     <Icons className="h-12 w-12 text-purple-500 mb-4" />

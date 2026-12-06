@@ -9,7 +9,7 @@ type prop = {
 
 function Logo({ sidebarState }: prop) {
   return (
-    <Link
+    <Link prefetch={false}
       href="/"
       className="flex items-center gap-1"
       onClick={() => sidebarState?.(false)}>

@@ -332,6 +332,11 @@ and option text unique within a question.
 
 ## Gotchas
 
+- **Every `<Link>` has `prefetch={false}` — keep it on new links.** Next 16 prefetches each
+  link that scrolls into view with up to ~6 requests (`_tree`, `_head`, one per segment; they show
+  in Vercel as `*.segments/*.segment` routes). A 3rd-year page visit cost ~470 CDN requests,
+  which took the Hobby plan to 919k of its 1M/month limit (rolling 30 days; over it, Vercel pauses
+  the team). There's no global switch in Next 16. Without prefetch a click costs one `_rsc` fetch.
 - **A keyless visitor must never call `/api/explanations` or receive explanation text.**
   `useExplanations` returns before hashing or fetching when no `explain-key` is stored; keep it
   that way, and never copy explanations into `Database/` or prerendered pages.

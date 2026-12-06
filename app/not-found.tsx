@@ -14,7 +14,7 @@ export default function NotFound() {
       <p className="mb-8 max-w-md text-base sm:text-lg md:text-xl drop-shadow-sm">
         The page you are looking for does not exist or has been moved. Let&apos;s get you back home.
       </p>
-      <Link
+      <Link prefetch={false}
         href="/"
         className="px-4 sm:px-6 py-2 sm:py-3 bg-white text-purple-600 font-semibold rounded-lg shadow-lg hover:bg-gray-100 transition transform hover:scale-105"
       >

@@ -57,7 +57,7 @@ function ContinueStrip({ modules }: { modules: string[] }) {
           const label = paperLabel(s.pathname)
           return (
             <li key={s.pathname} className="flex items-center">
-              <Link href={s.pathname} className="flex flex-1 min-w-0 items-center justify-between gap-3 px-4 sm:px-6 py-3 rounded-xl hover:bg-accent/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+              <Link prefetch={false} href={s.pathname} className="flex flex-1 min-w-0 items-center justify-between gap-3 px-4 sm:px-6 py-3 rounded-xl hover:bg-accent/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand">
                 <div className="min-w-0">
                   <p className="font-semibold break-words text-sm sm:text-base text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-purple-500 to-pink-500">
                     {label}

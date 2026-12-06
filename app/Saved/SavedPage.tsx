@@ -57,7 +57,7 @@ function SavedList({ paths }: Props) {
                     </div>
                     {
                       valid.has(b.path) &&
-                      <Link href={`${b.path}#k=${b.key}`} className="shrink-0 text-sm text-brand hover:underline">Open in paper</Link>
+                      <Link prefetch={false} href={`${b.path}#k=${b.key}`} className="shrink-0 text-sm text-brand hover:underline">Open in paper</Link>
                     }
                     <button
                       type="button"

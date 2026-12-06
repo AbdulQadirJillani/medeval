@@ -21,7 +21,7 @@ const PastPaper = ({ modules, years, annual }: Props) => {
           <Separator orientation="horizontal" className='w-[80%] h-[1px] mb-2 mx-auto bg-foreground' />
           <div className="flex flex-col gap-1 text-lg">
             {years[m].map((y) => (
-              <Link key={y} href={`/PastPapers/${annual}/${m}/${y}`}>{y}</Link>
+              <Link prefetch={false} key={y} href={`/PastPapers/${annual}/${m}/${y}`}>{y}</Link>
             ))}
           </div>
         </div>
