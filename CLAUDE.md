@@ -24,6 +24,13 @@ questions, hospital maps, and a performance tracker. It has **no accounts and on
 other data lives in `Database/` and all user state lives in `localStorage`. Deployed to Vercel at
 `med-eval.vercel.app`.
 
+Vercel Web Analytics (`@vercel/analytics`) is mounted in `layout.tsx` via
+`_components/SiteAnalytics.tsx`, a client wrapper whose `beforeSend` drops any `key` query param so
+an explanations key can never reach the dashboard. Its `useSearchParams` sits inside the package's
+own Suspense, so pages stay prerendered (one empty `BAILOUT_TO_CLIENT_SIDE_RENDERING` boundary per
+page is that component, not a regression). Hobby allows 50k events/month; over that, collection
+pauses and nothing is billed.
+
 Scale: ~59.3k past-paper questions across 364 JSON files (5 years), ~4.9k System Review questions
 across 17 JSX files (~20 MB), 90 books. A full build prerenders ~413 pages.
 

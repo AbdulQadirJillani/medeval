@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import NavBar from "./_NavBar/NavBar";
+import SiteAnalytics from "./_components/SiteAnalytics";
 import { baseOpenGraph } from "@/lib/metadata";
 import { EXPLAIN_KEY_STORAGE } from "@/lib/explanations";
 import "./globals.css";
@@ -93,6 +94,7 @@ function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
         <script dangerouslySetInnerHTML={{ __html: explainKeyScript }} />
         <NavBar />
         {children}
+        <SiteAnalytics />
       </body>
     </html>
   );
