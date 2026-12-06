@@ -32,7 +32,7 @@ page is that component, not a regression). Hobby allows 50k events/month; over t
 pauses and nothing is billed.
 
 Scale: ~59.3k past-paper questions across 364 JSON files (5 years), ~4.9k System Review questions
-across 17 JSX files (~20 MB), 90 books. A full build prerenders ~413 pages.
+across 17 JSX files (~20 MB), 90 books. A full build prerenders ~473 pages.
 
 ### Route Structure
 
@@ -205,6 +205,13 @@ already shown. One click handler on the `<p>` finds the word by `data-i` (a hand
 each word a separate clickable node for screen readers), falling back to the nearest character for
 taps between lines. Clicks are ignored while text is selected, so a double-click or drag-select
 doesn't toggle; don't go back to `detail > 1`, which also dropped quick taps on phones.
+
+Each option has a × that crosses it out (faded + line-through; tap again to restore). Same rules as
+highlights: `crossed` is local state in `Options`, never persisted, cleared by the same
+`` `${index}-${visit}` `` key on `<Options>`. The × is hidden on picked options and whenever
+`canCrossOut` is false (Review, or the correct option already found). Tapping a crossed option
+still answers it. After Finish a × tap reopens the results, like an option tap; it can't hide
+instead, because finished lives only in the `recorded` ref.
 
 Options are sorted by **descending string length** (`sortOptions`), so the longest option always
 renders first. It's deterministic, which is what keeps persisted answer indices valid across a resume.
