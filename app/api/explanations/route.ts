@@ -1,4 +1,12 @@
-import { parseReadBody, parseWriteBody } from "@/lib/explanations"
+import {
+  MAX_RESULTS,
+  isSearchRequest,
+  matchesSearch,
+  parseReadBody,
+  parseSearchBody,
+  parseWriteBody,
+  type SearchResult,
+} from "@/lib/explanations"
 import { roleFor } from "./auth"
 
 // Private explanations: readable with either key, writable with the write key.
@@ -48,14 +56,52 @@ async function body(req: Request): Promise<unknown> {
   }
 }
 
-function storedText(value: unknown): string | undefined {
+type Stored = { text?: unknown, info?: unknown, updatedAt?: unknown }
+
+function stored(value: unknown): Stored | undefined {
   if (typeof value !== "string") return undefined
   try {
-    const text = (JSON.parse(value) as { text?: unknown })?.text
-    return typeof text === "string" ? text : undefined
+    return (JSON.parse(value) as Stored | null) ?? undefined
   } catch {
     return undefined
   }
+}
+
+function storedText(value: unknown): string | undefined {
+  const text = stored(value)?.text
+  return typeof text === "string" ? text : undefined
+}
+
+const MAX_PAGES = 200
+
+// Walks the whole hash in pages and keeps the newest matches
+async function search(cfg: Config, words: string[]): Promise<SearchResult[]> {
+  const found: (SearchResult & { updatedAt: string })[] = []
+  let cursor = "0"
+  for (let page = 0; ; page++) {
+    if (page === MAX_PAGES) throw new Error("HSCAN did not finish")
+    const result = await redis(cfg, ["HSCAN", HASH, cursor, "COUNT", "500"])
+    // [cursor, [field, value, …]]; the cursor is a string, tolerated as a number
+    if (!Array.isArray(result) || !["string", "number"].includes(typeof result[0]) || !Array.isArray(result[1])) {
+      throw new Error("Unexpected HSCAN result")
+    }
+    const pairs = result[1] as unknown[]
+    for (let i = 0; i + 1 < pairs.length; i += 2) {
+      const key = pairs[i]
+      const value = stored(pairs[i + 1])
+      if (typeof key !== "string" || typeof value?.text !== "string") continue
+      const info = typeof value.info === "string" ? value.info : ""
+      if (!matchesSearch(words, value.text, info)) continue
+      const updatedAt = typeof value.updatedAt === "string" ? value.updatedAt : ""
+      found.push({ key, info, text: value.text, updatedAt })
+    }
+    cursor = String(result[0])
+    if (cursor === "0") break
+  }
+  return found
+    .sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))
+    .slice(0, MAX_RESULTS)
+    .map(({ key, info, text }) => ({ key, info, text }))
 }
 
 export async function POST(req: Request): Promise<Response> {
@@ -63,7 +109,20 @@ export async function POST(req: Request): Promise<Response> {
   if (!cfg) return json({ error: "Not configured" }, 503)
   const role = roleFor(req.headers.get("authorization"), cfg.writeKey, cfg.readKey)
   if (!role) return json({ error: "Unauthorized" }, 401)
-  const keys = parseReadBody(await body(req))
+  const input = await body(req)
+
+  if (isSearchRequest(input)) {
+    if (role !== "author") return json({ error: "Forbidden" }, 403)
+    const words = parseSearchBody(input)
+    if (!words) return json({ error: "Bad request" }, 400)
+    try {
+      return json({ results: await search(cfg, words) })
+    } catch {
+      return json({ error: "Store unavailable" }, 502)
+    }
+  }
+
+  const keys = parseReadBody(input)
   if (!keys) return json({ error: "Bad request" }, 400)
   if (keys.length === 0) return json({ role, explanations: {} })
 
