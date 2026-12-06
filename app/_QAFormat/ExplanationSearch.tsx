@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react"
-import { MIN_QUERY, searchWords, snippetFor, type SearchResult } from "@/lib/explanations"
+import { MAX_QUERY, MIN_QUERY, searchWords, snippetFor, type SearchResult } from "@/lib/explanations"
 import { paperLabel } from "@/lib/papers"
 
 type Props = {
@@ -33,7 +33,8 @@ const ExplanationSearch = ({ onSearch, onPick }: Props) => {
     const p = pending.current
     clearTimeout(p.timer)
     p.controller?.abort()
-    // Same rule as the server, so a query it would reject is never sent
+    // Same rule as the server (maxLength covers the upper bound), so a query
+    // it would reject is never sent
     if (value.trim().length < MIN_QUERY || searchWords(value).length === 0) {
       setResults([])
       setStatus("idle")
@@ -60,6 +61,7 @@ const ExplanationSearch = ({ onSearch, onPick }: Props) => {
         <input
           type="search"
           value={query}
+          maxLength={MAX_QUERY}
           onChange={e => change(e.target.value)}
           placeholder="Search your explanations"
           className="w-full rounded-md border border-input bg-background px-3 py-2 text-base font-normal focus:outline-none focus-visible:ring"

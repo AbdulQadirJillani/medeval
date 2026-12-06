@@ -1,4 +1,4 @@
-import { useState } from "react"
+import { useRef, useState } from "react"
 import dynamic from "next/dynamic"
 import { Pencil } from "lucide-react"
 import {
@@ -41,6 +41,8 @@ const Explanation = ({ text, canEdit, onSave, onSearch }: Props) => {
   const [draft, setDraft] = useState<string | null>(null)
   const [saving, setSaving] = useState<boolean>(false)
   const [failed, setFailed] = useState<boolean>(false)
+  const textarea = useRef<HTMLTextAreaElement>(null)
+  const footer = useRef<HTMLDivElement>(null)
 
   if (!text && !canEdit) return null
 
@@ -50,6 +52,21 @@ const Explanation = ({ text, canEdit, onSave, onSearch }: Props) => {
   // A picked explanation can push the draft past the limit; it's kept
   // whole and Save waits until it's shortened
   const over = value.trim().length - MAX_TEXT
+
+  // A copied explanation goes at the end of the draft, which may be out of
+  // view; once React has rendered it, scroll the textarea (and the dialog,
+  // past the pinned footer) to show it
+  const pick = (picked: string) => {
+    setDraft(appendExplanation(value, picked))
+    requestAnimationFrame(() => {
+      const el = textarea.current
+      const bar = footer.current
+      if (!el || !bar) return
+      el.scrollTop = el.scrollHeight
+      const hidden = el.getBoundingClientRect().bottom - bar.getBoundingClientRect().top + 8
+      if (hidden > 0) bar.parentElement?.scrollBy({ top: hidden })
+    })
+  }
 
   const openEditor = () => {
     setFailed(false)
@@ -99,8 +116,9 @@ const Explanation = ({ text, canEdit, onSave, onSearch }: Props) => {
             <DialogTitle>Explanation</DialogTitle>
             <DialogDescription>Only you and your reader can see this.</DialogDescription>
           </DialogHeader>
-          <ExplanationSearch onSearch={onSearch} onPick={t => setDraft(appendExplanation(value, t))} />
+          <ExplanationSearch onSearch={onSearch} onPick={pick} />
           <textarea
+            ref={textarea}
             value={value}
             onChange={e => setDraft(e.target.value)}
             maxLength={MAX_TEXT}
@@ -116,7 +134,8 @@ const Explanation = ({ text, canEdit, onSave, onSearch }: Props) => {
           {failed && (
             <p role="alert" className="text-sm text-destructive">Couldn&apos;t save. Check your connection and try again.</p>
           )}
-          <DialogFooter className="gap-2">
+          {/* Pinned, so Save stays reachable when search results make the dialog scroll */}
+          <DialogFooter ref={footer} className="sticky -bottom-6 -mx-6 -mb-6 gap-2 border-t bg-background px-6 py-4">
             <Button variant="outline" disabled={saving} onClick={cancel}>Cancel</Button>
             <Button variant="brand" disabled={saving || unchanged || over > 0} onClick={save}>
               {saving ? "Saving…" : empty && text ? "Delete" : "Save"}

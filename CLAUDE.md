@@ -257,8 +257,10 @@ JSON `{ text, info, updatedAt }`), never in `Database/` or the build.
   found (`foundCorrect`, any click) or in Review; the author edits in a dialog. The dialog's
   "Reuse a previous explanation" box (`ExplanationSearch`) searches 300ms after typing stops, each
   keystroke aborting the request in flight, and leaves this question's own explanation out. Tapping
-  a result appends a copy to the draft (`appendExplanation`) and saves nothing; a draft pushed over
-  the limit keeps every character and disables Save until it's shortened.
+  a result appends a copy to the draft (`appendExplanation`), scrolls the draft's end into view,
+  and saves nothing; a draft pushed over the limit keeps every character and disables Save until
+  it's shortened. The dialog scrolls (`max-h-[90dvh]`) with its footer pinned, so Save stays
+  visible.
 - **Markdown:** explanations render with react-markdown + remark-gfm (tables) + remark-breaks (a
   single newline stays a line break). Raw HTML is escaped, never rendered (no rehype-raw).
   `markdownOptions.ts` (no JSX, so `node --test` can render it) shifts headings down two levels
