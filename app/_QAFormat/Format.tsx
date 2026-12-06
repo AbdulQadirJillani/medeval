@@ -81,6 +81,9 @@ function Format({ data, next, back, practice, explanations }: { data: Quiz, next
   // Relative to the current index, so jumping via the map mid-review still works
   const prevStop = review ? prevMissed(review, index) : undefined
   const nextStop = review ? nextMissed(review, index) : undefined
+  // Correct option found on this question (any click): hides the cross-out ×
+  // and lets the explanation show
+  const solved = foundCorrect(data[index], clickedOption, index)
   const counterLabel = !review
     ? `${index + 1} / ${totalQuestions}`
     : review.includes(index)
@@ -143,6 +146,9 @@ function Format({ data, next, back, practice, explanations }: { data: Quiz, next
   }
 
   const Finish = () => {
+    // The first finish makes the paper read-only, so remount the question shown:
+    // its cross-outs (and highlights) go, instead of strikes whose × can't undo them
+    if (!recorded.current) setVisit(v => v + 1)
     setFinishModal(true)
   }
 
@@ -218,11 +224,11 @@ function Format({ data, next, back, practice, explanations }: { data: Quiz, next
 
         {/* Own prefix: a key shared with its sibling <Question> made React lose
             track of the old stem, so each move stacked another one on screen */}
-        <Options key={`options-${index}-${visit}`} options={data[index].answers} clickedOption={clickedOption} setClickedOption={setClickedOption} questionIndex={index} score={score} lock={lock} finished={recorded} reveal={review !== null} canCrossOut={review === null && !foundCorrect(data[index], clickedOption, index)} onFinishedClick={review ? undefined : Finish} />
+        <Options key={`options-${index}-${visit}`} options={data[index].answers} clickedOption={clickedOption} setClickedOption={setClickedOption} questionIndex={index} score={score} lock={lock} finished={recorded} reveal={review !== null} canCrossOut={review === null && !solved} onFinishedClick={review ? undefined : Finish} />
 
         {
           // Only once the answer is known, so it can't spoil the guessing
-          review !== null || foundCorrect(data[index], clickedOption, index)
+          review !== null || solved
             ? <Explanation key={index} text={explain.text(index)} canEdit={explain.role === "author"} onSave={t => explain.save(index, t)} onSearch={(q, sig) => explain.search(index, q, sig)} />
             : null
         }

@@ -123,7 +123,8 @@ const Options = ({ options, clickedOption, setClickedOption, questionIndex, scor
                       type="button"
                       onClick={() => toggleCross(optionIndex)}
                       aria-pressed={crossed.has(optionIndex)}
-                      aria-label={crossed.has(optionIndex) ? `Restore option ${letter}` : `Cross out option ${letter}`}
+                      // Fixed label: aria-pressed says whether it's crossed out
+                      aria-label={`Cross out option ${letter}`}
                       title={crossed.has(optionIndex) ? "Restore" : "Cross out"}
                       className="absolute top-2 right-2 grid place-items-center size-8 rounded-full after:absolute after:-inset-2 text-muted-foreground hover:bg-input cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                     >
