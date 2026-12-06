@@ -10,7 +10,8 @@ import {
   DialogTitle,
 } from "@/components/ui/dialog"
 import { Button } from "@/components/ui/button"
-import { MAX_TEXT } from "@/lib/explanations"
+import { MAX_TEXT, appendExplanation, type SearchResult } from "@/lib/explanations"
+import ExplanationSearch from "./ExplanationSearch"
 
 // Only key holders ever render this, so students never download the Markdown code.
 // Nothing while it loads, rather than a flash of raw Markdown. If the code can't
@@ -27,12 +28,13 @@ const ExplanationMarkdown = dynamic(
 type Props = {
   text?: string,
   canEdit: boolean,
-  onSave: (text: string) => Promise<boolean>
+  onSave: (text: string) => Promise<boolean>,
+  onSearch: (query: string, signal: AbortSignal) => Promise<SearchResult[] | null>
 }
 
 // Editing happens in a dialog: it's portaled outside the quiz's swipe area,
 // and an open dialog already blocks the quiz's answer/move/bookmark keys
-const Explanation = ({ text, canEdit, onSave }: Props) => {
+const Explanation = ({ text, canEdit, onSave, onSearch }: Props) => {
   const [open, setOpen] = useState<boolean>(false)
   // Kept until Cancel or a successful save, so a stray tap outside the
   // dialog (or Esc) doesn't throw away what was typed
@@ -45,6 +47,9 @@ const Explanation = ({ text, canEdit, onSave }: Props) => {
   const value = draft ?? text ?? ""
   const empty = value.trim() === ""
   const unchanged = value.trim() === (text ?? "")
+  // A picked explanation can push the draft past the limit; it's kept
+  // whole and Save waits until it's shortened
+  const over = value.trim().length - MAX_TEXT
 
   const openEditor = () => {
     setFailed(false)
@@ -89,11 +94,12 @@ const Explanation = ({ text, canEdit, onSave }: Props) => {
 
       {/* Held open while saving, so a failure can't be missed */}
       <Dialog open={open} onOpenChange={o => { if (!saving) setOpen(o) }}>
-        <DialogContent>
+        <DialogContent className="max-h-[90dvh] overflow-y-auto">
           <DialogHeader>
             <DialogTitle>Explanation</DialogTitle>
             <DialogDescription>Only you and your reader can see this.</DialogDescription>
           </DialogHeader>
+          <ExplanationSearch onSearch={onSearch} onPick={t => setDraft(appendExplanation(value, t))} />
           <textarea
             value={value}
             onChange={e => setDraft(e.target.value)}
@@ -102,12 +108,17 @@ const Explanation = ({ text, canEdit, onSave }: Props) => {
             autoFocus
             className="w-full rounded-md border border-input bg-background p-3 text-base focus:outline-none focus-visible:ring"
           />
+          {over > 0 && (
+            <p role="alert" className="text-sm text-destructive">
+              Over the {MAX_TEXT.toLocaleString()}-character limit by {over.toLocaleString()}. Shorten it to save.
+            </p>
+          )}
           {failed && (
             <p role="alert" className="text-sm text-destructive">Couldn&apos;t save. Check your connection and try again.</p>
           )}
           <DialogFooter className="gap-2">
             <Button variant="outline" disabled={saving} onClick={cancel}>Cancel</Button>
-            <Button variant="brand" disabled={saving || unchanged} onClick={save}>
+            <Button variant="brand" disabled={saving || unchanged || over > 0} onClick={save}>
               {saving ? "Saving…" : empty && text ? "Delete" : "Save"}
             </Button>
           </DialogFooter>

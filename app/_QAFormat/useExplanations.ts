@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from "react"
 import type { Quiz } from "./types"
-import { MAX_INFO, MAX_KEYS } from "@/lib/explanations"
+import { MAX_INFO, MAX_KEYS, type SearchResult } from "@/lib/explanations"
 import { storedKey } from "./explanationKey"
 
 type Role = "author" | "reader"
@@ -79,5 +79,26 @@ export default function useExplanations(enabled: boolean, data: Quiz, keyAt: (i:
     return true
   }, [data, keyAt])
 
-  return { role, text, save }
+  // The owner's earlier explanations, minus this question's own; null on any failure
+  const search = useCallback(async (i: number, query: string, signal: AbortSignal): Promise<SearchResult[] | null> => {
+    const key = storedKey()
+    if (!key) return null
+    try {
+      const res = await fetch(API, {
+        method: "POST",
+        headers: headers(key),
+        body: JSON.stringify({ search: query }),
+        signal,
+      })
+      if (!res.ok) return null
+      const { results } = await res.json() as { results?: SearchResult[] }
+      if (!Array.isArray(results)) return null
+      const own = keyAt(i)
+      return results.filter(r => r.key !== own)
+    } catch {
+      return null
+    }
+  }, [keyAt])
+
+  return { role, text, save, search }
 }

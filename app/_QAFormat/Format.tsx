@@ -221,7 +221,7 @@ function Format({ data, next, back, practice, explanations }: { data: Quiz, next
         {
           // Only once the answer is known, so it can't spoil the guessing
           review !== null || foundCorrect(data[index], clickedOption, index)
-            ? <Explanation key={index} text={explain.text(index)} canEdit={explain.role === "author"} onSave={t => explain.save(index, t)} />
+            ? <Explanation key={index} text={explain.text(index)} canEdit={explain.role === "author"} onSave={t => explain.save(index, t)} onSearch={(q, sig) => explain.search(index, q, sig)} />
             : null
         }
 

@@ -247,11 +247,18 @@ JSON `{ text, info, updatedAt }`), never in `Database/` or the build.
   the key in the router (re-sent in `_rsc` prefetch URLs). Rotating a key = changing the env var
   and redeploying.
 - **Route:** `POST { keys }` (either key) → `{ role, explanations }`; `PUT { key, text, info }`
-  (write key only; blank text deletes). Bearer auth compared in constant time (`auth.ts`); every
-  response is `no-store`. Plain `Response`, so it runs under `node --test`.
+  (write key only; blank text deletes). `POST { search }` (write key only; the reader gets 403)
+  `HSCAN`s the whole hash and returns `{ results: { key, info, text }[] }`: entries containing every
+  query word in the text or `info` (case-insensitive, `-`/`/` read as spaces), newest first, at most
+  20. Bearer auth compared in constant time (`auth.ts`); every response is `no-store`. Plain
+  `Response`, so it runs under `node --test`.
 - **Quiz:** `Format`'s `explanations` prop is passed by the Past Papers page and `SavedPage`, not
   System Review (it has per-option explanations). The box shows only once the correct option is
-  found (`foundCorrect`, any click) or in Review; the author edits in a dialog.
+  found (`foundCorrect`, any click) or in Review; the author edits in a dialog. The dialog's
+  "Reuse a previous explanation" box (`ExplanationSearch`) searches 300ms after typing stops, each
+  keystroke aborting the request in flight, and leaves this question's own explanation out. Tapping
+  a result appends a copy to the draft (`appendExplanation`) and saves nothing; a draft pushed over
+  the limit keeps every character and disables Save until it's shortened.
 - **Markdown:** explanations render with react-markdown + remark-gfm (tables) + remark-breaks (a
   single newline stays a line break). Raw HTML is escaped, never rendered (no rehype-raw).
   `markdownOptions.ts` (no JSX, so `node --test` can render it) shifts headings down two levels
