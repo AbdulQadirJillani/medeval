@@ -207,8 +207,9 @@ taps between lines. Clicks are ignored while text is selected, so a double-click
 doesn't toggle; don't go back to `detail > 1`, which also dropped quick taps on phones.
 
 Each option has a × that crosses it out (faded + line-through; tap again to restore). Same rules as
-highlights: `crossed` is local state in `Options`, never persisted, cleared by the same
-`` `${index}-${visit}` `` key on `<Options>`. The × is hidden on picked options and whenever
+highlights: `crossed` is local state in `Options`, never persisted, cleared by keying `<Options>`
+`` `options-${index}-${visit}` ``. **Keep that prefix:** sharing `<Question>`'s exact key made React
+lose track of the old stem (two siblings, one key), so every move stacked another stem on screen. The × is hidden on picked options and whenever
 `canCrossOut` is false (Review, or the correct option already found). Tapping a crossed option
 still answers it. After Finish a × tap reopens the results, like an option tap; it can't hide
 instead, because finished lives only in the `recorded` ref.

@@ -216,7 +216,9 @@ function Format({ data, next, back, practice, explanations }: { data: Quiz, next
             : null
         }
 
-        <Options key={`${index}-${visit}`} options={data[index].answers} clickedOption={clickedOption} setClickedOption={setClickedOption} questionIndex={index} score={score} lock={lock} finished={recorded} reveal={review !== null} canCrossOut={review === null && !foundCorrect(data[index], clickedOption, index)} onFinishedClick={review ? undefined : Finish} />
+        {/* Own prefix: a key shared with its sibling <Question> made React lose
+            track of the old stem, so each move stacked another one on screen */}
+        <Options key={`options-${index}-${visit}`} options={data[index].answers} clickedOption={clickedOption} setClickedOption={setClickedOption} questionIndex={index} score={score} lock={lock} finished={recorded} reveal={review !== null} canCrossOut={review === null && !foundCorrect(data[index], clickedOption, index)} onFinishedClick={review ? undefined : Finish} />
 
         {
           // Only once the answer is known, so it can't spoil the guessing
