@@ -38,7 +38,7 @@ function Format({ data, next, back, practice, explanations }: { data: Quiz, next
   // Frozen when the confirm opens, so its text can't change while it animates closed
   const [unansweredAt, setUnansweredAt] = useState({ count: 0, first: 0 })
   // Bumped by moves that can land on the index already shown (Retake, Review),
-  // so the question's highlights still clear
+  // so the question's highlights and crossed-out options still clear
   const [visit, setVisit] = useState<number>(0)
   const score = useRef<number>(0)
   const lock = useRef<boolean>(false)
@@ -216,7 +216,7 @@ function Format({ data, next, back, practice, explanations }: { data: Quiz, next
             : null
         }
 
-        <Options options={data[index].answers} clickedOption={clickedOption} setClickedOption={setClickedOption} questionIndex={index} score={score} lock={lock} finished={recorded} reveal={review !== null} onFinishedClick={review ? undefined : Finish} />
+        <Options key={`${index}-${visit}`} options={data[index].answers} clickedOption={clickedOption} setClickedOption={setClickedOption} questionIndex={index} score={score} lock={lock} finished={recorded} reveal={review !== null} canCrossOut={review === null && !foundCorrect(data[index], clickedOption, index)} onFinishedClick={review ? undefined : Finish} />
 
         {
           // Only once the answer is known, so it can't spoil the guessing

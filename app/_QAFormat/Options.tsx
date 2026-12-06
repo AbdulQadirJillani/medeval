@@ -1,5 +1,6 @@
 import { cn } from "@/lib/utils"
-import { Dispatch, RefObject, SetStateAction, useEffect, useMemo } from "react"
+import { Dispatch, RefObject, SetStateAction, useEffect, useMemo, useState } from "react"
+import { X } from "lucide-react"
 import type { Clicked } from "./types"
 import { isQuizKeyBlocked, optionIndexForKey, optionLetter, sortOptions } from "./quizLogic"
 
@@ -14,10 +15,12 @@ type Props = {
   lock: RefObject<boolean>,
   finished: RefObject<boolean>,
   reveal: boolean,
+  // Off in Review and once the correct option is found: nothing left to rule out
+  canCrossOut: boolean,
   onFinishedClick?: () => void
 }
 
-const Options = ({ options, clickedOption, setClickedOption, questionIndex, score, lock, finished, reveal, onFinishedClick }: Props) => {
+const Options = ({ options, clickedOption, setClickedOption, questionIndex, score, lock, finished, reveal, canCrossOut, onFinishedClick }: Props) => {
   // Sorted longest-first. The order must stay deterministic: persisted answers
   // in localStorage reference optionIndex within THIS sorted array.
   const sortedOptions = useMemo(() => sortOptions(options), [options])
@@ -27,6 +30,23 @@ const Options = ({ options, clickedOption, setClickedOption, questionIndex, scor
   // SKIPPED still scores, while returning to an answered one never re-scores.
   // `lock` stays as a synchronous latch against two clicks inside one render.
   const alreadyAnswered = clickedOption.some(p => p.questionIndex === questionIndex)
+
+  // Options the student has ruled out. Visual only: never scored or saved, and
+  // Format remounts this component on every move, which clears them
+  const [crossed, setCrossed] = useState<ReadonlySet<number>>(new Set())
+
+  const toggleCross = (optionIndex: number) => {
+    // Same as an option tap on a finished paper: bring the results back
+    if (finished.current) {
+      onFinishedClick?.()
+      return
+    }
+    setCrossed(prev => {
+      const next = new Set(prev)
+      if (!next.delete(optionIndex)) next.add(optionIndex)
+      return next
+    })
+  }
 
   const optionClick = (questionIndex: number, optionIndex: number, val: option) => {
     // Read-only after Finish so the score can't drift from the recorded attempt;
@@ -75,19 +95,43 @@ const Options = ({ options, clickedOption, setClickedOption, questionIndex, scor
   return (
     <div className="flex flex-col gap-[0.6rem]">
       {
-        sortedOptions.map((val, optionIndex) => (
-          <button className={cn("focus:outline-none focus-visible:ring flex items-start gap-3 text-left py-3 px-5 text-base sm:text-lg bg-accent rounded-lg cursor-pointer", reveal && val.bool && "bg-[#66BB6A]", clickedOption.map(obj => ((obj.questionIndex == questionIndex && obj.optionIndex.includes(optionIndex)) ? (val.bool ? "bg-[#66BB6A]" : "bg-[#E74C3C]") : "")))} onClick={() => optionClick(questionIndex, optionIndex, val)} key={`${optionIndex}-${val.option}`}>
-            <span aria-hidden="true" className="shrink-0 mt-0.5 grid place-items-center size-6 rounded-md bg-background/80 text-xs font-semibold text-muted-foreground">
-              {optionLetter(optionIndex)}
-            </span>
-            <span>
-              {val.option}
-              <span className={cn("hidden px-5 text-sm", reveal && val.bool && "block", clickedOption.map(obj => ((obj.questionIndex == questionIndex && obj.optionIndex.includes(optionIndex)) ? "block" : "")))}>
-                {val.explanation}
-              </span>
-            </span>
-          </button>
-        ))
+        sortedOptions.map((val, optionIndex) => {
+          const picked = clickedOption.some(obj => obj.questionIndex == questionIndex && obj.optionIndex.includes(optionIndex))
+          const struck = crossed.has(optionIndex) && !picked
+          const letter = optionLetter(optionIndex)
+          return (
+            <div className="relative" key={`${optionIndex}-${val.option}`}>
+              {/* pr-12 stays on when the × goes, so the text doesn't reflow */}
+              <button className={cn("w-full focus:outline-none focus-visible:ring flex items-start gap-3 text-left py-3 pl-5 pr-12 text-base sm:text-lg bg-accent rounded-lg cursor-pointer", reveal && val.bool && "bg-[#66BB6A]", picked && (val.bool ? "bg-[#66BB6A]" : "bg-[#E74C3C]"))} onClick={() => optionClick(questionIndex, optionIndex, val)}>
+                <span aria-hidden="true" className={cn("shrink-0 mt-0.5 grid place-items-center size-6 rounded-md bg-background/80 text-xs font-semibold text-muted-foreground", struck && "opacity-50")}>
+                  {letter}
+                </span>
+                <span className={cn(struck && "line-through opacity-50")}>
+                  {val.option}
+                  <span className={cn("hidden px-5 text-sm", reveal && val.bool && "block", picked && "block")}>
+                    {val.explanation}
+                  </span>
+                </span>
+              </button>
+              {
+                canCrossOut && !picked
+                  ? (
+                    <button
+                      type="button"
+                      onClick={() => toggleCross(optionIndex)}
+                      aria-pressed={crossed.has(optionIndex)}
+                      aria-label={crossed.has(optionIndex) ? `Restore option ${letter}` : `Cross out option ${letter}`}
+                      title={crossed.has(optionIndex) ? "Restore" : "Cross out"}
+                      className="absolute top-2 right-2 grid place-items-center size-8 rounded-full text-muted-foreground hover:bg-input cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                    >
+                      <X className="h-4 w-4" />
+                    </button>
+                  )
+                  : null
+              }
+            </div>
+          )
+        })
       }
     </div>
   )
