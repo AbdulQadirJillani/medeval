@@ -33,7 +33,7 @@ export type MergeSummary = {
 const MODULE = "-module"
 const PERFORMANCE = "-performance"
 // Only quiz paths become storage keys, so a crafted file can't write any other key
-const QUIZ_PATH = /^\/(PastPapers|SystemReview)\/[A-Za-z0-9/-]+$/
+const QUIZ_PATH = /^\/(PastPapers|SystemReview|BaileyLove)\/[A-Za-z0-9/-]+$/
 
 const optionalNumber = (v: unknown) => v === undefined || Number.isFinite(v)
 

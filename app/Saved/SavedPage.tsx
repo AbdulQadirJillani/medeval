@@ -26,7 +26,7 @@ function SavedList({ paths }: Props) {
   // Bookmarks whose paper no longer exists still practise, but their route would redirect home
   const valid = new Set(paths)
   // Only the paper tag: a stored question number goes stale if the paper is reordered
-  const tag = (b: Bookmark) => b.path.startsWith("/PastPapers/") ? labelParts(b.path).at(-1) : undefined
+  const tag = (b: Bookmark) => /^\/(PastPapers|BaileyLove)\//.test(b.path) ? labelParts(b.path).at(-1) : undefined
 
   if (bookmarks.length === 0) {
     return <p className="my-11 w-[85%] mx-auto text-muted-foreground">Nothing saved yet. Tap 🔖 on any question, or press S.</p>

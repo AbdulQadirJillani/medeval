@@ -2,11 +2,14 @@ import type { PerformanceData, PerformanceEntry } from "./types"
 
 export type ModuleStat = { key: string, score: number, total: number, percent: number, papers: number }
 
-// "/PastPapers/<year>/<module>/<tag>" → "/PastPapers/<year>/<module>".
+// "/PastPapers/<year>/<module>/<tag>" → "/PastPapers/<year>/<module>";
+// "/BaileyLove/<chapter>/<section>" → "/BaileyLove/<chapter>".
 // Anything else (System Review: "/SystemReview/<system>") is its own module.
 export function moduleKey(pathname: string): string {
   const segs = pathname.split("/")
-  return segs[1] === "PastPapers" && segs.length === 5 ? segs.slice(0, 4).join("/") : pathname
+  if (segs[1] === "PastPapers" && segs.length === 5) return segs.slice(0, 4).join("/")
+  if (segs[1] === "BaileyLove" && segs.length === 4) return segs.slice(0, 3).join("/")
+  return pathname
 }
 
 // Only each paper's latest attempt counts, so retakes show where a student

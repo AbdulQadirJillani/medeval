@@ -46,6 +46,25 @@ export function occurrenceKeys(baseKeys: string[]): string[] {
   })
 }
 
+const isStrings = (v: unknown) => Array.isArray(v) && v.every(x => typeof x === "string")
+
+// Bailey & Love fields. The renderer skips block shapes it doesn't know, so
+// blocks only need to be objects here.
+function isExplain(v: unknown): boolean {
+  if (!v || typeof v !== "object") return false
+  const e = v as Record<string, unknown>
+  return Array.isArray(e.blocks) && e.blocks.every(b => !!b && typeof b === "object")
+    && isStrings(e.why)
+    && typeof e.objective === "string" && typeof e.ref === "string"
+    && (e.beyond === undefined || typeof e.beyond === "string")
+}
+
+function isImage(v: unknown): boolean {
+  if (!v || typeof v !== "object") return false
+  const i = v as Record<string, unknown>
+  return typeof i.src === "string" && typeof i.alt === "string"
+}
+
 function isBookmark(b: unknown): b is Bookmark {
   if (!b || typeof b !== "object") return false
   const o = b as Record<string, unknown>
@@ -59,6 +78,9 @@ function isBookmark(b: unknown): b is Bookmark {
     // Rendered by the Saved quiz; an object here would crash it
     && (q.hint === undefined || typeof q.hint === "string")
     && (q.difficulty === undefined || Number.isFinite(q.difficulty))
+    && (q.fixedOrder === undefined || typeof q.fixedOrder === "boolean")
+    && (q.image === undefined || isImage(q.image))
+    && (q.explain === undefined || isExplain(q.explain))
     // Every option must render and hash: a bad one would throw in the navbar on every page
     && Array.isArray(q.answers)
     && q.answers.every(a => !!a && typeof a.option === "string" && typeof a.bool === "boolean"
