@@ -48,12 +48,26 @@ export function occurrenceKeys(baseKeys: string[]): string[] {
 
 const isStrings = (v: unknown) => Array.isArray(v) && v.every(x => typeof x === "string")
 
-// Bailey & Love fields. The renderer skips block shapes it doesn't know, so
-// blocks only need to be objects here.
+// One explanation block, exactly as BLExplanation renders it: a crafted
+// backup with a malformed block would otherwise crash the Saved quiz
+function isExplainBlock(v: unknown): boolean {
+  if (!v || typeof v !== "object") return false
+  const b = v as Record<string, unknown>
+  if ("p" in b) return typeof b.p === "string"
+  if ("list" in b) return isStrings(b.list)
+  if ("table" in b) {
+    const t = b.table as Record<string, unknown> | null
+    return !!t && typeof t === "object" && isStrings(t.head) && Array.isArray(t.rows) && t.rows.every(isStrings)
+  }
+  if ("fig" in b) return typeof b.fig === "string" && (b.cap === undefined || typeof b.cap === "string")
+  return false
+}
+
+// Bailey & Love fields
 function isExplain(v: unknown): boolean {
   if (!v || typeof v !== "object") return false
   const e = v as Record<string, unknown>
-  return Array.isArray(e.blocks) && e.blocks.every(b => !!b && typeof b === "object")
+  return Array.isArray(e.blocks) && e.blocks.every(isExplainBlock)
     && isStrings(e.why)
     && typeof e.objective === "string" && typeof e.ref === "string"
     && (e.beyond === undefined || typeof e.beyond === "string")

@@ -22,6 +22,7 @@ function Block({ b }: { b: ExplainBlock }) {
       </div>
     )
   }
+  if (!("fig" in b)) return null
   return (
     <figure className="my-4">
       <a href={b.fig} target="_blank" rel="noopener" className="block w-fit cursor-zoom-in">
