@@ -13,6 +13,8 @@ import ResumeModal from "./ResumeModal"
 import FinishModal from "./FinishModal"
 import FinishConfirm from "./FinishConfirm"
 import Explanation from "./Explanation"
+import BLExplanation from "./BLExplanation"
+import QuestionImage from "./QuestionImage"
 import { useSwipeable } from "react-swipeable"
 import type { Clicked, Practice, Quiz, QuizLink, QuestionRef } from "./types"
 import useQuizPersistence from "./useQuizPersistence"
@@ -215,6 +217,8 @@ function Format({ data, next, back, practice, explanations }: { data: Quiz, next
 
         <Question key={`${index}-${visit}`} question={data[index].question} />
 
+        {data[index].image ? <QuestionImage image={data[index].image} /> : null}
+
         {
           // Ternary, not &&: a difficulty of 0 would otherwise render a stray "0"
           data[index].hint && data[index].difficulty
@@ -229,7 +233,10 @@ function Format({ data, next, back, practice, explanations }: { data: Quiz, next
         {
           // Only once the answer is known, so it can't spoil the guessing
           review !== null || solved
-            ? <Explanation key={index} text={explain.text(index)} canEdit={explain.role === "author"} onSave={t => explain.save(index, t)} onSearch={(q, sig) => explain.search(index, q, sig)} />
+            ? <>
+              <BLExplanation key={`bl-${index}`} q={data[index]} picked={clickedOption.find(c => c.questionIndex === index)?.optionIndex ?? []} />
+              <Explanation key={index} text={explain.text(index)} canEdit={explain.role === "author"} onSave={t => explain.save(index, t)} onSearch={(q, sig) => explain.search(index, q, sig)} />
+            </>
             : null
         }
 

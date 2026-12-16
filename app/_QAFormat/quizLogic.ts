@@ -167,3 +167,20 @@ export function foundCorrect(q: Question, clicked: Clicked, index: number): bool
   const sorted = displayOptions(q)
   return entry.optionIndex.some(i => sorted[i]?.bool)
 }
+
+export type WhyRow = { letter: string, option: string, why: string, correct: boolean, picked: boolean }
+
+// Bailey & Love "why each option" lines, in the order (and with the letters) the
+// student saw. explain.why follows the original answers order, so each row
+// looks its line up by the option's position there. picked = display indices.
+export function whyRows(q: Question, picked: number[]): WhyRow[] {
+  if (!q.explain) return []
+  const why = q.explain.why
+  return displayOptions(q).map((a, i) => ({
+    letter: optionLetter(i),
+    option: a.option,
+    why: why[q.answers.indexOf(a)] ?? "",
+    correct: a.bool,
+    picked: picked.includes(i),
+  }))
+}

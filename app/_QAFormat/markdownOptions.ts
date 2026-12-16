@@ -3,6 +3,7 @@ import type { ComponentProps } from "react"
 import type { Components, Options } from "react-markdown"
 import remarkBreaks from "remark-breaks"
 import remarkGfm from "remark-gfm"
+import { keepTouches } from "./keepTouches"
 
 // Built without JSX so node --test can render it. react-markdown escapes raw
 // HTML by default (no rehype-raw), so nothing typed can inject markup.
@@ -13,21 +14,6 @@ function withoutNode<P extends { node?: unknown }>(props: P): Omit<P, "node"> {
   const rest = { ...props }
   delete rest.node
   return rest
-}
-
-// Wide tables scroll inside their box instead of widening the page. The quiz's
-// swipe-to-move listens for native touches on an ancestor, so a touch that
-// starts on a table that can scroll is kept from it: otherwise dragging the
-// table sideways changes the question instead of scrolling the table.
-// A ref callback with a cleanup (React 19): stable, so it's attached once
-function keepTouches(el: HTMLDivElement | null) {
-  if (!el) return
-  const keep = (e: TouchEvent) => {
-    if (el.scrollWidth > el.clientWidth) e.stopPropagation()
-  }
-  const events = ["touchstart", "touchmove", "touchend"] as const
-  events.forEach(type => el.addEventListener(type, keep, { passive: true }))
-  return () => events.forEach(type => el.removeEventListener(type, keep))
 }
 
 function ScrollTable(props: ComponentProps<"table"> & { node?: unknown }) {
