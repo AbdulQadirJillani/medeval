@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Book, FileText, Map } from "lucide-react";
+import { Book, FileText, Map, Stethoscope } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { YEARS } from "@/app/(PastPapers)/modules";
@@ -21,6 +21,12 @@ export default function Hero() {
       href: "/BookBank"
     },
     {
+      heading: "Bailey & Love MCQs",
+      description: "Chapter-by-chapter surgery MCQs with explanations.",
+      icon: Stethoscope,
+      href: "/BaileyLove"
+    },
+    {
       heading: "Campus & Hospital Maps",
       description: "Navigate Dow University and Civil Hospital easily.",
       icon: Map,
@@ -38,7 +44,7 @@ export default function Hero() {
             From Chaos to Clarity
           </h1>
           <p className="mt-6 text-base sm:text-lg md:text-xl text-muted-foreground leading-relaxed">
-            Your one-stop resource hub for past papers, medical books, and hospital maps.
+            Your one-stop resource hub for past papers, surgery MCQs, medical books, and hospital maps.
           </p>
           <div id="years" className="mt-6 flex flex-wrap gap-2 justify-center md:justify-start scroll-mt-24">
             {YEARS.map(y => (
@@ -65,7 +71,7 @@ export default function Hero() {
       </section>
 
       {/* Features Section */}
-      <section className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-5">
+      <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
         {
           features.map(i => {
             const Icons = i.icon

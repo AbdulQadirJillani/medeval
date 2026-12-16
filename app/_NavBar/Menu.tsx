@@ -26,6 +26,10 @@ const Menu = ({ className, setOpen }: Props) => {
         Book Bank
       </Link>
 
+      <Link prefetch={false} className="px-4 lg:px-2 xl:px-4 py-1 text-lg whitespace-nowrap rounded-md hover:bg-input lg:focus:bg-input lg:focus:outline-none" href="/BaileyLove" onClick={close}>
+        Bailey &amp; Love
+      </Link>
+
       <Link prefetch={false} className="px-4 lg:px-2 xl:px-4 py-1 text-lg whitespace-nowrap rounded-md hover:bg-input lg:focus:bg-input lg:focus:outline-none" href="/Maps" onClick={close}>
         Maps
       </Link>

@@ -18,8 +18,8 @@ in mount effects), so compare counts rather than expecting a zero exit. Verify c
 
 ## Architecture Overview
 
-MedEval is a Next.js 16 (React 19) app for MBBS students — past papers, a book bank, system review
-questions, hospital maps, and a performance tracker. It has **no accounts and one API route**:
+MedEval is a Next.js 16 (React 19) app for MBBS students — past papers, Bailey & Love surgery MCQs, a
+book bank, system review questions, hospital maps, and a performance tracker. It has **no accounts and one API route**:
 `/api/explanations`, for the owner's private explanations (see below), backed by Upstash Redis. All
 other data lives in `Database/` and all user state lives in `localStorage`. Deployed to Vercel at
 `med-eval.vercel.app`.
@@ -31,12 +31,13 @@ own Suspense, so pages stay prerendered (one empty `BAILOUT_TO_CLIENT_SIDE_RENDE
 page is that component, not a regression). Hobby allows 50k events/month; over that, collection
 pauses and nothing is billed.
 
-Scale: ~59.3k past-paper questions across 364 JSON files (5 years), ~4.9k System Review questions
-across 17 JSX files (~20 MB), 90 books. A full build prerenders ~473 pages.
+Scale: ~59.3k past-paper questions across 364 JSON files (5 years), ~5.2k Bailey & Love questions in
+18 chapter files (245 section quizzes), ~4.9k System Review questions across 17 JSX files (~20 MB),
+90 books. A full build prerenders ~737 pages.
 
 ### Route Structure
 
-Route groups (`(BookBank)`, `(PastPapers)`, `(SystemReview)`, `(Performance)`) are purely
+Route groups (`(BookBank)`, `(PastPapers)`, `(BaileyLove)`, `(SystemReview)`, `(Performance)`) are purely
 organizational — they don't affect URLs. Folders prefixed with `_` (`_NavBar`, `_Homepage`,
 `_QAFormat`, `_components`, `_assets`) are shared components, not routes.
 
@@ -44,6 +45,9 @@ organizational — they don't affect URLs. Folders prefixed with `_` (`_NavBar`,
 |---|---|---|
 | `/PastPapers/[1st-year…5th-year]` | `(PastPapers)` | Module grid for a given year |
 | `/PastPapers/[annual]/[module]/[year]` | `(PastPapers)/[...QA]` | Quiz session |
+| `/BaileyLove` | `(BaileyLove)` | Chapter grid |
+| `/BaileyLove/[chapter]` | `(BaileyLove)` | High-yield summary + section tiles |
+| `/BaileyLove/[chapter]/[section]` | `(BaileyLove)` | Quiz session (one per section) |
 | `/SystemReview` | `(SystemReview)` | System selector grid |
 | `/SystemReview/[system]` | `(SystemReview)/[QA]` | Quiz session |
 | `/BookBank` | `(BookBank)` | Subject list |
@@ -98,6 +102,39 @@ All three dynamic routes set `dynamicParams = false`, so a URL that wasn't prere
 paper or subject, an extra segment like `/PastPapers/1st-year/blood/2016/x`) is a real 404 with
 `not-found.tsx`. Before that it returned 200 and streamed a redirect home after `loading.tsx`'s shell.
 The `catch` → `redirect("/")` remains only for an import failing during the build.
+
+### Bailey & Love (`app/(BaileyLove)/`)
+
+Single-best-answer surgery MCQs the owner wrote chapter by chapter in Claude chat; each chapter is a
+claude.ai artifact ("Spleen MCQs", …) holding a `data.json` and an `img/` folder.
+
+- **Storage:** `Database/BaileyLove/<chapter-slug>.json` is the artifact's `data.json` **verbatim**
+  (`{ chapter, overview, sections: { title, pages, questions }[] }`); its images are converted to
+  WebP in `public/bailey-love/<chapter-slug>/` (Pillow, long side ≤ 1400 px). Plain `<img>`, never
+  `next/image` (Hobby transform quota). Chapter slugs are short names picked at import.
+- **Discovery** is filesystem-driven (`baileyLove.ts`, like `pastPapers.ts`): `chapterSummaries()`,
+  `blRoutes()`. Empty sections (a chapter still being written) get no tile and no route.
+- **Mapping** (`blMapping.ts`, pure): `toQuiz` turns a section into a `Quiz`. `question` is
+  `stem + "\n\n" + ask` (just `ask` when the stem is empty) — `questionKey` hashes it, keep it stable.
+  Adds the optional `Question` fields `fixedOrder`, `image` and `explain`.
+- **Section URLs are slugified titles** (`sectionSlug`). Renaming a section in its artifact changes the
+  path and orphans saved progress for it; the import reports renamed/removed slugs.
+- **`fixedOrder`** (600 questions, e.g. "8th…12th rib"): `displayOptions(q)` (`quizLogic.ts`) returns
+  them unsorted. Every place options are shown, scored, persisted or copied goes through it — never
+  call `sortOptions(q.answers)` directly.
+- **Explanation:** `BLExplanation` renders `explain` (paragraphs, lists, tables, figures, a "why"
+  line per option in display order, key point, "Beyond Bailey & Love", reference) under the same
+  gate as private explanations: correct option found, or Review. Inline markup is only `**bold**`
+  (`boldRuns`, rendered as React text, never HTML); `~` is literal. Tables use `keepTouches`
+  (`keepTouches.ts`, its own module so the quiz bundle doesn't pull in the Markdown libraries).
+- **Elsewhere:** Performance groups sections by chapter (`moduleKey`); labels read "Bailey & Love ·
+  Spleen · …"; Sync's `QUIZ_PATH`, the Continue strip (validated per chapter), Saved and the sitemap
+  all include `/BaileyLove/`. Bookmarks copy `explain`/`image` and `isBookmark` guards their shapes.
+- **Importing a new or updated chapter** (Claude does this; the artifacts need the owner's
+  claude.ai login): download `data.json` and `img/*` with the artifacts connector, validate (5 unique
+  non-empty options, `answer` in range, one `why` per option, every image present), copy the JSON,
+  convert images, report slug changes, `npm run build`. The connector returns each image to Claude as a
+  picture (~1k tokens each), so bulk image downloads go to background helper agents.
 
 ### Data Shapes
 
