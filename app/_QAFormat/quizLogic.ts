@@ -1,4 +1,4 @@
-import type { Clicked, Question, Quiz } from "./types"
+import type { Answer, Clicked, Question, Quiz } from "./types"
 
 export type QuestionStatus = "right" | "wrong" | "unanswered"
 
@@ -8,13 +8,19 @@ export function sortOptions<T extends { option: string }>(options: T[]): T[] {
   return [...options].sort((a, b) => b.option.length - a.option.length)
 }
 
+// The order options are shown, scored and persisted in. Questions marked
+// fixedOrder keep their own order (sorting "8th…12th rib" by length scrambles it).
+export function displayOptions(q: Question): Answer[] {
+  return q.fixedOrder ? q.answers : sortOptions(q.answers)
+}
+
 // Right/wrong is decided by the FIRST option clicked, matching how the quiz
 // scores; picking the correct one later (guess-until-correct) doesn't count.
 export function questionStatuses(data: Quiz, clicked: Clicked): QuestionStatus[] {
   return data.map((q, i) => {
     const entry = clicked.find(c => c.questionIndex === i)
     if (!entry || entry.optionIndex.length === 0) return "unanswered"
-    return sortOptions(q.answers)[entry.optionIndex[0]]?.bool ? "right" : "wrong"
+    return displayOptions(q)[entry.optionIndex[0]]?.bool ? "right" : "wrong"
   })
 }
 
@@ -58,7 +64,7 @@ export function optionLetter(i: number): string {
 // Text for the copy button, to paste into any AI chat. Letters follow the
 // on-screen (sorted) order so they match what the student sees.
 export function questionPrompt(q: Question): string {
-  const options = sortOptions(q.answers).map((a, i) => `${optionLetter(i)}. ${a.option}`)
+  const options = displayOptions(q).map((a, i) => `${optionLetter(i)}. ${a.option}`)
   return `${q.question}\n\n${options.join("\n")}`
 }
 
@@ -104,7 +110,7 @@ export function answerRecords(data: Quiz, clicked: Clicked, keyAt: (i: number) =
   return clicked.flatMap(c => {
     const q = data[c.questionIndex]
     if (!q) return []
-    const sorted = sortOptions(q.answers)
+    const sorted = displayOptions(q)
     return [{ key: keyAt(c.questionIndex), options: c.optionIndex.map(i => sorted[i]?.option).filter((o): o is string => o !== undefined) }]
   })
 }
@@ -123,7 +129,7 @@ export function remapAnswers(records: AnswerRecord[], data: Quiz, keyAt: (i: num
     // Identical questions share a key: give each record the next unused one
     const questionIndex = free.get(r.key)?.shift()
     if (questionIndex === undefined) continue
-    const sorted = sortOptions(data[questionIndex].answers).map(a => norm(a.option))
+    const sorted = displayOptions(data[questionIndex]).map(a => norm(a.option))
     const picks = r.options.map(o => typeof o === "string" ? sorted.indexOf(norm(o)) : -1)
     if (picks.length === 0 || picks[0] === -1) continue
     out.push({ questionIndex, optionIndex: picks.filter((i, n) => i !== -1 && picks.indexOf(i) === n) })
@@ -158,6 +164,6 @@ export function markRuns(count: number, marked: ReadonlySet<number>): WordRun[] 
 export function foundCorrect(q: Question, clicked: Clicked, index: number): boolean {
   const entry = clicked.find(c => c.questionIndex === index)
   if (!entry) return false
-  const sorted = sortOptions(q.answers)
+  const sorted = displayOptions(q)
   return entry.optionIndex.some(i => sorted[i]?.bool)
 }

@@ -19,7 +19,7 @@ import useQuizPersistence from "./useQuizPersistence"
 import useBookmarks from "./useBookmarks"
 import useExplanations from "./useExplanations"
 import { isSaved, occurrenceKeys, questionKey } from "./bookmarks"
-import { foundCorrect, isQuizKeyBlocked, missedIndices, nextMissed, prevMissed, questionPrompt, questionStatuses } from "./quizLogic"
+import { displayOptions, foundCorrect, isQuizKeyBlocked, missedIndices, nextMissed, prevMissed, questionPrompt, questionStatuses } from "./quizLogic"
 
 
 // explanations: show private explanations (Past Papers and the Saved quiz;
@@ -224,7 +224,7 @@ function Format({ data, next, back, practice, explanations }: { data: Quiz, next
 
         {/* Own prefix: a key shared with its sibling <Question> made React lose
             track of the old stem, so each move stacked another one on screen */}
-        <Options key={`options-${index}-${visit}`} options={data[index].answers} clickedOption={clickedOption} setClickedOption={setClickedOption} questionIndex={index} score={score} lock={lock} finished={recorded} reveal={review !== null} canCrossOut={review === null && !solved} onFinishedClick={review ? undefined : Finish} />
+        <Options key={`options-${index}-${visit}`} options={displayOptions(data[index])} clickedOption={clickedOption} setClickedOption={setClickedOption} questionIndex={index} score={score} lock={lock} finished={recorded} reveal={review !== null} canCrossOut={review === null && !solved} onFinishedClick={review ? undefined : Finish} />
 
         {
           // Only once the answer is known, so it can't spoil the guessing

@@ -4,6 +4,17 @@ export type Answer = {
   bool: boolean
 }
 
+// Bailey & Love explanation, shown under the options once the answer is known.
+// Inline text may contain **bold**; fig is a public URL.
+export type ExplainBlock =
+  | { p: string }
+  | { list: string[] }
+  | { table: { head: string[], rows: string[][] } }
+  | { fig: string, cap?: string }
+
+// why: one line per option, in the question's original answers order
+export type Explain = { blocks: ExplainBlock[], why: string[], objective: string, beyond?: string, ref: string }
+
 export type Question = {
   id: number
   info: string
@@ -11,6 +22,10 @@ export type Question = {
   difficulty?: number
   hint?: string
   answers: Answer[]
+  // Options whose order carries meaning ("8th, 9th, 10th rib"): never sorted
+  fixedOrder?: boolean
+  image?: { src: string, alt: string }
+  explain?: Explain
 }
 
 export type Quiz = Question[]

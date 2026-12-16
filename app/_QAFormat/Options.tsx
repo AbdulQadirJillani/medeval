@@ -1,8 +1,8 @@
 import { cn } from "@/lib/utils"
-import { Dispatch, RefObject, SetStateAction, useEffect, useMemo, useState } from "react"
+import { Dispatch, RefObject, SetStateAction, useEffect, useState } from "react"
 import { X } from "lucide-react"
 import type { Clicked } from "./types"
-import { isQuizKeyBlocked, optionIndexForKey, optionLetter, sortOptions } from "./quizLogic"
+import { isQuizKeyBlocked, optionIndexForKey, optionLetter } from "./quizLogic"
 
 type option = { option: string, explanation?: string, bool: boolean }
 
@@ -21,9 +21,9 @@ type Props = {
 }
 
 const Options = ({ options, clickedOption, setClickedOption, questionIndex, score, lock, finished, reveal, canCrossOut, onFinishedClick }: Props) => {
-  // Sorted longest-first. The order must stay deterministic: persisted answers
-  // in localStorage reference optionIndex within THIS sorted array.
-  const sortedOptions = useMemo(() => sortOptions(options), [options])
+  // Already in display order (displayOptions): persisted answers in
+  // localStorage reference optionIndex within THIS array.
+  const sortedOptions = options
 
   // Whether this question has been answered before. Derived from the answer
   // data rather than navigation direction, so returning to a question that was
