@@ -24,7 +24,7 @@ export function unfinishedSessions(entries: [string, string | null][], modules: 
     if (!key.endsWith("-module") || !value) continue
     const segs = key.split("/")
     const current = segs[1] === "PastPapers" ? valid.has(segs.slice(2, 4).join("/"))
-      : segs[1] === "BaileyLove" ? segs.length === 4 && blSectionTitle(segs[2], segs[3]) !== undefined
+      : segs[1] === "BaileyLove" ? segs.length === 4 && blSectionTitle(segs[2], segs[3].slice(0, -"-module".length)) !== undefined
         : false
     if (!current) continue
     let obj
