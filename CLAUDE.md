@@ -123,10 +123,17 @@ claude.ai artifact ("Spleen MCQs", …) holding a `data.json` and an `img/` fold
   them unsorted. Every place options are shown, scored, persisted or copied goes through it — never
   call `sortOptions(q.answers)` directly.
 - **Explanation:** `BLExplanation` renders `explain` (paragraphs, lists, tables, figures, a "why"
-  line per option in display order, key point, "Beyond Bailey & Love", reference) under the same
+  line per option in display order, educational objective, "Beyond Bailey & Love", reference) under the same
   gate as private explanations: correct option found, or Review. Inline markup is only `**bold**`
   (`boldRuns`, rendered as React text, never HTML); `~` is literal. Tables use `keepTouches`
   (`keepTouches.ts`, its own module so the quiz bundle doesn't pull in the Markdown libraries).
+- **Look:** both explanation boxes (this one and the private Markdown one) share
+  `explanationStyle.ts`, copied from the artifacts' explanation style. Literata comes in through
+  `next/font/google` and is applied only inside explanations. Small accent text uses `brand-ink`
+  (`#0077a3`, brand blue in dark mode). Sans and mono text spell out their font stacks: Tailwind's
+  `font-sans`/`font-mono` point at undefined `--font-geist-*` variables, so inside an explanation
+  they would inherit Literata. `next/font/google` downloads at build time; a failed download shows
+  up as "Can't resolve '@vercel/turbopack-next/internal/font/google/font'", and a rebuild fixes it.
 - **Elsewhere:** Performance groups sections by chapter (`moduleKey`); labels read "Bailey & Love ·
   Spleen · …"; Sync's `QUIZ_PATH`, the Continue strip (validated per chapter), Saved and the sitemap
   all include `/BaileyLove/`. Bookmarks copy `explain`/`image` and `isBookmark` guards their shapes.
@@ -311,7 +318,8 @@ JSON `{ text, info, updatedAt }`), never in `Database/` or the build.
   `markdownOptions.ts` (no JSX, so `node --test` can render it) shifts headings down two levels
   (`#` → `h3`), wraps tables in `overflow-x-auto` and makes links open in a new tab. Medical text
   guards: `singleTilde: false` (`~100` means approximately; only `~~x~~` strikes), and
-  `keepComparisons` escapes a leading `>` before a number so `- >40 years` isn't a blockquote.
+  `keepComparisons` escapes a leading `>` before a number so `- >40 years` isn't a blockquote. A
+  real `> ` blockquote renders as the key-point box (tinted, brand bar on the left).
   **Scrollable tables stop touch events natively** (`keepTouches` ref callback): `Format`'s
   react-swipeable listens for native touches on an ancestor, so otherwise dragging a table
   sideways changes the question. Code blocks wrap (`pre` is `whitespace-pre-wrap`) rather than
