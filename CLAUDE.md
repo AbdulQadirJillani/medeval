@@ -128,12 +128,14 @@ claude.ai artifact ("Spleen MCQs", …) holding a `data.json` and an `img/` fold
   (`boldRuns`, rendered as React text, never HTML); `~` is literal. Tables use `keepTouches`
   (`keepTouches.ts`, its own module so the quiz bundle doesn't pull in the Markdown libraries).
 - **Look:** both explanation boxes (this one and the private Markdown one) share
-  `explanationStyle.ts`, copied from the artifacts' explanation style. Literata comes in through
-  `next/font/google` and is applied only inside explanations. Small accent text uses `brand-ink`
-  (`#0077a3`, brand blue in dark mode). Sans and mono text spell out their font stacks: Tailwind's
-  `font-sans`/`font-mono` point at undefined `--font-geist-*` variables, so inside an explanation
-  they would inherit Literata. `next/font/google` downloads at build time; a failed download shows
-  up as "Can't resolve '@vercel/turbopack-next/internal/font/google/font'", and a rebuild fixes it.
+  `explanationStyle.ts`, copied from the artifacts' explanation style. Literata is a local file
+  (`_QAFormat/fonts/literata-latin.woff2`, the Latin slice of Google's variable font, 400–900, OFL)
+  loaded with `next/font/local`. Don't switch to `next/font/google`: that downloads at build time,
+  and a failed download fails the build. `preload: false`, because every quiz page imports it
+  but keyless Past Papers visitors never see an explanation. It's applied only inside
+  explanations. Small accent text uses `brand-ink` (`#0077a3`, brand blue in dark mode). Sans and
+  mono text spell out their font stacks: Tailwind's `font-sans`/`font-mono` point at undefined
+  `--font-geist-*` variables, so inside an explanation they would inherit Literata.
 - **Elsewhere:** Performance groups sections by chapter (`moduleKey`); labels read "Bailey & Love ·
   Spleen · …"; Sync's `QUIZ_PATH`, the Continue strip (validated per chapter), Saved and the sitemap
   all include `/BaileyLove/`. Bookmarks copy `explain`/`image` and `isBookmark` guards their shapes.

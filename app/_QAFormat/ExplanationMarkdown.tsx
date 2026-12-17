@@ -28,7 +28,7 @@ const styles = cn(
   "[&_hr]:my-5 [&_hr]:border-input",
   // A "> " line is a key point, boxed like the artifacts' educational objective
   "[&_blockquote]:my-4 [&_blockquote]:rounded-r-lg [&_blockquote]:border-l-4 [&_blockquote]:border-brand [&_blockquote]:bg-accent/50 [&_blockquote]:px-4 [&_blockquote]:py-3",
-  "[&_blockquote>*]:my-1 [&_blockquote>:first-child]:mt-0 [&_blockquote>:last-child]:mb-0",
+  "[&_blockquote>p]:my-1 [&_blockquote>:first-child]:mt-0 [&_blockquote>:last-child]:mb-0",
 )
 
 // Loaded with next/dynamic from Explanation, so only key holders download it

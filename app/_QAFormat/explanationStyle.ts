@@ -1,15 +1,22 @@
-import { Literata } from "next/font/google"
+import localFont from "next/font/local"
 import { cn } from "@/lib/utils"
 
 // The look of the explanations in the owner's Bailey & Love claude.ai artifacts,
 // shared by the Bailey & Love explanation and the private Markdown one. Literata
-// is applied only inside explanations, never site-wide.
-export const literata = Literata({
-  weight: ["400", "600"],
-  subsets: ["latin"],
+// is applied only inside explanations, never site-wide. It's the Latin slice of
+// Google's variable font (weights 400-900, OFL, see fonts/OFL.txt), kept in the
+// repo so a build never depends on reaching Google Fonts.
+export const literata = localFont({
+  src: "./fonts/literata-latin.woff2",
+  weight: "400 900",
+  style: "normal",
   display: "swap",
+  // Not preloaded: every quiz page imports this, but keyless Past Papers
+  // visitors never see an explanation. The browser fetches it on first use.
+  preload: false,
   variable: "--font-literata",
   fallback: ["Georgia", "serif"],
+  adjustFontFallback: "Times New Roman",
 })
 
 export const xpBox = cn(
