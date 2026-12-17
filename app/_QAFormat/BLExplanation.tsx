@@ -1,5 +1,5 @@
 import { cn } from "@/lib/utils"
-import { xpBox, xpHeading, xpObjective, xpSans, xpTable } from "./explanationStyle"
+import { xpBox, xpHeading, xpObjective, xpTable } from "./explanationStyle"
 import BoldText from "./BoldText"
 import { keepTouches } from "./keepTouches"
 import { whyRows } from "./quizLogic"
@@ -29,7 +29,7 @@ function Block({ b }: { b: ExplainBlock }) {
         {/* eslint-disable-next-line @next/next/no-img-element -- pre-converted WebP; next/image would spend the Hobby transform quota */}
         <img src={b.fig} alt={b.cap ?? ""} loading="lazy" className="max-w-full h-auto max-h-[620px] rounded-lg border border-input bg-white" />
       </a>
-      {b.cap && <figcaption className={cn(xpSans, "mt-1.5 text-[13px] leading-snug text-muted-foreground")}><BoldText text={b.cap} /></figcaption>}
+      {b.cap && <figcaption className="mt-1.5 text-[13px] leading-snug text-muted-foreground"><BoldText text={b.cap} /></figcaption>}
     </figure>
   )
 }
@@ -49,7 +49,6 @@ const BLExplanation = ({ q, picked }: { q: Question, picked: number[] }) => {
         {whyRows(q, picked).map(r => (
           <li key={r.letter} className="flex gap-2.5">
             <span aria-hidden="true" className={cn(
-              xpSans,
               "shrink-0 mt-0.5 grid place-items-center size-[26px] rounded-full border-[1.5px] text-[13px] font-bold",
               r.correct ? "border-[#66BB6A] bg-[#66BB6A] text-white" : r.picked ? "border-[#E74C3C] text-[#E74C3C]" : "border-input text-muted-foreground",
             )}>{r.letter}</span>
@@ -62,16 +61,16 @@ const BLExplanation = ({ q, picked }: { q: Question, picked: number[] }) => {
       </ul>
 
       <div className={cn(xpObjective, "mt-6")}>
-        <p className={cn(xpSans, "text-[13px] font-bold text-brand-ink")}>Educational objective</p>
+        <p className="text-[13px] font-bold text-brand-ink">Educational objective</p>
         <p><BoldText text={e.objective} /></p>
       </div>
       {e.beyond && (
         <div className="mt-4 rounded-lg border border-dashed border-amber-500 px-4 py-2.5 text-[15px]">
-          <p className={cn(xpSans, "text-[13px] font-bold text-amber-600 dark:text-amber-400")}>Beyond Bailey &amp; Love</p>
+          <p className="text-[13px] font-bold text-amber-600 dark:text-amber-400">Beyond Bailey &amp; Love</p>
           <p><BoldText text={e.beyond} /></p>
         </div>
       )}
-      <p className={cn(xpSans, "mt-4 text-[13px] text-muted-foreground")}>Bailey &amp; Love · {e.ref}</p>
+      <p className="mt-4 text-[13px] text-muted-foreground">Bailey &amp; Love · {e.ref}</p>
     </section>
   )
 }
