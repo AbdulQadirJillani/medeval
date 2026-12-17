@@ -1,3 +1,4 @@
+import { blSectionTitle } from "@/lib/papers"
 import type { Clicked } from "../_QAFormat/types"
 
 export type Session = {
@@ -13,18 +14,17 @@ export type Session = {
 // "-module" key even before any answer, so only sessions with answers count.
 // `modules` lists current "<year>/<module>" folders: sessions saved under a
 // since-renamed folder (e.g. 3rd-year "renal" → "renal-2") would link to a
-// route that redirects home, so they're hidden (not deleted). `blChapters` does
-// the same for Bailey & Love chapters (checked per chapter, not per section, to
-// keep the homepage payload small).
-export function unfinishedSessions(entries: [string, string | null][], modules: string[], blChapters: string[] = []): Session[] {
+// route that redirects home, so they're hidden (not deleted). Bailey & Love
+// sessions are checked per section against lib/blIndex.json, since renaming a
+// section in its artifact changes its URL.
+export function unfinishedSessions(entries: [string, string | null][], modules: string[]): Session[] {
   const valid = new Set(modules)
-  const chapters = new Set(blChapters)
   const out: Session[] = []
   for (const [key, value] of entries) {
     if (!key.endsWith("-module") || !value) continue
     const segs = key.split("/")
     const current = segs[1] === "PastPapers" ? valid.has(segs.slice(2, 4).join("/"))
-      : segs[1] === "BaileyLove" ? segs.length === 4 && chapters.has(segs[2])
+      : segs[1] === "BaileyLove" ? segs.length === 4 && blSectionTitle(segs[2], segs[3]) !== undefined
         : false
     if (!current) continue
     let obj

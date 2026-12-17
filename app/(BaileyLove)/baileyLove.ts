@@ -1,5 +1,6 @@
 import { readdirSync, readFileSync } from "fs"
 import { join } from "path"
+import blIndex from "@/lib/blIndex.json"
 import { type BLChapter, liveSections, sectionSlug } from "./blMapping"
 
 const DB_ROOT = join(process.cwd(), "Database", "BaileyLove")
@@ -7,8 +8,17 @@ const DB_ROOT = join(process.cwd(), "Database", "BaileyLove")
 export type ChapterSummary = { slug: string, num: number, title: string, sections: number, questions: number }
 
 // Filesystem-driven like Past Papers: a chapter is Database/BaileyLove/<slug>.json
+// Cached: every prerendered B&L page (and the homepage, sitemap and metadata)
+// asks for chapters, and re-parsing up to ~1 MB of JSON each time slowed the build.
+// Callers must treat the result as read-only.
+const chapters = new Map<string, BLChapter>()
 export function loadChapter(slug: string): BLChapter {
-  return JSON.parse(readFileSync(join(DB_ROOT, `${slug}.json`), "utf8"))
+  let data = chapters.get(slug)
+  if (!data) {
+    data = JSON.parse(readFileSync(join(DB_ROOT, `${slug}.json`), "utf8")) as BLChapter
+    chapters.set(slug, data)
+  }
+  return data
 }
 
 // A missing folder yields [] (like yearsFor), so it can't fail the build from
@@ -40,6 +50,19 @@ export function chapterSummaries(): ChapterSummary[] {
 
 // Every live section, in chapter order
 export function blRoutes(): { chapter: string, section: string }[] {
-  return chapterSummaries().flatMap(c =>
-    liveSections(loadChapter(c.slug)).map(s => ({ chapter: c.slug, section: sectionSlug(s.title) })))
+  const routes = chapterSummaries().flatMap(c =>
+    liveSections(loadChapter(c.slug)).map(s => ({ chapter: c.slug, section: sectionSlug(s.title), title: s.title })))
+  checkBlIndex(routes)
+  return routes.map(({ chapter, section }) => ({ chapter, section }))
+}
+
+// lib/blIndex.json gives client code (labels, the Continue strip) section titles.
+// It's generated, so fail the build rather than ship labels for sections that
+// were renamed or added since.
+function checkBlIndex(routes: { chapter: string, section: string, title: string }[]) {
+  const index = blIndex as Record<string, Record<string, string>>
+  const indexed = Object.values(index).reduce((n, s) => n + Object.keys(s).length, 0)
+  if (indexed !== routes.length || routes.some(r => index[r.chapter]?.[r.section] !== r.title)) {
+    throw new Error("lib/blIndex.json is out of date with Database/BaileyLove/: run `node scripts/bl-index.mjs`")
+  }
 }
