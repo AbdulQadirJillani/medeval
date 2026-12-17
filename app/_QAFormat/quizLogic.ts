@@ -143,13 +143,26 @@ export function stemWords(question: string): string[] {
   return question.split(/\s+/).filter(Boolean)
 }
 
+// Word ranges [start, end) of each paragraph (split on blank lines), numbered
+// like stemWords, so a Bailey & Love case and its question stay apart
+export function paragraphRanges(question: string): { start: number, end: number }[] {
+  const ranges: { start: number, end: number }[] = []
+  let start = 0
+  for (const para of question.split(/\n\s*\n/)) {
+    const end = start + stemWords(para).length
+    if (end > start) ranges.push({ start, end })
+    start = end
+  }
+  return ranges
+}
+
 export type WordRun = { start: number, end: number, marked: boolean }
 
 // Consecutive words with the same state, so a highlighted phrase renders as one
 // band instead of word-sized blocks with gaps
-export function markRuns(count: number, marked: ReadonlySet<number>): WordRun[] {
+export function markRuns(count: number, marked: ReadonlySet<number>, from = 0): WordRun[] {
   const runs: WordRun[] = []
-  for (let i = 0; i < count; i++) {
+  for (let i = from; i < count; i++) {
     const m = marked.has(i)
     const last = runs[runs.length - 1]
     if (last && last.marked === m) last.end = i + 1

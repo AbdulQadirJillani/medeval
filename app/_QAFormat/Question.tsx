@@ -1,15 +1,16 @@
 import { Fragment, MouseEvent, ReactNode, useMemo, useState } from "react"
-import { markRuns, stemWords } from "./quizLogic"
+import { markRuns, paragraphRanges, stemWords } from "./quizLogic"
 
 // Tap a word to highlight it, tap again to clear it. A reading aid for the
 // question on screen only: never saved, and Format remounts this on every move.
 const Question = ({ question }: { question: string }) => {
   const [marked, setMarked] = useState<ReadonlySet<number>>(new Set())
   const words = useMemo(() => stemWords(question), [question])
+  const paragraphs = useMemo(() => paragraphRanges(question), [question])
 
   // One handler on the <p>, not one per word: a click handler on every word
   // makes screen readers treat each word as a separate clickable item
-  const toggle = (e: MouseEvent<HTMLParagraphElement>) => {
+  const toggle = (e: MouseEvent<HTMLDivElement>) => {
     // A double-click or drag is selecting text, not highlighting
     if (window.getSelection()?.isCollapsed === false) return
     const wordOf = (n: Node | null | undefined) =>
@@ -32,22 +33,26 @@ const Question = ({ question }: { question: string }) => {
   )
 
   return (
-    // No tap flash: on a single handler it would cover the whole paragraph
-    <p className="text-lg sm:text-xl leading-relaxed my-6 text-pretty [-webkit-tap-highlight-color:transparent]" onClick={toggle}>
-      {markRuns(words.length, marked).map((run, r) => {
-        // Spaces inside a run, so a highlighted phrase is one unbroken band
-        const content: ReactNode[] = []
-        for (let i = run.start; i < run.end; i++) content.push(i > run.start ? " " : null, word(i))
-        return (
-          <Fragment key={run.start}>
-            {r > 0 && " "}
-            {run.marked
-              ? <mark className="bg-yellow-200 text-inherit rounded-sm box-decoration-clone dark:bg-yellow-500/40">{content}</mark>
-              : content}
-          </Fragment>
-        )
-      })}
-    </p>
+    // No tap flash: on a single handler it would cover the whole question
+    <div className="text-lg sm:text-xl leading-relaxed my-6 text-pretty [-webkit-tap-highlight-color:transparent]" onClick={toggle}>
+      {paragraphs.map(para => (
+        <p key={para.start} className="[&+p]:mt-4">
+          {markRuns(para.end, marked, para.start).map((run, r) => {
+            // Spaces inside a run, so a highlighted phrase is one unbroken band
+            const content: ReactNode[] = []
+            for (let i = run.start; i < run.end; i++) content.push(i > run.start ? " " : null, word(i))
+            return (
+              <Fragment key={run.start}>
+                {r > 0 && " "}
+                {run.marked
+                  ? <mark className="bg-yellow-200 text-inherit rounded-sm box-decoration-clone dark:bg-yellow-500/40">{content}</mark>
+                  : content}
+              </Fragment>
+            )
+          })}
+        </p>
+      ))}
+    </div>
   )
 }
 
