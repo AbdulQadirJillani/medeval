@@ -12,13 +12,14 @@ import {
 import { Button } from "@/components/ui/button"
 import { MAX_TEXT, appendExplanation, type SearchResult } from "@/lib/explanations"
 import ExplanationSearch from "./ExplanationSearch"
+import { xpBox, xpHeading } from "./explanationStyle"
 
 // Only key holders ever render this, so students never download the Markdown code.
 // Nothing while it loads, rather than a flash of raw Markdown. If the code can't
 // be fetched (bad connection, a tab left open across a deploy), show the note as
 // plain text instead of letting the failed import crash the quiz.
 const PlainExplanation = ({ text }: { text: string }) => (
-  <p className="whitespace-pre-wrap break-words text-base sm:text-lg">{text}</p>
+  <p className="whitespace-pre-wrap break-words">{text}</p>
 )
 const ExplanationMarkdown = dynamic(
   () => import("./ExplanationMarkdown").catch(() => ({ default: PlainExplanation })),
@@ -93,9 +94,9 @@ const Explanation = ({ text, canEdit, onSave, onSearch }: Props) => {
     <>
       {
         text
-          ? <div className="mt-6 rounded-lg border-l-4 border-brand bg-accent/50 px-5 py-4">
-            <div className="flex items-center justify-between gap-2 mb-1">
-              <h2 className="font-semibold">Explanation</h2>
+          ? <div className={xpBox}>
+            <div className="flex items-center justify-between gap-2 -mt-2 mb-1">
+              <h2 className={xpHeading}>Explanation</h2>
               {canEdit && (
                 <Button variant="ghost" size="icon" aria-label="Edit explanation" onClick={openEditor}>
                   <Pencil />

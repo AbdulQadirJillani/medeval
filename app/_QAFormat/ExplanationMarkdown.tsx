@@ -1,29 +1,34 @@
 import { memo } from "react"
 import Markdown from "react-markdown"
 import { cn } from "@/lib/utils"
+import { xpCells } from "./explanationStyle"
 import { keepComparisons, markdownOptions } from "./markdownOptions"
 
 // No typography plugin in the project, so Markdown elements are styled here.
-// Cells get a minimum width so a wide table scrolls (inside its wrapper)
-// rather than squeezing its columns to a word each on phones.
+// Font and size come from the explanation box (xpBox); headings, tables and
+// quotes take the look of the Bailey & Love artifacts.
 const styles = cn(
-  "text-base sm:text-lg break-words [&>*:first-child]:mt-0",
-  "[&_p]:my-2",
-  "[&_h3]:mt-5 [&_h3]:mb-2 [&_h3]:text-lg sm:[&_h3]:text-xl [&_h3]:font-bold",
-  "[&_h4]:mt-4 [&_h4]:mb-1.5 [&_h4]:font-semibold sm:[&_h4]:text-lg",
-  "[&_h5]:mt-3 [&_h5]:mb-1 [&_h5]:font-semibold [&_h6]:mt-2 [&_h6]:font-semibold",
-  "[&_ul]:my-2 [&_ul]:list-disc [&_ul]:pl-6 [&_ol]:my-2 [&_ol]:list-decimal [&_ol]:pl-6",
+  "[&>*:first-child]:mt-0",
+  "[&_p]:my-3",
+  // Spelled out: Tailwind's font-sans/font-mono point at undefined Geist variables
+  "[&_:is(h3,h4,h5,h6,table)]:[font-family:ui-sans-serif,system-ui,sans-serif]",
+  "[&_h3]:mt-6 [&_h3]:mb-2 [&_h3]:text-[15px] [&_h3]:font-bold [&_h3]:text-brand-ink",
+  "[&_h4]:mt-5 [&_h4]:mb-1.5 [&_h4]:text-sm [&_h4]:font-bold",
+  "[&_h5]:mt-4 [&_h5]:mb-1 [&_h5]:text-sm [&_h5]:font-semibold [&_h5]:text-muted-foreground",
+  "[&_h6]:mt-3 [&_h6]:text-sm [&_h6]:font-semibold [&_h6]:text-muted-foreground",
+  "[&_ul]:my-3 [&_ul]:list-disc [&_ul]:pl-6 [&_ol]:my-3 [&_ol]:list-decimal [&_ol]:pl-6",
   "[&_li]:my-0.5 [&_li_ul]:my-0.5 [&_li_ol]:my-0.5",
-  "[&_.overflow-x-auto]:my-3",
-  "[&_table]:border-collapse [&_table]:text-sm sm:[&_table]:text-base",
-  "[&_th]:min-w-28 [&_th]:border [&_th]:border-input [&_th]:bg-accent [&_th]:px-2 [&_th]:py-1 [&_th]:text-left [&_th]:align-top",
-  "[&_td]:min-w-28 [&_td]:border [&_td]:border-input [&_td]:px-2 [&_td]:py-1 [&_td]:align-top",
-  "[&_a]:text-brand [&_a]:underline",
+  "[&_.overflow-x-auto]:my-4",
+  "[&_table]:w-full [&_table]:border-collapse [&_table]:text-[15px] [&_table]:leading-snug",
+  xpCells,
+  "[&_a]:text-brand-ink [&_a]:underline",
   // Long code lines wrap: a scrolling <pre> would fight the quiz's swipe like tables did
   "[&_pre]:my-2 [&_pre]:whitespace-pre-wrap",
-  "[&_code]:rounded [&_code]:bg-accent [&_code]:px-1 [&_code]:text-[0.9em]",
-  "[&_hr]:my-4 [&_hr]:border-input",
-  "[&_blockquote]:my-2 [&_blockquote]:border-l-2 [&_blockquote]:border-input [&_blockquote]:pl-3 [&_blockquote]:italic",
+  "[&_code]:rounded [&_code]:bg-accent [&_code]:px-1 [&_code]:[font-family:ui-monospace,monospace] [&_code]:text-[0.9em]",
+  "[&_hr]:my-5 [&_hr]:border-input",
+  // A "> " line is a key point, boxed like the artifacts' educational objective
+  "[&_blockquote]:my-4 [&_blockquote]:rounded-r-lg [&_blockquote]:border-l-4 [&_blockquote]:border-brand [&_blockquote]:bg-accent/50 [&_blockquote]:px-4 [&_blockquote]:py-3",
+  "[&_blockquote>*]:my-1 [&_blockquote>:first-child]:mt-0 [&_blockquote>:last-child]:mb-0",
 )
 
 // Loaded with next/dynamic from Explanation, so only key holders download it
