@@ -50,7 +50,7 @@ const BLExplanation = ({ q, picked }: { q: Question, picked: number[] }) => {
           <li key={r.letter} className="flex gap-2.5">
             <span aria-hidden="true" className={cn(
               "shrink-0 mt-0.5 grid place-items-center size-[26px] rounded-full border-[1.5px] text-[13px] font-bold",
-              r.correct ? "border-[#66BB6A] bg-[#66BB6A] text-white" : r.picked ? "border-[#E74C3C] text-[#E74C3C]" : "border-input text-muted-foreground",
+              r.correct ? "border-[#66BB6A] bg-[#66BB6A] text-white" : r.picked ? "border-[#E74C3C] text-[#C0392B] dark:text-[#E74C3C]" : "border-input text-muted-foreground",
             )}>{r.letter}</span>
             <span className="min-w-0">
               <span className="sr-only">{r.letter}{r.correct ? " (correct)" : r.picked ? " (your pick)" : ""}: </span>

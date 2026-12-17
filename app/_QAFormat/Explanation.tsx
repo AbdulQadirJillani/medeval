@@ -10,6 +10,7 @@ import {
   DialogTitle,
 } from "@/components/ui/dialog"
 import { Button } from "@/components/ui/button"
+import { cn } from "@/lib/utils"
 import { MAX_TEXT, appendExplanation, type SearchResult } from "@/lib/explanations"
 import ExplanationSearch from "./ExplanationSearch"
 import { xpBox, xpHeading } from "./explanationStyle"
@@ -95,7 +96,8 @@ const Explanation = ({ text, canEdit, onSave, onSearch }: Props) => {
       {
         text
           ? <div className={xpBox}>
-            <div className="flex items-center justify-between gap-2 -mt-2 mb-1">
+            {/* Pulled up only to offset the edit button's height */}
+            <div className={cn("flex items-center justify-between gap-2 mb-1", canEdit && "-mt-2")}>
               <h2 className={xpHeading}>Explanation</h2>
               {canEdit && (
                 <Button variant="ghost" size="icon" aria-label="Edit explanation" onClick={openEditor}>

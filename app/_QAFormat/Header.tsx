@@ -4,6 +4,7 @@ import { cn } from "@/lib/utils"
 
 type Props = {
   questionOrigin: string,
+  titleCase: boolean,
   counterLabel: string,
   onOpenMap: () => void,
   saved: boolean,
@@ -11,7 +12,7 @@ type Props = {
   copyText: string
 }
 
-const Header = ({ questionOrigin, counterLabel, onOpenMap, saved, onToggleSave, copyText }: Props) => {
+const Header = ({ questionOrigin, titleCase, counterLabel, onOpenMap, saved, onToggleSave, copyText }: Props) => {
   // The text that was copied, not a flag, so moving to another question
   // drops the tick instead of showing it against the wrong question
   const [copied, setCopied] = useState<string | null>(null)
@@ -30,7 +31,7 @@ const Header = ({ questionOrigin, counterLabel, onOpenMap, saved, onToggleSave, 
   return (
     <div className="mt-3 flex justify-between items-center gap-3">
       {/* overflow-wrap: text past the box would be invisible (bg-clip-text) */}
-      <span className="min-w-0 [overflow-wrap:anywhere] font-semibold capitalize text-base sm:text-lg text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-purple-500 to-pink-500">
+      <span className={cn("min-w-0 [overflow-wrap:anywhere] font-semibold text-base sm:text-lg text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-purple-500 to-pink-500", titleCase && "capitalize")}>
         {questionOrigin.replace(/\//g, "/​")}
       </span>
 

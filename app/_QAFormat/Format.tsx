@@ -46,7 +46,10 @@ function Format({ data, next, back, practice, explanations }: { data: Quiz, next
   const lock = useRef<boolean>(false)
   const recorded = useRef<boolean>(false)
   const totalQuestions = data.length
-  const questionOrigin = data[index].info.replace(/-/g, ' ')
+  // Past Papers/System Review info is a path ("1st-year/blood/2016"), shown
+  // de-hyphenated and capitalised; Bailey & Love info is already a title
+  const infoIsPath = !data[index].info.includes(" · ")
+  const questionOrigin = infoIsPath ? data[index].info.replace(/-/g, ' ') : data[index].info
   const statuses = useMemo(() => questionStatuses(data, clickedOption), [data, clickedOption])
   const missed = useMemo(() => missedIndices(statuses), [statuses])
   const { bookmarks, toggle, remove } = useBookmarks()
@@ -211,7 +214,7 @@ function Format({ data, next, back, practice, explanations }: { data: Quiz, next
     <div {...handlers}>
       <div className="w-[80%] my-6 mx-auto">
 
-        <Header questionOrigin={questionOrigin} counterLabel={counterLabel} onOpenMap={() => setMapOpen(true)} saved={saved} onToggleSave={toggleSave} copyText={questionPrompt(data[index])} />
+        <Header questionOrigin={questionOrigin} titleCase={infoIsPath} counterLabel={counterLabel} onOpenMap={() => setMapOpen(true)} saved={saved} onToggleSave={toggleSave} copyText={questionPrompt(data[index])} />
 
         <ProgressMap statuses={statuses} saved={savedFlags} index={index} open={mapOpen} onOpenChange={setMapOpen} onJump={jump} />
 
@@ -235,7 +238,8 @@ function Format({ data, next, back, practice, explanations }: { data: Quiz, next
           review !== null || solved
             ? <>
               <BLExplanation key={`bl-${index}`} q={data[index]} picked={clickedOption.find(c => c.questionIndex === index)?.optionIndex ?? []} />
-              <Explanation key={index} text={explain.text(index)} canEdit={explain.role === "author"} onSave={t => explain.save(index, t)} onSearch={(q, sig) => explain.search(index, q, sig)} />
+              {/* Bailey & Love questions carry their own explanation; private notes are for the others */}
+              {!data[index].explain && <Explanation key={index} text={explain.text(index)} canEdit={explain.role === "author"} onSave={t => explain.save(index, t)} onSearch={(q, sig) => explain.search(index, q, sig)} />}
             </>
             : null
         }
