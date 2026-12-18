@@ -1,41 +1,4 @@
-.modulewrapper {
-    text-align: center;
-    padding: 1em;
-    border-radius: 0.5em;
-    position: relative;
-    background-size: contain;
-    background-repeat: no-repeat;
-    background-position: center;
-    background-blend-mode: lighten;
-}
-
-.modulewrapper::before,
-.modulewrapper::after {
-    content: '';
-    position: absolute;
-    border-radius: inherit;
-}
-
-.modulewrapper::before {
-    inset: -0.8rem;
-    z-index: -200;
-    background-image: conic-gradient(
-        from var(--gradient-angle),
-        hsl(202, 100%, 56%, 0.7),
-        hsl(269, 100%, 61%, 0.7),
-        hsl(343, 100%, 50%, 0.7),
-        hsl(269, 100%, 61%, 0.7),
-        hsl(202, 100%, 56%, 0.7));
-    animation: rotation 10s linear infinite;
-    filter: blur(0.1rem);
-}
-
-.modulewrapper::after {
-    inset: -0.3rem;
-    z-index: -100;
-    background-image: linear-gradient(to bottom right, var(--accent), var(--background), var(--accent));
-}
-
+/* Module artwork, shown on the top band of each module card in PastPaper.tsx */
 .foundation,
 .foundation-2 {
     background-image: url('../_assets/images-transparent/foundation-transparent.png');
@@ -97,7 +60,6 @@
 
 .drg {
     background-image: url('../_assets/images-transparent/drg-transparent.png');
-    background-size: cover;
 }
 
 .otorhinolaryngology {

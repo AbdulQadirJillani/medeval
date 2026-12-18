@@ -1,4 +1,4 @@
-import { readdirSync } from "fs"
+import { readdirSync, readFileSync } from "fs"
 import { join } from "path"
 import { MODULE_ORDER } from "./modules"
 
@@ -32,6 +32,15 @@ export function yearsFor(year: string, mod: string): (number | string)[] {
     if (a === "compiled") return 1
     if (b === "compiled") return -1
     return Number(a) - Number(b)
+  })
+}
+
+// yearsFor's tags with each paper's question count, read at build time.
+export function papersFor(year: string, mod: string): { tag: number | "compiled", count: number }[] {
+  return yearsFor(year, mod).map(tag => {
+    const file = join(DB_ROOT, year, mod, `${mod}-${tag}.json`)
+    const data = JSON.parse(readFileSync(file, "utf8"))
+    return { tag: tag as number | "compiled", count: Array.isArray(data) ? data.length : 0 }
   })
 }
 
