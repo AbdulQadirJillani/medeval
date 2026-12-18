@@ -28,7 +28,7 @@ export default function page() {
           return (
             <details open key={part.num} className="group mx-4 sm:mx-12 mt-6 overflow-hidden rounded-xl border">
               <summary className="flex cursor-pointer list-none items-center gap-4 px-4 py-3.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-brand [&::-webkit-details-marker]:hidden">
-                <span className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-[#0b2a3c] to-[#0f4a66] font-bold text-white tabular-nums">
+                <span aria-hidden className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-[#0b2a3c] to-[#0f4a66] font-bold text-white tabular-nums">
                   {part.num}
                 </span>
                 <span>

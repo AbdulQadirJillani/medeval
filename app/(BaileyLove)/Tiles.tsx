@@ -16,7 +16,9 @@ function Tiles({ items, className }: { items: Tile[], className?: string }) {
           className="flex flex-col overflow-hidden rounded-xl border bg-card transition-shadow hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-background"
         >
           <div className="relative min-h-14 overflow-hidden bg-gradient-to-br from-[#0b2a3c] to-[#0f4a66] px-4 py-3">
-            <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#7fd6f2]">{t.label}</span>
+            <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#7fd6f2]">
+              {t.label}<span className="sr-only"> {t.num}</span>
+            </span>
             <span aria-hidden className="absolute right-3 -bottom-2 text-5xl leading-none font-extralight tabular-nums text-white/20">{t.num}</span>
           </div>
           <div className="flex flex-1 flex-col gap-3 px-4 py-3">
