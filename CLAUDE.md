@@ -82,8 +82,17 @@ Module/tag discovery is **filesystem-driven** via `readdirSync` at build time:
 - `yearsFor(year, mod)` — surfaces only `YYYY` and `compiled` tags. Returns `[]` for a missing
   folder rather than throwing, so a stale `MODULE_ORDER` entry degrades to an empty tile instead of
   failing the build and 500ing the year page.
+- `papersFor(year, mod)` — `yearsFor`'s tags with each paper's question count (reads the JSON at
+  build time), for the year page.
 - `allRoutes()` — every `(year, module, tag)` tuple; feeds both `generateStaticParams` and
   `sitemap.ts`.
+
+The year page (`PastPaper.tsx`, a server component; each `PastPapers/<year>/page.tsx` is just
+`<PastPaper annual={ANNUAL} />`) has a header like Bailey & Love's ("3rd Year · 8 modules · 5,483
+MCQs": each module's compiled count, else the sum of its papers) and one card per module. A card has
+a `bg-muted` band with the artwork on its right half and the name from `labelParts` ("Foundation 2"),
+year chips newest first, each with its question count (papers under 5 questions get a faint dashed
+chip but stay links), and a "Compiled · N MCQs" button.
 
 Adding a year means: a `Database/PastPapers/<year>/` folder, a `MODULE_ORDER` entry, a
 `PastPapers/<year>/page.tsx` + `loading.tsx` (copy an existing year, change `ANNUAL`), and artwork
@@ -120,10 +129,18 @@ claude.ai artifact ("Spleen MCQs", …) holding a `data.json` and an `img/` fold
 - **Parts:** chapters are grouped by the book's 13 Parts (28th ed.) in `blParts.ts` (pure): `partOf`
   picks the last Part whose first chapter is ≤ `chapter.num`, and throws (failing the build) for a
   number outside 1–92 rather than misfiling it; `chapterSummaries` checks every file first, so the
-  error names the JSON file. `/BaileyLove` renders each Part with chapters as a server-side
-  `<details open>` (no client JS, nothing remembered) whose Part name is the `h2` (cards are `h3`
-  there, `Tiles level={3}`); the chapter page's eyebrow names the Part. Both pages use `Tiles.tsx`'s navy "chapter opener" cards, which are B&L-only (Past
-  Papers and Book Bank keep `TileGrid`), and `mx-4 sm:mx-12` margins so cards aren't squeezed on phones.
+  error names the JSON file. `/BaileyLove` is a contents page: one bordered block per Part with a
+  navy band (Part name is the `h2`) and a row per chapter (`h3`), always open. The chapter page has a
+  navy title band (breadcrumb back to `/BaileyLove`, Part, page range), a numbered section list, and
+  the high-yield summary (`Overview.tsx`): a side column of per-topic `<details>` on `lg`+, one
+  collapsed `<details>` row above the list on phones; both are rendered and CSS shows one, so no
+  client JS. Margins are `mx-4 sm:mx-12`.
+- **Progress** on both pages comes from this browser's stored attempts: `lib/blProgress.ts` (pure,
+  no runtime imports) gives each section `done` (latest `-performance` attempt, the `moduleStats`
+  rule), `active` (a `-module` with answers) or `none`, and pools a chapter's latest attempts.
+  `Progress.tsx` reads it with `useSyncExternalStore` (server snapshot `null`), so prerendered HTML
+  carries no progress and nothing mismatches on hydrate. Read-only: it never writes or deletes keys.
+  `sectionRefs(slug)` (`baileyLove.ts`) lists each live section's path and question count.
 - **Section URLs are slugified titles** (`sectionSlug`). Renaming a section in its artifact changes the
   path and orphans saved progress for it; the import reports renamed/removed slugs.
 - **`fixedOrder`** (600 questions, e.g. "8th…12th rib"): `displayOptions(q)` (`quizLogic.ts`) returns
@@ -397,11 +414,11 @@ local `_NavBar/Sun`/`Moon` icons. `button.tsx` adds a `brand` variant used throu
 
 ```bash
 npm run build                                          # type-checks + prerenders everything
-grep -o 'class="PastPaper-module__[^"]*"' .next/server/app/PastPapers/3rd-year.html
+grep -o 'class="[^"]*PastPaper-module__[^"]*"' .next/server/app/PastPapers/3rd-year.html
 grep -o 'href="/PastPapers/5th-year/[^"]*"' .next/server/app/PastPapers/5th-year.html
 ```
 
-Prerendered HTML under `.next/server/app/` is the cheapest way to confirm module tiles, artwork
+Prerendered HTML under `.next/server/app/` is the cheapest way to confirm module cards, artwork
 classes and quiz links actually resolved. Note that each class name appears twice in that HTML —
 once in the markup and once in the inlined RSC flight payload — so count `class="…"` matches, not
 raw substrings.
@@ -428,13 +445,12 @@ and option text unique within a question.
   breaking the build at `generateStaticParams`. The data must stay at `Database/PastPapers/`: a
   replacement folder once landed at the repo root instead, and because `yearsFor` swallows ENOENT the
   build still *passed* — with every year page empty and zero quiz routes. Check the route count.
-- **Tile artwork is keyed by module name.** `PastPaper.tsx` does `styles[m]` against
-  `PastPaper.module.css`, so each module folder needs a matching class there or it renders with the
-  gradient frame and no background image. Hyphenated and digit-suffixed keys (`foundation-2`) work
-  fine as CSS-module class names. The PNGs are cropped tight to the drawing and faded to ~50% alpha;
-  `contain` scales them to the tile, so padding in the canvas makes the art render smaller.
-- **`PastPaper.tsx` splits module names on `_`**, but the data uses `-`, so `head-and-neck` renders
-  literally as "head-and-neck" rather than "Head & Neck".
+- **Card artwork is keyed by module name.** `PastPaper.tsx` does `styles[m]` against
+  `PastPaper.module.css` (each class only sets `background-image`), so each module folder needs a
+  matching class there or its card band is blank. Hyphenated and digit-suffixed keys
+  (`foundation-2`) work fine as CSS-module class names. The PNGs are cropped tight to the drawing and
+  faded to ~50% alpha; `contain` scales them into the band's right half, so padding in the canvas
+  makes the art render smaller.
 - **`public/` shadows app route handlers.** A static `public/robots.txt` silently overrode
   `app/robots.ts` for months (so the `Sitemap:` directive was never served) until it was deleted.
   Never add `public/robots.txt` or `public/sitemap.xml`.
