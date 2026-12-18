@@ -24,10 +24,11 @@ export const PARTS: Part[] = [
 const LAST_CHAPTER = 92
 
 // Throws (failing the build) rather than filing a mistyped chapter.num under
-// the wrong Part
-export function partOf(chapterNum: number): Part {
+// the wrong Part; `source` (the JSON file) goes in the message so the typo is easy to find
+export function partOf(chapterNum: number, source?: string): Part {
   if (!Number.isInteger(chapterNum) || chapterNum < 1 || chapterNum > LAST_CHAPTER) {
-    throw new Error(`Bailey & Love chapter ${chapterNum} is outside chapters 1–${LAST_CHAPTER}`)
+    const where = source ? `${source}: ` : ""
+    throw new Error(`${where}Bailey & Love chapter ${chapterNum} is outside chapters 1–${LAST_CHAPTER}`)
   }
   return PARTS.findLast(p => p.from <= chapterNum)!
 }

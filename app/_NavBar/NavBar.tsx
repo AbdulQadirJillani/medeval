@@ -16,8 +16,9 @@ const NavBar = () => {
           <SideBar open={open} setOpen={setOpen} toggle={toggle} setToggle={setToggle} />
           <Logo />
         </div>
-        {/* Six links only fit at lg (1024px) with tighter spacing; full spacing from xl */}
-        <Menu className="hidden lg:flex lg:gap-1 xl:gap-5 md:items-center" setOpen={setOpen} />
+        {/* Seven items only fit from xl (1280px) with tighter spacing; full spacing from 2xl.
+            Below xl they live in the SideBar. Measured: 979px needed at xl, 1171px at 2xl. */}
+        <Menu className="hidden xl:flex xl:gap-1 2xl:gap-5 xl:items-center" setOpen={setOpen} />
         <div className="hidden md:flex gap-3 text-lg items-center">
           <Toggle toggle={toggle} setToggle={setToggle} />
         </div>

@@ -119,9 +119,10 @@ claude.ai artifact ("Spleen MCQs", …) holding a `data.json` and an `img/` fold
   Adds the optional `Question` fields `fixedOrder`, `image` and `explain`.
 - **Parts:** chapters are grouped by the book's 13 Parts (28th ed.) in `blParts.ts` (pure): `partOf`
   picks the last Part whose first chapter is ≤ `chapter.num`, and throws (failing the build) for a
-  number outside 1–92 rather than misfiling it. `/BaileyLove` renders each Part with chapters as a
-  server-side `<details open>` (no client JS, nothing remembered); the chapter page's eyebrow names
-  the Part. Both pages use `Tiles.tsx`'s navy "chapter opener" cards, which are B&L-only (Past
+  number outside 1–92 rather than misfiling it; `chapterSummaries` checks every file first, so the
+  error names the JSON file. `/BaileyLove` renders each Part with chapters as a server-side
+  `<details open>` (no client JS, nothing remembered) whose Part name is the `h2` (cards are `h3`
+  there, `Tiles level={3}`); the chapter page's eyebrow names the Part. Both pages use `Tiles.tsx`'s navy "chapter opener" cards, which are B&L-only (Past
   Papers and Book Bank keep `TileGrid`), and `mx-4 sm:mx-12` margins so cards aren't squeezed on phones.
 - **Section URLs are slugified titles** (`sectionSlug`). Renaming a section in its artifact changes the
   path and orphans saved progress for it; the import reports renamed/removed slugs.

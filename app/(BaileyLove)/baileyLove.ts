@@ -2,6 +2,7 @@ import { readdirSync, readFileSync } from "fs"
 import { join } from "path"
 import blIndex from "@/lib/blIndex.json"
 import { type BLChapter, liveSections, sectionSlug } from "./blMapping"
+import { partOf } from "./blParts"
 
 const DB_ROOT = join(process.cwd(), "Database", "BaileyLove")
 
@@ -35,6 +36,7 @@ export function chapterSummaries(): ChapterSummary[] {
     .map(f => {
       const slug = f.slice(0, -".json".length)
       const data = loadChapter(slug)
+      partOf(data.chapter.num, `Database/BaileyLove/${f}`) // fail fast, naming the file, before any page renders
       const live = liveSections(data)
       return {
         slug,

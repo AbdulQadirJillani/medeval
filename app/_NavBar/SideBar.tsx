@@ -23,7 +23,7 @@ type Props = {
 function SideBar({ open, setOpen, toggle, setToggle }: Props) {
   return (
     <Sheet open={open} onOpenChange={setOpen}>
-      <SheetTrigger className="lg:hidden flex items-center">
+      <SheetTrigger className="xl:hidden flex items-center">
         <LucideMenu size={25} />
       </SheetTrigger>
       <SheetContent side={"left"} className="px-10">

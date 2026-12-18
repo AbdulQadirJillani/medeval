@@ -31,17 +31,16 @@ export default function page() {
                 <span aria-hidden className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-[#0b2a3c] to-[#0f4a66] font-bold text-white tabular-nums">
                   {part.num}
                 </span>
-                <span>
-                  <span className="sr-only">Part {part.num}: </span>
-                  <span className="block font-semibold sm:text-lg">{part.name}</span>
-                  <span className="block text-sm text-muted-foreground">
+                <div>
+                  <h2 className="font-semibold sm:text-lg"><span className="sr-only">Part {part.num}: </span>{part.name}</h2>
+                  <p className="text-sm text-muted-foreground">
                     {chapters.length} {chapters.length === 1 ? "chapter" : "chapters"} · {mcqs.toLocaleString("en-US")} MCQs
-                  </span>
-                </span>
+                  </p>
+                </div>
                 <ChevronDown aria-hidden className="ml-auto shrink-0 text-muted-foreground transition-transform group-open:rotate-180" />
               </summary>
-              <div className="border-t bg-muted/40 p-4">
-                <Tiles items={chapters.map(c => ({
+              <div className="border-t bg-muted/40 p-4 dark:bg-black/30">
+                <Tiles level={3} items={chapters.map(c => ({
                   href: `/BaileyLove/${c.slug}`,
                   label: "Chapter",
                   num: c.num,
