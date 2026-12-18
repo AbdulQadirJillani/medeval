@@ -18,9 +18,10 @@ export default function page() {
         <h1 className="text-2xl sm:text-3xl font-bold">Bailey &amp; Love</h1>
         <p className="text-muted-foreground">{total.toLocaleString("en-US")} surgery MCQs in {chapters.length} chapters</p>
       </header>
-      <Tiles items={chapters.map(c => ({
+      <Tiles className="mx-12 my-8" items={chapters.map(c => ({
         href: `/BaileyLove/${c.slug}`,
-        eyebrow: `Chapter ${c.num}`,
+        label: "Chapter",
+        num: c.num,
         title: c.title,
         meta: `${c.sections} sections · ${c.questions} MCQs`,
       }))} />

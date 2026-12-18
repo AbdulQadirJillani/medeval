@@ -1,21 +1,31 @@
 import Link from "next/link"
-import TileGrid from "@/app/_components/TileGrid"
-import styles from "@/app/_components/LinkGrid.module.css"
+import { cn } from "@/lib/utils"
 
-export type Tile = { href: string, eyebrow: string, title: string, meta: string }
+export type Tile = { href: string, label: "Chapter" | "Section", num: number, title: string, meta: string }
 
-// Chapter and section tiles share the Book Bank/Past Papers frame
-function Tiles({ items }: { items: Tile[] }) {
+// Bailey & Love's own "chapter opener" cards: a navy top with a faint number,
+// like a textbook title page. Past Papers and Book Bank keep TileGrid.
+function Tiles({ items, className }: { items: Tile[], className?: string }) {
   return (
-    <TileGrid>
+    <div className={cn("grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4", className)}>
       {items.map(t => (
-        <Link prefetch={false} key={t.href} href={t.href} className={`${styles.modulewrapper} flex-col gap-1`}>
-          <span className="text-sm text-muted-foreground">{t.eyebrow}</span>
-          <h2 className="font-medium text-lg text-balance">{t.title}</h2>
-          <span className="text-sm text-muted-foreground">{t.meta}</span>
+        <Link
+          prefetch={false}
+          key={t.href}
+          href={t.href}
+          className="flex flex-col overflow-hidden rounded-xl border bg-card transition-shadow hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+        >
+          <div className="relative min-h-14 overflow-hidden bg-gradient-to-br from-[#0b2a3c] to-[#0f4a66] px-4 py-3">
+            <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#7fd6f2]">{t.label}</span>
+            <span aria-hidden className="absolute right-3 -bottom-2 text-5xl leading-none font-extralight tabular-nums text-white/20">{t.num}</span>
+          </div>
+          <div className="flex flex-1 flex-col gap-3 px-4 py-3">
+            <h2 className="font-semibold leading-snug text-balance">{t.title}</h2>
+            <span className="mt-auto text-sm text-muted-foreground">{t.meta}</span>
+          </div>
         </Link>
       ))}
-    </TileGrid>
+    </div>
   )
 }
 

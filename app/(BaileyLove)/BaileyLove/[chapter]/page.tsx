@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import { pageMetadata } from "@/lib/metadata"
 import { chapterSummaries, loadChapter } from "../../baileyLove"
 import { liveSections, sectionSlug } from "../../blMapping"
+import { partOf } from "../../blParts"
 import Overview from "../../Overview"
 import Tiles from "../../Tiles"
 
@@ -30,17 +31,21 @@ export default async function page({ params }: { params: Promise<Props> }) {
   const data = loadChapter(chapter)
   const sections = liveSections(data)
   const questions = sections.reduce((n, s) => n + s.questions.length, 0)
+  const part = partOf(data.chapter.num)
   return (
     <>
       <header className="mx-12 mt-10">
-        <p className="text-sm text-muted-foreground">Bailey &amp; Love · Chapter {data.chapter.num}</p>
+        <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand-ink">
+          Bailey &amp; Love · Part {part.num} · Chapter {data.chapter.num}
+        </p>
         <h1 className="text-2xl sm:text-3xl font-bold">{data.chapter.title}</h1>
         <p className="text-muted-foreground">{questions} MCQs in {sections.length} sections</p>
       </header>
       <Overview overview={data.overview} />
-      <Tiles items={sections.map((s, i) => ({
+      <Tiles className="mx-12 my-8" items={sections.map((s, i) => ({
         href: `/BaileyLove/${chapter}/${sectionSlug(s.title)}`,
-        eyebrow: `Section ${i + 1}`,
+        label: "Section",
+        num: i + 1,
         title: s.title,
         meta: `pp. ${s.pages} · ${s.questions.length} MCQs`,
       }))} />
