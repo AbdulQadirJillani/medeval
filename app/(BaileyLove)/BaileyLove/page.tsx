@@ -28,8 +28,13 @@ export default function page() {
           return (
             <section key={part.num} className="mt-7 overflow-hidden rounded-xl border">
               <div className="flex flex-col gap-x-3 bg-gradient-to-br from-[#0b2a3c] to-[#0f4a66] px-4 py-3 text-white sm:flex-row sm:items-baseline sm:px-5">
-                <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#7fd6f2]">Part {part.num}</span>
-                <h2 className="text-lg font-semibold">{part.name}</h2>
+                {/* The eyebrow sits inside the h2, so heading navigation reads "Part 11: Abdominal" */}
+                <h2 className="text-lg font-semibold">
+                  <span className="block text-[11px] uppercase tracking-[0.18em] text-[#7fd6f2] sm:mr-3 sm:inline">
+                    Part {part.num}<span className="sr-only">:</span>
+                  </span>{" "}
+                  {part.name}
+                </h2>
                 <span className="text-sm text-[#b9e6f7] sm:ml-auto">
                   {chapters.length} {chapters.length === 1 ? "chapter" : "chapters"} · {mcqs.toLocaleString("en-US")} MCQs
                 </span>
