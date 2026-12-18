@@ -23,19 +23,21 @@ function useStored<T>(read: (get: Get) => T): T | null {
   return useMemo(() => (json === null ? null : JSON.parse(json) as T), [json])
 }
 
-// Index row: "9/15 · 76%" with a bar, "✓ Done · 81%", or nothing
+// Index row: "9/15 · 76%" with a bar, "✓ Done · 81%", "In progress" (a section
+// started, none finished: an empty "0/15" bar read as no progress), or nothing
 export function ChapterStatus({ sections }: { sections: SectionRef[] }) {
   const p = useStored(get => chapterProgress(get, sections))
   if (!p?.started) return null
   const complete = p.done === p.sections
-  const text = complete ? `✓ Done · ${p.percent}%`
-    : p.percent === null ? `${p.done}/${p.sections}` : `${p.done}/${p.sections} · ${p.percent}%`
+  const text = complete ? `✓ Done · ${p.percent}%` : p.done === 0 ? "In progress" : `${p.done}/${p.sections} · ${p.percent}%`
   return (
     <div className="w-full sm:w-36 shrink-0 sm:text-right">
-      <div className="h-1 overflow-hidden rounded-full bg-border">
-        <div className={cn("h-full", complete ? "bg-brand-ink" : "bg-brand")} style={{ width: `${p.done / p.sections * 100}%` }} />
-      </div>
-      <p className="mt-1.5 text-xs font-semibold text-brand-ink">{text}</p>
+      {p.done > 0 && (
+        <div className="mb-1.5 h-1 overflow-hidden rounded-full bg-border">
+          <div className={cn("h-full", complete ? "bg-brand-ink" : "bg-brand")} style={{ width: `${p.done / p.sections * 100}%` }} />
+        </div>
+      )}
+      <p className="text-xs font-semibold text-brand-ink">{text}</p>
     </div>
   )
 }
@@ -64,9 +66,10 @@ export function SectionScore({ section }: { section: SectionRef }) {
   )
 }
 
-// Chapter header: " · 9 of 15 done · 76% average"
+// Chapter header: " · 9 of 15 done · 76% average", or " · in progress" before any section is finished
 export function ChapterSummary({ sections }: { sections: SectionRef[] }) {
   const p = useStored(get => chapterProgress(get, sections))
   if (!p?.started) return null
-  return <>{` · ${p.done} of ${p.sections} done`}{p.percent !== null && ` · ${p.percent}% average`}</>
+  if (p.done === 0) return <>{" · in progress"}</>
+  return <>{` · ${p.done} of ${p.sections} done · ${p.percent}% average`}</>
 }

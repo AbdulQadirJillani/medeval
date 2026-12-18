@@ -31,7 +31,7 @@ const PastPaper = ({ annual }: { annual: string }) => {
               <div aria-hidden className={cn("absolute inset-y-1 right-1 w-1/2 bg-no-repeat bg-contain bg-right", styles[m])} />
               <div className="absolute left-4 bottom-3">
                 <h2 className="text-lg font-semibold">{labelParts(m)[0]}</h2>
-                <p className="text-sm text-muted-foreground">{dated.length} papers</p>
+                <p className="text-sm text-muted-foreground">{dated.length} {dated.length === 1 ? "paper" : "papers"}</p>
               </div>
             </div>
             <div className="grid grid-cols-5 sm:grid-cols-3 gap-1.5 p-4">
@@ -55,7 +55,8 @@ const PastPaper = ({ annual }: { annual: string }) => {
               <Link
                 prefetch={false}
                 href={`/PastPapers/${annual}/${m}/compiled`}
-                className="mt-auto mx-4 mb-4 flex h-11 items-center justify-center rounded-lg bg-brand text-sm font-semibold text-white hover:bg-brand-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+                // Brand ink, not brand: white on #00ACE6 is 2.6:1, on #0077a3 5.0:1 (both themes)
+                className="mt-auto mx-4 mb-4 flex h-11 items-center justify-center rounded-lg bg-[#0077a3] text-sm font-semibold text-white hover:bg-[#00668c] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
               >
                 Compiled · {compiled.count.toLocaleString("en-US")} MCQs
               </Link>

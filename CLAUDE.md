@@ -92,7 +92,8 @@ The year page (`PastPaper.tsx`, a server component; each `PastPapers/<year>/page
 MCQs": each module's compiled count, else the sum of its papers) and one card per module. A card has
 a `bg-muted` band with the artwork on its right half and the name from `labelParts` ("Foundation 2"),
 year chips newest first, each with its question count (papers under 5 questions get a faint dashed
-chip but stay links), and a "Compiled · N MCQs" button.
+chip but stay links), and a "Compiled · N MCQs" button in `#0077a3` (white on the brand blue is
+only 2.6:1).
 
 Adding a year means: a `Database/PastPapers/<year>/` folder, a `MODULE_ORDER` entry, a
 `PastPapers/<year>/page.tsx` + `loading.tsx` (copy an existing year, change `ANNUAL`), and artwork
@@ -129,15 +130,22 @@ claude.ai artifact ("Spleen MCQs", …) holding a `data.json` and an `img/` fold
 - **Parts:** chapters are grouped by the book's 13 Parts (28th ed.) in `blParts.ts` (pure): `partOf`
   picks the last Part whose first chapter is ≤ `chapter.num`, and throws (failing the build) for a
   number outside 1–92 rather than misfiling it; `chapterSummaries` checks every file first, so the
-  error names the JSON file. `/BaileyLove` is a contents page: one bordered block per Part with a
-  navy band (Part name is the `h2`) and a row per chapter (`h3`), always open. The chapter page has a
+  error names the JSON file. `/BaileyLove` is a contents page, centred and capped at `max-w-6xl`
+  (a full-width list was hard to scan on wide screens): one bordered block per Part with a navy band
+  (the `h2` holds "Part 11" and the name, so headings read "Part 11: Abdominal") and a row per
+  chapter (`h3`), always open. The chapter page has a
   navy title band (breadcrumb back to `/BaileyLove`, Part, page range), a numbered section list, and
   the high-yield summary (`Overview.tsx`): a side column of per-topic `<details>` on `lg`+, one
   collapsed `<details>` row above the list on phones; both are rendered and CSS shows one, so no
-  client JS. Margins are `mx-4 sm:mx-12`.
+  client JS. Topic titles in the column are plain text, not headings (some screen readers flatten
+  `<summary>`); the phone row carries an sr-only `h2` so the outline stays h1 → h2 → h3.
 - **Progress** on both pages comes from this browser's stored attempts: `lib/blProgress.ts` (pure,
   no runtime imports) gives each section `done` (latest `-performance` attempt, the `moduleStats`
-  rule), `active` (a `-module` with answers) or `none`, and pools a chapter's latest attempts.
+  rule), `active` (a `-module` with answers, capped at the live question count) or `none`, and pools a
+  chapter's latest attempts. A chapter with something started but nothing finished reads "In
+  progress", not "0/15". `isAttempt` there is the one definition of a usable stored attempt
+  (`0 ≤ score ≤ totalQuestions`, `totalQuestions > 0`, valid date); the Performance page and Sync use
+  it through `isEntry`. It lives in this file because `node --test` loads it without a resolver.
   `Progress.tsx` reads it with `useSyncExternalStore` (server snapshot `null`), so prerendered HTML
   carries no progress and nothing mismatches on hydrate. Read-only: it never writes or deletes keys.
   `sectionRefs(slug)` (`baileyLove.ts`) lists each live section's path and question count.

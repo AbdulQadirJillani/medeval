@@ -28,6 +28,9 @@ export function OverviewRow({ overview }: { overview: Topics }) {
         <span aria-hidden className="text-muted-foreground transition-transform group-open:rotate-90">▸</span>
       </summary>
       <div className="space-y-4 px-4 pb-4">
+        {/* The visible title is in <summary>, which screen readers don't treat as a
+            heading; this keeps the outline h1 → h2 → h3 when the row is open */}
+        <h2 className="sr-only">High-yield summary</h2>
         {overview.map(o => (
           <section key={o.h}>
             <h3 className="mb-1 font-semibold text-brand-ink">{o.h}</h3>
@@ -49,7 +52,8 @@ export function OverviewColumn({ overview }: { overview: Topics }) {
       {overview.map((o, i) => (
         <details key={o.h} open={i === 0} className="group border-t py-1">
           <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-3 [&::-webkit-details-marker]:hidden">
-            <h3 className="font-semibold text-brand-ink">{o.h}</h3>
+            {/* Not a heading: some screen readers flatten what's inside <summary> */}
+            <span className="font-semibold text-brand-ink">{o.h}</span>
             <span aria-hidden className="text-muted-foreground transition-transform group-open:rotate-90">▸</span>
           </summary>
           <div className="pb-3"><TopicList items={o.items} /></div>

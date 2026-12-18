@@ -16,13 +16,14 @@ export const metadata = pageMetadata(
 // A contents page: one navy band per Part, one row per chapter
 export default function page() {
   return (
-    <>
-      <header className="mx-4 sm:mx-12 mt-10">
+    // Centred and capped at 72rem: one list stretched across a wide screen is hard to scan
+    <div className="mx-auto max-w-6xl px-4 sm:px-12">
+      <header className="mt-10">
         <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand-ink">Surgery MCQs</p>
         <h1 className="text-2xl sm:text-3xl font-bold">Bailey &amp; Love</h1>
         <p className="text-muted-foreground">{total.toLocaleString("en-US")} MCQs · {chapters.length} chapters</p>
       </header>
-      <div className="mx-4 sm:mx-12 mb-12 max-w-[920px]">
+      <div className="mb-12">
         {groupByPart(chapters).map(({ part, chapters }) => {
           const mcqs = chapters.reduce((n, c) => n + c.questions, 0)
           return (
@@ -60,6 +61,6 @@ export default function page() {
           )
         })}
       </div>
-    </>
+    </div>
   )
 }

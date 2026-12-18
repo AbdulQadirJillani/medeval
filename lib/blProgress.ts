@@ -22,18 +22,28 @@ function parse(value: string | null): unknown {
   }
 }
 
+// The one definition of a usable stored attempt, shared with the Performance
+// page and Sync (via isEntry). It lives here because `node --test` loads this
+// file without a module resolver, so it can't import it from elsewhere.
+// Hand-edited or extension-written values would otherwise show NaN% or 150%.
+export function isAttempt(e: unknown): e is { score: number, totalQuestions: number, finishDateTime: string | Date } {
+  const o = e as Record<string, unknown> | null
+  if (!o || typeof o !== "object") return false
+  const { score, totalQuestions } = o
+  return typeof score === "number" && typeof totalQuestions === "number"
+    && Number.isFinite(score) && totalQuestions > 0 && score >= 0 && score <= totalQuestions
+    && !Number.isNaN(new Date(o.finishDateTime as string).getTime())
+}
+
 // The latest valid attempt, the rule moduleStats uses. Reads tolerate the
 // legacy single-object value.
 function latestAttempt(get: Get, path: string): Attempt | null {
   const raw = parse(get(`${path}-performance`))
   const list = Array.isArray(raw) ? raw : raw ? [raw] : []
   let latest: Attempt | null = null
-  for (const item of list) {
-    if (!item || typeof item !== "object") continue
-    // Shape checked field by field below
-    const e = item as { score: number, totalQuestions: number, finishDateTime: string }
+  for (const e of list) {
+    if (!isAttempt(e)) continue
     const time = new Date(e.finishDateTime).getTime()
-    if (!Number.isFinite(e.score) || !(e.totalQuestions > 0) || Number.isNaN(time)) continue
     if (!latest || time > latest.time) latest = { score: e.score, totalQuestions: e.totalQuestions, time }
   }
   return latest
@@ -46,7 +56,8 @@ export function sectionProgress(get: Get, s: SectionRef): SectionProgress {
   const session = parse(get(`${s.path}-module`)) as { totalQuestions?: unknown, answers?: unknown } | null
   if (session && typeof session === "object" && typeof session.totalQuestions === "number"
     && Array.isArray(session.answers) && session.answers.length > 0) {
-    return { status: "active", answered: session.answers.length, total: s.total }
+    // A session saved before the section lost questions can hold more answers than it has now
+    return { status: "active", answered: Math.min(session.answers.length, s.total), total: s.total }
   }
   return { status: "none" }
 }

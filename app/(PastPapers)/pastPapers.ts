@@ -39,6 +39,8 @@ export function yearsFor(year: string, mod: string): (number | string)[] {
 export function papersFor(year: string, mod: string): { tag: number | "compiled", count: number }[] {
   return yearsFor(year, mod).map(tag => {
     const file = join(DB_ROOT, year, mod, `${mod}-${tag}.json`)
+    // No try/catch: an unparseable paper already fails the build when Turbopack
+    // bundles it for its quiz page, so it could never reach here
     const data = JSON.parse(readFileSync(file, "utf8"))
     return { tag: tag as number | "compiled", count: Array.isArray(data) ? data.length : 0 }
   })
