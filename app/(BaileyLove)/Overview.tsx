@@ -5,7 +5,7 @@ import type { BLChapter } from "./blMapping"
 function Overview({ overview }: { overview: BLChapter["overview"] }) {
   if (overview.length === 0) return null
   return (
-    <details className="mx-12 mt-6 rounded-xl ring ring-accent px-4 sm:px-6 py-3 [&[open]>summary]:mb-3">
+    <details className="mx-4 sm:mx-12 mt-6 rounded-xl ring ring-accent px-4 sm:px-6 py-3 [&[open]>summary]:mb-3">
       <summary className="cursor-pointer font-semibold text-base sm:text-lg">High-yield summary</summary>
       <div className="space-y-4">
         {overview.map(o => (

@@ -34,7 +34,7 @@ export default async function page({ params }: { params: Promise<Props> }) {
   const part = partOf(data.chapter.num)
   return (
     <>
-      <header className="mx-12 mt-10">
+      <header className="mx-4 sm:mx-12 mt-10">
         <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand-ink">
           Bailey &amp; Love · Part {part.num} · Chapter {data.chapter.num}
         </p>
@@ -42,7 +42,7 @@ export default async function page({ params }: { params: Promise<Props> }) {
         <p className="text-muted-foreground">{questions} MCQs in {sections.length} sections</p>
       </header>
       <Overview overview={data.overview} />
-      <Tiles className="mx-12 my-8" items={sections.map((s, i) => ({
+      <Tiles className="mx-4 sm:mx-12 my-8" items={sections.map((s, i) => ({
         href: `/BaileyLove/${chapter}/${sectionSlug(s.title)}`,
         label: "Section",
         num: i + 1,
