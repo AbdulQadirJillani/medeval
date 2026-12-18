@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import Link from "next/link"
 import { pageMetadata } from "@/lib/metadata"
 import { chapterSummaries, loadChapter } from "../../baileyLove"
 import { liveSections, sectionSlug } from "../../blMapping"
@@ -36,7 +37,10 @@ export default async function page({ params }: { params: Promise<Props> }) {
     <>
       <header className="mx-4 sm:mx-12 mt-10">
         <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand-ink">
-          Bailey &amp; Love · Part {part.num} · Chapter {data.chapter.num}
+          <Link prefetch={false} href="/BaileyLove" className="hover:underline focus-visible:underline focus-visible:outline-none">
+            <span aria-hidden>‹ </span>Bailey &amp; Love
+          </Link>{" "}
+          · Part {part.num} · Chapter {data.chapter.num}
         </p>
         <h1 className="text-2xl sm:text-3xl font-bold">{data.chapter.title}</h1>
         <p className="text-muted-foreground">{questions} MCQs in {sections.length} sections</p>

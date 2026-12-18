@@ -3,6 +3,7 @@ import { join } from "path"
 import blIndex from "@/lib/blIndex.json"
 import { type BLChapter, liveSections, sectionSlug } from "./blMapping"
 import { partOf } from "./blParts"
+import type { SectionRef } from "@/lib/blProgress"
 
 const DB_ROOT = join(process.cwd(), "Database", "BaileyLove")
 
@@ -56,6 +57,14 @@ export function blRoutes(): { chapter: string, section: string }[] {
     liveSections(loadChapter(c.slug)).map(s => ({ chapter: c.slug, section: sectionSlug(s.title), title: s.title })))
   checkBlIndex(routes)
   return routes.map(({ chapter, section }) => ({ chapter, section }))
+}
+
+// Each live section's quiz path and question count, for the progress readers
+export function sectionRefs(slug: string): SectionRef[] {
+  return liveSections(loadChapter(slug)).map(s => ({
+    path: `/BaileyLove/${slug}/${sectionSlug(s.title)}`,
+    total: s.questions.length,
+  }))
 }
 
 // lib/blIndex.json gives client code (labels, the Continue strip) section titles.
