@@ -215,6 +215,11 @@ page and keyed per paper so "Next paper" remounts a fresh quiz), and `practice?`
 not in `Format.tsx`. Pure logic (option sort, per-question status, review stepping, key mapping,
 resume point) lives in `quizLogic.ts`.
 
+**Header on phones** (below `md`): the title sits on its own row, one line, cut with "…"
+(`PhoneTitle.tsx`), and `shortTitle` (`quizLogic.ts`) drops the year or "Bailey & Love · chapter". Only
+when it's cut does a chevron button cover the row; tapping shows the full title, which stays open
+between questions and is never stored. From `md` up the full title and buttons share one row.
+
 **One definition of right/wrong:** a question's status comes from the *first* option clicked
 (`questionStatuses`), matching scoring. During a quiz a wrong pick only turns red and the correct
 answer is never revealed (deliberate: students keep guessing). Finish with any question unanswered

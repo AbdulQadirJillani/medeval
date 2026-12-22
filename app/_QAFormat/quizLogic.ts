@@ -61,6 +61,14 @@ export function optionLetter(i: number): string {
   return String.fromCharCode(65 + i)
 }
 
+// Phone version of the quiz title, without the leading part the student already
+// knows: "3rd year/blood/2016" → "blood · 2016", and a Bailey & Love title
+// ("Bailey & Love · chapter · section") → its section
+export function shortTitle(title: string): string {
+  if (title.includes(" · ")) return title.split(" · ").slice(2).join(" · ") || title
+  return title.split("/").slice(1).join(" · ") || title
+}
+
 // Text for the copy button, to paste into any AI chat. Letters follow the
 // on-screen (sorted) order so they match what the student sees.
 export function questionPrompt(q: Question): string {
