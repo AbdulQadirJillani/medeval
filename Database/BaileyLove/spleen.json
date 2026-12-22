@@ -153,7 +153,7 @@
     {
      "id": "70-1-3",
      "stem": "",
-     "ask": "Which pair gives B&L's normal weight and maximum size of the adult spleen?",
+     "ask": "What are the normal weight and maximum size of the adult spleen?",
      "options": [
       "50–100 g; up to 8 × 5 × 2 cm",
       "75–250 g; up to 15 × 10 × 5 cm",
@@ -168,9 +168,9 @@
       }
      ],
      "why": [
-      "Too small on both counts.",
+      "Too small on both counts: a spleen this size suggests atrophy, as in sickle cell autosplenectomy.",
       "Right weight, but 15 × 10 × 5 cm is an enlarged spleen.",
-      "Both values are above normal.",
+      "Anything over 250 g is already an enlarged spleen, and 12 × 7 × 4 cm is above the normal limit.",
       "Right size, but 400–600 g is a heavy (enlarged) spleen.",
       "Correct. 75–250 g; up to 10 × 7 × 3 cm."
      ],
@@ -197,7 +197,7 @@
       }
      ],
      "why": [
-      "Too high.",
+      "The 8th rib lies above the usual position of the spleen, which sits under the 9th–11th ribs.",
       "The 9th–11th ribs overlie the spleen, but its **axis** follows the 10th.",
       "Correct. Long axis along the 10th rib.",
       "Lies over the spleen but is not its axis.",
@@ -365,7 +365,7 @@
      "ask": "Which vessels pass between the layers of the gastrosplenic ligament?",
      "options": [
       "Splenic artery and vein",
-      "Short gastric and left gastroepiploic vessels",
+      "Short gastric and left gastroepiploic arteries",
       "Left gastric artery and its oesophageal branches",
       "Right gastroepiploic and gastroduodenal arteries",
       "Inferior phrenic artery and left suprarenal vein"
@@ -408,7 +408,7 @@
      ],
      "why": [
       "The splenic vessels lie in the **splenorenal** ligament.",
-      "Correct. Short gastric and left gastroepiploic vessels.",
+      "Correct. Both are branches of the splenic artery that reach the greater curvature through this ligament.",
       "The left gastric runs in the lesser omentum along the lesser curve.",
       "These supply the distal greater curve and duodenum and lie far from the spleen.",
       "Retroperitoneal vessels, not in the gastrosplenic ligament."
@@ -876,11 +876,11 @@
      "stem": "",
      "ask": "Why does splenic pulp pressure reflect pressure throughout the portal system?",
      "options": [
-      "About 10% of splenic blood flows through an open circulation, from arteries to cords and then sinuses",
-      "About 90% of splenic blood flows through an open circulation, from arteries to cords and then sinuses",
-      "About 90% of splenic blood flows through direct arteriovenous communications",
-      "The splenic capsule contains no smooth muscle",
-      "The splenic artery arises from the portal vein"
+      "Most splenic blood bypasses the cords and sinuses through direct shunts",
+      "Most splenic blood flows through an open circulation of cords and sinuses",
+      "Most splenic blood stays in a closed circulation within the white pulp",
+      "The splenic capsule contracts to match the pressure in the portal vein",
+      "The splenic vein has valves that transmit portal pressure to the pulp"
      ],
      "answer": 1,
      "exp": [
@@ -910,11 +910,11 @@
       }
      ],
      "why": [
-      "Number swap: the open circulation carries 90%, not 10%.",
-      "Correct. 90% open circulation.",
-      "Number swap: the direct arteriovenous (closed) route carries only 10%.",
-      "B&L says the capsule **does** contain smooth muscle fibres; this has nothing to do with portal pressure.",
-      "The splenic artery is a coeliac branch; the splenic **vein** drains to the portal vein."
+      "Reversed: direct arteriovenous communications carry only about 10% of the flow.",
+      "Correct. About 90% passes through the open circulation, so the pulp is in continuity with the portal system.",
+      "The white pulp receives a plasma-rich stream for filtering; most blood goes on to the red pulp cords and sinuses.",
+      "The capsule contains a few smooth muscle fibres, but it does not follow or regulate portal pressure.",
+      "The veins of the portal system have no working valves; that is why pressure passes straight back to the spleen."
      ],
      "objective": "90% open / 10% closed: pulp pressure = portal pressure.",
      "beyond": "Not in B&L: this is why splenic pulp manometry (direct puncture) was once used to measure portal pressure, before hepatic venous pressure gradient measurement.",
@@ -939,17 +939,18 @@
       }
      ],
      "why": [
-      "Far too low.",
-      "Too low.",
+      "Even the 10% that takes the direct arteriovenous route is about 30 mL/min; the total is far more than 50.",
+      "Half the true value. The spleen receives about 300 mL/min, of which 270 goes through the open circulation.",
       "Correct. About 300 mL/min.",
-      "Double the B&L figure.",
+      "Double the normal flow; values this high are seen when the spleen is greatly enlarged.",
       "Closer to total renal blood flow than splenic flow."
      ],
      "objective": "Splenic blood flow ≈ 300 mL/min.",
      "beyond": "Not in B&L: 300 mL/min is about 5% of the cardiac output, which explains how fast a splenic hilar injury can exsanguinate a patient.",
      "ref": "Physiology, p. 1220"
     }
-   ]
+   ],
+   "pdf": "1-3"
   },
   {
    "id": "s2",
@@ -959,13 +960,13 @@
     {
      "id": "70-2-1",
      "stem": "",
-     "ask": "According to B&L, why should a surgeon normally try to preserve the spleen during another abdominal operation?",
+     "ask": "Why should a surgeon normally try to preserve the spleen during another abdominal operation?",
      "options": [
       "The spleen is the only site of IgG production",
       "The spleen is the main site of adult haemopoiesis",
-      "Splenectomy always causes severe thrombocytopenia",
-      "Incidental splenectomy increases the risk of complications and death",
-      "Splenectomy makes later liver surgery impossible"
+      "Splenectomy causes lasting thrombocytopenia",
+      "Splenectomy raises complications and mortality",
+      "Splenectomy impairs clotting factor production"
      ],
      "answer": 3,
      "exp": [
@@ -1013,8 +1014,8 @@
       "The spleen is the major site of specific **IgM**, not the only source of IgG.",
       "Adult haemopoiesis is in the marrow; the spleen makes blood cells only in the fetus or in disease.",
       "The opposite: splenectomy is followed by **thrombocytosis**.",
-      "Correct. Incidental splenectomy adds morbidity and mortality.",
-      "No such link."
+      "Correct. An incidental splenectomy during another operation increases the risk of complications and death.",
+      "Clotting factors are made mainly in the **liver**; removing the spleen does not lower them."
      ],
      "objective": "Preserve the spleen when you can: incidental splenectomy raises complications and death.",
      "ref": "Functions of the spleen, p. 1221; Summary box 70.1"
@@ -1086,7 +1087,7 @@
     {
      "id": "70-2-3",
      "stem": "",
-     "ask": "Which two non-specific opsonins does B&L say are synthesised in the spleen?",
+     "ask": "Which two non-specific opsonins are synthesised in the spleen?",
      "options": [
       "C-reactive protein and ferritin",
       "Erythropoietin and thrombopoietin",
@@ -1104,7 +1105,7 @@
       "CRP and ferritin are acute-phase proteins made in the liver.",
       "Erythropoietin comes from the kidney and thrombopoietin mainly from the liver.",
       "Haptoglobin and hepcidin are hepatic proteins (haemoglobin binding, iron regulation).",
-      "Interferon and lysozyme are innate defences, but not the splenic opsonins B&L names.",
+      "Interferon and lysozyme are innate defences, but they do not coat particles for phagocytosis as opsonins do.",
       "Correct. Properdin and tuftsin."
      ],
      "objective": "Spleen makes the opsonins properdin and tuftsin.",
@@ -1145,29 +1146,32 @@
     {
      "id": "70-2-5",
      "stem": "",
-     "ask": "B&L states that the spleen contains what proportion of the body's total B lymphocytes?",
+     "ask": "Opsonins made in the spleen bind receptors on macrophages and leukocytes. What is the effect?",
      "options": [
-      "1–2%",
-      "10–15%",
-      "25–30%",
-      "50%",
-      "70–75%"
+      "Phagocytosis is suppressed to limit tissue damage",
+      "Phagocytosis and killing of targets are stimulated",
+      "Histamine is released, causing local vasodilatation",
+      "Platelet adhesion to the endothelium is blocked",
+      "B cells are switched from IgM to IgG production"
      ],
      "answer": 1,
      "fixedOrder": true,
      "exp": [
       {
+       "p": "Opsonins coat a target and then bind specific receptors on **macrophages and leukocytes**, stimulating their **phagocytic, bactericidal and tumoricidal** activity. Without a spleen this step is weak, so **capsulated organisms** such as pneumococci escape: the reason for vaccination after splenectomy."
+      },
+      {
        "p": "B&L: the spleen contains **10–15%** of the body's total **B** lymphocytes. The same sentence gives the **T**-lymphocyte figure, which in this edition is printed as '70.5%'."
       }
      ],
      "why": [
-      "Too low.",
-      "Correct. 10–15% of B lymphocytes.",
-      "Not B&L's B-cell figure.",
-      "Far too high.",
-      "This is close to the (probably misprinted) T-cell number in this edition, not the B-cell share."
+      "The opposite: opsonins make particles easier to engulf, so phagocytosis increases.",
+      "Correct. Phagocytic, bactericidal and tumoricidal activity all rise.",
+      "Histamine release follows cross-linking of **IgE** on mast cells, not opsonin binding on macrophages.",
+      "Blocking platelet adhesion or aggregation is a drug effect (e.g. aspirin), not a splenic function.",
+      "Class switching is driven by helper T cells and cytokines, not by opsonins."
      ],
-     "objective": "Spleen holds about 10–15% of the body's B lymphocytes.",
+     "objective": "Splenic opsonins switch on phagocytosis, bacterial killing and tumour-cell killing.",
      "beyond": "**Likely misprint:** p. 1221 says the spleen contains '70.5%' of the body's T lymphocytes. Earlier editions of B&L give **25%** for T cells, which fits physiology (most lymphocytes are in lymph nodes, marrow and gut). This bank does not test the T-cell figure.",
      "ref": "Functions of the spleen, p. 1221; Summary box 70.1"
     },
@@ -1267,11 +1271,11 @@
      "stem": "A 9-year-old girl with hereditary spherocytosis has repeated anaemia and splenomegaly. Her parents ask how removing the spleen will help.",
      "ask": "What is the best explanation?",
      "options": [
-      "Splenectomy corrects the red cell membrane defect",
-      "Spherocytes cannot deform to pass through the red pulp and are destroyed there, so removing the spleen maintains the haemoglobin",
-      "Splenectomy stops the bone marrow over-producing spherocytes",
-      "The spleen produces the anti-red cell antibody that causes haemolysis",
-      "The spleen stores most of the body's red cells, so removing it releases them"
+      "It corrects the red cell membrane defect, so spherocytes become normal",
+      "It removes the site where rigid spherocytes are trapped and destroyed",
+      "It stops the bone marrow over-producing abnormally shaped red cells",
+      "It removes the source of the antibody that is destroying her red cells",
+      "It releases the large store of red cells normally held in the spleen"
      ],
      "answer": 1,
      "exp": [
@@ -1287,7 +1291,7 @@
       "Correct. Rigid spherocytes are trapped in the red pulp; removing it keeps the Hb up.",
       "The marrow is compensating for haemolysis, not causing it.",
       "That is autoimmune haemolytic anaemia (Coombs positive), not hereditary spherocytosis.",
-      "B&L says the reservoir is only about **8%** of the red cell mass."
+      "The normal reservoir is only about **8%** of the red cell mass; releasing it would not treat haemolysis."
      ],
      "objective": "Spherocytes cannot deform, so the red pulp destroys them; splenectomy keeps the Hb up.",
      "ref": "Functions of the spleen, p. 1221; Summary box 70.1"
@@ -1299,9 +1303,9 @@
      "options": [
       "Destruction of whole abnormal red cells by splenic macrophages",
       "Sequestration of platelets in the red pulp",
-      "Formation of pits on the red cell surface by antibodies",
-      "Removal of particulate inclusions from red cells, which are then returned to the circulation",
-      "Phagocytosis of bacteria in the marginal zone"
+      "Formation of surface pits in red cells coated with antibody",
+      "Removal of inclusions from red cells that are then recirculated",
+      "Phagocytosis of blood-borne bacteria in the marginal zone"
      ],
      "answer": 3,
      "exp": [
@@ -1348,7 +1352,7 @@
      "why": [
       "That is the **filter** (culling) function.",
       "Platelet pooling is part of the reservoir function.",
-      "Not a splenic function.",
+      "When macrophages bite antibody-coated membrane, the cell becomes a **spherocyte**; this is not pitting.",
       "Correct. Inclusions removed, cell returned.",
       "That is part of the filter/immune function."
      ],
@@ -1361,7 +1365,7 @@
      "stem": "",
      "ask": "What do Howell–Jolly bodies and Heinz bodies represent, respectively?",
      "options": [
-      "Nuclear remnants; precipitated haemoglobin or globin subunits",
+      "Nuclear remnants; precipitated haemoglobin",
       "Iron granules; ribosomal RNA",
       "Precipitated haemoglobin; nuclear remnants",
       "Ribosomal RNA; iron granules",
@@ -1398,7 +1402,7 @@
       "Correct. Howell–Jolly = nuclear remnants; Heinz = precipitated haemoglobin.",
       "Iron granules are Pappenheimer (siderotic) bodies; ribosomal RNA gives basophilic stippling.",
       "Reversed: this is the classic swap trap.",
-      "Wrong both ways.",
+      "Ribosomal RNA is **basophilic stippling** and iron granules are **Pappenheimer bodies**; neither is Howell–Jolly or Heinz.",
       "Neither inclusion is a parasite or spectrin."
      ],
      "objective": "Howell–Jolly = nuclear remnant; Heinz = precipitated haemoglobin.",
@@ -1410,10 +1414,10 @@
      "stem": "A 24-year-old man with sickle cell disease has a blood film showing Howell–Jolly bodies. His spleen is not palpable, and ultrasound shows a small, shrunken spleen.",
      "ask": "What is the most likely explanation?",
      "options": [
-      "Autosplenectomy from multiple splenic infarcts",
-      "Hypersplenism",
+      "Autosplenectomy from repeated infarction",
+      "Hypersplenism from portal congestion",
       "Acute splenic sequestration crisis",
-      "Splenic abscess",
+      "Splenic abscess after septicaemia",
       "A functioning accessory spleen"
      ],
      "answer": 0,
@@ -1439,13 +1443,13 @@
     {
      "id": "70-2-12",
      "stem": "",
-     "ask": "Approximately what proportion of the red cell mass does the normal human spleen contain?",
+     "ask": "Which statement best describes the red cell reservoir of the normal human spleen?",
      "options": [
-      "1%",
-      "8%",
-      "20%",
-      "30%",
-      "50%"
+      "Large: the main source of blood in acute haemorrhage",
+      "Small: it holds less than a tenth of the red cell mass",
+      "Absent: red cells pass through but are never pooled",
+      "Large: it holds about one-third of the red cell mass",
+      "Small: it is confined to the lymphoid white pulp"
      ],
      "answer": 1,
      "fixedOrder": true,
@@ -1455,20 +1459,20 @@
       }
      ],
      "why": [
-      "Too low.",
-      "Correct. About 8%.",
-      "Too high for a normal spleen.",
-      "About a third is the share of the body's **platelets** pooled in the normal spleen (outside B&L), not red cells.",
-      "Far too high."
+      "True of animals such as dogs and horses, whose spleens contract to release blood; the human reserve is too small for this.",
+      "Correct. About 8% of the red cell mass, far less marked than in other species.",
+      "The human reservoir is small but real, and it becomes important when the spleen enlarges.",
+      "About one-third is the share of the body's **platelets** pooled in the normal spleen, not of its red cells.",
+      "Red cells are held in the **red pulp**; the white pulp is lymphoid tissue."
      ],
-     "objective": "Normal spleen holds about 8% of the red cell mass.",
+     "objective": "Human splenic reservoir is small (about 8% of red cells) unless the spleen is massively enlarged.",
      "beyond": "Not in B&L: the normal spleen pools about one-third of the circulating platelets; in massive splenomegaly up to 80–90% can be pooled, so thrombocytopenia is often the first cytopenia of hypersplenism.",
      "ref": "Functions of the spleen, p. 1221; Summary box 70.1"
     },
     {
      "id": "70-2-13",
      "stem": "A 45-year-old man has massive splenomegaly. His blood count shows anaemia, leucopenia and thrombocytopenia, and his bone marrow is active.",
-     "ask": "Through which splenic function does B&L explain his pancytopenia, and how can it be corrected?",
+     "ask": "Which splenic function explains his pancytopenia, and how can it be corrected?",
      "options": [
       "Cytopoiesis: the spleen suppresses the marrow; chemotherapy corrects it",
       "Pitting function: inclusions are removed; corticosteroids correct it",
@@ -1522,7 +1526,7 @@
       "Cytopoiesis adds blood cells; it does not suppress the marrow.",
       "Pitting removes inclusions from red cells; it does not cause pancytopenia.",
       "Correct. Pooling in a massive spleen → pancytopenia; splenectomy corrects it.",
-      "No pan-cytopenic antibody mechanism is described.",
+      "Antibodies in ITP or autoimmune haemolysis hit one cell line; loss of all three lines with a huge spleen is pooling.",
       "Iron is returned to plasma; this does not cause pancytopenia."
      ],
      "objective": "Massive spleen pools blood → pancytopenia → corrected by splenectomy.",
@@ -1560,7 +1564,7 @@
     {
      "id": "70-2-15",
      "stem": "",
-     "ask": "B&L says splenic cytopoiesis may be stimulated in each of the following EXCEPT:",
+     "ask": "Splenic cytopoiesis may be stimulated in each of the following EXCEPT:",
      "options": [
       "Iron-deficiency anaemia",
       "Thalassaemias",
@@ -1578,11 +1582,11 @@
       }
      ],
      "why": [
-      "Correct. Iron deficiency is not on B&L's list and does not cause splenic haemopoiesis.",
-      "Named by B&L.",
-      "Named by B&L.",
-      "Named by B&L (white pulp proliferation).",
-      "Named by B&L (e.g. myelofibrosis, where the spleen becomes huge)."
+      "Correct. Iron deficiency is a lack of raw material; it does not drive blood formation in the spleen.",
+      "True cause: ineffective red cell production in the marrow drives blood formation in the spleen.",
+      "True cause: the constant demand for new red cells brings splenic haemopoiesis back.",
+      "True cause: antigen makes T cells, B cells and macrophages proliferate in the white pulp.",
+      "True cause: in diseases such as myelofibrosis the spleen takes over blood formation and becomes huge."
      ],
      "objective": "Splenic cytopoiesis: fetus, antigenic challenge, myeloproliferative disorders, thalassaemia, chronic haemolysis.",
      "ref": "Functions of the spleen, p. 1221; Summary box 70.1"
@@ -1600,6 +1604,9 @@
      ],
      "answer": 2,
      "exp": [
+      {
+       "p": "The spleen is the **major site of specific IgM production** because blood-borne antigens are processed in its lymphoid tissue. Each other option joins a real function to a wrong site, amount or outcome, as the table shows."
+      },
       {
        "table": {
         "head": [
@@ -1644,10 +1651,11 @@
       "Pitting **removes inclusions** and returns the cell; iron is returned to **plasma**.",
       "Splenic cytopoiesis is **fetal** (from the 4th month) or seen in disease; adults use the marrow."
      ],
-     "objective": "Know the five functions in Summary box 70.1 and one fact for each.",
+     "objective": "Five functions of the spleen: immune, filter, pitting, reservoir, cytopoiesis.",
      "ref": "Functions of the spleen, p. 1221; Summary box 70.1"
     }
-   ]
+   ],
+   "pdf": "3-3"
   },
   {
    "id": "s3",
@@ -1657,7 +1665,7 @@
     {
      "id": "70-3-1",
      "stem": "A 30-year-old farmer from Sindh has a massive spleen. His blood count shows pancytopenia. He has no jaundice, ascites, spider naevi or palmar erythema, and his liver function tests are normal.",
-     "ask": "Which diagnosis does B&L link with this picture?",
+     "ask": "Which diagnosis best fits this picture?",
      "options": [
       "Non-cirrhotic portal fibrosis",
       "Decompensated cirrhosis",
@@ -1765,12 +1773,12 @@
     {
      "id": "70-3-3",
      "stem": "",
-     "ask": "A patient has splenomegaly and generalised lymphadenopathy. Besides blood tests, which investigation does B&L say may be required?",
+     "ask": "A patient has splenomegaly and generalised lymphadenopathy. Blood tests and film are not diagnostic. What is the best way to obtain a tissue diagnosis?",
      "options": [
-      "Splenic biopsy as the first test",
-      "Plain abdominal radiograph",
-      "Bone marrow trephine in every case",
-      "Diagnostic splenectomy as the first step",
+      "Percutaneous splenic biopsy",
+      "Laparoscopic liver biopsy",
+      "Bone marrow trephine",
+      "Diagnostic splenectomy",
       "Lymph node biopsy"
      ],
      "answer": 4,
@@ -1780,10 +1788,10 @@
       }
      ],
      "why": [
-      "Splenic biopsy carries a bleeding risk; an accessible node is preferred.",
-      "Plain films are rarely used in investigating the spleen.",
-      "Marrow examination helps in some conditions (leukaemia) but is not B&L's point here.",
-      "Diagnostic splenectomy is reserved for cases without palpable nodes (s8).",
+      "Splenic biopsy carries a bleeding risk; an accessible node is safer.",
+      "Liver biopsy is for suspected liver disease; here the enlarged nodes are the accessible abnormal tissue.",
+      "Marrow examination is the test when the film suggests leukaemia; an enlarged node shows the disease and its architecture directly.",
+      "Diagnostic splenectomy is reserved for patients **without** palpable nodes.",
       "Correct. Lymph node biopsy may be required."
      ],
      "objective": "Splenomegaly with nodes: biopsy a node.",
@@ -1793,11 +1801,11 @@
     {
      "id": "70-3-4",
      "stem": "",
-     "ask": "B&L says calcification of the spleen or splenic artery seen on a plain radiograph may suggest each of the following EXCEPT:",
+     "ask": "Calcification of the spleen or splenic artery on a plain radiograph may suggest each of the following EXCEPT:",
      "options": [
       "Splenic artery aneurysm",
       "An old splenic infarct",
-      "Untreated splenic lymphoma",
+      "Untreated lymphoma",
       "Hydatid disease",
       "A benign splenic cyst"
      ],
@@ -1808,11 +1816,11 @@
       }
      ],
      "why": [
-      "On B&L's list (a ring of calcification in the left upper quadrant).",
-      "On B&L's list.",
-      "Correct. Untreated lymphoma does not usually calcify and is not on B&L's list.",
-      "On B&L's list.",
-      "On B&L's list (calcified wall of a false cyst)."
+      "True: a ring of calcification in the left upper quadrant is the classic plain-film sign of this aneurysm.",
+      "True: a healed infarct scars and can calcify.",
+      "Correct. Lymphoma does not usually calcify before treatment.",
+      "True: the wall of a hydatid cyst often calcifies in a curved line.",
+      "True: the wall of a degenerative (false) cyst may calcify."
      ],
      "objective": "Splenic calcification: artery aneurysm, old infarct, benign cyst, hydatid; multiple foci = TB.",
      "beyond": "Not in B&L: lymphoma may calcify only after treatment (chemotherapy or radiotherapy).",
@@ -1894,7 +1902,7 @@
       "Correct. Contrast-enhanced CT.",
       "Good for size, consistency and cysts, but CT is more commonly used to characterise disease.",
       "Shows only indirect displacement of the stomach.",
-      "An older test, not named by B&L."
+      "An older test that shows splenic function and size, now largely replaced by CT for this purpose."
      ],
      "objective": "Contrast CT is the workhorse for splenic pathology.",
      "ref": "Radiological imaging, p. 1222"
@@ -1935,29 +1943,32 @@
     {
      "id": "70-3-8",
      "stem": "",
-     "ask": "Splenic agenesis is present in what proportion of children with congenital heart disease?",
+     "ask": "Splenic agenesis found in an infant should prompt a search for which associated abnormality?",
      "options": [
-      "0.5%",
-      "5%",
-      "15%",
-      "30%",
-      "50%"
+      "Neural tube defect",
+      "Congenital heart disease",
+      "Hirschsprung's disease",
+      "Wilms' tumour",
+      "Exomphalos"
      ],
      "answer": 1,
      "fixedOrder": true,
      "exp": [
       {
+       "p": "Splenic agenesis is **rare in general**, but it is found in about **5% of children with congenital heart disease**, so finding one should make you look for the other."
+      },
+      {
        "p": "B&L: **splenic agenesis is rare but is present in 5% of children with congenital heart disease**. **Polysplenia** is a rare condition resulting from **failure of splenic fusion**."
       }
      ],
      "why": [
-      "Too low.",
-      "Correct. 5%.",
-      "Too high.",
-      "Too high.",
-      "Far too high."
+      "Neural tube defects are linked to maternal folate deficiency, not to an absent spleen.",
+      "Correct. An absent spleen and congenital heart disease occur together.",
+      "Hirschsprung's disease is associated with Down's syndrome, not with splenic agenesis.",
+      "Wilms' tumour is associated with aniridia and hemihypertrophy.",
+      "Exomphalos is a midline abdominal wall defect, linked with chromosomal anomalies and Beckwith–Wiedemann syndrome."
      ],
-     "objective": "Asplenia: 5% of children with congenital heart disease.",
+     "objective": "Absent spleen → look for congenital heart disease.",
      "beyond": "Not in B&L: asplenia and polysplenia are parts of **heterotaxy** syndromes. Asplenia goes with right isomerism (complex cyanotic heart disease, Howell–Jolly bodies on the film); polysplenia goes with left isomerism (interrupted IVC with azygos continuation, biliary atresia). Children with asplenia need penicillin prophylaxis and vaccines.",
      "ref": "Congenital abnormalities of the spleen, p. 1222"
     },
@@ -1992,13 +2003,13 @@
     {
      "id": "70-3-10",
      "stem": "",
-     "ask": "Accessory spleens (splenunculi) are found in approximately what proportion of the population?",
+     "ask": "How would you describe splenunculi in the general population?",
      "options": [
-      "< 1%",
-      "1–5%",
-      "10–30%",
-      "40–50%",
-      "60–70%"
+      "Rare, and nearly always single",
+      "Rare, and tied to heart defects",
+      "Common, and either single or multiple",
+      "Common, but lost by adulthood",
+      "Common, but acquired after injury"
      ],
      "answer": 2,
      "fixedOrder": true,
@@ -2030,13 +2041,13 @@
       }
      ],
      "why": [
-      "Too low.",
-      "Too low.",
-      "Correct. 10–30%.",
-      "Too high.",
-      "Far too high."
+      "They are neither rare nor always single; the surgeon must look for more than one.",
+      "It is **splenic agenesis** that goes with congenital heart disease.",
+      "Correct. Single or multiple accessory spleens occur in about 10–30% of people.",
+      "They persist for life, which is why they matter in adults having splenectomy for ITP.",
+      "Splenic tissue seeded after trauma is **splenosis**; splenunculi are congenital."
      ],
-     "objective": "Splenunculi in 10–30% of people.",
+     "objective": "Splenunculi are common (10–30%) and may be multiple: always look for them at splenectomy.",
      "ref": "Congenital abnormalities of the spleen, p. 1222"
     },
     {
@@ -2046,9 +2057,9 @@
      "options": [
       "Behind the tail of the pancreas",
       "In the transverse mesocolon",
-      "Near the splenic hilum, related to the splenic vessels",
+      "Near the splenic hilum",
       "In the greater omentum",
-      "In the pelvis or left ovary"
+      "Beside the left ovary"
      ],
      "answer": 2,
      "exp": [
@@ -2057,11 +2068,11 @@
       }
      ],
      "why": [
-      "Second commonest site (30%).",
+      "The second commonest site (about 30%).",
       "One of the less common sites.",
-      "Correct. Near the hilum (50%).",
+      "Correct. About half lie near the hilum, related to the splenic vessels.",
       "One of the less common sites.",
-      "Not among B&L's sites (pelvic or gonadal splenic tissue is a rarity)."
+      "Splenic tissue joined to the left gonad is a rare anomaly, not the usual site."
      ],
      "objective": "Splenunculi: hilum 50%, behind pancreatic tail 30%.",
      "ref": "Congenital abnormalities of the spleen, p. 1222"
@@ -2071,7 +2082,7 @@
      "stem": "A 34-year-old woman had a splenectomy for ITP 4 years ago, with a good initial platelet response. Her platelet count has now fallen again. Her blood film shows no Howell–Jolly bodies, and imaging shows a 2-cm nodule behind the tail of the pancreas.",
      "ask": "What is the most likely explanation?",
      "options": [
-      "An accessory spleen that was missed at splenectomy",
+      "An accessory spleen that was missed",
       "A metastasis from an occult primary",
       "A pancreatic neuroendocrine tumour causing thrombocytopenia",
       "Splenic vein thrombosis",
@@ -2102,7 +2113,7 @@
      "stem": "",
      "ask": "How are the two forms of splenic hamartoma described?",
      "options": [
-      "One resembles white pulp (mainly lymphoid); the other resembles red pulp",
+      "One resembles white pulp; the other red pulp",
       "One is epithelial; the other is mesothelial",
       "One is calcified; the other is cystic",
       "One is vascular; the other is fatty",
@@ -2117,8 +2128,8 @@
      "why": [
       "Correct. Lymphoid (white pulp) and red pulp types.",
       "Epithelial lining describes true cysts, not hamartomas.",
-      "Not B&L's classification.",
-      "Not B&L's classification.",
+      "Calcification and cyst formation describe degenerative or hydatid cysts, not the two types of hamartoma.",
+      "A vascular tumour is a haemangioma and a fatty one a lipoma; hamartomas are made of splenic tissue.",
       "Hamartomas are benign malformations, not malignant."
      ],
      "objective": "Splenic hamartomas mimic white pulp or red pulp.",
@@ -2132,7 +2143,7 @@
       "Their size: above or below 5 cm",
       "Whether their wall is calcified",
       "Whether the fluid is serous or haemorrhagic",
-      "The presence or absence of a lining epithelium",
+      "Whether they have an epithelial lining",
       "Whether they are single or multiple"
      ],
      "answer": 3,
@@ -2197,7 +2208,7 @@
      "ask": "Which of these splenic cysts is a false (secondary) cyst?",
      "options": [
       "Epidermoid cyst",
-      "Post-traumatic cyst containing old haemorrhagic fluid",
+      "Post-traumatic cyst",
       "Cystic lymphangioma",
       "Dermoid cyst",
       "Mesenchymal inclusion cyst"
@@ -2258,7 +2269,7 @@
     {
      "id": "70-3-16",
      "stem": "",
-     "ask": "Above what diameter does B&L say splenectomy or partial splenectomy is usually considered for a splenic cyst?",
+     "ask": "Above what diameter is splenectomy or partial splenectomy usually considered for a splenic cyst?",
      "options": [
       "1 cm",
       "3 cm",
@@ -2274,11 +2285,11 @@
       }
      ],
      "why": [
-      "Far too small.",
-      "Too small.",
+      "A 1-cm cyst is a small incidental finding and needs no operation.",
+      "3 cm is the usual guideline size for treating a **splenic artery aneurysm**, not a cyst.",
       "Correct. Larger than 5 cm.",
-      "Too large a threshold.",
-      "Too large a threshold."
+      "Waiting until 10 cm leaves a cyst that is already likely to cause pressure symptoms or rupture.",
+      "A 15-cm cyst is a palpable mass; surgery is considered long before this."
      ],
      "objective": "Splenic cyst > 5 cm → splenectomy or partial splenectomy.",
      "beyond": "Not in B&L: current practice favours **spleen-preserving** operations (laparoscopic partial splenectomy or cyst fenestration/decapsulation) for symptomatic or > 5 cm non-parasitic cysts, to avoid postsplenectomy infection. Percutaneous aspiration alone usually recurs.",
@@ -2291,7 +2302,7 @@
      "img": "img/f70-6q.png",
      "imgAlt": "Axial CT of the spleen with a well-defined low-density lesion (arrow) containing a small bright focus (arrowhead).",
      "options": [
-      "A false cyst whose wall has calcified",
+      "A calcified false cyst",
       "A splenic abscess with gas",
       "An acute splenic haematoma",
       "An accessory spleen",
@@ -2315,18 +2326,18 @@
       "Untreated lymphoma does not calcify."
      ],
      "objective": "Calcified false cysts mimic hydatid cysts.",
-     "beyond": "Not in B&L: features that favour hydatid are daughter cysts, a detached floating membrane ('water-lily' sign), positive *Echinococcus* serology and lesions elsewhere (liver, lung). Hydatid cysts of the spleen are usually treated by splenectomy or partial splenectomy with albendazole cover.",
+     "beyond": "Not in B&L: features that favour hydatid are daughter cysts, a detached floating membrane ('water-lily' sign), positive Echinococcus serology and lesions elsewhere (liver, lung). Hydatid cysts of the spleen are usually treated by splenectomy or partial splenectomy with albendazole cover.",
      "ref": "Congenital abnormalities of the spleen, pp. 1222–1223; Figs 70.4–70.7; Fig 70.6"
     },
     {
      "id": "70-3-18",
      "stem": "A 52-year-old man recovered from severe acute pancreatitis 6 weeks ago. Follow-up CT shows a large collection involving the spleen. He has no pain, is eating normally and has no fever.",
-     "ask": "What does B&L advise?",
+     "ask": "What is the most appropriate management?",
      "img": "img/f70-7q.png",
      "imgAlt": "Axial CT of the upper abdomen showing a large low-density collection in the left upper quadrant.",
      "options": [
       "Urgent splenectomy",
-      "Observation; intervene if it causes symptoms and persists",
+      "Observation with repeat imaging",
       "Percutaneous aspiration now",
       "Distal pancreatectomy with splenectomy",
       "Antibiotics alone"
@@ -2343,8 +2354,8 @@
      ],
      "why": [
       "Not indicated for an asymptomatic pseudocyst.",
-      "Correct. Observe; intervene only if symptomatic and persistent.",
-      "Aspiration alone is not B&L's first step, and asymptomatic collections need no intervention.",
+      "Correct. Observe first; intervene only if it causes symptoms and persists.",
+      "Drainage is for a collection that causes symptoms or is infected; this one does neither.",
       "Major resection is not indicated for an asymptomatic collection.",
       "There is no infection to treat."
      ],
@@ -2352,7 +2363,8 @@
      "beyond": "Not in B&L: under the revised Atlanta classification, a collection after **necrotising** pancreatitis is an acute necrotic collection or walled-off necrosis rather than a pseudocyst; endoscopic (EUS-guided) drainage is now first line when intervention is needed. Intrasplenic extension can cause splenic rupture or haemorrhage, which may need splenectomy or embolisation.",
      "ref": "Congenital abnormalities of the spleen, pp. 1222–1223; Figs 70.4–70.7; Fig 70.7"
     }
-   ]
+   ],
+   "pdf": "4-5"
   },
   {
    "id": "s4",
@@ -2362,12 +2374,12 @@
     {
      "id": "70-4-1",
      "stem": "",
-     "ask": "Which statement about splenic artery aneurysms is correct according to B&L?",
+     "ask": "Which statement about splenic artery aneurysms is correct?",
      "options": [
-      "They are twice as common in women and usually lie in the main arterial trunk",
-      "They usually arise in the small intrasplenic branches",
-      "They are single in every case",
-      "They are twice as common in men",
+      "They are commoner in women and usually arise in the main trunk",
+      "They are commoner in women and usually arise in intrasplenic branches",
+      "They are usually multiple and arise in the main trunk",
+      "They are commoner in men and usually arise in the main trunk",
       "They are usually palpable as a pulsatile left upper quadrant mass"
      ],
      "answer": 0,
@@ -2415,11 +2427,11 @@
       }
      ],
      "why": [
-      "Correct. Female 2:1; main trunk.",
-      "Usually in the **main trunk**.",
-      "Multiple in **one-quarter**.",
-      "Reversed: women are affected twice as often.",
-      "B&L: **unlikely to be palpable**; a bruit may be heard."
+      "Correct. Women are affected twice as often, and the main arterial trunk is the usual site.",
+      "The sex is right but the site is wrong: they usually lie in the **main trunk**.",
+      "The site is right, but most are single; more than one is found in **one-quarter** of cases.",
+      "The site is right but the sex is reversed: women are affected twice as often.",
+      "They are **unlikely to be palpable**; a bruit may be heard, and most are found on imaging."
      ],
      "objective": "Splenic artery aneurysm: women 2:1, main trunk, multiple in ¼.",
      "beyond": "Not in B&L: splenic artery aneurysms are the commonest visceral artery aneurysms (about 60%). Risk factors include multiparity, portal hypertension and fibromuscular dysplasia.",
@@ -2428,7 +2440,7 @@
     {
      "id": "70-4-2",
      "stem": "",
-     "ask": "In which group does B&L say splenic artery aneurysms are more likely to be associated with arteriosclerosis?",
+     "ask": "In which group are splenic artery aneurysms most likely to be associated with arteriosclerosis?",
      "options": [
       "Pregnant women",
       "Children",
@@ -2482,7 +2494,7 @@
      ],
      "why": [
       "Pregnancy is linked with **rupture**, not arteriosclerosis.",
-      "Not a group B&L links with arteriosclerosis.",
+      "Aneurysms in children are rare and suggest an inherited arterial or connective tissue disorder.",
       "Trauma causes false aneurysms, not arteriosclerotic ones.",
       "Pancreatic necrosis causes aneurysms through **sepsis/inflammation** (pseudoaneurysm), not arteriosclerosis.",
       "Correct. Arteriosclerosis in the elderly."
@@ -2495,10 +2507,10 @@
      "stem": "A 32-year-old woman at 36 weeks of pregnancy suddenly develops severe left upper quadrant pain and collapses. Her pulse is 130/min and BP 70/40 mmHg. The abdomen is distended and tender, mostly in the left upper quadrant; the uterus is soft and not tender, and there is no vaginal bleeding. Bedside ultrasound shows free intraperitoneal fluid.",
      "ask": "What is the most likely cause?",
      "options": [
-      "Placental abruption",
-      "Uterine rupture",
+      "Concealed placental abruption",
+      "Rupture of the gravid uterus",
       "Ruptured splenic artery aneurysm",
-      "Acute pancreatitis",
+      "Acute haemorrhagic pancreatitis",
       "Amniotic fluid embolism"
      ],
      "answer": 2,
@@ -2546,10 +2558,10 @@
       }
      ],
      "why": [
-      "Abruption gives a tense, tender ('woody') uterus, often with vaginal bleeding.",
+      "A concealed abruption hides the bleeding, but the uterus is tense, tender and 'woody'; here it is soft.",
       "Uterine rupture usually occurs in labour, with a scarred uterus, fetal parts palpable and vaginal bleeding.",
       "Correct. Third-trimester haemoperitoneum with left upper quadrant pain.",
-      "Pancreatitis does not cause sudden haemorrhagic shock with free fluid like this.",
+      "Pancreatitis can cause shock from fluid loss, but not sudden collapse with free blood in the abdomen.",
       "Amniotic fluid embolism causes sudden respiratory collapse and coagulopathy at delivery, not left upper quadrant pain."
      ],
      "objective": "Third-trimester collapse with LUQ pain and haemoperitoneum: think ruptured splenic artery aneurysm.",
@@ -2559,29 +2571,32 @@
     {
      "id": "70-4-4",
      "stem": "",
-     "ask": "According to B&L, what proportion of ruptured splenic artery aneurysms occur in pregnant women?",
+     "ask": "What is the typical outcome when a splenic artery aneurysm ruptures during pregnancy?",
      "options": [
-      "5%",
-      "10%",
-      "One-quarter",
-      "One-half",
-      "Three-quarters"
+      "Low maternal mortality; the fetus usually survives",
+      "Low maternal mortality; fetal death is almost inevitable",
+      "High maternal mortality; fetal death is almost inevitable",
+      "High maternal mortality; the fetus usually survives",
+      "Mortality as outside pregnancy; fetal growth restriction"
      ],
      "answer": 2,
      "fixedOrder": true,
      "exp": [
       {
+       "p": "Rupture of a splenic artery aneurysm carries a **high mortality rate, which rises disproportionately in pregnant women, with almost inevitable fetal death**. This is why the diagnosis must be thought of early in any late-pregnancy collapse."
+      },
+      {
        "p": "B&L: **almost half the cases of rupture occur in patients younger than 45 years of age and one-quarter are in pregnant women**, usually in the **third trimester** or at **labour**."
       }
      ],
      "why": [
-      "Too low.",
-      "Too low.",
-      "Correct. One-quarter.",
-      "Number trap: almost **half** are in patients **under 45**.",
-      "Far too high."
+      "Both halves are wrong: sudden massive bleeding into the peritoneum threatens mother and fetus.",
+      "The fetal outcome is right, but maternal mortality is high, more so than in other patients.",
+      "Correct. Rupture is dangerous for anyone and disproportionately so in pregnancy.",
+      "The maternal risk is right, but maternal shock cuts off placental flow, so the fetus rarely survives.",
+      "Mortality is **higher** than outside pregnancy, and the fetus dies acutely; growth restriction needs weeks of poor placental flow."
      ],
-     "objective": "Ruptured splenic artery aneurysm: ½ under 45 y, ¼ in pregnancy.",
+     "objective": "Ruptured splenic artery aneurysm in pregnancy: high maternal mortality, fetal death almost inevitable; ¼ of ruptures are in pregnancy.",
      "ref": "Splenic artery aneurysm, p. 1223; Fig 70.8"
     },
     {
@@ -2592,7 +2607,7 @@
       "Splenectomy with removal of the diseased artery",
       "Lifelong beta-blockade",
       "Aneurysm wrapping with mesh",
-      "Embolisation or endovascular stenting after selective splenic angiography",
+      "Endovascular embolisation or stenting",
       "Ligation of the coeliac trunk"
      ],
      "answer": 3,
@@ -2642,7 +2657,7 @@
      "why": [
       "This was the **previous** treatment of choice; open surgery is still an option where IR is unavailable.",
       "Drugs do not treat aneurysms.",
-      "Not a described treatment.",
+      "Wrapping is a fallback for some brain aneurysms that cannot be clipped or coiled, not for this artery.",
       "Correct. Embolisation or stenting is now commoner.",
       "Coeliac ligation would endanger the liver and stomach."
      ],
@@ -2653,13 +2668,13 @@
     {
      "id": "70-4-6",
      "stem": "An 80-year-old man has a CT scan for back pain. It shows an incidental 1.8-cm calcified aneurysm of the main splenic artery. He has no symptoms.",
-     "ask": "What does B&L suggest?",
+     "ask": "What is the most appropriate management?",
      "options": [
       "Urgent splenectomy",
       "Elective open resection of the aneurysm",
-      "Selective coeliac angiography followed by stenting in all cases",
+      "Angiography followed by stenting",
       "Immediate coil embolisation",
-      "Observation may be preferred"
+      "Observation"
      ],
      "answer": 4,
      "exp": [
@@ -2708,7 +2723,7 @@
      "why": [
       "Not indicated for an asymptomatic calcified aneurysm in an elderly man.",
       "Treatment is reserved for younger patients or those at higher risk.",
-      "Angiography is used to confirm the diagnosis before planned treatment, not routinely here.",
+      "Angiography and stenting are for aneurysms that need treatment, such as those in **younger** patients.",
       "Intervention is advised for **younger** patients.",
       "Correct. Elderly + calcified → lower rupture risk → observe."
      ],
@@ -2753,7 +2768,7 @@
     {
      "id": "70-4-8",
      "stem": "",
-     "ask": "B&L lists each of the following as a setting in which splenic infarction commonly occurs EXCEPT:",
+     "ask": "Splenic infarction commonly occurs in each of the following settings EXCEPT:",
      "options": [
       "Myeloproliferative syndrome with a massive spleen",
       "Idiopathic thrombocytopenic purpura",
@@ -2768,11 +2783,11 @@
       }
      ],
      "why": [
-      "On B&L's list.",
+      "True setting: a massive spleen outgrows its blood supply.",
       "Correct. In ITP the spleen is usually normal in size and does not infarct.",
-      "On B&L's list.",
-      "On B&L's list.",
-      "On B&L's list (vascular occlusion after surgery)."
+      "True setting: sickled cells block small splenic vessels, giving repeated infarcts.",
+      "True setting: blocked venous outflow congests the spleen and slows its arterial flow.",
+      "True setting: dividing the splenic vessels while keeping the spleen can leave it short of blood."
      ],
      "objective": "Splenic infarction: massive spleens, surgical vascular occlusion, pancreatic disease, splenic vein thrombosis, sickle cell.",
      "beyond": "Not in B&L: **embolic** causes are also common: atrial fibrillation, infective endocarditis and left heart thrombus. Endocarditis can cause septic infarcts that become abscesses.",
@@ -2902,7 +2917,7 @@
     {
      "id": "70-4-13",
      "stem": "",
-     "ask": "In which patient does B&L consider CT the most important investigation after abdominal trauma?",
+     "ask": "In which patient is CT the most important investigation after abdominal trauma?",
      "options": [
       "The haemodynamically stable patient",
       "The patient in shock who does not respond to fluids",
@@ -2933,7 +2948,7 @@
     {
      "id": "70-4-14",
      "stem": "A stable 30-year-old man has blunt left-sided trauma. CT shows a subcapsular haematoma covering about 30% of the splenic surface and a parenchymal laceration 2 cm deep. There is no vascular injury or active bleeding.",
-     "ask": "What grade is his splenic injury (B&L Table 70.1)?",
+     "ask": "What is the CT grade of his splenic injury?",
      "options": [
       "Grade 1",
       "Grade 2",
@@ -3037,7 +3052,7 @@
       }
      ],
      "why": [
-      "Far too low.",
+      "Grade 1 is a subcapsular haematoma < 10%, a laceration < 1 cm or a capsular tear, with no large haematoma in the pulp.",
       "Grade 2 is **< 5 cm**; 5 cm is not below 5.",
       "Correct. ≥ 5 cm = grade 3.",
       "No vascular injury, active bleeding or devascularisation.",
@@ -3096,8 +3111,8 @@
       }
      ],
      "why": [
-      "Far too low.",
-      "Too low.",
+      "Grade 1 is limited to a small subcapsular haematoma (< 10%), a laceration < 1 cm or a capsular tear.",
+      "Grade 2 lacerations are 1–3 cm deep and do not involve the segmental or hilar vessels.",
       "Depth alone (> 3 cm) gives grade 3, but involvement of hilar vessels with > 25% devascularisation is grade 4.",
       "Correct. Grade 4.",
       "No bleeding into the peritoneum, and the spleen is not shattered."
@@ -3114,10 +3129,13 @@
       "Laceration deeper than 3 cm",
       "A pseudoaneurysm confined within the splenic capsule",
       "An intraparenchymal haematoma of 5 cm",
-      "Vascular injury with active bleeding extending beyond the spleen into the peritoneum"
+      "Active bleeding extending into the peritoneum"
      ],
      "answer": 4,
      "exp": [
+      {
+       "p": "Ask where the blood is going. Vascular injury or bleeding held **within the capsule** is grade 4; once active bleeding extends **beyond the spleen into the peritoneum**, or the spleen is shattered, it is grade 5."
+      },
       {
        "table": {
         "head": [
@@ -3154,10 +3172,10 @@
       }
      ],
      "why": [
-      "Grade 3.",
-      "Grade 3.",
+      "This is grade 3: a large haematoma, but still under the capsule.",
+      "This is grade 3: a deep laceration without vascular injury.",
       "Vascular injury **confined within the capsule** is grade 4.",
-      "Grade 3 (≥ 5 cm).",
+      "This is grade 3, where an intraparenchymal haematoma measures ≥ 5 cm.",
       "Correct. Active bleeding beyond the spleen (or a shattered spleen) = grade 5."
      ],
      "objective": "Grade 5: active bleeding into the peritoneum or a shattered spleen.",
@@ -3166,13 +3184,13 @@
     {
      "id": "70-4-18",
      "stem": "",
-     "ask": "On multiphase CT, how does active bleeding differ from a contained vascular injury (pseudoaneurysm or arteriovenous fistula)?",
+     "ask": "On delayed-phase CT, how does active bleeding differ from a contained vascular injury (pseudoaneurysm or arteriovenous fistula)?",
      "options": [
-      "Active bleeding is seen only on the delayed phase; a vascular injury only on the portal phase",
-      "Active bleeding increases in size or attenuation on delayed imaging; a contained vascular injury decreases in attenuation",
-      "Both fade identically on delayed imaging",
-      "A vascular injury enlarges on delayed imaging; active bleeding fades",
-      "Active bleeding never shows contrast"
+      "Active bleeding is unchanged; the contained injury enlarges",
+      "Active bleeding enlarges; the contained injury fades",
+      "Both fade as contrast leaves the arteries",
+      "Active bleeding fades; the contained injury enlarges",
+      "Both enlarge as contrast goes on leaking out"
      ],
      "answer": 1,
      "exp": [
@@ -3185,11 +3203,11 @@
       }
      ],
      "why": [
-      "Both are seen as contrast on the arterial/portal phase; the difference is the delayed behaviour.",
+      "Wrong for both: leaked contrast keeps pooling, and a contained injury loses contrast with the blood pool.",
       "Correct. Bleeding grows on delayed images; a contained injury washes out.",
-      "They behave differently: that is the point of the delayed phase.",
-      "Reversed.",
-      "Active bleeding is contrast that leaks out and pools."
+      "True of the contained injury only; contrast that has leaked out cannot wash away.",
+      "Reversed: contrast in a pseudoaneurysm washes out, while leaked contrast keeps collecting.",
+      "True of active bleeding only; in a contained injury nothing is leaking."
      ],
      "objective": "Delayed phase: active bleeding grows; pseudoaneurysm/AV fistula fades.",
      "ref": "Splenic rupture due to trauma, pp. 1223–1224; Table 70.1"
@@ -3197,13 +3215,13 @@
     {
      "id": "70-4-19",
      "stem": "A 22-year-old man from a malaria-endemic area of Pakistan, with a large spleen from recurrent malaria, presents 5 days after being hit in the left flank during a cricket match. He now has increasing left upper quadrant pain, and CT shows a large perisplenic haematoma. He is stable. Interventional radiology is not available.",
-     "ask": "According to B&L, what should be done?",
+     "ask": "What should be done?",
      "options": [
-      "Consider splenectomy before the perisplenic haematoma ruptures",
-      "Observe until the haematoma resolves",
-      "Discharge; the injury was trivial",
-      "Start antimalarials alone",
-      "Aspirate the haematoma percutaneously"
+      "Splenectomy before the haematoma ruptures",
+      "Observation until the haematoma resolves",
+      "Discharge with advice to avoid contact sport",
+      "Antimalarial treatment and analgesia alone",
+      "Percutaneous aspiration of the haematoma"
      ],
      "answer": 0,
      "exp": [
@@ -3215,7 +3233,7 @@
       "Correct. Without embolisation, consider splenectomy before the haematoma ruptures.",
       "Waiting risks rupture of the haematoma, which carries a worse prognosis.",
       "Malarial spleens rupture after minor injury, and late presentation is typical.",
-      "Antimalarials do not treat a haematoma.",
+      "Antimalarials treat the infection but do nothing for a haematoma that is about to rupture.",
       "Aspiration could start bleeding again or infect the haematoma."
      ],
      "objective": "Malarial spleen after trivial injury with a perisplenic haematoma: embolise if possible, otherwise splenectomy before it ruptures.",
@@ -3224,13 +3242,13 @@
     {
      "id": "70-4-20",
      "stem": "",
-     "ask": "At splenectomy for a ruptured malarial spleen with a perisplenic haematoma, what does B&L advise before the haematoma is disturbed?",
+     "ask": "At splenectomy for a ruptured malarial spleen with a perisplenic haematoma, what should be done before the haematoma is disturbed?",
      "options": [
       "Divide the splenocolic ligament first",
       "Pack the left upper quadrant and close",
       "Evacuate the haematoma to see the hilum",
-      "Ligate the splenic vessels early along the superior border of the pancreatic body",
-      "Clamp the aorta below the diaphragm routinely"
+      "Ligate the splenic artery and vein early",
+      "Clamp the aorta below the diaphragm"
      ],
      "answer": 3,
      "exp": [
@@ -3242,13 +3260,14 @@
       "That is the first step in **laparoscopic** splenectomy for a normal-sized spleen.",
       "Packing alone does not deal with a ruptured malarial spleen.",
       "Disturbing the haematoma first risks torrential bleeding.",
-      "Correct. Control inflow early, away from the haematoma.",
-      "Not B&L's advice."
+      "Correct. Control inflow early at the upper border of the pancreatic body, away from the haematoma.",
+      "Aortic clamping is a last resort in exsanguination; here the splenic vessels can be reached directly."
      ],
      "objective": "Malarial spleen: ligate splenic vessels at the upper border of the pancreas before entering the haematoma.",
      "ref": "Rupture of a malarial spleen, p. 1224"
     }
-   ]
+   ],
+   "pdf": "5-6"
   },
   {
    "id": "s5",
@@ -3274,11 +3293,11 @@
       }
      ],
      "why": [
-      "Not enough to reach below the costal margin.",
-      "Not enough.",
+      "A spleen 1.5 times normal is still hidden under the ribs and is found only on ultrasound.",
+      "A doubled spleen still lies behind the costal margin.",
       "Correct. Threefold.",
-      "Over-estimate.",
-      "Over-estimate."
+      "At five times normal the spleen is usually well below the costal margin; it was palpable long before.",
+      "This is massive splenomegaly, as in myelofibrosis or kala-azar, not the point at which it is first felt."
      ],
      "objective": "A palpable spleen is at least three times normal size.",
      "beyond": "Not in B&L: in clinical grading, massive splenomegaly is usually defined as a spleen reaching more than 8 cm below the costal margin, into the right lower quadrant, or weighing over 1–1.5 kg. Typical causes in Pakistan: chronic myeloid leukaemia, myelofibrosis, kala-azar, chronic malaria, thalassaemia major and portal hypertension/non-cirrhotic portal fibrosis.",
@@ -3287,13 +3306,13 @@
     {
      "id": "70-5-2",
      "stem": "",
-     "ask": "Which condition does B&L give as an example of a cause of splenic enlargement in which the spleen is seldom palpable?",
+     "ask": "Which condition can enlarge the spleen, although the spleen is seldom palpable?",
      "options": [
       "Chronic granulocytic leukaemia",
       "Myelofibrosis",
       "Kala-azar",
       "Idiopathic thrombocytopenic purpura",
-      "Thalassaemia major"
+      "Homozygous beta-thalassaemia major"
      ],
      "answer": 3,
      "exp": [
@@ -3314,7 +3333,7 @@
     {
      "id": "70-5-3",
      "stem": "",
-     "ask": "Which bone marrow finding is part of B&L's definition of hypersplenism?",
+     "ask": "Which bone marrow finding is part of the definition of hypersplenism?",
      "options": [
       "Compensatory marrow hyperplasia",
       "Marrow fibrosis",
@@ -3353,7 +3372,7 @@
     {
      "id": "70-5-4",
      "stem": "",
-     "ask": "Which pairing of a cause of splenomegaly with its category in B&L Table 70.2 is correct?",
+     "ask": "Which cause of splenomegaly is paired with its correct category?",
      "options": [
       "Felty's syndrome: blood disease",
       "Weil's disease: viral infection",
@@ -3363,6 +3382,9 @@
      ],
      "answer": 2,
      "exp": [
+      {
+       "p": "Gaucher's disease is an inherited enzyme defect in which lipid collects in the spleen, so it belongs with the **metabolic** causes, along with amyloid, porphyria and rickets."
+      },
       {
        "table": {
         "head": [
@@ -3421,15 +3443,15 @@
       "Kala-azar (visceral leishmaniasis) is **protozoal**.",
       "Myelofibrosis is listed under **neoplastic**."
      ],
-     "objective": "Know Table 70.2's categories: Gaucher metabolic, Felty/Still collagen, Weil's spirochaetal, kala-azar protozoal, myelofibrosis neoplastic.",
+     "objective": "Gaucher metabolic; Felty and Still collagen; Weil's spirochaetal; kala-azar protozoal; myelofibrosis neoplastic.",
      "ref": "Splenomegaly and hypersplenism, p. 1224; Table 70.2 (p. 1225)"
     },
     {
      "id": "70-5-5",
      "stem": "",
-     "ask": "Which of these does B&L list as a recognised source of splenic abscess?",
+     "ask": "Which of these is a recognised source of splenic abscess?",
      "options": [
-      "Porphyria",
+      "Infectious mononucleosis",
       "Idiopathic thrombocytopenic purpura",
       "Hereditary spherocytosis",
       "Gaucher's disease",
@@ -3442,14 +3464,14 @@
       }
      ],
      "why": [
-      "Not a source of abscess.",
+      "This viral infection enlarges and softens the spleen; the danger is **rupture**, not abscess.",
       "ITP is not an infective source.",
-      "Not a source of abscess.",
-      "Not a source of abscess.",
+      "Spherocytosis enlarges the spleen by trapping red cells; no organism is involved.",
+      "Gaucher's disease enlarges the spleen with stored lipid, not pus.",
       "Correct. Typhoid and paratyphoid are named sources."
      ],
      "objective": "Splenic abscess: septic emboli, typhoid/paratyphoid, osteomyelitis, otitis media, puerperal sepsis, pancreatic necrosis.",
-     "beyond": "Not in B&L: today the commonest settings are **infective endocarditis**, immunosuppression (HIV, chemotherapy), diabetes, trauma and IV drug use. Organisms include *Staphylococcus aureus*, streptococci, *Salmonella* and *Klebsiella*; fungal (Candida) microabscesses occur in neutropenia.",
+     "beyond": "Not in B&L: today the commonest settings are **infective endocarditis**, immunosuppression (HIV, chemotherapy), diabetes, trauma and IV drug use. Organisms include Staphylococcus aureus, streptococci, Salmonella and Klebsiella; fungal (Candida) microabscesses occur in neutropenia.",
      "ref": "Splenic abscess, p. 1224; Fig 70.10"
     },
     {
@@ -3486,9 +3508,9 @@
      "img": "img/f70-10q.png",
      "imgAlt": "Axial CT showing a large low-density collection with septations in an enlarged spleen (arrowheads).",
      "options": [
-      "Antibiotics alone, with repeat CT in 6 weeks",
-      "Treat the underlying cause and drain the abscess percutaneously under radiological guidance",
-      "Emergency splenectomy",
+      "Antibiotics alone, with a repeat CT in 6 weeks",
+      "Percutaneous drainage plus treating the cause",
+      "Emergency open splenectomy without drainage",
       "Laparoscopic partial splenectomy",
       "Splenic artery embolisation"
      ],
@@ -3506,7 +3528,7 @@
       "A large abscess needs drainage as well as antibiotics.",
       "Correct. Treat the cause plus image-guided percutaneous drainage.",
       "Splenectomy is reserved for when interventional radiology is **not** available.",
-      "Not B&L's approach to an abscess.",
+      "Partial splenectomy suits a localised cyst or injury; cutting through an infected spleen risks bleeding and spread.",
       "Embolisation does not drain pus and would worsen ischaemia."
      ],
      "objective": "Splenic abscess: treat the cause + percutaneous drainage; splenectomy if IR unavailable.",
@@ -3549,13 +3571,13 @@
     {
      "id": "70-5-9",
      "stem": "",
-     "ask": "How does acute splenic tuberculosis typically appear on CT, according to B&L?",
+     "ask": "How does acute splenic tuberculosis typically appear on CT?",
      "options": [
       "Small low-attenuation areas with central enhancement",
       "A single large calcified mass",
       "A wedge-shaped peripheral perfusion defect",
       "A homogeneous fluid-density cyst with a thin wall",
-      "Diffuse splenic enlargement with no focal lesion in every case"
+      "Diffuse splenic enlargement with no focal lesion"
      ],
      "answer": 0,
      "exp": [
@@ -3568,7 +3590,7 @@
       "Single calcification suggests aneurysm, old infarct, cyst or hydatid; TB gives **multiple** calcifications when healed.",
       "That is an infarct.",
       "That is a simple (true) cyst.",
-      "B&L describes focal lesions."
+      "Splenic TB gives focal lesions, not a uniform change."
      ],
      "objective": "Acute splenic TB on CT: small low-attenuation foci with central enhancement.",
      "ref": "Tuberculosis, pp. 1224–1226; Figs 70.11–70.12"
@@ -3576,13 +3598,13 @@
     {
      "id": "70-5-10",
      "stem": "",
-     "ask": "Which complications does B&L say tuberculosis of the spleen may produce?",
+     "ask": "Which complication may tuberculosis of the spleen produce?",
      "options": [
-      "Massive haemolysis with a positive Coombs' test",
-      "Splenic artery aneurysm in most patients",
-      "Hereditary spherocytosis",
-      "Portal hypertension or, rarely, cold abscess",
-      "Polysplenia"
+      "Autoimmune haemolytic anaemia",
+      "Splenic artery aneurysm",
+      "Autosplenectomy",
+      "Portal hypertension",
+      "Haemangiosarcoma"
      ],
      "answer": 3,
      "exp": [
@@ -3591,11 +3613,11 @@
       }
      ],
      "why": [
-      "That is autoimmune haemolytic anaemia.",
-      "Not described.",
-      "A congenital membrane disorder, not caused by TB.",
+      "This follows drugs, infection or lupus, or has no known cause, and gives a positive Coombs' test.",
+      "Aneurysm follows pancreatic necrosis, abdominal sepsis or arteriosclerosis.",
+      "Autosplenectomy is the result of repeated infarcts in **sickle cell disease**.",
       "Correct. Portal hypertension or, rarely, a cold abscess.",
-      "A congenital fusion failure."
+      "This rare malignancy may develop from a splenic **haemangioma**, not from tuberculosis."
      ],
      "objective": "Splenic TB → portal hypertension; rarely cold abscess.",
      "ref": "Tuberculosis, pp. 1224–1226; Figs 70.11–70.12"
@@ -3603,13 +3625,13 @@
     {
      "id": "70-5-11",
      "stem": "",
-     "ask": "Which regimen does B&L prefer for extrapulmonary (including splenic) tuberculosis?",
+     "ask": "How is multidrug chemotherapy for splenic tuberculosis structured?",
      "options": [
-      "Two drugs for 6 months",
-      "Four drugs for 2 months, then two drugs, for a total of 12–18 months",
-      "Four drugs for 2 months, then two drugs, for a total of 6 months",
-      "Splenectomy followed by two drugs for 3 months",
-      "Four drugs for 24 months"
+      "Two drugs for 2 months, then four drugs to 12–18 months",
+      "Four drugs for 2 months, then two drugs to 12–18 months",
+      "Four drugs for 12–18 months, with no second phase",
+      "Two drugs for 12–18 months, with no intensive phase",
+      "Three drugs for 1 month, then one drug to 12–18 months"
      ],
      "answer": 1,
      "exp": [
@@ -3618,11 +3640,11 @@
       }
      ],
      "why": [
-      "Too few drugs and no intensive phase.",
-      "Correct (B&L). Four drugs for 2 months, then two drugs, 12–18 months in total.",
-      "This is the standard WHO regimen for most TB, but B&L states **12–18 months** for extrapulmonary disease.",
-      "Splenectomy is not normally required.",
-      "Not a standard regimen."
+      "Reversed: the larger number of drugs is needed at the **start**, when the bacterial load is highest.",
+      "Correct. A four-drug intensive phase of 2 months, then a two-drug maintenance phase.",
+      "Four drugs throughout adds liver and eye toxicity with no gain once the bacterial load has fallen.",
+      "Starting with two drugs invites resistance, because isoniazid resistance is common.",
+      "Single-drug maintenance selects resistant organisms, and 1 month of intensive treatment is too short."
      ],
      "objective": "B&L: extrapulmonary TB → 2 months of four drugs, then two drugs, 12–18 months in total.",
      "beyond": "**B&L vs current guidelines:** WHO and national TB programmes (including Pakistan's) treat most extrapulmonary TB, abdominal TB included, with **2HRZE/4HR (6 months)**. Only CNS TB (meningitis) and bone and joint TB are usually extended to 9–12 months. For a B&L-based exam, give B&L's 12–18 months.",
@@ -3633,11 +3655,11 @@
      "stem": "",
      "ask": "What is the role of splenectomy in splenic tuberculosis?",
      "options": [
-      "Routine splenectomy shortens drug treatment",
-      "It is needed before starting chemotherapy",
-      "It is always needed for diagnosis, because granulomas cannot be found any other way",
-      "It is first-line treatment for portal hypertension caused by TB",
-      "It is not normally required, and adhesions make it difficult"
+      "It is routine, because it shortens drug treatment",
+      "It is needed before chemotherapy can be started",
+      "It is needed in most patients to prove the diagnosis",
+      "It is the first treatment for TB portal hypertension",
+      "It is rarely needed and is made difficult by adhesions"
      ],
      "answer": 4,
      "exp": [
@@ -3650,10 +3672,10 @@
       }
      ],
      "why": [
-      "Not B&L's teaching.",
+      "Removing the spleen does not shorten chemotherapy, because the disease is rarely confined to it.",
       "Chemotherapy is the treatment.",
       "Diagnosis is clinical and radiological, with tissue from elsewhere if needed; splenic histology is seen only if splenectomy was needed anyway.",
-      "Not described.",
+      "Portal hypertension from splenic TB is treated with antituberculous drugs and standard variceal care first.",
       "Correct. Treatment is medical; surgery is hard because of adhesions."
      ],
      "objective": "Splenic TB: medical treatment; splenectomy rarely needed and difficult.",
@@ -3663,7 +3685,7 @@
     {
      "id": "70-5-13",
      "stem": "",
-     "ask": "Which three infections does B&L name as the usual causes of massive splenic enlargement in the tropics?",
+     "ask": "Which three infections are the usual causes of massive splenic enlargement in the tropics?",
      "options": [
       "Typhoid, brucellosis and typhus",
       "Tuberculosis, HIV and hepatitis B",
@@ -3679,10 +3701,10 @@
      ],
      "why": [
       "These cause modest splenomegaly at most.",
-      "Not the classic causes of massive tropical splenomegaly.",
+      "These enlarge the spleen mildly or moderately; hepatitis B does so through cirrhosis and portal hypertension.",
       "Correct. Malaria, kala-azar, schistosomiasis.",
-      "Not causes of massive splenomegaly.",
-      "Not the classic triad."
+      "Dengue gives mild, short-lived enlargement; cholera and amoebiasis affect the bowel and liver.",
+      "Hydatid disease gives a focal cyst, ascariasis stays in the bowel, and filariasis blocks lymphatics."
      ],
      "objective": "Massive tropical splenomegaly: malaria, kala-azar, schistosomiasis.",
      "beyond": "Not in B&L: **hyperreactive malarial splenomegaly** (the old 'tropical splenomegaly syndrome') has very high IgM and malarial antibody levels, hepatic sinusoidal lymphocytosis and regression with long-term antimalarials. Kala-azar occurs in parts of Pakistan (northern areas, Balochistan) and is diagnosed with rK39 antigen tests or splenic/marrow aspirate.",
@@ -3691,9 +3713,9 @@
     {
      "id": "70-5-14",
      "stem": "",
-     "ask": "B&L says massive tropical splenomegaly may require removal for each of the following reasons EXCEPT:",
+     "ask": "Massive tropical splenomegaly may require splenectomy for each of the following reasons EXCEPT:",
      "options": [
-      "To cure the underlying malaria",
+      "Cure of the malaria",
       "Hypersplenism",
       "Local symptoms from the mass",
       "The threat of rupture",
@@ -3707,19 +3729,19 @@
      ],
      "why": [
       "Correct. Splenectomy does not cure malaria; patients need **lifelong antimalarials** in endemic areas (and are then at greater risk from malaria).",
-      "One of B&L's indications.",
-      "One of B&L's indications.",
-      "One of B&L's indications.",
-      "One of B&L's indications."
+      "True reason: a huge spleen pools and destroys all three cell lines.",
+      "True reason: the mass causes pain, dragging and early fullness.",
+      "True reason: a massive spleen can rupture after trivial injury.",
+      "True reason: pooling and destruction of red cells can cause severe anaemia."
      ],
      "objective": "Splenectomy for tropical splenomegaly: anaemia, hypersplenism, local symptoms, threat of rupture; plus lifelong antimalarials.",
-     "beyond": "Not in B&L: asplenic people get more severe *falciparum* malaria, which is why antimalarial prophylaxis matters after splenectomy in endemic areas (see also s10 travel advice).",
+     "beyond": "Not in B&L: asplenic people get more severe falciparum malaria, which is why antimalarial prophylaxis matters after splenectomy in endemic areas (see also s10 travel advice).",
      "ref": "Tropical splenomegaly, p. 1226"
     },
     {
      "id": "70-5-15",
      "stem": "",
-     "ask": "According to B&L, which species causes most (75%) cases of schistosomiasis with splenic involvement?",
+     "ask": "Which species causes most cases of schistosomiasis with splenic involvement?",
      "options": [
       "Schistosoma mansoni",
       "Schistosoma japonicum",
@@ -3730,30 +3752,30 @@
      "answer": 0,
      "exp": [
       {
-       "p": "B&L: schistosomiasis is **prevalent in Africa, Asia and South America**. **It is caused by infection with *Schistosoma mansoni* in 75% of cases and by *Schistosoma haematobium* in the remainder.** Splenomegaly can occur **at any age**."
+       "p": "B&L: schistosomiasis is **prevalent in Africa, Asia and South America**. **It is caused by infection with Schistosoma mansoni in 75% of cases and by Schistosoma haematobium in the remainder.** Splenomegaly can occur **at any age**."
       }
      ],
      "why": [
-      "Correct. *S. mansoni* (75%).",
-      "*S. japonicum* is not mentioned by B&L.",
-      "B&L gives *S. haematobium* the remaining 25%.",
-      "*Fasciola* is a liver fluke, not a schistosome.",
-      "*Echinococcus* causes hydatid disease."
+      "Correct. S. mansoni accounts for about 75%.",
+      "S. japonicum also causes liver and spleen disease, but it is confined to East Asia and accounts for far fewer cases.",
+      "S. haematobium is given the remaining 25%; its typical disease is **urinary**, with haematuria.",
+      "Fasciola is a liver fluke that blocks bile ducts, not a schistosome.",
+      "Echinococcus causes hydatid disease, a focal cyst."
      ],
      "objective": "B&L: splenic schistosomiasis is due to S. mansoni in 75%.",
-     "beyond": "**B&L vs standard parasitology:** *S. haematobium* lives in the vesical plexus and causes **urinary** schistosomiasis (haematuria, bladder fibrosis and squamous cancer), not usually hepatosplenic disease. Hepatosplenic (portal) schistosomiasis is caused by ***S. mansoni*** (Africa, Middle East, South America) and ***S. japonicum*** (East Asia). Treatment is praziquantel. For a B&L exam, remember *S. mansoni* 75%.",
+     "beyond": "**B&L vs standard parasitology:** S. haematobium lives in the vesical plexus and causes **urinary** schistosomiasis (haematuria, bladder fibrosis and squamous cancer), not usually hepatosplenic disease. Hepatosplenic (portal) schistosomiasis is caused by ***S. mansoni*** (Africa, Middle East, South America) and ***S. japonicum*** (East Asia). Treatment is praziquantel. For a B&L exam, remember S. mansoni 75%.",
      "ref": "Schistosomiasis, p. 1226"
     },
     {
      "id": "70-5-16",
      "stem": "",
-     "ask": "Which two mechanisms does B&L give for splenic enlargement in schistosomiasis?",
+     "ask": "Which two mechanisms enlarge the spleen in schistosomiasis?",
      "options": [
       "Direct invasion of the spleen by adult worms and lymphoma",
       "Splenic vein thrombosis and splenic infarction",
       "Extramedullary haemopoiesis and amyloid deposition",
       "Splenic abscess and cyst formation",
-      "Portal hypertension with hepatic fibrosis, and hyperplasia from phagocytosis of disintegrated worms, ova and toxin"
+      "Portal hypertension and phagocytic hyperplasia"
      ],
      "answer": 4,
      "exp": [
@@ -3762,11 +3784,11 @@
       }
      ],
      "why": [
-      "Not B&L's mechanisms.",
-      "Not B&L's mechanisms.",
-      "Not B&L's mechanisms.",
-      "Not B&L's mechanisms.",
-      "Correct. Portal hypertension (fibrosis) + reactive hyperplasia."
+      "Adult worms live in the mesenteric and portal veins, not in the spleen, and lymphoma is not a consequence.",
+      "Splenic vein thrombosis typically follows pancreatitis, and infarcts complicate a spleen that is already large.",
+      "Extramedullary haemopoiesis enlarges the spleen in **myelofibrosis**; amyloid follows chronic inflammation.",
+      "Abscess follows septic emboli or typhoid; cysts are hydatid, congenital or post-traumatic.",
+      "Correct. Hepatic fibrosis raises portal pressure, and the spleen also grows as it engulfs dead worms, ova and toxin."
      ],
      "objective": "Schistosomal splenomegaly: portal hypertension + reactive (phagocytic) hyperplasia.",
      "beyond": "Not in B&L: eggs lodge in presinusoidal portal venules, causing granulomas and **Symmers' pipe-stem fibrosis**. This presinusoidal portal hypertension preserves liver function, so variceal bleeding is well tolerated.",
@@ -3775,12 +3797,12 @@
     {
      "id": "70-5-17",
      "stem": "",
-     "ask": "Which tests does B&L use to diagnose schistosomiasis?",
+     "ask": "How is schistosomiasis diagnosed?",
      "options": [
       "Blood film for trophozoites and a rapid antigen test",
       "Bone marrow aspirate for amastigotes",
       "Casoni skin test and eosinophil count",
-      "Urine and faeces examination for ova, abnormal liver function tests and hypochromic anaemia",
+      "Urine and faeces examination for ova",
       "Splenic aspiration for Leishman–Donovan bodies"
      ],
      "answer": 3,
@@ -3793,7 +3815,7 @@
       "Blood film and antigen tests diagnose **malaria**.",
       "Amastigotes in marrow diagnose **kala-azar**.",
       "The Casoni test was used for **hydatid** disease.",
-      "Correct. Ova in urine/faeces, abnormal LFTs, hypochromic anaemia.",
+      "Correct. Finding ova is supported by abnormal liver function tests and hypochromic anaemia.",
       "Leishman–Donovan bodies on splenic aspirate also diagnose **kala-azar**."
      ],
      "objective": "Schistosomiasis: ova in urine/faeces, abnormal LFTs, hypochromic anaemia.",
@@ -3802,13 +3824,13 @@
     {
      "id": "70-5-18",
      "stem": "A 35-year-old man from an endemic area has hepatosplenic schistosomiasis. He completed effective drug treatment 1 year ago, but his large spleen is unchanged and now aches constantly. He also has oesophageal varices.",
-     "ask": "What does B&L say?",
+     "ask": "What is the most appropriate management of his spleen?",
      "options": [
-      "The spleen will shrink if the drug treatment is repeated",
-      "Successful medical treatment does not make the splenomegaly regress; removal of the painful spleen, or splenectomy as part of a devascularisation procedure, may be indicated",
-      "Splenectomy is contraindicated in schistosomiasis",
-      "The spleen should be embolised in all cases",
-      "A splenorenal shunt is always preferred to splenectomy"
+      "Repeat the drug treatment until the spleen shrinks",
+      "Splenectomy with a devascularisation procedure",
+      "Observation, as splenectomy is contraindicated",
+      "Splenic artery embolisation as the first choice",
+      "Portosystemic shunt, leaving the spleen in place"
      ],
      "answer": 1,
      "exp": [
@@ -3818,10 +3840,10 @@
      ],
      "why": [
       "Splenomegaly does not regress with medical treatment.",
-      "Correct.",
+      "Correct. It removes the painful spleen and treats the varices at the same operation.",
       "Splenectomy is indicated for a painful spleen or with devascularisation.",
-      "Not B&L's advice.",
-      "B&L names splenectomy with devascularisation for associated portal hypertension."
+      "Embolising a massive spleen risks severe pain, infarction and abscess, and does not deal with his varices.",
+      "A shunt lowers portal pressure but leaves the painful spleen, and it can cause encephalopathy."
      ],
      "objective": "Schistosomal splenomegaly persists after cure; splenectomy for pain or with devascularisation.",
      "beyond": "Not in B&L: in Egypt and Brazil, splenectomy with oesophagogastric devascularisation (Hassab operation) is widely used for schistosomal portal hypertension with bleeding varices, alongside endoscopic band ligation.",
@@ -3830,13 +3852,13 @@
     {
      "id": "70-5-19",
      "stem": "",
-     "ask": "In leukaemia, when does B&L reserve splenectomy?",
+     "ask": "In leukaemia, when is splenectomy indicated?",
      "options": [
-      "For all patients with acute leukaemia at diagnosis",
-      "For blast crisis of chronic granulocytic leukaemia",
-      "For hypersplenism during the chronic phase of chronic granulocytic leukaemia",
-      "To make the diagnosis in every patient",
-      "For chronic lymphocytic leukaemia with lymphadenopathy only"
+      "Newly diagnosed acute leukaemia with splenomegaly",
+      "Blast crisis of chronic granulocytic leukaemia",
+      "Hypersplenism in chronic-phase granulocytic leukaemia",
+      "Splenomegaly of unknown cause with a leukaemic film",
+      "Lymphadenopathy in chronic lymphocytic leukaemia"
      ],
      "answer": 2,
      "exp": [
@@ -3846,16 +3868,17 @@
      ],
      "why": [
       "Acute leukaemia is treated with chemotherapy.",
-      "Blast crisis is not an indication for splenectomy.",
+      "Blast crisis behaves like acute leukaemia and is treated with drugs.",
       "Correct. Hypersplenism in chronic-phase CGL.",
-      "The diagnosis comes from a blood or marrow film.",
-      "B&L names CGL, not CLL."
+      "A blood or marrow film already gives the diagnosis, so the spleen is not needed for it.",
+      "Nodal disease in chronic lymphocytic leukaemia is treated with drugs; removing the spleen does not treat nodes."
      ],
      "objective": "Leukaemia: diagnose on blood/marrow film; splenectomy only for hypersplenism in chronic-phase CGL.",
      "beyond": "Not in B&L: chronic granulocytic (chronic myeloid) leukaemia is driven by the BCR-ABL fusion (Philadelphia chromosome) and is now controlled by tyrosine kinase inhibitors (imatinib and successors), which shrink the spleen. Splenectomy is now very rarely needed.",
      "ref": "Leukaemia, p. 1226"
     }
-   ]
+   ],
+   "pdf": "6-8"
   },
   {
    "id": "s6",
@@ -3867,7 +3890,7 @@
      "stem": "",
      "ask": "What causes the thrombocytopenia in idiopathic (immune) thrombocytopenic purpura?",
      "options": [
-      "Antiplatelet IgG autoantibodies against specific platelet membrane glycoproteins",
+      "IgG autoantibodies against platelet glycoproteins",
       "IgM cold agglutinins against red cells",
       "Failure of megakaryocytes in the marrow",
       "Consumption of platelets in microvascular thrombi",
@@ -3880,7 +3903,7 @@
       }
      ],
      "why": [
-      "Correct. IgG autoantibodies to platelet glycoproteins.",
+      "Correct. Antibody-coated platelets are destroyed, mainly in the spleen, while the marrow stays normal.",
       "Cold agglutinins cause a form of **haemolytic** anaemia.",
       "The marrow is **normal**, with plentiful megakaryocytes.",
       "That describes TTP/HUS or DIC.",
@@ -3947,13 +3970,13 @@
     {
      "id": "70-6-3",
      "stem": "",
-     "ask": "B&L defines chronic ITP as thrombocytopenia persisting longer than:",
+     "ask": "Chronic ITP is defined as thrombocytopenia, with no specific cause found, that persists for longer than:",
      "options": [
       "2 weeks",
       "6 weeks",
       "3 months",
       "6 months",
-      "12 months"
+      "24 months"
      ],
      "answer": 3,
      "fixedOrder": true,
@@ -3989,14 +4012,14 @@
       }
      ],
      "why": [
-      "Far too short.",
-      "Too short.",
-      "Too short.",
-      "Correct (B&L). 6 months.",
-      "This is the **current international** definition (see Beyond), not B&L's."
+      "Two weeks is still within an acute episode, such as one that follows a childhood infection.",
+      "Many acute cases are still recovering at 6 weeks.",
+      "Newly diagnosed or acute ITP can still remit at 3 months, so it is not yet called chronic.",
+      "Correct. More than 6 months without a specific cause.",
+      "This is too long; a patient would have been called chronic, and offered second-line treatment, well before 2 years."
      ],
      "objective": "B&L: chronic ITP > 6 months.",
-     "beyond": "**B&L vs current definitions:** the International Working Group (2009, kept by ASH 2019 and the 2019 International Consensus Report) uses **newly diagnosed** (< 3 months), **persistent** (3–12 months) and **chronic** (**> 12 months**). For a B&L-based exam, give 6 months.",
+     "beyond": "**B&L vs current definitions:** the International Working Group (2009, kept by ASH 2019 and the 2019 International Consensus Report) uses **newly diagnosed** (< 3 months), **persistent** (3–12 months) and **chronic** (**> 12 months**). For a B&L-based exam, give **6 months**.",
      "ref": "Idiopathic thrombocytopenic purpura, pp. 1226–1227"
     },
     {
@@ -4005,9 +4028,9 @@
      "ask": "Which group is most typically affected by adult ITP?",
      "options": [
       "Men over 60",
-      "Both sexes equally, mostly over 70",
+      "Both sexes equally, over 70 years",
       "Boys under 5 years",
-      "Postmenopausal women only",
+      "Postmenopausal women",
       "Females between 15 and 50 years"
      ],
      "answer": 4,
@@ -4043,10 +4066,10 @@
       }
      ],
      "why": [
-      "Not B&L's typical group.",
-      "Not B&L's description.",
+      "Older men can develop ITP, but the classic adult patient is a younger woman.",
+      "Equal sex distribution is typical of the **childhood** form, not of the classic adult form.",
       "That describes the **childhood** form (but boys and girls equally).",
-      "Too narrow; B&L says 15–50.",
+      "The usual range starts at 15 and ends around 50, so most patients are premenopausal; menorrhagia is a common complaint.",
       "Correct. Females 15–50."
      ],
      "objective": "Adult ITP: mainly women aged 15–50.",
@@ -4077,7 +4100,7 @@
       "A haemoglobinopathy."
      ],
      "objective": "Secondary ITP: SLE, CLL, Hodgkin's disease.",
-     "beyond": "Not in B&L: other recognised causes of secondary ITP are HIV, hepatitis C, *H. pylori* (eradication can raise platelets, especially in Japan) and antiphospholipid syndrome. Drug-induced thrombocytopenia must be excluded.",
+     "beyond": "Not in B&L: other recognised causes of secondary ITP are HIV, hepatitis C, H. pylori (eradication can raise platelets, especially in Japan) and antiphospholipid syndrome. Drug-induced thrombocytopenia must be excluded.",
      "ref": "Idiopathic thrombocytopenic purpura, pp. 1226–1227"
     },
     {
@@ -4159,7 +4182,7 @@
       "GI bleeding is **rare** in ITP.",
       "Correct. Uncommon, but the commonest cause of death.",
       "Rare, and not fatal.",
-      "A risk after splenectomy, but not B&L's answer.",
+      "Sepsis is a risk after splenectomy or prolonged steroids, not of the disease itself.",
       "Urinary bleeding is rare."
      ],
      "objective": "Intracranial haemorrhage: uncommon, but the main cause of death in ITP.",
@@ -4169,13 +4192,13 @@
     {
      "id": "70-6-8",
      "stem": "",
-     "ask": "Besides cutaneous ecchymoses, which bedside test does B&L say indicates the diagnosis of ITP?",
+     "ask": "Besides cutaneous ecchymoses, which bedside test supports the diagnosis of ITP?",
      "options": [
       "Coombs' test",
       "Ham's acid lysis test",
       "Osmotic fragility test",
       "Schilling test",
-      "Positive tourniquet test"
+      "Tourniquet test"
      ],
      "answer": 4,
      "exp": [
@@ -4200,8 +4223,8 @@
      "ask": "What should the large spleen suggest?",
      "options": [
       "Typical chronic ITP",
-      "Typical acute ITP",
-      "An alternative diagnosis to ITP",
+      "Typical acute childhood ITP",
+      "A diagnosis other than ITP",
       "Accessory spleens",
       "A good response to splenectomy"
      ],
@@ -4216,7 +4239,7 @@
       "Children with acute ITP also lack a big spleen.",
       "Correct. Gross splenomegaly → think again.",
       "Splenunculi are small and not palpable.",
-      "Not a predictor B&L names; steroid response is."
+      "The predictor of a good result is an earlier response to **steroids**, not a large spleen."
      ],
      "objective": "Gross splenomegaly with thrombocytopenia: think of an alternative to ITP.",
      "ref": "Idiopathic thrombocytopenic purpura, pp. 1226–1227"
@@ -4228,7 +4251,7 @@
      "options": [
       "Absent megakaryocytes",
       "Marrow fibrosis",
-      "Plentiful platelet-producing megakaryocytes",
+      "Plentiful megakaryocytes",
       "Infiltration by blast cells",
       "Ringed sideroblasts"
      ],
@@ -4282,12 +4305,12 @@
     {
      "id": "70-6-11",
      "stem": "",
-     "ask": "Which statement about laboratory tests in ITP is correct according to B&L?",
+     "ask": "Which statement about laboratory tests in ITP is correct?",
      "options": [
-      "Coagulation studies are normal and the bleeding time is not helpful in diagnosis",
+      "Coagulation studies are normal",
       "The APTT is prolonged",
       "The prothrombin time is prolonged",
-      "The bleeding time is the diagnostic test",
+      "The bleeding time makes the diagnosis",
       "Fibrinogen is low"
      ],
      "answer": 0,
@@ -4327,10 +4350,10 @@
       }
      ],
      "why": [
-      "Correct.",
-      "Normal.",
-      "Normal: the clotting factors are intact.",
-      "B&L says the bleeding time is **not helpful**.",
+      "Correct. Clotting factors are intact, so the coagulation screen is normal.",
+      "The APTT is normal; it is prolonged in haemophilia and with heparin.",
+      "The prothrombin time is normal; it is prolonged in liver disease, vitamin K deficiency and warfarin treatment.",
+      "The bleeding time is **not helpful** in diagnosing ITP.",
       "Fibrinogen is normal (low in DIC)."
      ],
      "objective": "ITP: isolated low platelets with normal coagulation studies.",
@@ -4339,7 +4362,7 @@
     {
      "id": "70-6-12",
      "stem": "",
-     "ask": "B&L states that the platelet count in ITP is usually below:",
+     "ask": "At diagnosis, the platelet count in ITP is usually below what level?",
      "options": [
       "10 × 10⁹/L",
       "20 × 10⁹/L",
@@ -4385,11 +4408,11 @@
       }
      ],
      "why": [
-      "Many patients are higher than this.",
-      "Many patients are higher than this.",
-      "Correct (B&L). Usually < 60 × 10⁹/L.",
+      "A count this low carries a risk of serious bleeding, but most patients present with higher counts.",
+      "Around 20–30 is the level at which drug treatment is usually started, not the usual upper limit.",
+      "Correct. The count is usually < 60 × 10⁹/L.",
       "150 is the lower limit of **normal**.",
-      "Normal."
+      "This is well inside the normal range (150–400)."
      ],
      "objective": "ITP platelets usually < 60 × 10⁹/L (B&L).",
      "beyond": "Not in B&L: the International Working Group defines ITP by a platelet count **< 100 × 10⁹/L**. Treatment is usually started below 20–30 × 10⁹/L or for bleeding.",
@@ -4398,7 +4421,7 @@
     {
      "id": "70-6-13",
      "stem": "",
-     "ask": "What first-line drug treatment does B&L describe for ITP in both adults and children?",
+     "ask": "What is the first-line drug treatment for ITP in both adults and children?",
      "options": [
       "Short courses of corticosteroids",
       "Long-term high-dose corticosteroids",
@@ -4414,7 +4437,7 @@
      ],
      "why": [
       "Correct. Short courses.",
-      "B&L: steroid therapy **should not be prolonged** (side effects).",
+      "Steroid therapy **should not be prolonged**, because of its side effects.",
       "Splenectomy is reserved for refractory or relapsing ITP.",
       "Transfused platelets are destroyed quickly; they are kept for bleeding or surgery.",
       "Aspirin impairs platelet function and is contraindicated."
@@ -4426,9 +4449,9 @@
     {
      "id": "70-6-14",
      "stem": "A 32-year-old woman has had ITP for 2 years. Each course of prednisolone raises her platelets above 100 × 10⁹/L, but they fall again when the dose is tapered. She has had three relapses.",
-     "ask": "What does B&L recommend?",
+     "ask": "What is the most appropriate next treatment?",
      "options": [
-      "Lifelong high-dose prednisolone",
+      "Long-term high-dose prednisolone",
       "Splenic artery embolisation",
       "No treatment; the disease will regress",
       "Splenectomy",
@@ -4476,10 +4499,10 @@
      ],
      "why": [
       "Steroid therapy **should not be prolonged**.",
-      "Not B&L's treatment for ITP.",
-      "Spontaneous regression is typical of **children**, not chronic adult disease.",
+      "Embolisation is used for bleeding, aneurysm or sometimes portal hypertensive hypersplenism, not for relapsing ITP.",
+      "Spontaneous regression is typical of **children**, not of adult disease that has lasted 2 years.",
       "Correct. Relapsing ITP → splenectomy; her steroid response predicts success.",
-      "Not a treatment for ITP."
+      "The marrow is healthy in ITP; transplantation is for marrow failure and leukaemia."
      ],
      "objective": "Refractory/relapsing ITP → splenectomy; steroid response predicts success.",
      "beyond": "**B&L vs current guidelines:** ASH 2019 and the 2019 International Consensus Report suggest **delaying splenectomy for at least 12 months** from diagnosis (spontaneous remission is possible), and many patients now get a thrombopoietin receptor agonist or rituximab first. Splenectomy still gives the highest durable cure rate (about 60–70%). Vaccinate at least 2 weeks before.",
@@ -4488,13 +4511,13 @@
     {
      "id": "70-6-15",
      "stem": "",
-     "ask": "What are the results of splenectomy for ITP according to B&L?",
+     "ask": "What result can most patients with refractory ITP expect from splenectomy?",
      "options": [
-      "Up to one-third cured, 50% improved",
-      "Up to two-thirds cured, 15% improved, no benefit in the rest",
-      "All patients cured",
-      "15% cured, two-thirds improved",
-      "Half cured, half no benefit"
+      "Partial improvement, with cure in few",
+      "Cure in most, but no benefit in a minority",
+      "Cure in every patient with ITP",
+      "No benefit in most, with cure in a minority",
+      "Early response, then relapse within a year"
      ],
      "answer": 1,
      "fixedOrder": true,
@@ -4538,11 +4561,11 @@
       }
      ],
      "why": [
-      "Numbers too low for cure.",
-      "Correct. ⅔ cured, 15% improved, the rest no benefit.",
-      "About one in five gain nothing.",
-      "Swapped numbers.",
-      "Not B&L's figures."
+      "Partial improvement without cure is the smaller group (about 15%).",
+      "Correct. Up to two-thirds are cured, 15% improve and the rest gain nothing.",
+      "About one patient in five gains nothing, partly because platelets are also destroyed in the liver.",
+      "Reversed: cure is the commonest result and failure the least common.",
+      "Some patients do relapse, for example from a missed splenunculus, but most responses last."
      ],
      "objective": "Splenectomy in ITP: ⅔ cured, 15% improved.",
      "ref": "Idiopathic thrombocytopenic purpura, pp. 1226–1227"
@@ -4550,10 +4573,10 @@
     {
      "id": "70-6-16",
      "stem": "",
-     "ask": "According to B&L, which factor predicts a good response to splenectomy in relapsing ITP?",
+     "ask": "Which factor predicts that splenectomy will work well in relapsing ITP?",
      "options": [
       "A palpable spleen",
-      "A previous response to steroids",
+      "Earlier success with steroids",
       "A platelet count below 10 × 10⁹/L",
       "Age under 5 years",
       "A positive Coombs' test"
@@ -4601,7 +4624,7 @@
      "why": [
       "A big spleen suggests another diagnosis.",
       "Correct. Steroid responsiveness.",
-      "Not B&L's predictor.",
+      "A very low count shows how severe the disease is, not how it will respond to surgery.",
       "Children rarely need splenectomy; their ITP usually resolves.",
       "That relates to haemolysis, not ITP."
      ],
@@ -4614,10 +4637,10 @@
      "stem": "",
      "ask": "Why is laparoscopic splenectomy becoming the mainstay of surgical treatment for ITP?",
      "options": [
-      "The spleen is usually normal or slightly enlarged and not friable",
-      "The spleen is usually massively enlarged",
-      "Accessory spleens never occur in ITP",
-      "The platelet count is always normal at operation",
+      "The spleen is near normal size and not friable",
+      "The spleen is massively enlarged and vascular",
+      "Accessory spleens can be left behind safely",
+      "The platelet count is normal at operation",
       "Open surgery is contraindicated in ITP"
      ],
      "answer": 0,
@@ -4732,7 +4755,8 @@
      "beyond": "Not in B&L: IV immunoglobulin or a short steroid course before elective splenectomy is often used to raise platelets to a safer level (e.g. > 50 × 10⁹/L). Platelets are given before incision only for active bleeding.",
      "ref": "Idiopathic thrombocytopenic purpura, pp. 1226–1227"
     }
-   ]
+   ],
+   "pdf": "8-9"
   },
   {
    "id": "s7",
@@ -4742,13 +4766,13 @@
     {
      "id": "70-7-1",
      "stem": "",
-     "ask": "B&L names four causes of haemolytic anaemia that are generally amenable to splenectomy. Which of these is NOT one of them?",
+     "ask": "Which of these haemolytic anaemias is NOT generally amenable to splenectomy?",
      "options": [
       "Hereditary spherocytosis",
       "Acquired autoimmune haemolytic anaemia",
       "Glucose-6-phosphate dehydrogenase deficiency",
-      "Sickle cell disease",
-      "Thalassaemia"
+      "Sickle cell disease with splenic sequestration",
+      "Homozygous beta-thalassaemia major"
      ],
      "answer": 2,
      "exp": [
@@ -4791,11 +4815,11 @@
       }
      ],
      "why": [
-      "One of the four.",
-      "One of the four.",
-      "Correct. G6PD deficiency is not on B&L's list; its haemolysis is episodic and triggered by oxidants, and splenectomy has little role.",
-      "One of the four.",
-      "One of the four."
+      "Amenable: rigid spherocytes are destroyed in the spleen, so removing it corrects the anaemia.",
+      "Amenable when steroids fail: the spleen is where antibody-coated cells are removed.",
+      "Correct. Haemolysis in G6PD deficiency is episodic and triggered by oxidants, so splenectomy has little role.",
+      "Amenable in a few patients whose anaemia is made worse by red cells trapped in the spleen.",
+      "Amenable when hypersplenism raises the transfusion requirement."
      ],
      "objective": "Haemolytic anaemias amenable to splenectomy: HS, AIHA, thalassaemia, sickle cell.",
      "ref": "Haemolytic anaemias, p. 1227"
@@ -4867,10 +4891,10 @@
      "stem": "",
      "ask": "Defects in which proteins cause hereditary spherocytosis?",
      "options": [
-      "β-globin chains",
+      "Alpha- or beta-globin chains",
       "The GPI anchor (PIGA)",
       "Glucose-6-phosphate dehydrogenase",
-      "Spectrin, ankyrin, band 3 and protein 4.2",
+      "Spectrin, ankyrin and band 3",
       "Haemoglobin S"
      ],
      "answer": 3,
@@ -4880,7 +4904,7 @@
       }
      ],
      "why": [
-      "β-globin defects cause **β-thalassaemia** (and HbS in sickle cell).",
+      "Too little globin chain gives **thalassaemia**; an altered β-chain gives HbS.",
       "PIGA mutation causes paroxysmal nocturnal haemoglobinuria.",
       "An enzyme defect causing oxidant haemolysis.",
       "Correct. Membrane skeleton proteins.",
@@ -4892,7 +4916,7 @@
     {
      "id": "70-7-4",
      "stem": "",
-     "ask": "According to B&L, what is the essential abnormality that makes spherocytes swell and become fragile?",
+     "ask": "What is the essential abnormality that makes spherocytes swell and become fragile?",
      "options": [
       "Precipitation of globin chains",
       "Loss of potassium channels",
@@ -4908,7 +4932,7 @@
      ],
      "why": [
       "That is thalassaemia (Heinz bodies).",
-      "Not B&L's mechanism.",
+      "Potassium channels are not the primary fault; the leak that matters is **sodium** moving in, which draws water with it.",
       "The spleen is relatively **short** of glucose, which harms the cells.",
       "Correct. Sodium leak → water in → swelling.",
       "That is sickle cell disease (HbS)."
@@ -4921,9 +4945,9 @@
      "stem": "",
      "ask": "Why are spherocytes destroyed particularly in the spleen?",
      "options": [
-      "The spleen contains free haemoglobin S",
+      "The spleen stores iron that oxidises spherocytes",
       "The spleen makes antibodies against spherocytes",
-      "The spleen has a relative deficiency of glucose and oxygen, while spherocytes have increased energy and oxygen needs",
+      "The spleen is relatively short of glucose and oxygen",
       "The spleen releases complement that lyses spherocytes",
       "Spherocytes are too small to leave the white pulp"
      ],
@@ -4934,9 +4958,9 @@
       }
      ],
      "why": [
-      "Unrelated to HS.",
+      "Iron from broken-down red cells is returned to the plasma; it is not what destroys spherocytes.",
       "No antibody is involved in HS (Coombs negative).",
-      "Correct. A metabolically hostile environment plus mechanical trapping.",
+      "Correct. Spherocytes have increased energy and oxygen needs, so they fail in this environment.",
       "Complement lysis is not the mechanism.",
       "Spherocytes are trapped in the **red pulp** because they are rigid, not small."
      ],
@@ -4951,7 +4975,7 @@
       "Her bilirubin is conjugated and is all excreted in bile",
       "Her jaundice is caused by carotene, not bilirubin",
       "Her kidneys cannot excrete bilirubin",
-      "Her circulating bilirubin is unconjugated and bound to albumin, so it is not excreted in the urine",
+      "Her bilirubin is unconjugated and bound to albumin",
       "Her bilirubin is converted entirely to urobilinogen in the liver"
      ],
      "answer": 3,
@@ -4998,7 +5022,7 @@
       "In haemolysis the excess bilirubin is **unconjugated**.",
       "Her history (family splenectomy, gallstones, splenomegaly) points to haemolysis.",
       "Renal function is normal; conjugated bilirubin would appear in urine.",
-      "Correct. Unconjugated, albumin-bound bilirubin cannot be filtered into urine.",
+      "Correct. Albumin-bound, unconjugated bilirubin is not excreted in the urine.",
       "Urobilinogen is made by gut bacteria from conjugated bilirubin; it does not explain the absence of bilirubin in urine."
      ],
      "objective": "Haemolytic jaundice is acholuric (unconjugated, albumin-bound bilirubin).",
@@ -5007,13 +5031,13 @@
     {
      "id": "70-7-7",
      "stem": "A 9-year-old boy has right upper quadrant pain, and ultrasound shows gallstones.",
-     "ask": "Which further step does B&L specifically recommend?",
+     "ask": "Which further step is recommended in any child with gallstones?",
      "options": [
-      "Immediate cholecystectomy only",
-      "Measure serum amylase only",
+      "Immediate cholecystectomy",
+      "Serum amylase measurement",
       "ERCP to clear the bile duct",
       "Start ursodeoxycholic acid and discharge",
-      "Investigate for hereditary spherocytosis and take a family history"
+      "Tests for hereditary spherocytosis"
      ],
      "answer": 4,
      "exp": [
@@ -5022,11 +5046,11 @@
       }
      ],
      "why": [
-      "The underlying cause must be looked for too.",
+      "Symptoms may later need surgery, but removing the gallbladder alone leaves the cause undiscovered.",
       "Amylase checks for pancreatitis but misses the underlying cause.",
       "Not indicated without evidence of bile duct stones.",
       "Ursodeoxycholic acid does not dissolve pigment stones.",
-      "Correct. Investigate for HS and take a family history."
+      "Correct. Test for hereditary spherocytosis and ask about the family history."
      ],
      "objective": "Gallstones in a child → look for hereditary spherocytosis.",
      "beyond": "Not in B&L: in Pakistan, thalassaemia and sickle cell disease are also common haemolytic causes of pigment stones in children. If splenectomy is planned and stones are present, cholecystectomy is done at the same operation.",
@@ -5065,10 +5089,10 @@
      "stem": "",
      "ask": "In the osmotic fragility test, normal red cells begin to haemolyse in what saline concentration, and HS cells in what?",
      "options": [
-      "0.3%; 0.47%",
-      "0.47%; 0.6% or even stronger",
-      "0.6%; 0.47%",
-      "0.9%; 0.6%",
+      "0.3%; 0.47% or stronger",
+      "0.47%; 0.6% or stronger",
+      "0.6%; 0.47% or weaker",
+      "0.9%; 0.6% or weaker",
       "0.47%; 0.3% or weaker"
      ],
      "answer": 1,
@@ -5084,7 +5108,7 @@
      "why": [
       "Normal cells start lysing at 0.47%, not 0.3%.",
       "Correct. Normal 0.47%; HS 0.6% or stronger.",
-      "Reversed.",
+      "Swapped: 0.6% is where fragile spherocytes lyse, and 0.47% is the value for normal cells.",
       "0.9% is isotonic: normal cells do not lyse.",
       "Lysis at weaker solutions means **increased resistance** (as in thalassaemia)."
      ],
@@ -5183,13 +5207,13 @@
     {
      "id": "70-7-12",
      "stem": "A 3-year-old boy has hereditary spherocytosis with moderate anaemia needing occasional transfusion. His parents ask about splenectomy.",
-     "ask": "What does B&L advise?",
+     "ask": "When should his splenectomy be done?",
      "options": [
-      "Splenectomy now, to prevent gallstones",
-      "Wait until adulthood",
-      "Never remove the spleen in HS",
-      "Delay splenectomy until about 6 years of age (to reduce postsplenectomy infection), but before gallstones form; ultrasound for gallstones before surgery",
-      "Splenectomy only if he develops leg ulcers"
+      "At once, before gallstones have time to form",
+      "In adulthood, once growth is complete",
+      "Not at all, as it does not help this anaemia",
+      "At about 6 years of age, before gallstones form",
+      "When chronic leg ulcers first appear"
      ],
      "answer": 3,
      "exp": [
@@ -5234,9 +5258,9 @@
      "why": [
       "Too early: the infection risk is highest in young children.",
       "Too late: gallstones will have formed.",
-      "B&L recommends splenectomy for **all** patients with HS.",
-      "Correct.",
-      "Leg ulcers occur in adults; they are not B&L's trigger."
+      "Splenectomy corrects the anaemia by removing the place where spherocytes are destroyed.",
+      "Correct. Waiting until about 6 lowers the risk of postsplenectomy infection; ultrasound is done first to look for gallstones.",
+      "Leg ulcers appear in adults with long-standing disease; waiting for them means years of haemolysis and gallstones."
      ],
      "objective": "HS: splenectomy for all, delayed to about 6 years; check for gallstones first.",
      "beyond": "**B&L vs current guidelines:** the BSH (2011) recommends splenectomy for **severe** HS, considers it for moderate HS, and generally **not for mild** HS. It is delayed until at least 6 years where possible, and **partial** (near-total) splenectomy is an option in young children. If gallstones are present, cholecystectomy is done at the same operation. For a B&L exam, the answer is 'all patients'.",
@@ -5245,7 +5269,7 @@
     {
      "id": "70-7-13",
      "stem": "",
-     "ask": "Which drug does B&L name as a cause of acquired autoimmune haemolytic anaemia?",
+     "ask": "Which drug is a recognised cause of acquired autoimmune haemolytic anaemia?",
      "options": [
       "Heparin",
       "Primaquine",
@@ -5272,27 +5296,30 @@
     {
      "id": "70-7-14",
      "stem": "",
-     "ask": "In acquired autoimmune haemolytic anaemia, in about what proportion of patients is the spleen enlarged and pigment gallstones present?",
+     "ask": "In which group is acquired autoimmune haemolytic anaemia more common?",
      "options": [
-      "Spleen 10%; gallstones 80%",
-      "Spleen about half; gallstones about 20%",
-      "Spleen always; gallstones never",
-      "Spleen 20%; gallstones about half",
-      "Spleen 80%; gallstones 80%"
+      "Men over 50 years",
+      "Women over 50 years",
+      "Women aged 15 to 50 years",
+      "Children under 5 years",
+      "Young men of African origin"
      ],
      "answer": 1,
      "fixedOrder": true,
      "exp": [
       {
+       "p": "Acquired autoimmune haemolytic anaemia is **more common in women after the age of 50 years**. In contrast, hereditary spherocytosis presents mainly in childhood, and adult ITP affects women of 15–50 years."
+      },
+      {
        "p": "B&L: AIHA is **more common in women after the age of 50 years**. **The spleen is enlarged in about half the patients and pigment gallstones are present in about 20%.** Anaemia is invariably present and may come with **spherocytosis** because of red cell membrane damage."
       }
      ],
      "why": [
-      "Numbers reversed and wrong.",
-      "Correct. Spleen ~½; gallstones ~20%.",
-      "Not B&L's figures.",
-      "Swapped.",
-      "Too high."
+      "The age is right, but women are affected more often.",
+      "Correct. It is more common in women after the age of 50.",
+      "This is the typical group for adult **ITP**.",
+      "This is the typical group for childhood **ITP**, which affects boys and girls equally.",
+      "Haemolysis in this group suggests **sickle cell disease** or G6PD deficiency."
      ],
      "objective": "AIHA: women > 50; spleen enlarged in ½, gallstones in 20%.",
      "ref": "Acquired autoimmune haemolytic anaemia, p. 1228"
@@ -5302,7 +5329,7 @@
      "stem": "A 58-year-old woman has anaemia, jaundice and a mildly enlarged spleen. Her blood film shows spherocytes. There is no family history of anaemia.",
      "ask": "Which test best distinguishes acquired autoimmune haemolytic anaemia from hereditary spherocytosis?",
      "options": [
-      "Coombs' (anti-human globulin) test",
+      "Coombs' test",
       "Osmotic fragility test",
       "Reticulocyte count",
       "Serum bilirubin",
@@ -5327,13 +5354,13 @@
     {
      "id": "70-7-16",
      "stem": "",
-     "ask": "When should splenectomy be considered in acquired autoimmune haemolytic anaemia, and what proportion respond?",
+     "ask": "When should splenectomy be considered in acquired autoimmune haemolytic anaemia?",
      "options": [
-      "As first-line treatment in all patients; 50% respond",
-      "Only for cold-antibody disease; 100% respond",
-      "If corticosteroids are ineffective, cause complications with long-term use, or are contraindicated; 80% respond",
-      "Never; splenectomy worsens AIHA",
-      "Only after gallstones form; 20% respond"
+      "As first-line treatment, before steroids are tried",
+      "When Coombs' testing shows a cold antibody",
+      "When steroids fail, cause harm or are contraindicated",
+      "When the spleen first becomes palpable",
+      "When pigment gallstones are found on ultrasound"
      ],
      "answer": 2,
      "exp": [
@@ -5376,11 +5403,11 @@
       }
      ],
      "why": [
-      "Steroids come first.",
-      "Not B&L's indication; cold-antibody disease actually responds poorly (see Beyond).",
-      "Correct.",
-      "Splenectomy helps most patients who fail steroids.",
-      "Gallstones are not the indication."
+      "Corticosteroids are tried first; splenectomy is for when they cannot be used or do not work.",
+      "Cold-antibody disease responds poorly, because the red cells are destroyed mainly in the liver.",
+      "Correct. About 80% of patients then respond to splenectomy.",
+      "The spleen is enlarged in about half the patients; its size alone is not an indication.",
+      "Gallstones may need cholecystectomy, but they do not decide when the spleen is removed."
      ],
      "objective": "AIHA: splenectomy after steroid failure, toxicity or contraindication; 80% respond.",
      "beyond": "Not in B&L: B&L's line that AIHA 'runs an acute self-limiting course and no treatment is necessary' fits only some drug- or infection-related cases. **Warm** AIHA usually needs steroids, and current guidelines use **rituximab** as second line before splenectomy. **Cold** agglutinin disease (IgM, destruction mainly in the liver) responds poorly to steroids and splenectomy.",
@@ -5392,7 +5419,7 @@
      "ask": "What is the basic defect in thalassaemia?",
      "options": [
       "Abnormal red cell membrane proteins",
-      "Reduced rate of synthesis of a haemoglobin peptide (globin) chain",
+      "Reduced synthesis of a globin chain",
       "Replacement of HbA by HbS",
       "Deficiency of a red cell enzyme",
       "Autoantibodies against red cells"
@@ -5433,9 +5460,9 @@
      ],
      "why": [
       "Correct. Hb electrophoresis.",
-      "Thalassaemic cells **resist** osmotic lysis; this test does not confirm the diagnosis.",
+      "Thalassaemic cells **resist** osmotic lysis, but this does not identify the globin defect.",
       "For immune haemolysis.",
-      "Not needed for diagnosis.",
+      "Marrow shows active red cell production in any haemolytic anaemia, so it does not identify thalassaemia.",
       "Ferritin assesses iron stores (and iron overload later), not the diagnosis."
      ],
      "objective": "Thalassaemia major: first-year presentation; confirm with Hb electrophoresis.",
@@ -5445,13 +5472,13 @@
     {
      "id": "70-7-19",
      "stem": "",
-     "ask": "When does B&L say splenectomy is of benefit in thalassaemia?",
+     "ask": "When is splenectomy of benefit in thalassaemia?",
      "options": [
-      "When frequent blood transfusion is required, or if haemolytic antibodies have developed",
-      "In all heterozygotes (thalassaemia minor)",
-      "Before the first blood transfusion",
-      "Only for splenic rupture",
-      "To correct the globin chain defect"
+      "When frequent blood transfusion is needed",
+      "When a patient has thalassaemia minor",
+      "Before the first blood transfusion is given",
+      "When the spleen can first be felt",
+      "When globin chain synthesis must be corrected"
      ],
      "answer": 0,
      "exp": [
@@ -5494,10 +5521,10 @@
       }
      ],
      "why": [
-      "Correct. Rising transfusion needs (hypersplenism) or haemolytic antibodies.",
+      "Correct. Also when haemolytic antibodies have developed.",
       "Thalassaemia minor is mild and needs no surgery.",
       "Transfusion comes first; splenectomy is for rising needs.",
-      "Not B&L's indication.",
+      "The spleen is palpable in most children with thalassaemia major; the trigger is the transfusion need, not its size.",
       "Splenectomy does not change the genetic defect."
      ],
      "objective": "Thalassaemia: splenectomy for transfusion dependence from hypersplenism or haemolytic antibodies.",
@@ -5509,7 +5536,7 @@
      "stem": "",
      "ask": "Why does sickling occur in sickle cell disease?",
      "options": [
-      "HbS crystallises when blood oxygen tension is reduced, distorting and elongating the red cell",
+      "HbS crystallises when blood oxygen falls",
       "The red cell membrane leaks sodium",
       "Antibodies coat the red cells",
       "Globin chains precipitate as Heinz bodies",
@@ -5535,40 +5562,43 @@
     {
      "id": "70-7-21",
      "stem": "",
-     "ask": "Among people of African origin, what proportion carry the sickle cell trait, and what proportion have sickle cell disease (B&L)?",
+     "ask": "What is the usual clinical picture in a person with sickle cell trait?",
      "options": [
-      "Trait 1%; disease 9%",
-      "Trait 9%; disease about 1%",
-      "Trait 25%; disease 5%",
-      "Trait 50%; disease 25%",
-      "Trait 0.1%; disease 0.01%"
+      "Recurrent bone and joint pain",
+      "No symptoms",
+      "Priapism and skin ulcers",
+      "Massive splenomegaly",
+      "Chronic anaemia"
      ],
      "answer": 1,
      "fixedOrder": true,
      "exp": [
       {
+       "p": "In the **trait** one β-globin gene is normal, so there is enough haemoglobin A to stop sickling under ordinary conditions and most carriers are **asymptomatic**. The trait is also much commoner than the disease."
+      },
+      {
        "p": "B&L: **the sickle cell trait can be detected in 9% of those of African origin, but most are asymptomatic; sickle cell disease occurs in about 1% of Africans.**"
       }
      ],
      "why": [
-      "Swapped.",
-      "Correct. Trait 9%; disease about 1%.",
-      "Not B&L's figures.",
-      "Far too high.",
-      "Far too low."
+      "Bone and joint pain from vascular occlusion is a feature of sickle cell **disease**.",
+      "Correct. Most carriers have no symptoms and are found on testing.",
+      "These are vaso-occlusive complications of sickle cell **disease**.",
+      "Carriers have a normal spleen; massive enlargement suggests malaria, kala-azar or myelofibrosis.",
+      "Chronic haemolytic anaemia occurs in homozygotes; carriers have enough normal haemoglobin A."
      ],
-     "objective": "Sickle trait 9%, disease ~1% of people of African origin.",
+     "objective": "Sickle trait: common (9% of people of African origin) and usually silent; disease ~1%.",
      "ref": "Sickle cell disease, p. 1228"
     },
     {
      "id": "70-7-22",
      "stem": "A 25-year-old man with sickle cell disease needs a laparoscopic cholecystectomy for gallstones.",
-     "ask": "Which perioperative principle does B&L stress?",
+     "ask": "Which perioperative principle is most important?",
      "options": [
       "Use a tourniquet to reduce bleeding",
       "Give routine splenectomy at the same time",
       "Keep him fluid-restricted to avoid overload",
-      "Avoid hypoxia; ensure adequate hydration",
+      "Avoid hypoxia and dehydration",
       "Avoid all blood transfusion"
      ],
      "answer": 3,
@@ -5591,13 +5621,13 @@
     {
      "id": "70-7-23",
      "stem": "",
-     "ask": "In sickle cell disease, when does B&L say splenectomy is of benefit?",
+     "ask": "Which patients with sickle cell disease benefit from splenectomy?",
      "options": [
-      "In a few patients in whom excessive splenic sequestration of red cells aggravates the anaemia",
-      "In all patients, to prevent autosplenectomy",
-      "To cure painful bone crises",
-      "In every child under 5 years",
-      "In carriers of the trait"
+      "Those with excessive splenic sequestration",
+      "Adults with a small, infarcted spleen",
+      "Those with frequent painful bone crises",
+      "Children under 5 years with no symptoms",
+      "Those with chronic leg and skin ulcers"
      ],
      "answer": 0,
      "exp": [
@@ -5640,11 +5670,11 @@
       }
      ],
      "why": [
-      "Correct. Only a few: excessive sequestration.",
-      "Most adults are already functionally asplenic.",
+      "Correct. Only a few patients: trapping of red cells in the spleen aggravates their anaemia.",
+      "The spleen has already destroyed itself (autosplenectomy), so there is nothing to gain by removing it.",
       "Bone crises are vaso-occlusive; splenectomy does not help them.",
       "Young children are at the highest infection risk; splenectomy is avoided.",
-      "Carriers are mostly asymptomatic."
+      "Skin ulcers are caused by vascular occlusion, which continues after splenectomy."
      ],
      "objective": "Sickle cell: splenectomy only for excessive splenic sequestration.",
      "beyond": "Not in B&L: **acute splenic sequestration crisis** (sudden splenic enlargement with a fall in Hb of ≥ 20 g/L, often in children under 5) is treated with urgent transfusion. Splenectomy is considered after recurrent episodes. Hydroxycarbamide reduces crises.",
@@ -5653,13 +5683,13 @@
     {
      "id": "70-7-24",
      "stem": "",
-     "ask": "In sickle cell disease, which infection does B&L say may precipitate an acute form of hypersplenism in the first 5 years of life?",
+     "ask": "In sickle cell disease, which infection may precipitate an acute form of hypersplenism in the first 5 years of life?",
      "options": [
       "Staphylococcus aureus",
       "Salmonella typhi",
       "Streptococcus pneumoniae",
-      "Parvovirus B19",
-      "Plasmodium vivax"
+      "Escherichia coli",
+      "Clostridium perfringens"
      ],
      "answer": 2,
      "exp": [
@@ -5668,17 +5698,18 @@
       }
      ],
      "why": [
-      "Not named by B&L.",
-      "*Salmonella* is the classic cause of **osteomyelitis** in sickle cell disease.",
-      "Correct. *S. pneumoniae*.",
-      "Parvovirus causes **aplastic** crises.",
-      "Not B&L's answer."
+      "S. aureus causes skin, bone and wound infection; it is not the recognised trigger here.",
+      "Salmonella is the classic cause of **osteomyelitis** in sickle cell disease.",
+      "Correct. S. pneumoniae.",
+      "E. coli causes urinary and biliary sepsis, and it can cause sepsis after splenectomy, but it is not the recognised trigger here.",
+      "C. perfringens causes gas gangrene; its toxin lyses red cells in the circulation, not in the spleen."
      ],
      "objective": "Sickle cell: pneumococcal infection can precipitate acute hypersplenism under 5 years.",
-     "beyond": "Not in B&L: because of early functional asplenia, children with sickle cell disease get daily penicillin prophylaxis from about 3 months to at least 5 years, plus pneumococcal vaccines.",
+     "beyond": "Not in B&L: because of early functional asplenia, children with sickle cell disease get daily penicillin prophylaxis from about 3 months to at least 5 years, plus pneumococcal vaccines. Viral infections, including parvovirus B19, can also come before acute splenic sequestration, although parvovirus classically causes an **aplastic** crisis.",
      "ref": "Sickle cell disease, p. 1228"
     }
-   ]
+   ],
+   "pdf": "9-10"
   },
   {
    "id": "s8",
@@ -5690,11 +5721,11 @@
      "stem": "",
      "ask": "In porphyria, what happens to the patient's urine, and what is the role of splenectomy?",
      "options": [
-      "Black on standing; splenectomy is curative",
-      "Orange, turning port-wine coloured after a few hours in air; splenectomy has little role",
+      "Black after standing in air; splenectomy corrects it",
+      "Orange, turning port-wine in air; splenectomy has little role",
       "Red only during haemolysis; splenectomy is first-line",
-      "Milky white; splenectomy for hypersplenism in all cases",
-      "Green; splenectomy if the spleen exceeds 15 cm"
+      "Milky white; splenectomy for hypersplenism",
+      "Green on standing; splenectomy if the spleen becomes palpable"
      ],
      "answer": 1,
      "exp": [
@@ -5738,10 +5769,10 @@
      ],
      "why": [
       "Urine that turns black on standing is **alkaptonuria**.",
-      "Correct.",
-      "Not B&L's description; splenectomy is not first-line.",
+      "Correct. The colour develops after a few hours of exposure to air.",
+      "Red urine in haemolysis is **haemoglobinuria** from red cells breaking down in the circulation.",
       "Milky urine is chyluria.",
-      "Not described."
+      "Green urine suggests a drug or dye (e.g. propofol, methylene blue) or Pseudomonas infection."
      ],
      "objective": "Porphyria: orange urine turning port-wine in air; splenectomy has little role.",
      "beyond": "**B&L wording:** B&L calls porphyria an error of haemoglobin '**catabolism**'. Porphyrias are actually inherited defects of **haem biosynthesis** (enzymes of the porphyrin pathway). Splenectomy can help only in rare **erythropoietic** forms with haemolysis and splenomegaly (e.g. congenital erythropoietic porphyria).",
@@ -5753,7 +5784,7 @@
      "ask": "Which substance accumulates in the reticuloendothelial system and spleen in Gaucher's disease?",
      "options": [
       "Sphingomyelin",
-      "Amyloid",
+      "Amyloid light chains",
       "Glycogen",
       "Ganglioside GM2",
       "Glucocerebroside"
@@ -5766,7 +5797,7 @@
      ],
      "why": [
       "Sphingomyelin accumulates in **Niemann–Pick** disease.",
-      "Amyloid is a separate (metabolic) cause of splenomegaly in Table 70.2.",
+      "Amyloid is a protein deposit, a separate metabolic cause of splenomegaly.",
       "Glycogen storage diseases affect liver and muscle.",
       "GM2 ganglioside accumulates in **Tay–Sachs** disease.",
       "Correct. Glucocerebroside."
@@ -5783,7 +5814,7 @@
       "Ova in the faeces",
       "Spherocytes on the blood film",
       "Sickle cells on the blood film",
-      "A positive Coombs' test",
+      "Antibody-coated red cells on Coombs' testing",
       "Gaucher cells in the bone marrow"
      ],
      "answer": 4,
@@ -5800,19 +5831,19 @@
       "Correct. Gaucher cells in the marrow."
      ],
      "objective": "Gaucher's: huge spleen, skin pigmentation, pingueculae; Gaucher cells in marrow confirm.",
-     "beyond": "Not in B&L: Gaucher cells are lipid-laden macrophages with 'crumpled tissue paper' cytoplasm. Today the diagnosis is confirmed by low leucocyte **glucocerebrosidase** activity and *GBA* gene testing; marrow examination is no longer essential.",
+     "beyond": "Not in B&L: Gaucher cells are lipid-laden macrophages with 'crumpled tissue paper' cytoplasm. Today the diagnosis is confirmed by low leucocyte **glucocerebrosidase** activity and GBA gene testing; marrow examination is no longer essential.",
      "ref": "Porphyria and Gaucher's disease, p. 1228"
     },
     {
      "id": "70-8-4",
      "stem": "",
-     "ask": "When does B&L indicate splenectomy in Gaucher's disease?",
+     "ask": "When is splenectomy indicated in Gaucher's disease?",
      "options": [
-      "In every patient at diagnosis",
-      "To cure the enzyme deficiency",
-      "Only for severe symptoms related to the splenomegaly",
+      "At diagnosis, to prevent bone disease",
+      "To correct the enzyme deficiency",
+      "For severe symptoms from the splenomegaly",
       "Whenever Gaucher cells are seen in the marrow",
-      "Never"
+      "When the skin becomes discoloured"
      ],
      "answer": 2,
      "exp": [
@@ -5855,11 +5886,11 @@
       }
      ],
      "why": [
-      "Not routine.",
+      "Removing the spleen does not protect bone; the lipid may then be stored more heavily in bone and liver.",
       "Splenectomy does not correct the enzyme defect.",
-      "Correct.",
+      "Correct. Surgery is only for severe symptoms caused by the size of the spleen.",
       "Marrow findings confirm the diagnosis; they do not indicate surgery.",
-      "It is indicated for severe splenic symptoms."
+      "Yellowish-brown skin is a sign of the disease, not a reason to operate."
      ],
      "objective": "Gaucher's: splenectomy only for severe splenomegaly symptoms.",
      "beyond": "Not in B&L: enzyme replacement shrinks the spleen and has made splenectomy rare. Total splenectomy can speed up bone and liver disease (the lipid is stored elsewhere), so **partial** splenectomy was preferred when surgery was needed.",
@@ -5868,12 +5899,12 @@
     {
      "id": "70-8-5",
      "stem": "A 55-year-old man with cirrhosis and portal hypertension has splenomegaly. His platelets are 55 × 10⁹/L and his white cell count is 2.8 × 10⁹/L. He has had no bleeding.",
-     "ask": "According to B&L, what improves these cytopenias?",
+     "ask": "Which treatment corrects the cause of these cytopenias?",
      "options": [
       "Routine splenectomy",
       "Bone marrow transplantation",
-      "Corticosteroids",
-      "Relief of the portal hypertension by shunt surgery or liver transplantation",
+      "Long-term immunosuppression with steroids",
+      "Shunt surgery or liver transplantation",
       "Splenic irradiation"
      ],
      "answer": 3,
@@ -5917,11 +5948,11 @@
       }
      ],
      "why": [
-      "Splenectomy is not routine in cirrhotic hypersplenism and carries high risks.",
+      "Splenectomy may raise the counts, but it leaves the raised portal pressure untreated and carries high risks in cirrhosis.",
       "The marrow is normal; the problem is splenic pooling.",
       "There is no immune mechanism to treat.",
-      "Correct. Treat the portal hypertension.",
-      "Not B&L's treatment."
+      "Correct. Both relieve the portal hypertension that congests the spleen.",
+      "Irradiation has been used to shrink massive spleens in blood cancers, not in portal hypertension."
      ],
      "objective": "Hypersplenism from portal hypertension improves when the portal pressure is relieved.",
      "beyond": "Not in B&L: TIPSS lowers portal pressure, but its effect on cytopenias is inconsistent. **Partial splenic embolisation** is used for severe hypersplenism. Thrombopoietin receptor agonists (avatrombopag, lusutrombopag) raise platelets before procedures in chronic liver disease.",
@@ -5930,13 +5961,13 @@
     {
      "id": "70-8-6",
      "stem": "",
-     "ask": "In portal hypertension, when does B&L say splenectomy would normally be required?",
+     "ask": "In portal hypertension, which patients would normally need splenectomy?",
      "options": [
-      "In every cirrhotic patient with splenomegaly",
-      "When segmental portal hypertension has caused symptomatic oesophagogastric varices: alone for massive splenomegaly from extrahepatic portal vein obstruction, or with a proximal lienorenal shunt",
-      "Before every TIPSS procedure",
-      "Only for ascites",
-      "For thrombocytopenia above 100 × 10⁹/L"
+      "Those with cirrhosis and a palpable spleen",
+      "Those with segmental disease and symptomatic varices",
+      "Those about to have a TIPSS procedure",
+      "Those with refractory ascites and a very large spleen",
+      "Those with a platelet count just below normal"
      ],
      "answer": 1,
      "exp": [
@@ -5980,10 +6011,10 @@
      ],
      "why": [
       "Not routine in cirrhosis.",
-      "Correct.",
-      "Not related to TIPSS.",
-      "Ascites is not an indication for splenectomy.",
-      "A platelet count above 100 × 10⁹/L is not a problem."
+      "Correct. It is done alone for massive splenomegaly from extrahepatic portal vein obstruction, or with a proximal lienorenal shunt.",
+      "TIPSS lowers portal pressure through the liver; the spleen does not have to be removed first.",
+      "Ascites is treated with diuretics, paracentesis or TIPSS, not splenectomy.",
+      "A mildly low count needs no treatment."
      ],
      "objective": "Portal hypertension: splenectomy for segmental portal hypertension with symptomatic varices (± proximal lienorenal shunt).",
      "beyond": "Not in B&L: extrahepatic portal vein obstruction is a common cause of variceal bleeding in children and young adults in South Asia. Endoscopic therapy comes first; the **meso-Rex bypass** restores portal flow in suitable children. A proximal splenorenal shunt with splenectomy is used where shunting is needed.",
@@ -6000,7 +6031,7 @@
       "A common bile duct stone",
       "A splenic artery aneurysm",
       "A duodenal diverticulum",
-      "Clot within the lumen of the portal vein"
+      "Clot within the portal vein"
      ],
      "answer": 4,
      "exp": [
@@ -6016,7 +6047,7 @@
       "The vessel is filled with low-density clot, not contrast.",
       "The arrow points to a vessel, not the bile duct.",
       "Splenic artery aneurysms lie along the splenic artery towards the left.",
-      "Not a bowel structure.",
+      "A diverticulum would lie beside the duodenum and contain gas or oral contrast.",
       "Correct. Thrombus in the portal vein."
      ],
      "objective": "Recognise portal vein thrombosis with splenomegaly and collaterals.",
@@ -6025,12 +6056,12 @@
     {
      "id": "70-8-8",
      "stem": "",
-     "ask": "How does B&L define Felty's syndrome?",
+     "ask": "What defines Felty's syndrome?",
      "options": [
       "Rheumatoid arthritis with lung nodules",
       "SLE with thrombocytopenia",
       "Juvenile arthritis with fever and rash",
-      "Rheumatoid arthritis with extreme leukopenia and splenomegaly",
+      "Rheumatoid arthritis with splenomegaly and leukopenia",
       "Splenomegaly with haemolytic anaemia in rheumatic fever"
      ],
      "answer": 3,
@@ -6041,10 +6072,10 @@
      ],
      "why": [
       "That is Caplan's syndrome (with pneumoconiosis) or simple rheumatoid nodules.",
-      "Not Felty's.",
+      "Lupus can cause secondary ITP, but Felty's syndrome occurs in **rheumatoid arthritis** and affects the white cells.",
       "That is **Still's disease** (also in Table 70.2 under collagen disease).",
-      "Correct. RA + extreme leukopenia + splenomegaly.",
-      "Not Felty's."
+      "Correct. The leukopenia is extreme.",
+      "Rheumatic fever follows streptococcal throat infection and damages heart valves; it does not cause Felty's syndrome."
      ],
      "objective": "Felty's: RA + extreme leukopenia (neutropenia) + splenomegaly.",
      "ref": "Felty's syndrome, p. 1229"
@@ -6052,13 +6083,13 @@
     {
      "id": "70-8-9",
      "stem": "",
-     "ask": "What does B&L say about splenectomy in Felty's syndrome?",
+     "ask": "What is the usual effect of splenectomy in Felty's syndrome?",
      "options": [
-      "It permanently cures the leukopenia",
-      "It is contraindicated",
-      "It gives only a transient improvement in the blood picture, but the arthritis may then respond to steroids to which it had become resistant",
-      "It cures the rheumatoid arthritis",
-      "It is needed in every patient at diagnosis"
+      "Permanent cure of the leukopenia",
+      "No change in blood counts or arthritis",
+      "Transient improvement in the blood picture",
+      "Cure of the rheumatoid arthritis",
+      "Worsening of the leukopenia"
      ],
      "answer": 2,
      "exp": [
@@ -6101,11 +6132,11 @@
       }
      ],
      "why": [
-      "B&L says the improvement is **transient**.",
-      "Not contraindicated.",
-      "Correct.",
+      "The white count rises, but the improvement is **transient**.",
+      "Both may change: the counts improve for a time, and the arthritis may respond to steroids again.",
+      "Correct. The arthritis may also respond to steroids to which it had become resistant.",
       "The arthritis is not cured; it may respond to steroids again.",
-      "Not routine."
+      "Removing the spleen takes away a site of white cell destruction, so the count rises at first."
      ],
      "objective": "Felty's: splenectomy gives transient blood improvement; arthritis may regain steroid response.",
      "beyond": "Not in B&L: current first-line treatment is **methotrexate** (or rituximab), with G-CSF for severe neutropenia and infections. Splenectomy is reserved for failures. Large granular lymphocyte leukaemia is a close mimic.",
@@ -6142,13 +6173,13 @@
     {
      "id": "70-8-11",
      "stem": "",
-     "ask": "Which statement about splenic neoplasms is correct according to B&L?",
+     "ask": "Which statement about splenic neoplasms is correct?",
      "options": [
-      "Lymphoma is the most common cause of neoplastic splenic enlargement",
-      "The spleen is a common site of metastases",
-      "Haemangiomas commonly become malignant",
-      "Primary splenic carcinoma is common",
-      "Myelofibrosis usually presents before 30"
+      "Lymphoma is the main neoplastic cause of enlargement",
+      "The spleen is a common site of metastatic disease",
+      "Haemangioma commonly becomes malignant",
+      "Primary carcinoma is the commonest splenic tumour",
+      "Myelofibrosis usually presents before the age of 30"
      ],
      "answer": 0,
      "exp": [
@@ -6160,7 +6191,7 @@
       "Correct. Lymphoma.",
       "The spleen is **rarely** a site of metastases.",
       "Only **rarely**.",
-      "Not described; carcinoma does not arise in the spleen.",
+      "Carcinoma arises from epithelium, which the normal spleen does not have; haemangioma is the commonest benign tumour.",
       "Most present over 50."
      ],
      "objective": "Spleen: metastases rare; lymphoma is the commonest neoplastic cause of enlargement.",
@@ -6170,13 +6201,13 @@
     {
      "id": "70-8-12",
      "stem": "A 62-year-old man has progressive splenomegaly, weight loss and night sweats. There are no palpable lymph nodes; CT shows only a large spleen, and the other tests are not diagnostic.",
-     "ask": "According to B&L, what role may splenectomy play?",
+     "ask": "What is the main role of splenectomy here?",
      "options": [
-      "None; splenectomy never helps in lymphoma",
-      "To cure all lymphomas",
-      "As routine staging in every lymphoma",
-      "To achieve a diagnosis in the absence of palpable nodes, and to relieve symptoms of gross splenomegaly",
-      "Only after radiotherapy has failed"
+      "To provide a cure, so chemotherapy can be avoided",
+      "To prevent spread to the liver and bone marrow",
+      "As routine staging before treatment starts",
+      "To make the diagnosis and relieve the spleen's bulk",
+      "As rescue treatment after failed radiotherapy"
      ],
      "answer": 3,
      "exp": [
@@ -6219,11 +6250,11 @@
       }
      ],
      "why": [
-      "B&L gives it a definite role.",
-      "Not curative in general.",
+      "Lymphoma is usually a systemic disease; removing the spleen does not cure it.",
+      "Lymphoma cells also travel in blood and lymph, so splenectomy does not stop spread.",
       "Routine staging laparotomy has largely receded.",
-      "Correct.",
-      "Not B&L's indication."
+      "Correct. There are no palpable nodes to biopsy, and the spleen itself causes symptoms.",
+      "Failed radiotherapy calls for drug treatment; here the need is tissue for diagnosis."
      ],
      "objective": "Lymphoma: splenectomy for diagnosis without palpable nodes, or for gross splenomegaly.",
      "beyond": "Not in B&L: **splenic marginal zone lymphoma** typically presents exactly like this (isolated splenomegaly, villous lymphocytes). Splenectomy was standard treatment; rituximab alone is now often preferred. Image-guided core biopsy of the spleen can sometimes avoid surgery.",
@@ -6294,13 +6325,13 @@
     {
      "id": "70-8-15",
      "stem": "",
-     "ask": "What benefits does B&L describe for splenectomy in myelofibrosis?",
+     "ask": "What is the main benefit of splenectomy in myelofibrosis?",
      "options": [
-      "It cures the marrow fibrosis",
-      "It reduces the need for transfusion and may relieve the discomfort from splenomegaly",
-      "It prevents leukaemic transformation",
-      "It restores normal marrow haemopoiesis",
-      "It has no benefit"
+      "Cure of the marrow fibrosis",
+      "Fewer transfusions and less discomfort",
+      "Prevention of leukaemic transformation",
+      "Return of normal marrow blood formation",
+      "Shrinkage of the enlarged liver"
      ],
      "answer": 1,
      "exp": [
@@ -6344,16 +6375,17 @@
      ],
      "why": [
       "The marrow disease continues.",
-      "Correct.",
-      "Not described.",
+      "Correct. It reduces the need for transfusion and may relieve the discomfort of a huge spleen.",
+      "Leukaemic change starts in the marrow stem cells, which splenectomy leaves in place.",
       "The marrow remains fibrotic.",
-      "B&L describes clear benefits."
+      "The liver tends to **enlarge** after splenectomy, because it takes over more blood formation."
      ],
      "objective": "Myelofibrosis: splenectomy reduces transfusions and relieves discomfort.",
      "beyond": "Not in B&L: splenectomy in myelofibrosis is high risk (morbidity about 30%, mortality about 5–10%; bleeding, thrombosis, rapid liver enlargement afterwards). JAK inhibitors and low-dose splenic irradiation are tried first; allogeneic stem cell transplantation is the only cure.",
      "ref": "Neoplasms, p. 1229; Fig 70.14"
     }
-   ]
+   ],
+   "pdf": "10-11"
   },
   {
    "id": "s9",
@@ -6363,13 +6395,13 @@
     {
      "id": "70-9-1",
      "stem": "",
-     "ask": "In B&L's Summary box 70.2, under which heading do 'diagnostic' and 'therapeutic' splenectomy appear?",
+     "ask": "In which group of conditions may splenectomy be done to make the diagnosis as well as for treatment?",
      "options": [
-      "Trauma",
-      "Oncological",
-      "Haematological",
+      "Splenic trauma",
+      "Tumours such as lymphoma",
+      "Spherocytosis and chronic ITP",
       "Portal hypertension",
-      "Infective"
+      "Splenic abscess"
      ],
      "answer": 1,
      "exp": [
@@ -6404,13 +6436,13 @@
       }
      ],
      "why": [
-      "Trauma covers accidental and iatrogenic injury.",
-      "Correct. Oncological: en bloc, diagnostic, therapeutic.",
-      "Haematological covers spherocytosis, ITP and hypersplenism.",
-      "Portal hypertension covers variceal surgery.",
-      "Not a heading in the box."
+      "In trauma the spleen is removed to stop bleeding; CT or laparotomy makes the diagnosis.",
+      "Correct. Oncological splenectomy may be diagnostic, therapeutic or part of an en bloc resection.",
+      "These are diagnosed from blood tests; splenectomy is treatment only.",
+      "Here splenectomy accompanies variceal or shunt surgery; it is not diagnostic.",
+      "An abscess is seen on CT and normally drained percutaneously."
      ],
-     "objective": "Summary box 70.2: trauma, oncological (en bloc, diagnostic, therapeutic), haematological, portal hypertension.",
+     "objective": "Indications: trauma, oncological (en bloc, diagnostic, therapeutic), haematological, portal hypertension.",
      "ref": "Splenectomy: indications, p. 1229; Summary box 70.2"
     },
     {
@@ -6422,7 +6454,7 @@
       "Left nephrectomy and adrenalectomy in every case",
       "Anterior resection and abdominoperineal resection",
       "Cholecystectomy and hepatectomy",
-      "Radical gastrectomy, and distal or total pancreatectomy"
+      "Radical gastrectomy and distal pancreatectomy"
      ],
      "answer": 4,
      "exp": [
@@ -6458,10 +6490,10 @@
      ],
      "why": [
       "Neither routinely includes the spleen.",
-      "The spleen may be injured in left-sided retroperitoneal surgery, but en bloc removal is not routine.",
+      "The spleen may be injured during left-sided retroperitoneal surgery, but it is not removed as part of the specimen.",
       "Pelvic operations; the spleen is not removed.",
-      "Not en bloc with the spleen.",
-      "Correct."
+      "These are right upper quadrant operations, away from the spleen.",
+      "Correct. It is also removed en bloc in total pancreatectomy."
      ],
      "objective": "En bloc splenectomy: radical gastrectomy, distal/total pancreatectomy.",
      "beyond": "Not in B&L: routine splenectomy for proximal gastric cancer has been abandoned (JCOG0110: no survival benefit, more complications), except for greater-curve tumours invading the spleen. Spleen-preserving distal pancreatectomy is used for benign or low-grade lesions.",
@@ -6472,11 +6504,11 @@
      "stem": "During a laparoscopic left hemicolectomy, traction while mobilising the splenic flexure causes a 1-cm capsular tear at the lower pole of the spleen with steady oozing. The patient is stable.",
      "ask": "What is the most appropriate management?",
      "options": [
-      "Immediate splenectomy, because any splenic injury requires it",
+      "Immediate splenectomy, as the tear is bleeding",
       "Pack, close and return in 48 hours",
-      "Ignore it; capsular tears never bleed",
+      "Observation, as capsular tears stop unaided",
       "Ligate the main splenic artery at the coeliac axis",
-      "Haemostasis that conserves the spleen: topical haemostatic agents, with clips or ligation of intrasplenic vessels if needed"
+      "Topical haemostatic agents, conserving the spleen"
      ],
      "answer": 4,
      "exp": [
@@ -6490,9 +6522,9 @@
      "why": [
       "A minor tear in a stable patient can usually be controlled without splenectomy.",
       "Packing is for damage control in unstable patients, not a small capsular tear.",
-      "Oozing must be controlled.",
+      "The tear is oozing steadily; bleeding must be controlled before the operation ends.",
       "Unnecessary and dangerous: the coeliac axis supplies the liver and stomach too.",
-      "Correct. Conserve the spleen."
+      "Correct. Clips or ligation of intrasplenic vessels can be added if needed."
      ],
      "objective": "Small iatrogenic splenic tear: preserve the spleen with topical agents, clips or partial resection.",
      "beyond": "Not in B&L: other techniques include argon-beam or diathermy coagulation, absorbable mesh wrapping and partial splenectomy. If splenectomy is unavoidable, vaccinate the patient after the operation (s10).",
@@ -6501,13 +6533,13 @@
     {
      "id": "70-9-4",
      "stem": "A 30-year-old woman with refractory ITP (platelets 15 × 10⁹/L) is being prepared for elective splenectomy.",
-     "ask": "Which preparation does B&L advise?",
+     "ask": "Which preparation is most appropriate?",
      "options": [
-      "Avoid antibiotic prophylaxis",
+      "Withhold antibiotic prophylaxis until infection develops",
       "Give 10 units of platelets the night before surgery",
       "Cancel surgery until the platelet count is normal",
-      "Correct the coagulation profile as near to normal as possible, and have platelets available during the operation and in the early postoperative period",
-      "Avoid all blood products"
+      "Near-normal clotting, with platelets available for surgery",
+      "Avoid blood products because of antibody formation"
      ],
      "answer": 3,
      "exp": [
@@ -6519,11 +6551,11 @@
       }
      ],
      "why": [
-      "B&L says antibiotic prophylaxis should be given.",
+      "Antibiotic prophylaxis appropriate to the operation should be given at the start, not after infection appears.",
       "Platelets given the night before would be destroyed by the spleen.",
       "Her count will not normalise; that is why she needs the operation.",
-      "Correct.",
-      "Blood products may be needed."
+      "Correct. Platelets should be available during the operation and in the early postoperative period.",
+      "Blood, fresh-frozen plasma, cryoprecipitate or platelets may all be needed when there is a bleeding tendency."
      ],
      "objective": "Before splenectomy: correct coagulation, have platelets ready, give antibiotic prophylaxis, plan vaccination.",
      "ref": "Preoperative preparation, p. 1230"
@@ -6531,13 +6563,13 @@
     {
      "id": "70-9-5",
      "stem": "",
-     "ask": "When does B&L say a thoracoabdominal incision may be needed for open splenectomy?",
+     "ask": "When may a thoracoabdominal incision be needed for open splenectomy?",
      "options": [
-      "For every elective splenectomy",
+      "For routine elective splenectomy",
       "For trauma in an unstable patient",
-      "For splenectomy in ITP",
-      "For a massive spleen that is adherent to the diaphragm",
-      "When a nasogastric tube cannot be passed"
+      "For a near-normal spleen in ITP",
+      "For a massive spleen stuck to the diaphragm",
+      "For a spleen with accessory spleens nearby"
      ],
      "answer": 3,
      "exp": [
@@ -6559,8 +6591,8 @@
       "Midline or left subcostal is standard.",
       "Trauma laparotomy is through a midline incision.",
       "ITP spleens are small; laparoscopy is preferred.",
-      "Correct.",
-      "Unrelated."
+      "Correct. It is rarely needed, and only for a massive spleen that is adherent to the diaphragm.",
+      "Accessory spleens lie near the hilum, pancreatic tail or omentum and are reached through the abdomen."
      ],
      "objective": "Open splenectomy: midline or left subcostal; thoracoabdominal only for a massive adherent spleen.",
      "ref": "Technique of open splenectomy, p. 1230; Fig 70.15"
@@ -6596,13 +6628,13 @@
     {
      "id": "70-9-7",
      "stem": "",
-     "ask": "Which sequence matches B&L's elective open splenectomy?",
+     "ask": "What is the correct order of steps in elective open splenectomy?",
      "options": [
-      "Divide hilar vessels → divide short gastrics → divide lienorenal ligament → ligate splenic artery",
-      "Open gastrosplenic ligament and divide short gastrics → suture-ligate splenic vessels at the upper border of the pancreas → divide posterior leaf of lienorenal ligament and rotate spleen medially → separate pancreas from hilum and doubly ligate hilar vessels",
-      "Divide splenocolic ligament → staple the hilum → bag the spleen",
-      "Mobilise the spleen from the diaphragm → ligate splenic vein first → divide short gastrics last",
-      "Ligate hilar vessels en masse → remove spleen → divide short gastrics"
+      "Hilar vessels → short gastrics → lienorenal ligament → splenic artery",
+      "Short gastrics → splenic vessels → lienorenal ligament → hilar vessels",
+      "Splenocolic ligament → hilar stapling → diaphragm → retrieval bag",
+      "Lienorenal ligament → hilar vessels → splenic vessels → short gastrics",
+      "Splenic vessels → hilar vessels → short gastrics → lienorenal ligament"
      ],
      "answer": 1,
      "fixedOrder": true,
@@ -6622,11 +6654,11 @@
       }
      ],
      "why": [
-      "Wrong order; the hilum comes last.",
-      "Correct.",
-      "That is the **laparoscopic** sequence.",
-      "Not B&L's sequence.",
-      "Mass ligation risks the pancreatic tail and slipped ligatures; vessels are ligated **separately**."
+      "Starting at the hilum while the splenic artery is still open risks heavy bleeding; the hilum comes last.",
+      "Correct. Open the gastrosplenic ligament and divide the short gastrics; suture-ligate the splenic vessels at the upper border of the pancreas; divide the posterior leaf of the lienorenal ligament and rotate the spleen medially; then separate the pancreas and doubly ligate the hilar vessels.",
+      "This is the **laparoscopic** technique, with a stapler and a bag.",
+      "The gastrosplenic ligament is opened first; this gives access to the splenic vessels at the pancreas before the spleen is moved.",
+      "The spleen must be rotated medially before the pancreatic tail can be separated from the hilar vessels."
      ],
      "objective": "Open splenectomy: short gastrics → splenic vessels at upper pancreas → lienorenal division and medial rotation → hilar vessels.",
      "ref": "Technique of open splenectomy, p. 1230; Fig 70.15"
@@ -6667,13 +6699,13 @@
     {
      "id": "70-9-9",
      "stem": "",
-     "ask": "In open splenectomy, why is the pancreas separated from the hilar vessels before they are ligated?",
+     "ask": "In open splenectomy, why are the hilar vessels carefully separated from the surrounding tissue before they are ligated?",
      "options": [
-      "To allow a drain to be placed",
+      "To make room for a drain",
       "To expose the left adrenal gland",
       "To find the splenic flexure",
-      "To avoid injuring the tail of the pancreas, which lies at the hilum",
-      "It is not separated: the hilum is ligated en masse"
+      "To protect the tail of the pancreas",
+      "To preserve the short gastric vessels"
      ],
      "answer": 3,
      "exp": [
@@ -6682,11 +6714,11 @@
       }
      ],
      "why": [
-      "B&L says no drain is needed.",
-      "Not the purpose.",
+      "No drain is needed after an uncomplicated splenectomy.",
+      "The left adrenal lies behind, above the kidney; it is not dissected in splenectomy.",
       "The splenic flexure lies at the lower pole.",
-      "Correct. To protect the pancreatic tail.",
-      "B&L ligates the vessels separately, not en masse."
+      "Correct. The pancreatic tail lies in contact with the hilum and can be caught in the ligature.",
+      "The short gastric vessels are **divided** early in the operation, not preserved."
      ],
      "objective": "Protect the pancreatic tail at the hilum: separate it, then doubly ligate the vessels individually.",
      "ref": "Technique of open splenectomy, p. 1230; Fig 70.15; Postoperative complications, p. 1231"
@@ -6694,13 +6726,13 @@
     {
      "id": "70-9-10",
      "stem": "",
-     "ask": "What does B&L say about drainage after elective open splenectomy?",
+     "ask": "What is the usual policy on drainage after uncomplicated elective open splenectomy?",
      "options": [
-      "There is no need to drain the wound",
-      "A drain is always placed in the splenic bed",
-      "Two drains are needed, one subphrenic and one pelvic",
-      "A drain is placed only in ITP",
-      "A drain is needed if accessory spleens are found"
+      "No drain is needed",
+      "A drain is left in the splenic bed",
+      "One subphrenic and one pelvic drain are left",
+      "A drain is left after splenectomy for ITP",
+      "A drain is left if splenunculi are removed"
      ],
      "answer": 0,
      "exp": [
@@ -6719,10 +6751,10 @@
       }
      ],
      "why": [
-      "Correct.",
-      "Not routine (B&L).",
-      "Not B&L's practice.",
-      "Not B&L's practice.",
+      "Correct. A clean elective splenectomy does not need a drain; search carefully for accessory spleens instead.",
+      "A drain in the bed is not routine; it is not needed when haemostasis is good and the pancreatic tail is intact.",
+      "Pelvic drains are for pelvic surgery or sepsis; a clean splenectomy leaves nothing to drain there.",
+      "The policy does not depend on the indication; bleeding in ITP is managed with platelets and haemostasis.",
       "Accessory spleens are removed, not drained."
      ],
      "objective": "Elective open splenectomy: search for splenunculi; no drain.",
@@ -6734,10 +6766,10 @@
      "stem": "",
      "ask": "How is the patient positioned for laparoscopic splenectomy?",
      "options": [
-      "On the right side, with the space between the left ilium and costal margin exposed",
-      "Supine with arms out",
-      "On the left side",
-      "Prone",
+      "On the right side, left side up",
+      "Supine with arms outstretched",
+      "On the left side, right side up",
+      "Prone with the table flexed",
       "Lithotomy with steep head-down tilt"
      ],
      "answer": 0,
@@ -6757,10 +6789,10 @@
       }
      ],
      "why": [
-      "Correct. Right lateral decubitus (left side up).",
+      "Correct. The space between the left ilium and the costal margin is exposed.",
       "Supine is for **open** splenectomy.",
       "The left side must be uppermost.",
-      "Not used.",
+      "Prone positioning is for posterior approaches, such as spinal or posterior adrenal surgery.",
       "Head-down tilt is for pelvic surgery."
      ],
      "objective": "Laparoscopic splenectomy: patient on the right side.",
@@ -6770,13 +6802,13 @@
     {
      "id": "70-9-12",
      "stem": "",
-     "ask": "Where does B&L place the 12-mm trocar in laparoscopic splenectomy?",
+     "ask": "Where is the 12-mm trocar placed in laparoscopic splenectomy?",
      "options": [
       "At the umbilicus",
       "In the left iliac fossa",
-      "At the posterior axillary line, close to the costal margin",
+      "At the posterior axillary line",
       "In the right upper quadrant",
-      "Below the xiphoid"
+      "Just below the xiphoid"
      ],
      "answer": 2,
      "exp": [
@@ -6795,10 +6827,10 @@
       }
      ],
      "why": [
-      "Not B&L's site.",
-      "Not B&L's site.",
-      "Correct. Posterior axillary line.",
-      "Not B&L's site.",
+      "First access is near the left costal margin in the midclavicular line, not at the umbilicus.",
+      "The left iliac fossa is too low and too far from the splenic hilum.",
+      "Correct. It goes in close to the costal margin.",
+      "The patient lies on the right side, so this area is lowermost and far from the spleen.",
       "A (smaller) trocar goes below the xiphoid."
      ],
      "objective": "Lap splenectomy ports: left midclavicular (open access), subxiphoid, 12-mm posterior axillary line.",
@@ -6807,13 +6839,13 @@
     {
      "id": "70-9-13",
      "stem": "",
-     "ask": "Which sequence matches B&L's laparoscopic splenectomy?",
+     "ask": "What is the correct order of steps in laparoscopic splenectomy?",
      "options": [
-      "Staple the hilum → divide splenocolic ligament → separate from kidney → bag",
-      "Divide splenocolic ligament → separate spleen from kidney and diaphragm → widen gap between hilum and pancreatic tail → elevate spleen and staple hilum → divide remaining diaphragmatic attachments → bag",
-      "Divide short gastrics with scissors → ligate splenic artery at the coeliac axis → morcellate outside a bag",
-      "Divide diaphragmatic attachments first → staple the hilum last without elevating the spleen",
-      "Ligate the splenic vessels at the upper border of the pancreas → rotate the spleen medially → deliver through a laparotomy"
+      "Staple hilum → splenocolic ligament → kidney and diaphragm → bag",
+      "Splenocolic ligament → kidney and diaphragm → staple hilum → bag",
+      "Short gastrics → splenic artery at coeliac axis → morcellate → bag",
+      "All diaphragm attachments → staple hilum → splenocolic ligament → bag",
+      "Splenic vessels → lienorenal ligament → medial rotation → laparotomy"
      ],
      "answer": 1,
      "fixedOrder": true,
@@ -6834,9 +6866,9 @@
      ],
      "why": [
       "The hilum is stapled after the spleen is mobilised.",
-      "Correct.",
-      "Not B&L's technique; morcellation outside a bag spills tissue (splenosis).",
-      "The diaphragmatic attachments are left until **after** stapling; they hold the spleen up.",
+      "Correct. The gap between hilum and pancreatic tail is widened and the spleen lifted before stapling; the last diaphragmatic attachments are divided before the bag goes in.",
+      "The artery is not tied at the coeliac axis, and morcellating before the spleen is in a bag spills tissue (splenosis).",
+      "The splenocolic ligament comes first, and the last diaphragmatic attachments are left until **after** stapling because they hold the spleen up.",
       "That is the **open** technique."
      ],
      "objective": "Lap splenectomy: splenocolic → kidney/diaphragm → hilum–pancreas gap → staple hilum → diaphragm → bag.",
@@ -6850,10 +6882,10 @@
      "img": "img/f70-16q.png",
      "imgAlt": "Laparoscopic view of a long stapling instrument placed across tissue next to the spleen.",
      "options": [
-      "Securing and dividing the splenic hilar vessels with an endoscopic vascular stapler",
+      "Stapling and dividing the splenic hilar vessels",
       "Dividing the splenocolic ligament with scissors",
       "Placing a self-retaining retrieval bag",
-      "Retracting the stomach",
+      "Retracting the stomach away from the hilum",
       "Applying a topical haemostatic agent"
      ],
      "answer": 0,
@@ -6867,11 +6899,11 @@
       }
      ],
      "why": [
-      "Correct.",
+      "Correct. This is an endoscopic vascular stapler.",
       "The splenocolic ligament is divided earlier, with energy devices or scissors, not a stapler.",
       "The bag goes in at the end.",
       "This is a stapler, not a retractor.",
-      "Not a stapling task."
+      "Haemostatic agents are sprayed or laid on a raw surface, not applied with a jawed instrument."
      ],
      "objective": "Lap splenectomy: hilum divided with an endoscopic vascular stapler (2–3 firings).",
      "ref": "Technique of laparoscopic splenectomy, p. 1230; Fig 70.16"
@@ -6879,12 +6911,12 @@
     {
      "id": "70-9-15",
      "stem": "",
-     "ask": "How is the spleen removed from the abdomen at the end of B&L's laparoscopic splenectomy?",
+     "ask": "How is the spleen usually removed at the end of laparoscopic splenectomy?",
      "options": [
-      "Through a separate Pfannenstiel incision without a bag",
+      "Through a Pfannenstiel incision without a bag",
       "Through the subxiphoid port without a bag",
-      "In a self-retaining bag introduced through the open-laparoscopy incision after removing the 12-mm port",
-      "Via a colotomy",
+      "In a bag through the open-laparoscopy incision",
+      "Through a colotomy at the splenic flexure",
       "It is left in place after devascularisation"
      ],
      "answer": 2,
@@ -6904,17 +6936,18 @@
       }
      ],
      "why": [
-      "B&L uses a bag through an existing incision.",
-      "B&L uses a bag.",
-      "Correct.",
-      "Not a technique for splenectomy.",
-      "The spleen is removed."
+      "Without a bag the spleen can break up and seed splenic tissue (splenosis), and an existing incision is used.",
+      "The port is too small, and fragments could spill into the abdomen.",
+      "Correct. A self-retaining bag goes in after the 12-mm port is removed.",
+      "Opening the colon would contaminate a clean operation.",
+      "A spleen left without a blood supply would infarct and could form an abscess."
      ],
      "objective": "Retrieve the spleen in a bag through the open-laparoscopy incision.",
      "beyond": "Not in B&L: the spleen is usually morcellated **inside** the bag so it can come out through a small incision. Spilt splenic tissue can implant (splenosis) and cause relapse of ITP. Keep the spleen intact if histology is needed (e.g. lymphoma).",
      "ref": "Technique of laparoscopic splenectomy, p. 1230; Fig 70.16"
     }
-   ]
+   ],
+   "pdf": "11-12"
   },
   {
    "id": "s10",
@@ -6974,7 +7007,7 @@
          ],
          [
           "**OPSI**",
-          "*S. pneumoniae*, *N. meningitidis*, *H. influenzae*, *E. coli*; risk **×3**; highest in first **2–3 years**"
+          "S. pneumoniae, N. meningitidis, H. influenzae, E. coli; risk **×3**; highest in first **2–3 years**"
          ]
         ]
        }
@@ -6994,13 +7027,13 @@
     {
      "id": "70-10-2",
      "stem": "",
-     "ask": "Which pulmonary complication does B&L describe as common after splenectomy?",
+     "ask": "Which pulmonary complication is common after splenectomy?",
      "options": [
       "Right upper lobe collapse",
       "Lung abscess",
-      "Pneumothorax in most patients",
+      "Pneumothorax",
       "Pulmonary oedema",
-      "Left basal atelectasis, sometimes with a pleural effusion"
+      "Left basal atelectasis"
      ],
      "answer": 4,
      "exp": [
@@ -7044,7 +7077,7 @@
          ],
          [
           "**OPSI**",
-          "*S. pneumoniae*, *N. meningitidis*, *H. influenzae*, *E. coli*; risk **×3**; highest in first **2–3 years**"
+          "S. pneumoniae, N. meningitidis, H. influenzae, E. coli; risk **×3**; highest in first **2–3 years**"
          ]
         ]
        }
@@ -7052,10 +7085,10 @@
      ],
      "why": [
       "The left base is affected, next to the operative field.",
-      "Not a typical complication.",
-      "Not common.",
-      "Not a typical complication.",
-      "Correct."
+      "Lung abscess usually follows aspiration or septic emboli.",
+      "Pneumothorax is possible if the diaphragm is breached, but it is uncommon.",
+      "Pulmonary oedema suggests fluid overload or heart failure, not a specific effect of splenectomy.",
+      "Correct. A pleural effusion may also be present."
      ],
      "objective": "Left basal atelectasis ± effusion is common after splenectomy.",
      "beyond": "Not in B&L: a left pleural effusion with fever after day 3–5 should prompt CT to exclude a **subphrenic abscess** or a collection from a pancreatic tail leak.",
@@ -7114,7 +7147,7 @@
          ],
          [
           "**OPSI**",
-          "*S. pneumoniae*, *N. meningitidis*, *H. influenzae*, *E. coli*; risk **×3**; highest in first **2–3 years**"
+          "S. pneumoniae, N. meningitidis, H. influenzae, E. coli; risk **×3**; highest in first **2–3 years**"
          ]
         ]
        }
@@ -7125,7 +7158,7 @@
       "Correct. Short gastric ligation endangers the greater curve.",
       "The splenic artery is ligated at the upper border of the pancreas, not the coeliac trunk.",
       "A gentle NG tube does not perforate the greater curvature.",
-      "Unrelated."
+      "Closing the wound can catch bowel in a suture, but the greater curvature lies well away from it."
      ],
      "objective": "Gastric fistula after splenectomy: greater-curve injury during short gastric ligation.",
      "ref": "Postoperative complications, pp. 1230–1231"
@@ -7137,7 +7170,7 @@
      "options": [
       "Gastric fistula from short gastric ligation",
       "Bile leak from the liver",
-      "Pancreatic fistula from injury to the pancreatic tail during hilar ligation",
+      "Pancreatic fistula from hilar ligation",
       "Colonic fistula from the splenocolic ligament",
       "Chyle leak from the thoracic duct"
      ],
@@ -7183,7 +7216,7 @@
          ],
          [
           "**OPSI**",
-          "*S. pneumoniae*, *N. meningitidis*, *H. influenzae*, *E. coli*; risk **×3**; highest in first **2–3 years**"
+          "S. pneumoniae, N. meningitidis, H. influenzae, E. coli; risk **×3**; highest in first **2–3 years**"
          ]
         ]
        }
@@ -7192,7 +7225,7 @@
      "why": [
       "A gastric leak would show gastric contents or oral contrast, not a very high drain amylase.",
       "No liver surgery was done.",
-      "Correct. Pancreatic tail injury → amylase-rich fistula.",
+      "Correct. The tail of the pancreas is injured at the hilum and leaks amylase-rich fluid.",
       "A colonic fistula gives faeculent fluid.",
       "Chyle is milky and rich in triglycerides."
      ],
@@ -7209,7 +7242,7 @@
       "Gastric fistula",
       "Pancreatitis",
       "Thrombocytosis",
-      "Rebound thrombocytopenia from loss of splenic platelet production"
+      "Thrombocytopenia"
      ],
      "answer": 4,
      "exp": [
@@ -7250,7 +7283,7 @@
          ],
          [
           "**OPSI**",
-          "*S. pneumoniae*, *N. meningitidis*, *H. influenzae*, *E. coli*; risk **×3**; highest in first **2–3 years**"
+          "S. pneumoniae, N. meningitidis, H. influenzae, E. coli; risk **×3**; highest in first **2–3 years**"
          ]
         ]
        }
@@ -7272,7 +7305,7 @@
     {
      "id": "70-10-6",
      "stem": "",
-     "ask": "Above what postoperative platelet count does B&L recommend prophylactic aspirin after splenectomy?",
+     "ask": "Above what postoperative platelet count is prophylactic aspirin recommended after splenectomy?",
      "options": [
       "2 × 10⁵/mL",
       "4 × 10⁵/mL",
@@ -7290,9 +7323,9 @@
      "why": [
       "This is a normal count.",
       "Upper end of normal (400 × 10⁹/L).",
-      "A raised count, but below B&L's threshold.",
+      "A raised count that is common after splenectomy, but below the level at which aspirin is advised.",
       "Correct. > 1 × 10⁶/mL (= 1000 × 10⁹/L).",
-      "Far too high."
+      "Aspirin is started well before this; a count this high suggests a myeloproliferative disorder."
      ],
      "objective": "Post-splenectomy platelets > 1 × 10⁶/mL (1000 × 10⁹/L) → aspirin.",
      "beyond": "Not in B&L: in SI units B&L's threshold is **1000 × 10⁹/L**. Thrombocytosis peaks around 1–3 weeks. Portal/splenic vein thrombosis is a particular risk after splenectomy for myeloproliferative disease, haemolytic anaemia or a massive spleen; consider Doppler ultrasound if there is abdominal pain or fever.",
@@ -7301,12 +7334,12 @@
     {
      "id": "70-10-7",
      "stem": "",
-     "ask": "Which four organisms does B&L list as causes of postsplenectomy septicaemia?",
+     "ask": "Which four organisms are typical causes of postsplenectomy septicaemia?",
      "options": [
       "Staphylococcus aureus, Pseudomonas, Klebsiella and Candida",
       "Clostridium difficile, Bacteroides, enterococci and Proteus",
       "Mycobacterium tuberculosis, Salmonella, Listeria and Brucella",
-      "Streptococcus pneumoniae, Neisseria meningitidis, Haemophilus influenzae and Escherichia coli",
+      "Pneumococcus, meningococcus, Haemophilus influenzae and E. coli",
       "Herpes simplex, cytomegalovirus, Pneumocystis and Aspergillus"
      ],
      "answer": 3,
@@ -7351,7 +7384,7 @@
          ],
          [
           "**OPSI**",
-          "*S. pneumoniae*, *N. meningitidis*, *H. influenzae*, *E. coli*; risk **×3**; highest in first **2–3 years**"
+          "S. pneumoniae, N. meningitidis, H. influenzae, E. coli; risk **×3**; highest in first **2–3 years**"
          ]
         ]
        }
@@ -7359,9 +7392,9 @@
      ],
      "why": [
       "These are hospital and neutropenic pathogens.",
-      "Gut organisms of other infections.",
+      "Gut organisms that cause peritonitis, wound infection or antibiotic-associated colitis.",
       "Intracellular organisms mostly controlled by T cells.",
-      "Correct.",
+      "Correct. The first three have capsules, so they depend on splenic antibody and opsonins for their removal.",
       "Opportunists of T-cell deficiency."
      ],
      "objective": "OPSI organisms: pneumococcus, meningococcus, H. influenzae, E. coli.",
@@ -7388,10 +7421,10 @@
      ],
      "why": [
       "There is a clear increase.",
-      "Too low.",
+      "The increase is larger than this; long-term studies suggest about threefold.",
       "Correct. Threefold.",
-      "Too high for B&L's figure.",
-      "Far too high."
+      "This overstates the average risk, although young children and patients with thalassaemia do worse than average.",
+      "Very high multiples come from older series of fatal sepsis in children, not from these infections overall."
      ],
      "objective": "Splenectomy triples the risk of pneumonia, meningitis and major sepsis.",
      "ref": "Postoperative complications (OPSI), p. 1231; Summary box 70.3"
@@ -7428,11 +7461,11 @@
      "stem": "",
      "ask": "When is the risk of overwhelming postsplenectomy sepsis greatest?",
      "options": [
-      "Only in the first postoperative week",
-      "Within the first 2–3 years after splenectomy",
-      "10–20 years after splenectomy",
-      "Only after the age of 60",
-      "It is the same at all times"
+      "In the first postoperative week",
+      "In the first 2–3 years after surgery",
+      "From 10 to 20 years after surgery",
+      "After the age of 60 years",
+      "At the same level throughout life"
      ],
      "answer": 1,
      "exp": [
@@ -7479,11 +7512,11 @@
       }
      ],
      "why": [
-      "The risk extends far beyond the first week.",
+      "Sepsis in the first week usually comes from the chest, the wound or a subphrenic collection.",
       "Correct. First 2–3 years.",
       "The risk is lifelong, but highest early.",
-      "Not age-specific in this way.",
-      "Highest early."
+      "Age matters in the other direction: the risk is greater in the **young** patient.",
+      "The risk does last for life, but it is not level: it is highest early."
      ],
      "objective": "OPSI risk is greatest in the first 2–3 years (but lifelong).",
      "beyond": "Not in B&L: the risk is **lifelong**; cases occur decades after splenectomy.",
@@ -7492,7 +7525,7 @@
     {
      "id": "70-10-11",
      "stem": "A 4-year-old girl has a splenectomy for hereditary spherocytosis that is not controlled any other way.",
-     "ask": "According to B&L, until what age should she take daily penicillin?",
+     "ask": "Until what age should she take daily penicillin?",
      "options": [
       "5 years",
       "6 years",
@@ -7546,11 +7579,11 @@
       }
      ],
      "why": [
-      "Too short.",
-      "Too short.",
+      "Five is the age **before** which splenectomy calls for this advice, not the age to stop.",
+      "Six is the age to which elective splenectomy for spherocytosis is usually delayed.",
       "Correct. Splenectomy before 5 years → penicillin until 10.",
       "That applies to **older** children (splenectomy after 5).",
-      "Not B&L's rule for young children."
+      "The first 2–3 years carry the greatest risk, which guides prophylaxis in adults; a young child needs longer."
      ],
      "objective": "Splenectomy < 5 y: penicillin until 10; older children: until at least 16.",
      "beyond": "Not in B&L: UK guidance (BSH 2011, Green Book) offers lifelong prophylaxis to high-risk patients and at least 1–2 years after splenectomy to all, plus a supply of **standby** antibiotics to start at the first sign of fever.",
@@ -7559,13 +7592,13 @@
     {
      "id": "70-10-12",
      "stem": "",
-     "ask": "For a child splenectomised after the age of 5, until what age does B&L advise antibiotic prophylaxis?",
+     "ask": "For a child splenectomised after the age of 5, until at least what age is antibiotic prophylaxis advised?",
      "options": [
-      "Until age 10",
-      "For 6 months only",
-      "Until age 21",
-      "Until at least age 16",
-      "None is needed"
+      "Age 10",
+      "Age 12",
+      "Age 21",
+      "Age 16",
+      "Age 6"
      ],
      "answer": 3,
      "exp": [
@@ -7613,10 +7646,10 @@
      ],
      "why": [
       "That is for children splenectomised **before 5**.",
-      "Far too short.",
-      "Not B&L's figure.",
+      "Twelve is not a stopping point; the child would lose cover while still in the higher-risk age group.",
+      "By 21 the decision depends on the time since splenectomy and immune status, not on childhood age limits.",
       "Correct. At least until 16.",
-      "Prophylaxis is advised."
+      "Six is the age to which elective splenectomy for spherocytosis is delayed, so it cannot be the age to stop."
      ],
      "objective": "Older children: prophylaxis until at least 16; immunocompromised patients: always.",
      "ref": "Postoperative complications (OPSI), p. 1231; Summary box 70.3"
@@ -7624,7 +7657,7 @@
     {
      "id": "70-10-13",
      "stem": "An asplenic 30-year-old man presents with fever and rigors. He has a documented anaphylactic allergy to both penicillins and cephalosporins.",
-     "ask": "Which intravenous antibiotic does B&L name for this situation?",
+     "ask": "Which intravenous antibiotic is suitable for him?",
      "options": [
       "Ceftriaxone",
       "Co-amoxiclav",
@@ -7690,13 +7723,13 @@
     {
      "id": "70-10-14",
      "stem": "",
-     "ask": "How often does B&L say the pneumococcal and meningococcal C vaccines, and the Hib vaccine, should be repeated after splenectomy?",
+     "ask": "After splenectomy, how often should the pneumococcal, meningococcal C and Hib vaccines be repeated?",
      "options": [
       "Pneumococcus and MenC every 5 years; Hib every 10 years",
-      "Pneumococcus and MenC every year; Hib never",
+      "Pneumococcus and MenC every year; Hib every 5 years",
       "All three every 10 years",
       "Pneumococcus every 10 years; MenC and Hib every 5 years",
-      "None needs repeating"
+      "Pneumococcus once only; MenC and Hib every 5 years"
      ],
      "answer": 0,
      "exp": [
@@ -7743,11 +7776,11 @@
       }
      ],
      "why": [
-      "Correct.",
-      "Not B&L's intervals.",
-      "Not B&L's intervals.",
+      "Correct. Influenza vaccine is given every year.",
+      "Every year is the interval for **influenza** vaccine.",
+      "Ten years is right for **Hib** only; the other two are repeated twice as often.",
       "Swapped.",
-      "B&L advises boosters."
+      "Pneumococcal antibody levels fall with time, so a single dose is not enough."
      ],
      "objective": "Pneumococcus + MenC every 5 years; Hib every 10 years; influenza yearly.",
      "beyond": "**B&L vs current UK schedule (Green Book, updated):** asplenic patients now get a **conjugate pneumococcal vaccine (PCV13/PCV20)** ± PPV23, **MenACWY** and **MenB** (not MenC alone), a **Hib/MenC** dose, and yearly influenza. Routine 5-yearly PPV23 boosters are given only to some patients. Follow local schedules in practice; give B&L's intervals in a B&L exam.",
@@ -7821,13 +7854,13 @@
     {
      "id": "70-10-16",
      "stem": "",
-     "ask": "Which statement about vaccine age limits does B&L give?",
+     "ask": "What are the age limits for pneumococcal and Hib vaccination in asplenic patients?",
      "options": [
-      "Pneumococcal vaccine only under 2 years",
-      "Hib vaccine only over 16 years; pneumococcal at any age",
-      "Neither vaccine can be given to children",
-      "Both only over 65 years",
-      "Pneumococcal vaccine is recommended in patients over 2 years; Hib irrespective of age"
+      "Pneumococcal under 2 years; Hib at any age",
+      "Pneumococcal at any age; Hib over 2 years",
+      "Pneumococcal over 2 years; Hib over 16 years",
+      "Pneumococcal over 65 years; Hib at any age",
+      "Pneumococcal over 2 years; Hib at any age"
      ],
      "answer": 4,
      "exp": [
@@ -7836,11 +7869,11 @@
       }
      ],
      "why": [
-      "Reversed.",
-      "Reversed and wrong.",
-      "Children should be vaccinated.",
-      "Not B&L's limits.",
-      "Correct."
+      "The pneumococcal limit is reversed: under 2 years the response to polysaccharide vaccine is poor.",
+      "Swapped: the 2-year limit belongs to the pneumococcal vaccine.",
+      "The pneumococcal half is right, but Hib has no age limit; it is even part of infant schedules.",
+      "Age 65 is when some countries offer the vaccine to healthy adults; asplenic patients need it at any age over 2.",
+      "Correct. Pneumococcal vaccine is recommended over the age of 2 years, and Hib irrespective of age."
      ],
      "objective": "Pneumococcal (polysaccharide) vaccine > 2 years; Hib at any age.",
      "beyond": "Not in B&L: the 2-year limit applies to the **polysaccharide** pneumococcal vaccine (PPV23), which works poorly in young children. **Conjugate** vaccines (PCV13/15/20) work from infancy and are part of routine childhood schedules.",
@@ -7849,7 +7882,7 @@
     {
      "id": "70-10-17",
      "stem": "A 45-year-old woman who had a splenectomy for trauma 6 years ago is bitten on the hand by her dog. Two days later she is septic with purpura and shock.",
-     "ask": "Which organism does B&L link with this presentation?",
+     "ask": "Which organism is most likely?",
      "options": [
       "Pasteurella multocida",
       "Capnocytophaga canimorsus",
@@ -7902,9 +7935,9 @@
       }
      ],
      "why": [
-      "*Pasteurella* is the commonest cat and dog bite pathogen, but B&L names *Capnocytophaga* for OPSI.",
-      "Correct. *Capnocytophaga canimorsus*.",
-      "Causes bite infections but is not the OPSI organism B&L names.",
+      "Pasteurella is the commonest cat and dog bite pathogen, but it typically causes rapid local cellulitis, not fulminant sepsis with purpura.",
+      "Correct. Capnocytophaga canimorsus.",
+      "S. aureus infects bite wounds, but fulminant sepsis in an asplenic patient after a dog bite points elsewhere.",
       "Causes tetanus (spasms), not septic shock with purpura.",
       "Causes encephalitis after a long incubation."
      ],
@@ -7915,13 +7948,13 @@
     {
      "id": "70-10-18",
      "stem": "A 22-year-old man has had an emergency splenectomy for a grade 5 splenic injury. He is recovering well, and vaccination is planned before discharge.",
-     "ask": "What does B&L say about vaccination after splenectomy?",
+     "ask": "What protection can he expect from vaccination now?",
      "options": [
-      "Antibody levels are protective in most patients, but are less than 50% of those achieved with an intact spleen, and protection is not guaranteed",
-      "It is useless and should not be given",
-      "It gives better antibody levels than vaccination before splenectomy",
-      "It is protective in every case, so antibiotics are unnecessary",
-      "It must wait 1 year after surgery"
+      "Protective levels in most, but lower than with a spleen",
+      "No useful response, as the spleen has been removed",
+      "Higher levels than with vaccination before surgery",
+      "Full protection, so antibiotics are not needed",
+      "A useful response only if given a year after surgery"
      ],
      "answer": 0,
      "exp": [
@@ -7968,11 +8001,11 @@
       }
      ],
      "why": [
-      "Correct.",
+      "Correct. Levels are less than 50% of those achieved with an intact spleen, and protection is not guaranteed.",
       "It protects most patients.",
       "The opposite: responses are lower without a spleen.",
       "Protection is not guaranteed; prophylaxis and education still matter.",
-      "B&L advises giving it before discharge."
+      "Waiting a year leaves him unprotected when the risk is highest; vaccines can be given before discharge."
      ],
      "objective": "Post-trauma splenectomy vaccination protects most, but antibody levels are < 50% of pre-splenectomy and protection is not guaranteed.",
      "beyond": "Not in B&L: some guidelines prefer vaccinating about 14 days after emergency splenectomy, when immune responses have recovered from surgery, or before discharge if follow-up is unlikely.",
@@ -7981,13 +8014,13 @@
     {
      "id": "70-10-19",
      "stem": "",
-     "ask": "Which statement appears in B&L's Summary box 70.3 on splenectomy?",
+     "ask": "Which statement about preventing overwhelming postsplenectomy infection is correct?",
      "options": [
-      "Postsplenectomy infection is a theoretical risk only",
-      "Splenectomy should be done whenever the spleen is enlarged",
-      "Routine drains and thromboprophylaxis for all",
-      "Remember preoperative immunisation; prophylactic antibiotics in children and immunocompromised adults; OPSI is a real clinical danger; consider splenic conservation",
-      "Vaccines are only needed for children"
+      "It is a theoretical risk, so prevention is optional",
+      "Vaccination alone is enough, as protection is complete",
+      "Antibiotics alone are enough, as vaccines do not work",
+      "Most cases are avoidable with combined prevention",
+      "Children need prevention, but healthy adults do not"
      ],
      "answer": 3,
      "exp": [
@@ -8004,16 +8037,17 @@
       }
      ],
      "why": [
-      "B&L calls it a **real clinical danger**.",
-      "Few causes of splenomegaly need splenectomy.",
-      "B&L says no drain is needed, and the value of thromboprophylaxis is unproven.",
-      "Correct. This is Summary box 70.3.",
-      "Vaccines are for all asplenic patients."
+      "It is a **real clinical danger**, with rapid and often fatal sepsis.",
+      "Vaccines do not protect everyone, so antibiotics, education and early treatment are also needed.",
+      "Vaccines give protective antibody levels in most patients, even after splenectomy; the two are used together.",
+      "Correct. Immunisation, antibiotic prophylaxis, education and prompt treatment of infection work together.",
+      "Adults are also at risk and need vaccines; it is only the length of antibiotic prophylaxis that is less well defined in adults."
      ],
-     "objective": "Summary box 70.3: immunise before surgery, antibiotic prophylaxis, OPSI is real, conserve the spleen.",
+     "objective": "Prevent OPSI: immunise before surgery, antibiotic prophylaxis, education, prompt treatment; conserve the spleen when you can.",
      "ref": "Postoperative complications (OPSI), p. 1231; Summary box 70.3"
     }
-   ]
+   ],
+   "pdf": "12-13"
   }
  ]
 }

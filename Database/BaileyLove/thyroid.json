@@ -852,7 +852,7 @@
       "Correct. The right nerve recurs around the subclavian artery, which is higher than the aortic arch, so it has less distance to reach the tracheo-oesophageal groove and runs more obliquely.",
       "This describes the **left** nerve (it recurs around the aortic arch and has more distance), which is why the left nerve runs in a more medial plane.",
       "Only about **2%** of right nerves are non-recurrent, so this cannot explain the usual oblique course.",
-      "Not B&L's explanation.",
+      "The inferior parathyroid is a small, mobile gland lying in front of the plane of the nerve; it cannot push the nerve into a new course. The obliquity comes from where the nerve loops.",
       "The RLN–inferior thyroid artery relationship is variable (the nerve is often behind the artery, about 70%), and it does not explain obliquity."
      ],
      "objective": "Right RLN: short distance from the subclavian → oblique course; left: long course → medial in the TO groove.",
@@ -861,13 +861,13 @@
     {
      "id": "55-1-20",
      "stem": "",
-     "ask": "What proportion of recurrent laryngeal nerves are non-recurrent, and on which side?",
+     "ask": "On which side is a non-recurrent laryngeal nerve usually found, and how does it reach the larynx?",
      "options": [
-      "About 2%, on the right",
-      "About 2%, on the left",
-      "About 10%, on the right",
-      "About 20%, on either side",
-      "About 5%, on the right"
+      "On the right, entering from above",
+      "On the left, entering from above",
+      "On the right, entering from below",
+      "On the left, entering from below",
+      "On either side equally, entering from above"
      ],
      "answer": 0,
      "exp": [
@@ -876,13 +876,13 @@
       }
      ],
      "why": [
-      "Correct. About 2%, right side.",
-      "A left non-recurrent nerve is extremely rare; B&L's figure refers to the right.",
-      "Overstates the frequency.",
-      "Wrong frequency and side.",
-      "Overstates the frequency: B&L gives about **2%**, on the right."
+      "Correct. About **2%** of right nerves are non-recurrent: they leave the vagus in the neck and enter the larynx from above.",
+      "Right route, wrong side: the left nerve has to loop around the aortic arch, so a left non-recurrent nerve is extremely rare.",
+      "Entering from below is what a normal **recurrent** nerve does, after looping around the subclavian artery.",
+      "This describes the normal left recurrent nerve, ascending in the tracheo-oesophageal groove.",
+      "The anomaly is a right-sided one, because it goes with an abnormal right subclavian artery."
      ],
-     "objective": "Non-recurrent laryngeal nerve: ~2%, right side; enters the larynx from above.",
+     "objective": "Non-recurrent laryngeal nerve: right side (about 2%), enters the larynx from above.",
      "beyond": "A right non-recurrent nerve is associated with an aberrant right subclavian artery (arteria lusoria) arising from the aortic arch distal to the left subclavian. A left non-recurrent nerve needs a right-sided arch with situs inversus and is far rarer (around 0.04%). Most modern series report a right non-recurrent nerve in about **0.5–1%** of patients, so B&L's 2% is at the high end; for a B&L-based exam give 2%.",
      "ref": "Surgical anatomy, p. 851; Surgical technique, p. 863"
     },
@@ -1043,16 +1043,17 @@
       }
      ],
      "why": [
-      "True: B&L names this site.",
-      "True: B&L names this site.",
+      "True site: the nerve ascends in the groove between trachea and oesophagus, in a more medial plane on the left.",
+      "True: the nerve forms one side of the triangle; the carotid artery and the inferior thyroid artery form the other two.",
       "True: its entry point into the larynx.",
-      "True: B&L names this site.",
+      "True: the nerve normally lies under this most posterolateral part of the lobe, so it comes into view as the lobe is lifted.",
       "Correct answer (NOT a site). The RLN is never lateral to the IJV; the **vagus** lies in the carotid sheath between the IJV and carotid artery."
      ],
      "objective": "RLN: TO groove / Beahrs' triangle, cricothyroid joint, under the tubercle of Zuckerkandl.",
      "ref": "Surgical anatomy, p. 852; Surgical technique, p. 863"
     }
-   ]
+   ],
+   "pdf": "1-3"
   },
   {
    "id": "s2",
@@ -1065,7 +1066,7 @@
      "ask": "Which sequence correctly lists the steps of thyroid hormone synthesis?",
      "options": [
       "Oxidation of iodide → trapping → coupling → binding to tyrosine",
-      "Trapping of iodide → oxidation to iodine → binding to tyrosine → coupling of iodotyrosines",
+      "Trapping of iodide → oxidation to iodine → binding to tyrosine → coupling",
       "Trapping of iodide → binding to tyrosine → oxidation → coupling",
       "Binding to tyrosine → trapping → coupling → oxidation",
       "Trapping of iodine → reduction to iodide → coupling → binding to thyroglobulin"
@@ -1107,7 +1108,7 @@
       "TSH-receptor antibodies split them off thyroglobulin within the colloid",
       "C cells cleave them from calcitonin",
       "They are released bound to thyroglobulin, which is cleaved in the liver",
-      "The thyroglobulin complex is resorbed into the follicular cell and broken down, liberating T3 and T4"
+      "The thyroglobulin complex is resorbed into the follicular cell and broken down"
      ],
      "answer": 4,
      "exp": [
@@ -1144,9 +1145,9 @@
       }
      ],
      "why": [
-      "True carrier (named by B&L).",
-      "True carrier (named by B&L).",
-      "True carrier (named by B&L).",
+      "True carrier: albumin binds the hormones loosely but is present in large amounts.",
+      "True carrier: TBG is the main, high-affinity binding protein for T4.",
+      "True carrier: TBPA (now called transthyretin) carries a smaller share of T4.",
       "Correct (NOT a carrier). Thyroglobulin is the intrafollicular storage protein, and in serum it is used as a tumour marker.",
       "Thyroglobulin is not a serum carrier."
      ],
@@ -1157,13 +1158,13 @@
     {
      "id": "55-2-4",
      "stem": "",
-     "ask": "What proportion of total circulating T3 and T4, respectively, is unbound (free)?",
+     "ask": "Which circulating fraction of T3 and T4 produces their metabolic effects?",
      "options": [
-      "3% and 0.3%",
-      "0.3% and 0.03%",
-      "0.03% and 0.3%",
-      "30% and 3%",
-      "0.3% and 0.3%"
+      "The fraction bound to TBG",
+      "The small unbound fraction",
+      "The fraction bound to albumin",
+      "The fraction bound to prealbumin",
+      "The bound and unbound fractions together"
      ],
      "answer": 1,
      "fixedOrder": true,
@@ -1173,13 +1174,13 @@
       }
      ],
      "why": [
-      "Ten times too high.",
-      "Correct. Free T3 0.3%, free T4 0.03%.",
-      "The swap: T4, not T3, has the smaller free fraction.",
-      "Far too high.",
-      "The fractions differ tenfold."
+      "TBG-bound hormone is the largest circulating **reservoir**, but it cannot enter cells while bound.",
+      "Correct. Only free hormone is biologically active: about 0.3% of T3 and 0.03% of T4.",
+      "Albumin-bound hormone is a loosely held reserve; it acts only after it is released.",
+      "Prealbumin (transthyretin) is another transport protein; hormone bound to it is inactive.",
+      "This is what a **total** T3 or T4 assay measures. It changes with binding protein levels, which is why free hormone is measured."
      ],
-     "objective": "Free fractions: T3 0.3%, T4 0.03%; only the free hormone is active.",
+     "objective": "Only free T3 (0.3%) and free T4 (0.03%) are active; the rest is a bound reservoir.",
      "ref": "Physiology (Thyroxine), p. 852"
     },
     {
@@ -1229,7 +1230,7 @@
      ],
      "why": [
       "Too fast for both: B&L gives T3 within a few hours and T4 over 4–14 days.",
-      "The swap trap.",
+      "This swaps the two hormones: the slow, 4–14 day action belongs to **T4**, and T3 is the quick one.",
       "T4 is much slower.",
       "Correct.",
       "Too slow for both: B&L gives T3 within a few hours and T4 over 4–14 days."
@@ -1283,9 +1284,9 @@
      ],
      "why": [
       "4–14 days is how long **T4** takes to act.",
-      "The swap trap.",
+      "This swaps the two: 1.5–3 hours is the action of **TSH**; the antibodies last 16–24 hours.",
       "Correct. TRAbs 16–24 h; TSH 1.5–3 h.",
-      "Not B&L's figures.",
+      "Both are too short. TSH itself acts for 1.5–3 hours, and the antibodies outlast it several-fold, which is why stimulation in Graves' disease is prolonged.",
       "TRAbs act far longer."
      ],
      "objective": "TRAbs (IgG) act 16–24 h vs TSH 1.5–3 h.",
@@ -1726,8 +1727,8 @@
      "why": [
       "The numbers are swapped between the two antibodies.",
       "Correct.",
-      "Too low.",
-      "Too high.",
+      "One-tenth of each cut-off. Low levels like these are common in healthy people and would over-diagnose autoimmune thyroiditis.",
+      "Ten times each cut-off. Waiting for such levels would miss many patients with genuine autoimmune thyroiditis.",
       "B&L gives thresholds; low levels are not considered significant."
      ],
      "objective": "Significant: TPO Ab > 25 U/mL; anti-Tg > 1:100.",
@@ -1764,13 +1765,13 @@
     {
      "id": "55-2-19",
      "stem": "",
-     "ask": "Autoimmune thyroiditis may be associated with which thyroid functional state(s)?",
+     "ask": "Which thyroid functional states may accompany autoimmune thyroiditis?",
      "options": [
-      "Thyroid failure only",
-      "Thyrotoxicosis only",
-      "Euthyroid goitre only",
+      "Failure, but neither toxicity nor a euthyroid goitre",
+      "Toxicity or failure, but not a euthyroid goitre",
+      "Toxicity or a euthyroid goitre, but not failure",
       "Toxicity, failure or a euthyroid goitre",
-      "Thyroid failure or euthyroid goitre, but never toxicity"
+      "Failure or a euthyroid goitre, but not toxicity"
      ],
      "answer": 3,
      "fixedOrder": true,
@@ -1780,11 +1781,11 @@
       }
      ],
      "why": [
-      "Failure is common but not the only state.",
-      "Toxicity is only one possibility.",
-      "Only one possibility.",
+      "Failure is the usual end result, but some patients are toxic at first and many simply have a euthyroid goitre.",
+      "Leaves out the euthyroid goitre, a common way for the disease to be found.",
+      "Leaves out failure, the best-known outcome as the gland is destroyed.",
       "Correct.",
-      "B&L includes toxicity."
+      "Leaves out toxicity, which some patients have, often early in the disease."
      ],
      "objective": "Autoimmune thyroiditis can be toxic, hypothyroid or euthyroid.",
      "ref": "Thyroid autoantibodies, p. 852"
@@ -1831,6 +1832,9 @@
      "answer": 0,
      "exp": [
       {
+       "p": "Essential tests are those that change management in every patient: **TSH** shows function (T3 and T4 follow if it is abnormal), **autoantibodies** show whether the cause is autoimmune, and **FNAC** samples a palpable discrete swelling. The optional tests answer a specific question, such as suspected medullary cancer, retrosternal extension or a toxic nodule."
+      },
+      {
        "table": {
         "head": [
          "Summary box 55.1",
@@ -1860,7 +1864,7 @@
      "why": [
       "Correct. Essential: TSH (± T3/T4), autoantibodies, FNAC of palpable discrete swellings.",
       "Optional (CEA is an alternative screen for medullary cancer).",
-      "Optional.",
+      "Optional: a useful baseline when parathyroid disease is suspected or thyroid surgery is planned, but it says nothing about the thyroid itself.",
       "Optional, only when a discrete swelling and toxicity coexist.",
       "Optional, for known cancer, some reoperations and some retrosternal goitres."
      ],
@@ -2027,7 +2031,8 @@
      "objective": "CXR/thoracic inlet: tracheal deviation or retrosternal goitre.",
      "ref": "Summary box 55.1, p. 853"
     }
-   ]
+   ],
+   "pdf": "3-4"
   },
   {
    "id": "s3",
@@ -2395,7 +2400,7 @@
       }
      ],
      "why": [
-      "The swap trap.",
+      "This swaps the two tests: MRI is the better one for **prevertebral fascia**, and contrast-enhanced CT for the **airway**.",
       "Correct.",
       "Ultrasound sees the airway poorly, and PET is for recurrent non-iodine-avid disease.",
       "Isotope scans show function, not invasion.",
@@ -2469,11 +2474,11 @@
      "stem": "",
      "ask": "Why is routine isotope scanning inappropriate for distinguishing benign from malignant thyroid lesions?",
      "options": [
-      "About 20% of cold swellings are benign; about 50% of warm swellings are malignant",
-      "About 80% of cold swellings are malignant; warm swellings are never malignant",
-      "About 80% of cold swellings are benign; about 5% of warm swellings are malignant",
-      "About 5% of cold swellings are benign; warm swellings are always benign",
-      "Isotope scans cannot show nodules smaller than 4 cm in diameter"
+      "Most cold swellings are malignant, and few warm swellings are benign",
+      "Most cold swellings are malignant, but warm swellings are benign",
+      "Most cold swellings are benign, and some warm swellings are malignant",
+      "Most cold swellings are benign, and most warm swellings are malignant",
+      "Cold and warm swellings carry an equal risk of malignancy"
      ],
      "answer": 2,
      "exp": [
@@ -2482,13 +2487,13 @@
       }
      ],
      "why": [
-      "Reverses the figures: 80% of cold swellings are benign and about 5% of warm swellings are malignant.",
-      "Reversed: most cold swellings (80%) are **benign**, and some (about 5%) warm swellings **are** malignant.",
-      "Correct. The majority (80%) of cold swellings are benign and some (5%) functioning or warm swellings are malignant.",
-      "Most cold swellings (80%) are benign, and about 5% of warm swellings are malignant.",
-      "Size is not B&L's reason; the problem is that uptake does not separate benign from malignant."
+      "Both halves are wrong: about 80% of cold swellings are **benign**, and only about 5% of warm swellings are malignant.",
+      "This is the common misconception that the scan sorts nodules neatly. Most cold swellings are benign, and a warm scan does not fully exclude cancer.",
+      "Correct. About **80%** of cold swellings are benign and about **5%** of warm (functioning) swellings are malignant, so uptake cannot settle the question.",
+      "The first half is right, but only about 5% of warm swellings are malignant, not most.",
+      "Cold swellings do carry a higher risk (about 20% against 5%), but the overlap is too great for the scan to be useful."
      ],
-     "objective": "Isotope scan is poor for malignancy: 80% of cold benign; 5% of warm malignant.",
+     "objective": "Cold does not mean cancer (80% benign) and warm does not exclude it (5% malignant): do not use isotope scans to look for malignancy.",
      "ref": "Isotope scanning, p. 854"
     },
     {
@@ -2888,7 +2893,8 @@
      "ref": "Table 55.2, p. 855; Table 55.4, p. 860",
      "beyond": "Current UK reporting (RCPath 2016) splits Thy3 into Thy3a (atypia: usually repeat FNAC) and Thy3f (follicular neoplasm: diagnostic hemithyroidectomy); B&L treats Thy3 as a single operative category."
     }
-   ]
+   ],
+   "pdf": "4-6"
   },
   {
    "id": "s4",
@@ -2909,7 +2915,7 @@
      "answer": 0,
      "exp": [
       {
-       "p": "B&L: '**The normal thyroid gland is impalpable.**' The term **goitre** (Latin *guttur*, throat) describes generalised enlargement of the gland."
+       "p": "B&L: '**The normal thyroid gland is impalpable.**' The term **goitre** (Latin guttur, throat) describes generalised enlargement of the gland."
       }
      ],
      "why": [
@@ -3242,6 +3248,9 @@
      "answer": 2,
      "exp": [
       {
+       "p": "The classification sorts swellings by cause: **simple** (euthyroid), **toxic**, **neoplastic** and **inflammatory** (autoimmune, granulomatous, fibrosing, infective). **Amyloid** is a deposit of abnormal protein in the gland; it is none of these, so it stands alone under 'Other'."
+      },
+      {
        "table": {
         "head": [
          "Group (Table 55.3)",
@@ -3423,7 +3432,7 @@
       "Correct.",
       "Ten times too high.",
       "Far too high; such amounts are goitrogenic.",
-      "Far too high."
+      "Over 300 times the requirement. Milligram doses like this are pharmacological: large amounts of iodide inhibit organic binding and can themselves cause a goitre."
      ],
      "objective": "Iodine requirement ≈ 0.1–0.15 mg (100–150 µg) per day.",
      "beyond": "WHO recommends about 150 µg/day for adults and 250 µg/day in pregnancy and lactation. Pakistan's northern mountain areas (Himalaya, Karakoram, Hindu Kush) have historically been severely iodine deficient; universal salt iodisation is the public-health measure.",
@@ -3447,7 +3456,7 @@
       }
      ],
      "why": [
-      "Not B&L's explanation.",
+      "Altitude itself is not the cause: lowland areas whose water comes from distant mountains also have endemic goitre. Hypoxia stimulates erythropoietin, not TSH.",
       "Calcium is goitrogenic (chalk/limestone areas such as Derbyshire, southern Ireland), but low iodide is the general explanation.",
       "Brassicas are goitrogens but not the explanation of endemic mountain goitre.",
       "Correct.",
@@ -3786,7 +3795,8 @@
      "objective": "Goitrogens: brassicas, PAS, antithyroid drugs, perchlorates, large-dose iodide; thyroxine is not.",
      "ref": "Goitrogens, p. 856; Prevention and treatment, p. 857"
     }
-   ]
+   ],
+   "pdf": "6-7"
   },
   {
    "id": "s5",
@@ -3843,6 +3853,9 @@
      "answer": 0,
      "exp": [
       {
+       "p": "While stimulation is **constant**, every lobule behaves alike and the goitre is diffuse with uniform iodine uptake. When stimulation **rises and falls**, some lobules stay active while others become inactive. This patchy pattern is the step that leads on to nodules."
+      },
+      {
        "list": [
         "**Persistent stimulation → diffuse hyperplasia**: all lobules active, **uniform** iodine uptake (diffuse hyperplastic goitre; may persist but is **reversible** if stimulation ceases).",
         "**Fluctuating stimulation → mixed pattern** of active and inactive lobules.",
@@ -3875,6 +3888,9 @@
      ],
      "answer": 3,
      "exp": [
+      {
+       "p": "Active lobules become more vascular and hyperplastic until they **bleed**. The bleed causes **central necrosis**, leaving a rind of active follicles. Necrotic lobules then **coalesce** into nodules filled with iodine-free colloid or with new but inactive follicles. Repetition of this cycle gives a multinodular goitre."
+      },
       {
        "list": [
         "**Persistent stimulation → diffuse hyperplasia**: all lobules active, **uniform** iodine uptake (diffuse hyperplastic goitre; may persist but is **reversible** if stimulation ceases).",
@@ -4093,11 +4109,11 @@
      "stem": "",
      "ask": "A thyroid with only one macroscopic nodule may still be part of a nodular goitre. Why?",
      "options": [
-      "The single nodule is always a follicular adenoma",
-      "Clinically solitary nodules are always malignant",
+      "The single nodule is usually a follicular adenoma",
+      "A clinically solitary nodule is usually malignant",
       "The opposite lobe is usually congenitally absent",
       "Microscopic nodularity is present throughout",
-      "Nodular goitre always contains a single nodule"
+      "The other nodules have already regressed completely"
      ],
      "answer": 3,
      "exp": [
@@ -4110,11 +4126,11 @@
       }
      ],
      "why": [
-      "Not necessarily an adenoma; it may be a hyperplastic or colloid nodule.",
+      "An adenoma is a separate neoplasm in an otherwise normal gland; here the nodule is part of a gland-wide nodular process.",
       "Only about 15% of isolated swellings are malignant (p. 858).",
       "Lobar agenesis is rare and is not the explanation.",
       "Correct. Occasionally only one macroscopic nodule is found, but microscopic changes are present throughout the gland: one form of clinically solitary nodule.",
-      "Nodules in a nodular goitre are usually **multiple**."
+      "Nodular change does not vanish from the rest of the gland: benign nodules may shrink, but the nodular stage is irreversible."
      ],
      "objective": "A clinically solitary nodule can be the one visible nodule of a microscopically nodular gland.",
      "ref": "Nodular goitre, p. 856"
@@ -4169,7 +4185,7 @@
       "Puberty is when the sporadic **diffuse** goitre appears.",
       "Correct.",
       "This is when patients often **notice** the goitre, not when nodules form.",
-      "Not B&L's figure."
+      "By then the goitre is long established. Pressure symptoms may first appear at this age, but the nodules formed decades earlier."
      ],
      "objective": "Sporadic goitre: nodules at 20–30 years; often noticed only in the late 40s–50s.",
      "ref": "Nodular goitre, p. 856"
@@ -4220,10 +4236,10 @@
       }
      ],
      "why": [
-      "A usual feature.",
-      "A usual feature.",
-      "A usual feature.",
-      "A usual feature.",
+      "True: normal thyroid function is what 'simple' means.",
+      "True: hardness and irregularity are unusual and come from calcification, which can simulate carcinoma.",
+      "True: sudden pain suggests haemorrhage into a nodule.",
+      "True: the gland is bound to the larynx and trachea by pretracheal fascia, so it rises when they do.",
       "Correct (NOT usual). A simple goitre moves freely on swallowing; fixity suggests invasion (malignancy or Riedel's)."
      ],
      "objective": "Simple nodular goitre: euthyroid, smooth firm nodules, painless, mobile on swallowing.",
@@ -4388,6 +4404,9 @@
      "answer": 1,
      "exp": [
       {
+       "p": "A large goitre usually narrows the trachea **slowly**, by displacement or by compression from retrosternal extension. Obstruction becomes **acute** when a nodule already wedged in the rigid ring of the thoracic inlet suddenly swells with **haemorrhage**: there is no room for it to expand except against the trachea."
+      },
+      {
        "table": {
         "head": [
          "Complication",
@@ -4427,17 +4446,20 @@
     {
      "id": "55-5-19",
      "stem": "",
-     "ask": "How often do transient episodes of mild hyperthyroidism (secondary thyrotoxicosis) occur in patients with simple nodular goitre?",
+     "ask": "What form does hyperthyroidism usually take when it complicates a simple nodular goitre?",
      "options": [
-      "Up to 3%",
-      "Up to 10%",
-      "Up to 30%",
-      "Up to 60%",
-      "Up to 90%"
+      "Severe toxicity needing urgent control",
+      "Sustained toxicity with marked eye signs",
+      "Transient episodes of mild toxicity",
+      "Toxicity driven by receptor antibodies",
+      "Toxicity that follows iodine deficiency"
      ],
      "answer": 2,
      "fixedOrder": true,
      "exp": [
+      {
+       "p": "Toxicity that develops in a goitre already present for years is **secondary thyrotoxicosis**. In simple nodular goitre it is common but usually **mild and transient** (up to 30% of patients), which is why thyroid function is checked in every patient with a goitre."
+      },
       {
        "table": {
         "head": [
@@ -4466,13 +4488,13 @@
       }
      ],
      "why": [
-      "Too low.",
-      "Too low.",
-      "Correct.",
-      "Too high.",
-      "Too high."
+      "Severe toxicity (thyrotoxic crisis) is a rare event, seen when a toxic patient has surgery without adequate preparation.",
+      "Eye signs belong to **Graves' disease** (primary thyrotoxicosis); they are very infrequent with nodular goitre.",
+      "Correct. Transient episodes of mild hyperthyroidism are common, occurring in up to **30%** of patients.",
+      "TSH-receptor antibodies drive **Graves' disease**. In nodular goitre the toxicity comes from autonomous thyroid tissue.",
+      "Iodine deficiency causes the goitre; it lowers hormone production. It is a sudden iodine **load** that can provoke toxicity in such a gland."
      ],
-     "objective": "Secondary thyrotoxicosis: transient mild episodes in up to 30%.",
+     "objective": "Secondary thyrotoxicosis in nodular goitre: common (up to 30%), usually mild and transient.",
      "ref": "Secondary thyrotoxicosis, p. 857"
     },
     {
@@ -4529,7 +4551,8 @@
      "beyond": "Papillary carcinoma predominates where iodine intake is adequate or high; iodine supplementation programmes shift the ratio towards papillary and away from follicular and anaplastic types.",
      "ref": "Carcinoma, p. 857; Aetiology of malignant tumours, p. 867"
     }
-   ]
+   ],
+   "pdf": "7-8"
   },
   {
    "id": "s6",
@@ -4597,10 +4620,10 @@
      "stem": "",
      "ask": "What is the natural course of benign thyroid nodules?",
      "options": [
-      "Almost all enlarge steadily",
+      "Most enlarge steadily over 10 years",
       "They disappear completely on thyroxine therapy",
-      "All become toxic within 10 years",
-      "About 50% become malignant within 10 years",
+      "Most become toxic within 10 years",
+      "About half become malignant within 10 years",
       "More than half regress in size over 10 years"
      ],
      "answer": 4,
@@ -4681,7 +4704,7 @@
       }
      ],
      "why": [
-      "An indication.",
+      "True indication: the risk of malignancy is the strongest reason to operate on a thyroid swelling.",
       "An indication (exclude other causes first).",
       "An indication (cosmetic).",
       "An indication to consider surgery.",
@@ -4744,8 +4767,8 @@
       }
      ],
      "why": [
-      "Too little.",
-      "Too little for B&L's figure.",
+      "Leaving 1 g a side is close to a total thyroidectomy and would not sustain normal function, which is the whole aim of a subtotal operation.",
+      "About 8 g in total is half the traditional remnant; the patient would be more likely to need thyroxine.",
       "Correct.",
       "Close to the whole normal gland (20–25 g).",
       "The weight of a whole normal gland."
@@ -5121,7 +5144,8 @@
      "objective": "Lobectomy/total thyroidectomy also treat incidental carcinoma.",
      "ref": "Prevention and treatment of simple goitre, p. 857"
     }
-   ]
+   ],
+   "pdf": "8-8"
   },
   {
    "id": "s7",
@@ -5131,17 +5155,20 @@
     {
      "id": "55-7-1",
      "stem": "",
-     "ask": "In what proportion of the adult population of the UK and USA are discrete thyroid swellings palpable?",
+     "ask": "How does palpation compare with ultrasound or post-mortem examination in detecting thyroid nodules?",
      "options": [
-      "0.3–0.4%",
-      "3–4%",
-      "15–20%",
-      "30–40%",
-      "50%"
+      "Palpation finds more, and the gap widens with age",
+      "Palpation finds fewer, and the gap widens with age",
+      "Palpation finds fewer, and the gap narrows with age",
+      "Palpation finds as many, and prevalence rises with age",
+      "Palpation finds as many, and prevalence falls with age"
      ],
      "answer": 1,
      "fixedOrder": true,
      "exp": [
+      {
+       "p": "Palpation detects only nodules that are large enough and near enough to the surface. Ultrasound and post-mortem examination show the true frequency of thyroid nodularity, which climbs steadily with age. This is why nodules are so often found by chance on scans done for other reasons."
+      },
       {
        "p": "B&L: discrete thyroid swellings (thyroid nodules) are common and are **palpable in 3–4%** of the adult population in the UK and USA. They are **three to four times more frequent in women** than in men. Ultrasound or post-mortem examination finds many more (Fig 55.12)."
       },
@@ -5151,41 +5178,44 @@
       }
      ],
      "why": [
-      "Too low.",
-      "Correct.",
-      "Too high for palpation.",
-      "Closer to ultrasound/post-mortem detection rates in middle age.",
-      "Approaches the ultrasound/post-mortem rate in older people, not palpation."
+      "The gap does widen with age, but the other way round: palpation is the less sensitive method at every age.",
+      "Correct. Nodules are palpable in only **3–4%** of adults, but by the age of 60 ultrasound or post-mortem examination finds them in over 40%.",
+      "Nodules accumulate with age and most stay small or deep, so the number missed by palpation grows, not shrinks.",
+      "Prevalence does rise with age by both methods, but palpation finds only a small part of what ultrasound shows.",
+      "Prevalence **rises** with age, and palpation misses most nodules."
      ],
-     "objective": "Palpable nodules: 3–4% of adults; 3–4 times commoner in women.",
+     "objective": "Palpable nodules: 3–4% of adults (3–4 times commoner in women); ultrasound finds many more, increasingly with age.",
      "ref": "Clinically discrete swellings, p. 857; Fig 55.12"
     },
     {
      "id": "55-7-2",
      "stem": "",
-     "ask": "Approximately what proportion of clinically discrete thyroid swellings are clinically isolated (rather than dominant)?",
+     "ask": "Why does clinical examination overestimate how often a thyroid swelling is truly isolated?",
      "options": [
-      "30%",
-      "50%",
-      "70%",
-      "90%",
-      "100%"
+      "It mistakes enlarged lymph nodes for thyroid nodules",
+      "It mistakes a prominent isthmus for a thyroid nodule",
+      "It misses impalpable nodules elsewhere in the gland",
+      "It mistakes a diffuse goitre for a single swelling",
+      "It misses the smallest swellings in obese patients"
      ],
      "answer": 2,
      "fixedOrder": true,
      "exp": [
       {
+       "p": "An **isolated** swelling lies in an otherwise normal gland; a **dominant** swelling lies in a gland with other abnormality. The label depends on what the fingers can feel, so a gland with several impalpable nodules is wrongly called isolated."
+      },
+      {
        "p": "B&L: 'About **70%** of discrete thyroid swellings are clinically **isolated** and about **30%** are **dominant**.' But 'the true incidence of isolated swellings is somewhat less than the clinical estimate': clinical classification is subjective and **overestimates** truly isolated swellings, because operation or imaging often finds impalpable nodules elsewhere."
       }
      ],
      "why": [
-      "That is the dominant proportion.",
-      "Not B&L's figure.",
-      "Correct.",
-      "Too high.",
-      "Too high."
+      "Lymph nodes do not move on swallowing as a thyroid swelling does; this would be a wrong diagnosis, not the reason isolated swellings are overcounted.",
+      "The normal gland, including its isthmus, is impalpable, so this is not a common source of error.",
+      "Correct. When such a gland is exposed at operation or imaged, further nodules are often found, so the swelling was really dominant.",
+      "A diffuse goitre is a generalised enlargement and is classified separately from discrete swellings.",
+      "A swelling that is not felt at all is not counted, so this lowers the count of swellings; it does not make them look isolated."
      ],
-     "objective": "Discrete swellings: ~70% isolated, ~30% dominant (clinical estimate overstates 'isolated').",
+     "objective": "About 70% of discrete swellings seem isolated and 30% dominant, but imaging shows that fewer are truly isolated.",
      "ref": "Diagnosis, p. 857"
     },
     {
@@ -5222,16 +5252,19 @@
     {
      "id": "55-7-4",
      "stem": "",
-     "ask": "What proportion of clinically ISOLATED thyroid swellings prove to be malignant, and what proportion are follicular adenomas?",
+     "ask": "What is the order of frequency (commonest first) of the final diagnosis in clinically isolated thyroid swellings?",
      "options": [
-      "5% malignant; 10–15% follicular adenomas",
-      "15% malignant; 70% follicular adenomas",
-      "30–40% malignant; 15% follicular adenomas",
-      "50% malignant; 30–40% follicular adenomas",
-      "15% malignant; 30–40% follicular adenomas"
+      "Follicular adenoma, non-neoplastic lesion, carcinoma",
+      "Follicular adenoma, carcinoma, non-neoplastic lesion",
+      "Carcinoma, follicular adenoma, non-neoplastic lesion",
+      "Non-neoplastic lesion, carcinoma, follicular adenoma",
+      "Non-neoplastic lesion, follicular adenoma, carcinoma"
      ],
      "answer": 4,
      "exp": [
+      {
+       "p": "About **15%** of isolated swellings are malignant and another **30–40%** are follicular adenomas. The rest, roughly half, are **non-neoplastic**. So nearly half of isolated swellings are neoplasms of some kind, which is why each one needs investigation."
+      },
       {
        "table": {
         "head": [
@@ -5260,13 +5293,13 @@
       }
      ],
      "why": [
-      "Too low.",
-      "Too many adenomas; the remainder are non-neoplastic.",
-      "The swap trap.",
-      "Too high.",
-      "Correct."
+      "Adenomas are common (30–40%) but still fewer than the non-neoplastic lesions, which make up about half.",
+      "Puts the largest group last. Colloid degeneration, thyroiditis and cysts together outnumber either type of neoplasm.",
+      "The exact reverse. Carcinoma is the diagnosis to exclude, not the commonest one (about 15%).",
+      "The first place is right, but follicular adenoma (30–40%) is at least twice as common as carcinoma (15%).",
+      "Correct. Non-neoplastic about half, follicular adenoma 30–40%, carcinoma about 15%."
      ],
-     "objective": "Isolated swelling: ~15% malignant, 30–40% follicular adenoma.",
+     "objective": "Isolated swelling: about half non-neoplastic, 30–40% follicular adenoma, 15% malignant.",
      "ref": "Diagnosis, p. 858"
     },
     {
@@ -5314,11 +5347,11 @@
       }
      ],
      "why": [
-      "Non-neoplastic (named).",
-      "Non-neoplastic (named).",
-      "Non-neoplastic (named).",
+      "True non-neoplastic lesion: follicles distended with inactive colloid, as in simple goitre.",
+      "True non-neoplastic lesion: autoimmune inflammation can present as a discrete swelling.",
+      "True non-neoplastic lesion: most cysts follow colloid degeneration, although a cyst with a solid part needs FNAC.",
       "Correct (NOT non-neoplastic). A follicular adenoma is a benign neoplasm.",
-      "A follicular adenoma is a neoplasm."
+      "One of the four is a true tumour, so this cannot be right."
      ],
      "objective": "Non-neoplastic nodules: colloid degeneration, thyroiditis, cysts; follicular adenoma is a neoplasm.",
      "ref": "Diagnosis, p. 858"
@@ -5533,17 +5566,20 @@
     {
      "id": "55-7-9",
      "stem": "",
-     "ask": "What risk of malignancy does the 'rule of 12' give for a generalised thyroid swelling?",
+     "ask": "According to the 'rule of 12', which type of thyroid swelling carries the lowest risk of malignancy?",
      "options": [
-      "0%",
-      "3%",
-      "6%",
-      "12%",
-      "24%"
+      "Isolated cystic swelling",
+      "Generalised swelling",
+      "Dominant solid swelling",
+      "Dominant cystic swelling",
+      "Isolated solid swelling"
      ],
      "answer": 1,
      "fixedOrder": true,
      "exp": [
+      {
+       "p": "The rule starts from 12% and doubles or halves the risk with each feature: **isolated** more than dominant, **solid** more than cystic, **male** more than female. A swelling of the whole gland usually reflects a diffuse benign process, so it sits at the bottom, at about **3%**."
+      },
       {
        "table": {
         "head": [
@@ -5592,13 +5628,13 @@
       }
      ],
      "why": [
-      "Not zero.",
-      "Correct.",
-      "That is a dominant cystic swelling.",
-      "That is an isolated cystic or dominant solid swelling.",
-      "That is an isolated solid swelling."
+      "12%: being cystic halves the risk, but being isolated keeps it well above a generalised swelling.",
+      "Correct. A generalised swelling carries a risk of about 3%.",
+      "12%: a dominant swelling has half the risk of an isolated one, but a solid nodule still needs investigating.",
+      "6%: low, but still twice the risk of a generalised swelling.",
+      "24%: the **highest** of these groups, rising to 48% in a man."
      ],
-     "objective": "Generalised swelling: ~3% malignancy risk (rule of 12).",
+     "objective": "Rule of 12: generalised swelling lowest (3%); isolated solid swelling highest (24%, or 48% in a man).",
      "ref": "Fig 55.13, p. 858"
     },
     {
@@ -5911,7 +5947,8 @@
      "beyond": "Core biopsy (or open/incision biopsy) is particularly valuable for suspected lymphoma, where architecture and flow cytometry are needed to subtype it.",
      "ref": "Core biopsy, p. 859"
     }
-   ]
+   ],
+   "pdf": "8-10"
   },
   {
    "id": "s8",
@@ -5967,10 +6004,10 @@
      ],
      "why": [
       "Correct. The main indication is the risk of neoplasia, which includes follicular adenoma as well as malignant swellings (follicular adenoma and carcinoma cannot be told apart cytologically).",
-      "An indication, but not the main one.",
-      "An indication, but not the main one.",
-      "A toxic adenoma is an indication, but not the main one.",
-      "An indication, but not the main one."
+      "A valid reason to operate, but a matter of choice, considered once cancer has been made unlikely.",
+      "Justifies surgery mainly for large or retrosternal goitres; most discrete swellings are too small to cause pressure.",
+      "A toxic adenoma can be removed or treated with radioiodine, but most patients with a discrete swelling are euthyroid.",
+      "These count in every decision, but they come after the risk of neoplasia has been assessed and explained."
      ],
      "objective": "Main indication: risk of neoplasia (including follicular adenoma).",
      "ref": "Indication for surgery, p. 859; Table 55.4"
@@ -6046,6 +6083,9 @@
      "answer": 1,
      "exp": [
       {
+       "p": "Texture misleads in both directions. A **tense cyst** or a **calcified** benign nodule can feel as hard as a cancer, and many differentiated cancers feel no different from a benign nodule. What raises real suspicion is the **combination** of hardness with an irregular surface and any fixity, because fixity means growth beyond the gland."
+      },
+      {
        "table": {
         "head": [
          "Clinical feature",
@@ -6104,6 +6144,9 @@
      "answer": 2,
      "exp": [
       {
+       "p": "The recurrent laryngeal nerve runs just behind the lobe. Benign swellings displace or stretch it but very rarely stop it working; a **cancer invades** it. So a paralysed cord on the side of a thyroid swelling, suggested by hoarseness and a non-occlusive cough and confirmed by **laryngoscopy**, is almost proof of malignancy."
+      },
+      {
        "table": {
         "head": [
          "Clinical feature",
@@ -6158,7 +6201,7 @@
       "Tuberculous lymphadenitis",
       "Medullary carcinoma",
       "Thyroid lymphoma",
-      "Papillary thyroid carcinoma"
+      "Papillary carcinoma"
      ],
      "answer": 4,
      "exp": [
@@ -6382,8 +6425,8 @@
      ],
      "why": [
       "Listed (clinical suspicion of neoplasia).",
-      "Listed.",
-      "Listed.",
+      "True indication: antithyroid drugs cannot cure an autonomous nodule, so it is removed (or given radioiodine).",
+      "True indication: a patient may choose removal of an unsightly swelling even when it is benign.",
       "Listed (clinical suspicion of neoplasia).",
       "Correct (NOT an indication). Raised autoantibodies point to autoimmune thyroiditis and increase the risk of failure after lobectomy; they are not in Table 55.4."
      ],
@@ -6392,14 +6435,14 @@
     },
     {
      "id": "55-8-9",
-     "stem": "",
-     "ask": "What proportion of clinically isolated thyroid swellings are shown by routine FNAC or ultrasound to be cystic or partly cystic?",
+     "stem": "A clinically isolated thyroid swelling is found on ultrasound to be partly cystic.",
+     "ask": "What does this finding mean?",
      "options": [
-      "Under 5%",
-      "About 10%",
-      "Over 30%",
-      "About 55%",
-      "Over 90%"
+      "An uncommon finding that reliably excludes carcinoma",
+      "A common finding that excludes carcinoma",
+      "A common finding that does not exclude carcinoma",
+      "An uncommon finding that makes carcinoma likely",
+      "A common finding that makes carcinoma likely"
      ],
      "answer": 2,
      "fixedOrder": true,
@@ -6443,13 +6486,13 @@
       }
      ],
      "why": [
-      "Too low.",
-      "Too low.",
-      "Correct.",
-      "55% is the proportion of **cystic swellings** due to colloid degeneration/uncertain aetiology.",
-      "Too high."
+      "Wrong on both counts: over 30% of isolated swellings contain fluid, and papillary carcinoma often forms cysts.",
+      "Common, yes, but only a **purely** cystic nodule is almost certainly benign. A solid part must be sampled.",
+      "Correct. Over **30%** of isolated swellings are cystic or partly cystic, and some 10–15% of cystic follicular swellings are malignant.",
+      "Fluid is found in about a third of isolated swellings, and most of them are benign.",
+      "Most cystic swellings are due to colloid degeneration or involution of an adenoma; malignancy is the minority."
      ],
-     "objective": "> 30% of isolated swellings are cystic or part-cystic.",
+     "objective": "Over 30% of isolated swellings are cystic or partly cystic; any solid element still needs FNAC.",
      "ref": "Thyroid cysts, p. 859"
     },
     {
@@ -6516,13 +6559,13 @@
     {
      "id": "55-8-11",
      "stem": "",
-     "ask": "About what proportion of cystic thyroid swellings result from colloid degeneration or are of uncertain aetiology?",
+     "ask": "Which process is most often responsible for a cystic swelling of the thyroid?",
      "options": [
-      "15%",
-      "30%",
-      "55%",
-      "75%",
-      "95%"
+      "Papillary carcinoma",
+      "Involution of an adenoma",
+      "Colloid degeneration",
+      "Persistence of the thyroglossal duct",
+      "Abscess formation"
      ],
      "answer": 2,
      "fixedOrder": true,
@@ -6566,27 +6609,27 @@
       }
      ],
      "why": [
-      "Not B&L's figure (15% is the malignancy rate of isolated swellings).",
-      "Not B&L's figure (> 30% of isolated swellings are cystic).",
-      "Correct.",
-      "Not B&L's figure.",
-      "Not B&L's figure."
+      "Papillary carcinoma often forms cysts, but only 10–15% of cystic follicular swellings are malignant.",
+      "The **second** commonest cause: it accounts for most of the cysts that are not due to colloid degeneration.",
+      "Correct. About **55%** of cysts are due to colloid degeneration, or have no epithelial lining left to show their origin.",
+      "A thyroglossal cyst is a midline remnant of the duct, usually near the hyoid, not a cyst within the thyroid lobe.",
+      "Suppuration in the thyroid is rare and presents with fever and tenderness."
      ],
-     "objective": "~55% of cysts: colloid degeneration/uncertain; most others: involuted follicular adenomas.",
+     "objective": "Thyroid cysts: mostly colloid degeneration or uncertain (about 55%), then involuted follicular adenomas; 10–15% malignant.",
      "ref": "Thyroid cysts, p. 859"
     },
     {
      "id": "55-8-12",
      "stem": "The specimen shows an apparently simple thyroid cyst removed from a 52-year-old man; histology showed that its wall consisted of follicular neoplastic tissue.",
-     "ask": "What proportion of cystic follicular swellings are histologically malignant in MEN?",
+     "ask": "Compared with the same finding in a woman, how likely is a cystic follicular swelling in a man to be malignant?",
      "img": "img/f55-15q.png",
      "imgAlt": "Bisected thyroid cyst with a thick fleshy wall and haemorrhagic lining on a blue background.",
      "options": [
-      "3%",
-      "10%",
-      "15%",
-      "30%",
-      "55%"
+      "About one-third as likely",
+      "About half as likely",
+      "Equally likely",
+      "About three times as likely",
+      "About ten times as likely"
      ],
      "answer": 3,
      "fixedOrder": true,
@@ -6634,13 +6677,13 @@
       }
      ],
      "why": [
-      "Too low: B&L gives 30% in men (10% in women).",
-      "The figure for **women**.",
-      "The upper end of the overall 10–15%.",
-      "Correct.",
-      "55% is the colloid/uncertain proportion of cysts."
+      "The ratio is upside down: the risk is about 30% in men and 10% in women.",
+      "Risk is higher in men, not lower, for every type of thyroid swelling.",
+      "Sex matters: a thyroid swelling in a man is always more suspicious.",
+      "Correct. About **30%** of these swellings are malignant in men, against **10%** in women.",
+      "Exaggerates the difference: the risks are about 30% and 10%."
      ],
-     "objective": "Cystic follicular swellings: 10–15% malignant (30% men, 10% women).",
+     "objective": "Cystic follicular swellings: 10–15% malignant overall, three times the risk in men (30% against 10%).",
      "ref": "Thyroid cysts, p. 859; Fig 55.15"
     },
     {
@@ -6653,7 +6696,7 @@
       "Follicular carcinoma",
       "Anaplastic carcinoma",
       "Medullary carcinoma",
-      "Papillary thyroid carcinoma",
+      "Papillary carcinoma",
       "Lymphoma"
      ],
      "answer": 3,
@@ -6698,7 +6741,7 @@
       "Correct. If there is no discernible solid element, the cyst is almost certainly benign and does not need further investigation.",
       "Core biopsy is rarely indicated.",
       "An isotope scan does not help assess a cyst.",
-      "Not indicated."
+      "Out of proportion: a purely cystic nodule is almost certainly benign. Even a troublesome recurrent cyst is treated locally, by ethanol or thermal ablation."
      ],
      "objective": "Purely cystic on US = almost certainly benign; solid element → US-guided FNAC of it.",
      "ref": "Thyroid cysts, p. 859"
@@ -6832,6 +6875,9 @@
      "answer": 4,
      "exp": [
       {
+       "p": "Build each operation from three parts: **total lobectomy**, **isthmusectomy** and **subtotal lobectomy**. Near-total thyroidectomy takes all of the worse side and the isthmus, and leaves a small remnant only on the other side. Total thyroidectomy leaves none; subtotal leaves a remnant on **both** sides."
+      },
+      {
        "table": {
         "head": [
          "Summary box 55.2",
@@ -6888,10 +6934,10 @@
      ],
      "why": [
       "That is the proportion who will need thyroxine.",
-      "Not B&L's figure.",
+      "Underestimates the reserve of a healthy lobe: most antibody-negative patients manage without thyroxine.",
       "Correct.",
-      "Too high.",
-      "Too high."
+      "Too optimistic: about a third become hypothyroid, so TSH must be checked after every lobectomy.",
+      "If one lobe were always enough, no follow-up would be needed. About a third need thyroxine, and more if antibodies are present."
      ],
      "objective": "After lobectomy, ~2/3 of antibody-negative patients stay euthyroid (~1/3 need thyroxine).",
      "ref": "Selection of thyroid procedure, p. 860; Thyroid insufficiency, p. 866"
@@ -7050,17 +7096,18 @@
       }
      ],
      "why": [
-      "Reversed.",
-      "Reversed.",
+      "This swaps the operations: recurrence needs a remnant, and only the **subtotal** operation leaves one.",
+      "This swaps the operations: after **subtotal** resection function settles over up to 12 months; after total, thyroxine makes the patient euthyroid at once.",
       "Recurrence differs (none vs up to 5%), and Table 55.5 gives 5% permanent hypoparathyroidism after total versus 1% after subtotal.",
       "Correct. Table 55.5: total — no recurrence, 100% thyroid failure, 5% permanent hypoparathyroidism, minimal follow-up; subtotal — lifelong recurrence risk up to 5%, failure up to 100% at 30 years, 1% permanent hypoparathyroidism, lifelong follow-up.",
-      "Reversed."
+      "This swaps the operations: a **subtotal** remnant can relapse or fail at any time, so it is the one that needs lifelong follow-up."
      ],
      "objective": "Total: no recurrence, certain hypothyroidism, 5% hypopara (Table 55.5); subtotal: ≤ 5% recurrence, late failure, 1% hypopara, lifelong follow-up.",
      "beyond": "B&L is internally inconsistent: Table 55.5 gives a **5%** risk of permanent hypoparathyroidism after total thyroidectomy, but the complications section says the incidence 'should be **less than 1%**' (p. 866). Specialist series and BAETS audit report permanent hypoparathyroidism after total thyroidectomy of roughly 1–4%, higher in less experienced hands. For a question on Table 55.5, give 5%; for 'what should the rate be', give < 1%. Current guidelines (ATA 2016) favour total or near-total thyroidectomy when surgery is chosen for Graves' disease.",
      "ref": "Table 55.5, p. 860; Hypoparathyroidism, p. 866"
     }
-   ]
+   ],
+   "pdf": "10-11"
   },
   {
    "id": "s9",
@@ -7104,9 +7151,9 @@
      "stem": "",
      "ask": "Which patients with a retrosternal goitre should be considered for surgery?",
      "options": [
-      "Every patient, since all eventually obstruct",
-      "Only those with associated thyrotoxicosis",
-      "Only those with cytologically proven cancer",
+      "Any patient, because obstruction is inevitable",
+      "Those with nodular change seen on ultrasound",
+      "Those with a goitre calcified on radiograph",
       "Symptomatic patients or marked airway compression",
       "Elderly patients with incidental, asymptomatic goitres"
      ],
@@ -7117,9 +7164,9 @@
       }
      ],
      "why": [
-      "Most patients have minimal symptoms.",
-      "Too narrow.",
-      "Too narrow.",
+      "Growth is slow and the vast majority have minimal symptoms; many never obstruct.",
+      "Almost all retrosternal goitres are multinodular, so this would select everyone.",
+      "Calcification is a common, benign change in old nodules; it is not a reason to operate.",
       "Correct. Surgery should be considered if there is significant airway compression, if symptoms are present, or in young patients in whom symptoms are likely to develop.",
       "Most surgeons would observe these patients."
      ],
@@ -7129,13 +7176,13 @@
     {
      "id": "55-9-3",
      "stem": "",
-     "ask": "What proportion of retrosternal goitres can be removed through a cervical incision?",
+     "ask": "Through which approach can the great majority of retrosternal goitres be removed?",
      "options": [
-      "About 25%",
-      "About 50%",
-      "About 75%",
-      "More than 95%",
-      "None; all need a sternotomy"
+      "Median sternotomy",
+      "Left posterolateral thoracotomy",
+      "Partial upper sternal split",
+      "Cervical incision",
+      "Video-assisted thoracoscopy"
      ],
      "answer": 3,
      "fixedOrder": true,
@@ -7145,13 +7192,13 @@
       }
      ],
      "why": [
-      "Far too low.",
-      "Far too low.",
-      "Too low.",
-      "Correct.",
-      "Sternotomy is the exception."
+      "Kept for the few that cannot be delivered through the neck: malignant, revision, posterior mediastinal, or wider than the thoracic inlet.",
+      "Gives poor access to the neck, where the blood supply and the recurrent nerves must be controlled.",
+      "A partial split still divides bone; it is a fallback for a goitre that will not come up, not the routine approach.",
+      "Correct. More than **95%** are removed through the neck.",
+      "Not the standard route: the vessels feeding the goitre arise in the neck, not the chest."
      ],
-     "objective": "> 95% of retrosternal goitres come out through the neck.",
+     "objective": "Over 95% of retrosternal goitres come out through the neck; sternotomy is the exception.",
      "ref": "Retrosternal goitre, p. 860"
     },
     {
@@ -7211,6 +7258,9 @@
      "fixedOrder": true,
      "exp": [
       {
+       "p": "Most retrosternal goitres come up through the neck because they are benign, lie in front, and have grown down from above through the inlet. Difficulty is expected when the goitre is **stuck** (malignancy, previous surgery), lies **deep** (posterior mediastinum) or is **too wide** to pass back through the thoracic inlet."
+      },
+      {
        "list": [
         "**Malignant** disease",
         "**Revision** surgery",
@@ -7221,10 +7271,10 @@
       }
      ],
      "why": [
-      "A listed risk factor.",
-      "A listed risk factor.",
-      "A listed risk factor.",
-      "A listed risk factor.",
+      "Raises the risk: a cancer may be fixed to mediastinal structures and cannot be freed bluntly by finger.",
+      "Raises the risk: scar from the first operation destroys the plane used for blunt delivery.",
+      "Raises the risk: a goitre behind the trachea and great vessels is hard to reach and control from the neck.",
+      "Raises the risk: a mass wider than the bony inlet cannot be drawn up through it.",
       "Correct. None of the risk factors (malignancy, revision, posterior mediastinal extension, diameter greater than the thoracic inlet) applies; over 95% of retrosternal goitres are removed transcervically."
      ],
      "objective": "Sternotomy risk: malignancy, revision, posterior mediastinum, goitre wider than the inlet.",
@@ -7305,7 +7355,7 @@
       "Thoracic duct injury is not the particular warning.",
       "Correct. The RLN may be displaced anteriorly, so great care must be taken in dividing apparent fascial bands that overlie the gland.",
       "The phrenic nerve does not run within the goitre.",
-      "Not true.",
+      "The superior thyroid artery arises from the **external carotid**. The goitre keeps its neck blood supply wherever it extends.",
       "A benign goitre does not invade the oesophagus."
      ],
      "objective": "Posterior nodule → RLN may lie anteriorly over the goitre; don't cut 'bands' blindly.",
@@ -7330,10 +7380,10 @@
      ],
      "why": [
       "Goitres are vascular.",
-      "Not B&L's statement.",
-      "Not B&L's reason.",
+      "The thyroidea ima is an occasional small extra vessel. The main supply is from the superior and inferior thyroid arteries.",
+      "A goitre may displace the great vessels in any direction, so care is still needed near them; displacement does not protect them.",
       "Correct.",
-      "Not routine."
+      "Embolisation is not part of standard preparation; the feeding vessels are controlled directly in the neck."
      ],
      "objective": "Retrosternal goitre is supplied from the neck (superior and inferior thyroid vessels).",
      "ref": "Retrosternal goitre, p. 861"
@@ -7477,13 +7527,13 @@
     {
      "id": "55-9-13",
      "stem": "",
-     "ask": "What proportion of patients with Graves' disease have a family history of autoimmune endocrine disease?",
+     "ask": "Which family history do more than half of patients with diffuse toxic goitre have?",
      "options": [
-      "5%",
-      "15%",
-      "30%",
-      "55%",
-      "90%"
+      "Endemic goitre",
+      "Medullary thyroid carcinoma",
+      "Dyshormonogenetic goitre",
+      "Autoimmune endocrine disease",
+      "Papillary thyroid carcinoma"
      ],
      "answer": 3,
      "fixedOrder": true,
@@ -7493,13 +7543,13 @@
       }
      ],
      "why": [
-      "Too low.",
-      "Too low.",
-      "30% is the rate of secondary thyrotoxicosis in simple goitre.",
-      "Correct.",
-      "Too high."
+      "Endemic goitre runs through whole communities because of iodine deficiency, not through autoimmune inheritance.",
+      "A family history of medullary carcinoma suggests **MEN 2** or familial medullary carcinoma.",
+      "Inherited enzyme defects cause **sporadic simple goitre**, often in childhood, with low or normal function.",
+      "Correct. About **55%** have a family history of autoimmune endocrine diseases.",
+      "Papillary carcinoma is linked with childhood irradiation, not with Graves' disease in the family."
      ],
-     "objective": "Graves': 55% have a family history of autoimmune endocrine disease.",
+     "objective": "Graves' disease is autoimmune: 55% have a family history of autoimmune endocrine disease.",
      "ref": "Diffuse toxic goitre, p. 861"
     },
     {
@@ -7592,6 +7642,9 @@
      "fixedOrder": true,
      "exp": [
       {
+       "p": "The order of events separates the two diseases. In **Graves' disease** the goitre and the toxicity appear **together**, in a younger patient, and eye signs are frequent. In **toxic nodular goitre** the lump has been there for years **before** the toxicity, in an older patient, and eye signs are very rare."
+      },
+      {
        "table": {
         "head": [
          "",
@@ -7641,10 +7694,10 @@
       }
      ],
      "why": [
-      "A feature.",
-      "A feature.",
-      "A feature.",
-      "A feature.",
+      "True: the gland is stimulated as a whole by receptor antibodies, so it enlarges and becomes toxic at the same time.",
+      "True: like most autoimmune disease, it favours younger women.",
+      "True: the eye disease is autoimmune, so it goes with Graves' disease and not with nodular toxicity.",
+      "True: 'primary' means that the toxicity did not arise in a pre-existing goitre.",
       "Correct (NOT Graves'). A nodular goitre present long before the hyperthyroidism, usually in the middle-aged or elderly, describes **toxic nodular goitre** (secondary thyrotoxicosis)."
      ],
      "objective": "Graves': young, diffuse goitre with simultaneous toxicity, eye signs; toxic nodular: old, longstanding nodular goitre.",
@@ -7865,7 +7918,8 @@
      "objective": "Hyperthyroid histology: high columnar epithelium, empty/scalloped colloid.",
      "ref": "Histology, p. 861; Figs 55.2, 55.18"
     }
-   ]
+   ],
+   "pdf": "11-12"
   },
   {
    "id": "s10",
@@ -7878,7 +7932,7 @@
      "ask": "What role do rest and sedation have in established thyrotoxicosis?",
      "options": [
       "They are sufficient on their own in mild disease, without specific measures",
-      "They should be used only alongside specific measures: drugs, surgery or radioiodine",
+      "They should be used only alongside drugs, surgery or radioiodine",
       "They are contraindicated, because sedation masks the signs of thyroid storm",
       "They can replace β-blockers when preparing the patient for surgery",
       "They are reserved for thyroid storm, alongside high-dose antithyroid drugs"
@@ -7977,7 +8031,7 @@
      "why": [
       "Remission (≤ 45%, as failure is ≥ 55%) applies to Graves' disease, not autonomous nodules.",
       "Not B&L's statement; drugs do not make the nodule regress.",
-      "Not B&L's statement.",
+      "The reverse of what happens: the suppressed normal tissue is healthy, and the nodule goes on producing hormone as soon as the drug is stopped.",
       "Correct.",
       "TSH-RAb do not drive a toxic nodule."
      ],
@@ -7987,13 +8041,13 @@
     {
      "id": "55-10-4",
      "stem": "",
-     "ask": "What failure rate and treatment duration apply to antithyroid drug treatment?",
+     "ask": "How long are antithyroid drugs given for Graves' disease, and how often does the treatment fail?",
      "options": [
-      "Failure about 5%; a fixed 6-week course for every patient",
-      "Failure about 95%; a 2-week course before surgery or radioiodine",
-      "Failure about 25%; treatment continued lifelong in every patient",
-      "Failure at least 55%; 6 months (mild) to 2 years (severe)",
-      "Failure at least 55%; a fixed 5-year course for every patient"
+      "6 months (mild) to 2 years (severe); a small minority fail",
+      "6 weeks (mild) to 6 months (severe); a small minority fail",
+      "6 weeks (mild) to 6 months (severe); over half fail",
+      "6 months (mild) to 2 years (severe); over half fail",
+      "2 years (mild) to 5 years (severe); over half fail"
      ],
      "answer": 3,
      "exp": [
@@ -8032,11 +8086,11 @@
       }
      ],
      "why": [
-      "5% is the recurrence rate after subtotal thyroidectomy.",
-      "Not B&L's figures.",
-      "Not B&L's figures.",
-      "Correct.",
-      "Duration is tailored (6 months–2 years)."
+      "The duration is right, but relapse is the rule rather than the exception: at least 55% fail. A low recurrence rate (about 5%) belongs to subtotal thyroidectomy.",
+      "Wrong on both counts. Weeks are enough to make a patient euthyroid before surgery, but not to give antibody production time to die down.",
+      "The failure rate is right, but the course is too short; 8–12 weeks is only the time needed to become euthyroid.",
+      "Correct. The duration is matched to severity, and the failure rate is at least **55%**.",
+      "The failure rate is right, but B&L stops treatment after 6 months in mild cases and 2 years in severe ones."
      ],
      "objective": "Antithyroid drugs: ≥ 55% fail; treat 6 months (mild) to 2 years (severe).",
      "beyond": "Guidelines usually give 12–18 months of carbimazole for Graves' disease; long-term low-dose treatment is an accepted option. Relapse is more likely with a large goitre, high TRAb, smoking and young age.",
@@ -8175,10 +8229,10 @@
       }
      ],
      "why": [
-      "A listed disadvantage.",
-      "A listed disadvantage.",
-      "A listed disadvantage.",
-      "A listed disadvantage.",
+      "True disadvantage: any remnant left behind is still under antibody stimulation and can become toxic again.",
+      "True disadvantage: the parathyroids lie on the back of the gland and share its blood supply.",
+      "True disadvantage: the recurrent and external laryngeal nerves run close to the thyroid vessels.",
+      "True disadvantage: young women tend to form a more obvious scar.",
       "Correct (NOT a surgical disadvantage). It is a disadvantage of radioiodine."
      ],
      "objective": "Surgery: recurrence (subtotal), hypoparathyroidism, nerve injury, scar; eye worsening belongs to radioiodine.",
@@ -8197,6 +8251,9 @@
      ],
      "answer": 4,
      "exp": [
+      {
+       "p": "Radioiodine avoids an operation and long drug treatment, so its drawbacks come from the **radiation** itself: it needs special facilities, the patient must be kept apart from others while radiation levels are high, and pregnancy and close contact (particularly with children) must be avoided. It may also make **eye signs** worse."
+      },
       {
        "table": {
         "head": [
@@ -8279,6 +8336,9 @@
      ],
      "answer": 3,
      "exp": [
+      {
+       "p": "Drugs come first because Graves' disease can **remit**: receptor antibodies may fall while the patient is kept euthyroid, so some patients avoid any destructive treatment. If toxicity returns after the course, **radioiodine** is the usual next step. This patient has none of the features that change the plan (large goitre, progressive eye signs, pregnancy or refusal of radiation)."
+      },
       {
        "table": {
         "head": [
@@ -8383,6 +8443,9 @@
      ],
      "answer": 3,
      "exp": [
+      {
+       "p": "Each exception blocks the usual second step or makes the first one unlikely to work. **Refusal of radiation** and **pregnancy** rule out radioiodine; **progressive eye signs** may be made worse by it; and **large goitres** respond poorly to drugs and radioiodine."
+      },
       {
        "table": {
         "head": [
@@ -8573,7 +8636,7 @@
       "Symptomatic only.",
       "Correct.",
       "Iodide is never used alone; its effect is transient.",
-      "Not appropriate.",
+      "Spontaneous remission is unlikely after treatment has failed, and leaving thyrotoxicosis untreated risks atrial fibrillation and heart failure.",
       "Drugs have already failed."
      ],
      "objective": "Failed drugs or radioiodine → surgery or radioiodine ablation.",
@@ -8598,9 +8661,9 @@
       }
      ],
      "why": [
-      "Not the aim.",
+      "Overshooting into hypothyroidism is a side effect of excess carbimazole, not the target; it adds anaesthetic risk of its own.",
       "Correct.",
-      "Not the aim.",
+      "Preparation controls hormone levels, not size. Antithyroid drugs do not shrink the goitre reliably and may even enlarge it.",
       "TSH-RAb are not the target.",
       "β-blockade alone is an alternative method, but the traditional aim is biochemical euthyroidism."
      ],
@@ -8620,6 +8683,9 @@
      ],
      "answer": 0,
      "exp": [
+      {
+       "p": "Carbimazole blocks the **making** of new hormone but not the release of what is stored, so the patient becomes euthyroid only as the stores run down: **8–12 weeks**. After that the dose is cut to 5 mg 8-hourly, or the high dose is continued with thyroxine ('block and replace')."
+      },
       {
        "table": {
         "head": [
@@ -8645,10 +8711,10 @@
      ],
      "why": [
       "Correct.",
-      "Wrong drug and timing.",
+      "The dose is that of carbimazole. Propylthiouracil is much weaker weight for weight (hundreds of mg a day), and no thionamide works in 1–2 weeks.",
       "5 mg 8-hourly is the **maintenance** dose once euthyroid.",
       "Propranolol renders the patient clinically euthyroid in **days**.",
-      "Not B&L's regimen."
+      "Iodide is a short adjunct, given for about 10 days before surgery. Its effect is transient, so months of it would not work."
      ],
      "objective": "Carbimazole 30–40 mg/day → euthyroid in 8–12 weeks.",
      "ref": "Preoperative preparation, p. 862"
@@ -8695,9 +8761,9 @@
      "why": [
       "Correct. High-dose carbimazole blocks T3/T4 production; thyroxine replaces it.",
       "That is the titration approach.",
-      "Not block and replace.",
-      "Not block and replace.",
-      "Not block and replace."
+      "Propranolol blocks the effects of thyroid hormone in the tissues. It does not stop its production, so adding thyroxine would make the patient more toxic.",
+      "Iodide blocks the gland only briefly and is used as a 10-day adjunct, never as the 'block' of a long regimen.",
+      "Ablation destroys the gland rather than blocking it. The 5 mg 8-hourly dose belongs to the other option, reducing carbimazole once euthyroid."
      ],
      "objective": "Block and replace: high-dose carbimazole + thyroxine 0.1–0.15 mg/day.",
      "ref": "Preoperative preparation, p. 862"
@@ -8707,7 +8773,7 @@
      "stem": "",
      "ask": "Why are iodides not used ALONE to prepare a thyrotoxic patient for surgery?",
      "options": [
-      "If preoperative treatment is needed, a more effective drug should be given",
+      "If treatment is needed, a more effective drug should be given",
       "Iodides are carcinogenic when given for more than a few weeks",
       "Iodides cause agranulocytosis, so blood counts must be monitored",
       "Iodides increase gland vascularity and make surgery bloodier",
@@ -8743,10 +8809,10 @@
      ],
      "why": [
       "Correct.",
-      "Not B&L's reason.",
+      "Iodide is not carcinogenic. The link with cancer is **radioactive** iodine exposure in young children.",
       "Agranulocytosis is a risk of thionamides, not iodide.",
       "Iodide **reduces** vascularity.",
-      "Not relevant."
+      "Nerve monitoring is affected by muscle relaxants and tube position, not by iodide."
      ],
      "objective": "Iodide alone is too weak and transient; use it only as an adjunct.",
      "ref": "Preoperative preparation, pp. 862–863"
@@ -8842,9 +8908,9 @@
      "why": [
       "Correct. β-blockers do not affect synthesis, and hormone levels remain high for some days.",
       "Hormone already in the circulation persists for days.",
-      "Not B&L's figure.",
-      "Too short.",
-      "Not needed."
+      "β-blockers only cover the days while circulating hormone clears; they have no effect on recurrence, which depends on the remnant.",
+      "Hormone levels are still high after 24 hours, so stopping then would unmask the toxicity just when storm is a risk.",
+      "Once the stored hormone has cleared the patient needs thyroxine or nothing, not a β-blocker."
      ],
      "objective": "After β-blocker-only preparation, continue the β-blocker for 7 days postoperatively.",
      "beyond": "T4 has a half-life of about a week, which is why levels stay high after the gland is removed.",
@@ -8900,7 +8966,8 @@
      "beyond": "Lugol's iodine (or potassium iodide) for 7–10 days before thyroidectomy for Graves' disease is recommended in ATA 2016 guidance; its effect (Wolff–Chaikoff) wanes after about 2 weeks, so timing matters.",
      "ref": "Preoperative preparation, p. 863"
     }
-   ]
+   ],
+   "pdf": "12-14"
   },
   {
    "id": "s11",
@@ -9155,7 +9222,7 @@
       "B&L says superiorly, at the thyroid eminence.",
       "Correct.",
       "Sternothyroid inserts into the oblique line of the thyroid cartilage, not the hyoid.",
-      "Not B&L's landmark."
+      "The isthmus lies deep to the strap muscles and is seen only after the midline has been opened, so it cannot guide you to it."
      ],
      "objective": "Find the midline superiorly, where the sternohyoids part around the thyroid eminence; avoid the anterior jugular veins.",
      "ref": "Surgical technique of thyroidectomy, pp. 863–864"
@@ -9307,7 +9374,7 @@
       }
      ],
      "why": [
-      "Not B&L's landmark.",
+      "The isthmus lies over the upper tracheal rings, already below the cricoid, so stopping there would be too late to protect the nerve.",
       "The thyroid notch is the top of the flap, far above the nerve.",
       "Far too high to matter for the RLN.",
       "Lower than the danger point; the nerve is already at risk at the cricoid.",
@@ -9428,13 +9495,13 @@
     {
      "id": "55-11-15",
      "stem": "",
-     "ask": "In roughly what proportion of patients does the recurrent laryngeal nerve lie behind the inferior thyroid artery?",
+     "ask": "What is the usual relationship of the recurrent laryngeal nerve to the inferior thyroid artery?",
      "options": [
-      "About 30%",
-      "About 50%",
-      "About 70%",
-      "About 90%",
-      "Always"
+      "Usually in front of the artery, but variable",
+      "Constantly in front of the artery",
+      "Usually behind the artery, but variable",
+      "Constantly behind the artery",
+      "Usually lateral to the artery's origin, but variable"
      ],
      "answer": 2,
      "fixedOrder": true,
@@ -9444,13 +9511,13 @@
       }
      ],
      "why": [
-      "Too low.",
-      "Too low.",
-      "Correct.",
-      "Too high.",
-      "Not always: in about 30% it runs in front of or between the branches of the artery."
+      "It does lie in front in some patients, but behind is the commoner position.",
+      "Relying on this would be dangerous: in most patients the nerve lies behind the artery.",
+      "Correct. The nerve lies behind the artery in about **70%**, so in nearly a third it is somewhere else.",
+      "The commonest position, but only in about 70%. Treating it as constant is how a nerve lying in front of the artery gets cut.",
+      "The artery arises far laterally from the thyrocervical trunk; the nerve meets it medially, near the tracheo-oesophageal groove."
      ],
-     "objective": "RLN lies behind the ITA in ~70%, so never divide anything that could be the nerve.",
+     "objective": "RLN lies behind the ITA in about 70%, but not always: never divide anything that could be the nerve.",
      "beyond": "The relation differs by side: the right nerve more often lies in front of or between the arterial branches. The RLN also branches outside the larynx in about a third of patients; the motor fibres usually run in the anterior branch.",
      "ref": "Surgical technique of thyroidectomy, pp. 863–864"
     },
@@ -9533,7 +9600,7 @@
       "Not B&L's reason; postoperative bleeding collects in the central compartment of the neck.",
       "The vessels in Berry's ligament are small branches near the ITA territory, not the superior pedicle.",
       "Careful bipolar cautery is used here.",
-      "Not B&L's reason."
+      "The danger of bleeding after thyroidectomy is **airway obstruction** from laryngeal oedema, not dysphagia."
      ],
      "objective": "Bleeding at Berry's ligament: pressure, fine suction, careful bipolar; re-exploration there endangers the RLN.",
      "ref": "Surgical technique of thyroidectomy, pp. 863–864"
@@ -9855,7 +9922,8 @@
      "beyond": "The transoral endoscopic vestibular approach (TOETVA, Anuwong 2016) leaves no visible scar; specific risks include mental nerve injury. Robotic transaxillary thyroidectomy was popularised in Korea, where small screen-detected cancers are common.",
      "ref": "Alternative surgical techniques, p. 865"
     }
-   ]
+   ],
+   "pdf": "14-16"
   },
   {
    "id": "s12",
@@ -9989,7 +10057,7 @@
      "why": [
       "Not B&L's mechanism; nerve compression is not the cause of the obstruction.",
       "The common misconception: the cartilage-supported trachea resists compression; the problem is laryngeal oedema.",
-      "Not B&L's mechanism.",
+      "The larynx and trachea are closed off from the wound, so blood does not enter them. The airway fails because its lining swells.",
       "Correct.",
       "Venous, not arterial, pressure is exceeded first; the result is oedema, not ischaemia."
      ],
@@ -10071,10 +10139,10 @@
      ],
      "why": [
       "Too early: many transient palsies found then are not clinically important.",
-      "Not B&L's timing.",
+      "Still too early: many palsies seen in the first week are temporary bruising of the nerve and will recover without treatment.",
       "Correct.",
       "The 3-month figure belongs to the BAETS audit (0.5% palsy at 3 months), not the routine check.",
-      "Not B&L's timing."
+      "Too late to begin: a patient with a palsy would lose months of speech therapy. By this stage the question is whether the palsy is permanent."
      ],
      "objective": "Routine voice and cord assessment at first follow-up, ~4 weeks after thyroidectomy.",
      "beyond": "Many guidelines (BAETS, German and American societies) recommend laryngoscopy before every thyroidectomy and postoperatively when the voice has changed or nerve monitoring showed loss of signal.",
@@ -10083,13 +10151,13 @@
     {
      "id": "55-12-7",
      "stem": "",
-     "ask": "What RLN palsy rates did the British Association of Endocrine and Thyroid Surgeons audit report for first-time operations?",
+     "ask": "How does the rate of recurrent laryngeal nerve palsy change between 1 and 3 months after first-time thyroidectomy, and why?",
      "options": [
-      "1.8% at 1 month, falling to 0.05% at 3 months",
-      "0.5% at 1 month, rising to 1.8% at 3 months",
-      "5% at 1 month, falling to 1% at 3 months",
-      "1.8% at 1 month, falling to 0.5% at 3 months",
-      "10% at 1 month, falling to 1.8% at 3 months"
+      "It rises, because scar tissue slowly traps the nerve",
+      "It rises, because late swelling compresses the nerve",
+      "It is unchanged, because most palsies are permanent",
+      "It falls, because most early palsies are temporary",
+      "It falls, because the opposite cord hides the palsy"
      ],
      "answer": 3,
      "exp": [
@@ -10101,13 +10169,13 @@
       }
      ],
      "why": [
-      "Right first figure, but the 3-month figure is 0.5%.",
-      "Reversed: palsies recover, so the rate falls.",
-      "Too high at both times.",
-      "Correct.",
-      "Far too high."
+      "Scar makes the nerve hard to find at a **second** operation; it does not usually paralyse a nerve that was working after the first.",
+      "Swelling is an early event, settling within days to weeks, so it cannot raise the rate by 3 months.",
+      "Most early palsies come from stretching or bruising, with the nerve still in continuity, and they recover.",
+      "Correct. In the British Association of Endocrine and Thyroid Surgeons audit the rate fell from **1.8%** at 1 month to **0.5%** at 3 months.",
+      "Compensation by the other cord improves the **voice**, but the paralysed cord is still seen at laryngoscopy."
      ],
-     "objective": "BAETS: RLN palsy 1.8% at 1 month → 0.5% at 3 months (first-time operations).",
+     "objective": "Most RLN palsies recover: 1.8% at 1 month falls to 0.5% at 3 months (first-time operations).",
      "ref": "Postoperative complications, pp. 865–866"
     },
     {
@@ -10128,7 +10196,7 @@
       }
      ],
      "why": [
-      "Not mentioned by B&L.",
+      "Steroids are sometimes given for nerve swelling, but they do not prevent the nerve from being cut or stretched.",
       "Continuous monitoring has not gained widespread acceptance, and monitoring has no proven outcome benefit.",
       "Not B&L's statement; energy devices are used with care.",
       "Drains do not protect nerves (or prevent haematoma).",
@@ -10304,7 +10372,7 @@
      "why": [
       "Correct.",
       "Removal happens, but B&L says vascular injury is far more important.",
-      "Not B&L's mechanism.",
+      "Diathermy can injure a gland directly, but losing its end-artery supply is the main mechanism.",
       "Thyroxine does not suppress the parathyroids.",
       "TRAbs act on the thyroid, not the parathyroids."
      ],
@@ -10333,7 +10401,7 @@
       }
      ],
      "why": [
-      "Not B&L's description.",
+      "Too late for a first presentation. Low calcium still present after months is what defines **permanent** hypoparathyroidism.",
       "The first-hours window belongs to haematoma (almost all within 24 h).",
       "Correct.",
       "Delay to 2–3 weeks happens only very rarely.",
@@ -10395,7 +10463,7 @@
       "Routine central dissection raises morbidity (parathyroids, RLN) without proven benefit in low-risk cancer.",
       "No nodal surgery is needed for benign disease.",
       "Microcarcinomas are low risk; this is the group least likely to benefit.",
-      "Not B&L's indication."
+      "The order is wrong: nodes that can be resected are removed **before** radioiodine, which treats only microscopic residue."
      ],
      "objective": "Central neck dissection endangers the parathyroids: only for nodal disease or high risk of occult nodes.",
      "ref": "Postoperative complications, pp. 865–866"
@@ -10517,11 +10585,11 @@
       }
      ],
      "why": [
-      "True: part of B&L's list.",
+      "True: it covers relative adrenal insufficiency and reduces conversion of T4 to T3.",
       "True: cooling for hyperpyrexia.",
       "Correct (the exception): aspirin is not part of B&L's regimen.",
       "True: digoxin for uncontrolled AF.",
-      "True: for dehydration."
+      "True: replaces the fluid lost through fever and sweating."
      ],
      "objective": "Storm support: fluids, ice packs, O₂, diuretics, digoxin, sedation, IV hydrocortisone.",
      "beyond": "Aspirin is avoided in storm because it displaces thyroid hormone from binding proteins and raises free T4/T3; paracetamol is used instead.",
@@ -10576,8 +10644,8 @@
       "B&L treats at once, not after waiting.",
       "Revision rarely helps in the long term.",
       "Correct.",
-      "Not B&L's treatment.",
-      "Not B&L's treatment."
+      "Cream penetrates a thick scar poorly; the steroid has to be injected into the dermis.",
+      "Radiotherapy is kept for resistant keloids, usually after excision; it is not the first step in a fresh scar."
      ],
      "objective": "Keloid/hypertrophic thyroidectomy scar (sternal incision, dark skin): intradermal steroid at once, monthly; revision rarely helps.",
      "beyond": "Silicone gel sheeting and pressure are used alongside steroid injection; radiotherapy is reserved for resistant keloids after excision.",
@@ -10653,7 +10721,7 @@
      "why": [
       "Correct.",
       "Replacement does not wait for histology.",
-      "Not B&L's practice.",
+      "The patient is already short of hormone by then, because T4 has a half-life of about a week. A rise in TSH is certain, so there is no reason to wait for it.",
       "Not B&L's practice; TFTs are checked later to adjust the dose.",
       "Hypothyroidism is certain after total thyroidectomy; waiting for symptoms is wrong."
      ],
@@ -10661,7 +10729,8 @@
      "beyond": "A usual starting dose is about 1.6 µg/kg/day, adjusted by TSH at about 6 weeks. When radioiodine is planned after cancer surgery, centres may give liothyronine (T3) or use recombinant TSH instead (Section 15).",
      "ref": "Postoperative care, p. 866"
     }
-   ]
+   ],
+   "pdf": "16-17"
   },
   {
    "id": "s13",
@@ -10911,11 +10980,11 @@
       }
      ],
      "why": [
-      "Too low.",
-      "Too low.",
+      "An underestimate: papillary carcinoma accounts for four out of five primary thyroid cancers, not half.",
+      "Still too low. The next commonest, follicular carcinoma, makes up only 10%, which leaves room for a much larger papillary share.",
       "Correct.",
       "Papillary + follicular together make up 90%.",
-      "Too high."
+      "Leaves only 5% for everything else, but follicular carcinoma alone makes up 10%."
      ],
      "objective": "Papillary carcinoma ≈ 80% of primary thyroid malignancies.",
      "ref": "Table 55.7, p. 866"
@@ -10996,11 +11065,11 @@
       }
      ],
      "why": [
-      "Not B&L's answer.",
+      "Melanoma can spread to almost any organ, including the thyroid, but much less often than renal carcinoma.",
       "Prostatic cancer spreads mainly to bone; it rarely involves the thyroid.",
       "Not a typical source of thyroid metastases.",
       "Correct.",
-      "Not B&L's answer."
+      "Colorectal carcinoma goes first to the liver and lungs; thyroid deposits are rare and late."
      ],
      "objective": "Commonest metastasis to the thyroid: renal cell carcinoma (clinically).",
      "beyond": "In autopsy series breast and lung primaries are commonest; in clinical (surgical) series renal cell carcinoma leads, sometimes many years after nephrectomy.",
@@ -11094,7 +11163,7 @@
       "Correct.",
       "Lung yes, liver not primarily.",
       "Bone yes, brain not primarily.",
-      "Not the primary sites."
+      "Adrenal deposits are typical of lung cancer, and liver deposits of gastrointestinal cancer, rather than thyroid cancer."
      ],
      "objective": "Thyroid cancer metastases go mainly to bone and lung, and may be the presenting feature.",
      "beyond": "Thyroid bone metastases are typically lytic and vascular (they can pulsate and bleed at biopsy); iodine-avid deposits can be treated with radioiodine, with surgery or radiotherapy for isolated or symptomatic lesions.",
@@ -11130,13 +11199,13 @@
     {
      "id": "55-13-12",
      "stem": "",
-     "ask": "After the Chernobyl nuclear disaster, how did the incidence of childhood thyroid cancer change in the town of Gomel?",
+     "ask": "In which group did the incidence of thyroid cancer rise steeply after the Chernobyl nuclear disaster?",
      "options": [
-      "From < 1 to about 10 per million",
-      "From < 1 to about 25 per million",
-      "From < 1 to about 96 per million",
-      "From < 1 to about 200 per million",
-      "From < 1 to about 960 per million"
+      "Men who had worked at the plant",
+      "Women with an existing goitre",
+      "Children living in the area",
+      "Elderly residents of the area",
+      "Adults who had been evacuated"
      ],
      "answer": 2,
      "fixedOrder": true,
@@ -11146,13 +11215,13 @@
       }
      ],
      "why": [
-      "Too low.",
-      "Too low.",
-      "Correct.",
-      "Too high.",
-      "Too high."
+      "Heavily exposed workers suffered mainly acute radiation sickness and leukaemia; the adult thyroid is much less sensitive.",
+      "Longstanding goitre in an endemic area is linked with **follicular** carcinoma, probably through TSH, not radiation.",
+      "Correct. In Gomel the incidence of childhood thyroid cancer rose from under 1 to **96 per million**.",
+      "The older the thyroid, the less its cells divide and the lower the risk from radiation.",
+      "Exposure in adult life carries a far smaller risk than exposure in early childhood."
      ],
-     "objective": "Chernobyl: childhood thyroid cancer in Gomel rose from < 1 to 96 per million.",
+     "objective": "Radiation harms the young thyroid most: after Chernobyl, childhood thyroid cancer in Gomel rose from < 1 to 96 per million.",
      "beyond": "Gomel is in Belarus (B&L places it in Ukraine). The effect was greatest in those exposed as young children, through radioactive iodine (131I) in milk.",
      "ref": "Aetiology of malignant thyroid tumours, p. 867"
     },
@@ -11204,7 +11273,7 @@
      "why": [
       "Lymphocytic infiltration is B&L's suggested factor for lymphoma, not follicular carcinoma.",
       "Endemic goitre is an iodine-deficiency problem.",
-      "Not B&L's explanation.",
+      "Radiation is linked with **papillary** carcinoma, especially after exposure in early childhood; it is not the feature of goitrous areas.",
       "Correct.",
       "Thiocyanates cause goitre by blocking iodide trapping; not B&L's link to cancer."
      ],
@@ -11263,8 +11332,8 @@
       "Correct.",
       "Not equal.",
       "Reversed: the cancer is commoner in women, although a nodule in a man is more suspicious.",
-      "Too high.",
-      "Reversed."
+      "Overstates the difference: women have about three times, not ten times, as many thyroid cancers as men.",
+      "This puts the excess in the wrong sex. What is higher in men is the chance that a given nodule is malignant."
      ],
      "objective": "Thyroid cancer F:M = 3:1, yet a nodule in a male is more likely to be malignant.",
      "beyond": "UK incidence is about 6 per 100 000 per year (Cancer Research UK), much higher than B&L's '0.8 per million'.",
@@ -11291,8 +11360,8 @@
       "Right cause, wrong mortality trend.",
       "Correct.",
       "Not B&L's explanation, and mortality has not risen.",
-      "Not B&L's explanation.",
-      "Not B&L's explanation."
+      "Moving nodules into the benign group would lower the count of cancers, not raise it.",
+      "Ageing cannot explain such a rapid rise, seen mainly in small cancers found on scans."
      ],
      "objective": "Rising PTC incidence = overdiagnosis by imaging; mortality static (> 80% 5-year survival).",
      "beyond": "South Korea's ultrasound screening programme produced a 15-fold rise in thyroid cancer diagnoses with no change in mortality, the classic example of overdiagnosis.",
@@ -11375,7 +11444,7 @@
       "Haemorrhage gives sudden painful swelling, not hoarseness with a hard fixed mass.",
       "Oesophageal pressure causes dysphagia.",
       "Correct.",
-      "Not B&L's explanation."
+      "Would not explain the hoarse voice. The ear pain is **referred**: sensory fibres of the vagus supply both the larynx and part of the ear."
      ],
      "objective": "Ear pain = nerve infiltration; RLN palsy = locally advanced thyroid cancer.",
      "ref": "Clinical features of thyroid cancers, pp. 867–868"
@@ -11658,7 +11727,7 @@
      ],
      "why": [
       "True: lymphoma (usually diffuse large B-cell type) is a primary thyroid malignancy of lymphoid cells.",
-      "True: primary, from C cells.",
+      "True primary tumour: it arises from the thyroid's own parafollicular C cells.",
       "Correct (the exception): a secondary (metastatic) tumour.",
       "True: primary, from poorly differentiated follicular epithelium.",
       "True: a differentiated follicular-cell carcinoma."
@@ -11666,7 +11735,8 @@
      "objective": "Primary thyroid malignancies: differentiated, anaplastic, medullary, lymphoma; metastases (renal) are secondary.",
      "ref": "Neoplasms of the thyroid, p. 866; Table 55.6"
     }
-   ]
+   ],
+   "pdf": "17-19"
   },
   {
    "id": "s14",
@@ -11676,13 +11746,13 @@
     {
      "id": "55-14-1",
      "stem": "",
-     "ask": "In autopsy studies, up to what proportion of people who die of non-thyroid disease have deposits of papillary thyroid carcinoma?",
+     "ask": "What do autopsy studies of people who died of non-thyroid disease show about papillary thyroid carcinoma?",
      "options": [
-      "3%",
-      "10%",
-      "30%",
-      "50%",
-      "70%"
+      "It is rarely found without a palpable nodule",
+      "It is usually found with widespread metastases",
+      "It is often present without ever being detected",
+      "It is usually found in an anaplastic form",
+      "It is often the unrecognised cause of death"
      ],
      "answer": 2,
      "fixedOrder": true,
@@ -11691,17 +11761,17 @@
        "p": "B&L: 'PTC is the most common thyroid malignancy. Interestingly, **up to 30%** of patients who die of non-thyroid disease have deposits of PTC in **autopsy studies**, suggesting that **many patients live with this disease undetected**. Nonetheless, when PTC is diagnosed most patients will be offered treatment.'"
       },
       {
-       "p": "Don't confuse it with **10%**: the rate at which **microcarcinomas** are found in thyroids removed for **benign** disease."
+       "p": "Don't confuse this 30% with **10%**: the rate at which **microcarcinomas** are found in thyroids removed for **benign** disease."
       }
      ],
      "why": [
-      "Too low.",
-      "10% is the rate of microcarcinoma in benign thyroid resections.",
-      "Correct.",
-      "Too high.",
-      "Too high."
+      "The opposite: deposits are found in many people whose thyroid was never suspected of disease.",
+      "Distant metastases are uncommon in papillary carcinoma, even in patients who present with it.",
+      "Correct. Deposits are found in up to **30%** of such people.",
+      "Anaplastic change is rare and rapidly fatal, so it would not be a chance finding.",
+      "These people died of other diseases; the tumour had done them no harm."
      ],
-     "objective": "Up to 30% of autopsies show occult PTC: many people live with it undetected.",
+     "objective": "Occult PTC is found in up to 30% of autopsies: many people live with it undetected.",
      "ref": "Papillary thyroid carcinoma, p. 868"
     },
     {
@@ -11726,7 +11796,7 @@
       "They are commoner in the young.",
       "Correct.",
       "Wrong on both counts.",
-      "Not B&L's statement."
+      "Age matters: nodal spread is commoner in the young, and in them survival stays excellent."
      ],
      "objective": "PTC nodal metastases: commoner in the young, and do not reduce their survival.",
      "ref": "Papillary thyroid carcinoma, p. 868"
@@ -11734,13 +11804,13 @@
     {
      "id": "55-14-3",
      "stem": "",
-     "ask": "In clinically node-negative (N0) papillary carcinoma, up to what proportion of patients have occult micrometastases in the central neck?",
+     "ask": "How should occult micrometastases in the central neck be regarded in clinically node-negative (N0) papillary carcinoma?",
      "options": [
-      "5%",
-      "10%",
-      "20%",
-      "40%",
-      "80%"
+      "Rare, but most progress to clinical disease",
+      "Rare, and few progress to clinical disease",
+      "Common, and most progress to clinical disease",
+      "Common, but few progress to clinical disease",
+      "Common, and most signal distant metastases"
      ],
      "answer": 3,
      "fixedOrder": true,
@@ -11750,13 +11820,13 @@
       }
      ],
      "why": [
-      "Too low.",
-      "Too low.",
-      "Too low.",
-      "Correct.",
-      "Too high."
+      "Wrong on both counts: they are found in as many as 40% of N0 patients, and few ever matter.",
+      "Few do progress, but they are far from rare (up to 40%).",
+      "They are common, but if most progressed, node-negative patients would often relapse in the neck, and they do not.",
+      "Correct. They are found in as many as **40%** of N0 patients, yet few develop clinically meaningful disease.",
+      "Distant metastases are uncommon in papillary carcinoma, even when nodes are involved."
      ],
-     "objective": "Occult central node micrometastases in up to 40% of N0 PTC, but few become clinically meaningful.",
+     "objective": "Occult central nodes: up to 40% of N0 PTC, but few become clinically meaningful, so routine elective surgery is in question.",
      "ref": "Papillary thyroid carcinoma, p. 868"
     },
     {
@@ -11851,9 +11921,9 @@
       }
      ],
      "why": [
-      "Too small.",
+      "No separate class starts at 5 mm; it only marks the smaller end of the microcarcinoma group.",
       "Correct.",
-      "Too large.",
+      "A 15-mm cancer is above the limit. It is large enough for FNAC in most practice and is treated as an ordinary papillary carcinoma.",
       "20 mm is the T1 limit in TNM, not the microcarcinoma limit.",
       "40 mm is the T2/T3 boundary in TNM."
      ],
@@ -11863,13 +11933,13 @@
     {
      "id": "55-14-6",
      "stem": "",
-     "ask": "In about what proportion of thyroids removed for benign disease is a papillary microcarcinoma found?",
+     "ask": "A papillary microcarcinoma is found by chance in a thyroid removed for benign disease. How does it affect the patient's outcome?",
      "options": [
-      "About 1%",
-      "About 10%",
-      "About 30%",
-      "About 50%",
-      "About 70%"
+      "It raises recurrence, but not mortality",
+      "It affects neither recurrence nor survival",
+      "It raises mortality, but not recurrence",
+      "It raises both recurrence and mortality",
+      "It raises the risk of distant spread"
      ],
      "answer": 1,
      "fixedOrder": true,
@@ -11882,13 +11952,13 @@
       }
      ],
      "why": [
-      "Too low.",
-      "Correct.",
-      "30% is the autopsy figure for occult PTC.",
-      "Too high.",
-      "Too high."
+      "This pattern belongs to **neck node metastases in young patients** with papillary carcinoma, not to microcarcinoma.",
+      "Correct. These lesions are found in about **10%** of benign thyroid resections and are not associated with adverse outcomes.",
+      "No thyroid cancer behaves like this: deaths follow recurrent or metastatic disease.",
+      "This pattern belongs to **high-risk tumours**: older patients with extrathyroid extension or distant metastases.",
+      "Distant spread is uncommon in papillary carcinoma of any size, and is not a feature of these tiny tumours."
      ],
-     "objective": "Microcarcinoma: found in ~10% of benign thyroid resections; does not affect recurrence or survival.",
+     "objective": "Incidental microcarcinoma: found in about 10% of benign resections; does not affect recurrence or survival.",
      "ref": "Papillary thyroid carcinoma, p. 868"
     },
     {
@@ -11922,13 +11992,13 @@
     {
      "id": "55-14-8",
      "stem": "",
-     "ask": "In Japanese observational studies of papillary microcarcinoma without surgery, what proportion of tumours never progressed?",
+     "ask": "When papillary microcarcinomas are observed without surgery, what happens to most of them?",
      "options": [
-      "About one-tenth",
-      "About one-third",
-      "About half",
-      "At least two-thirds",
-      "All of them"
+      "They spread to the lateral neck nodes",
+      "They grow until they need removal",
+      "They disappear on repeat ultrasound",
+      "They do not progress",
+      "They dedifferentiate with time"
      ],
      "answer": 3,
      "fixedOrder": true,
@@ -11938,13 +12008,13 @@
       }
      ],
      "why": [
-      "Too low.",
-      "One-third is roughly the proportion that do progress.",
-      "Too low.",
-      "Correct.",
-      "Some do progress."
+      "Nodal spread appears in only a small minority under observation, and can then be treated surgically.",
+      "Only a minority (about 30%) grow enough to need intervention.",
+      "They usually stay the same; true disappearance is not expected.",
+      "Correct. At least **two-thirds** never progress.",
+      "Dedifferentiation to anaplastic carcinoma is a rare event, not the usual course of a tiny tumour."
      ],
-     "objective": "Active observation of microcarcinoma: at least two-thirds never progress.",
+     "objective": "Observed microcarcinoma: at least two-thirds never progress.",
      "ref": "Papillary thyroid carcinoma, p. 868; p. 870"
     },
     {
@@ -11965,7 +12035,7 @@
       }
      ],
      "why": [
-      "Not B&L's approach.",
+      "Family history belongs in the risk assessment, but it would miss most cancers, which are sporadic. Size is the usual filter.",
       "Far too high a threshold.",
       "Isotope scanning is not used to select nodules for FNAC (80% of cold nodules are benign).",
       "Thyroglobulin is a follow-up marker after treatment, not a selection test.",
@@ -12133,10 +12203,10 @@
       }
      ],
      "why": [
-      "Reversed.",
+      "This turns the comparison round: papillary mortality is about half that of follicular carcinoma.",
       "It is higher.",
       "Correct.",
-      "Too high.",
+      "Exaggerates the gap. Follicular carcinoma spreads by the bloodstream more often, but its mortality is still low.",
       "Too high: that gap is nearer anaplastic carcinoma's."
      ],
      "objective": "Follicular carcinoma mortality is low but twice that of papillary carcinoma.",
@@ -12210,10 +12280,10 @@
      ],
      "why": [
       "Correct (the exception): in the young, nodes predict recurrence, not death.",
-      "True: worse outcome.",
+      "True: larger tumours are more likely to have invaded or spread, and survival is worse.",
       "True: worse outcome (a high-risk feature).",
       "True: worse outcome (a high-risk feature).",
-      "True: worse outcome."
+      "True: age is one of the strongest predictors of death, which is why it is built into staging."
      ],
      "objective": "Survival in DTC worsens with age, size, extrathyroid extension and distant metastases; nodes in the young affect recurrence only.",
      "ref": "Prognosis in differentiated thyroid carcinoma, pp. 868–869"
@@ -12262,7 +12332,7 @@
       "Too low for an older patient with high-risk disease.",
       "Nearer the intermediate groups.",
       "Correct.",
-      "Too high."
+      "That outlook is closer to **anaplastic** carcinoma. Even high-risk differentiated cancer responds to surgery and radioiodine in many patients."
      ],
      "objective": "Older patient + high-risk tumour: up to 55% risk of death at 5 years; young + low-risk: almost zero.",
      "ref": "Prognosis in differentiated thyroid carcinoma, pp. 868–869"
@@ -12306,11 +12376,11 @@
       }
      ],
      "why": [
-      "Not B&L's grouping.",
+      "Nodes do not define the group: they mainly predict recurrence in the young, and recurrence and death in older patients.",
       "These are the two extremes: older/high-risk = worst; younger/low-risk = best.",
       "Correct.",
-      "Not B&L's grouping.",
-      "Not B&L's grouping."
+      "Size alone is not enough. The grouping combines the patient's **age** with the tumour's **risk** (extrathyroid extension, distant metastases).",
+      "Mixes the groups: a young patient with a low-risk tumour is in the **best** group, not the intermediate one."
      ],
      "objective": "DTC risk: age × tumour risk; mixed combinations are intermediate.",
      "beyond": "Many systems exist (AMES, AGES, MACIS, and the ATA initial risk of recurrence classification); the ATA system predicts recurrence rather than death.",
@@ -12335,9 +12405,9 @@
      ],
      "why": [
       "Correct.",
-      "Reversed.",
+      "This swaps the age groups: it is in **older** patients that nodes predict death as well.",
       "In the young they do predict recurrence.",
-      "Not B&L's statement.",
+      "Young patients have the best survival; their neck recurrences can almost always be salvaged by surgery.",
       "In older patients they do carry prognostic weight."
      ],
      "objective": "Neck nodes: young → recurrence only (salvageable); older (esp. lateral) → recurrence and death (marker of distant disease).",
@@ -12429,9 +12499,9 @@
      "why": [
       "She has distant metastases, so she is not stage I.",
       "Correct.",
-      "Not used under 55.",
-      "Not used under 55.",
-      "Not used under 55."
+      "Stage III does not exist for patients under the age cut-off; they have only two stages.",
+      "Stage IV is kept for older patients. Extrathyroid extension does not raise the stage in a 30-year-old.",
+      "In an **older** patient distant metastases would give stage IV; at 30 they give only stage II."
      ],
      "objective": "Under 55: stage I, or stage II if distant metastases; nothing higher.",
      "ref": "Prognosis in differentiated thyroid carcinoma, pp. 868–869"
@@ -12529,7 +12599,8 @@
      "beyond": "B&L's staging text mixes AJCC editions. In the AJCC 8th edition (age cut-off 55), T2N0M0 in older patients is stage I (B&L says II, the 7th-edition rule), T4a is stage III, T4b is IVA and M1 is IVB. This question uses only the M1 rule, which both agree on.",
      "ref": "Prognosis in differentiated thyroid carcinoma, pp. 868–869"
     }
-   ]
+   ],
+   "pdf": "19-20"
   },
   {
    "id": "s15",
@@ -12616,7 +12687,7 @@
      ],
      "why": [
       "Low-risk patients rarely need it.",
-      "Reversed.",
+      "This swaps the groups: low-risk patients gain little from it, and high-risk patients gain the most.",
       "High-risk patients almost always receive it.",
       "Correct.",
       "Not B&L's rule; age is one part of risk."
@@ -12796,7 +12867,7 @@
      "why": [
       "Not B&L's reason; and the morbidity is significant.",
       "Occult metastases are common in PTC; and the morbidity is significant.",
-      "Not B&L's reason.",
+      "Radioiodine is given only to selected higher-risk patients, so it cannot be the reason for leaving the nodes in everyone.",
       "Correct.",
       "Lateral nodal metastases are common in PTC."
      ],
@@ -12821,9 +12892,9 @@
       }
      ],
      "why": [
-      "True: one of the reasons.",
-      "True: one of the reasons.",
-      "True: one of the reasons.",
+      "True: lateral dissection carries significant morbidity, so central dissection looked acceptable by comparison.",
+      "True: the surgeon is already in the compartment, so clearing it needs no extra incision.",
+      "True: scar from the first operation hides the nerve and parathyroids, so surgeons preferred to clear the nodes first time.",
       "True: occult central micrometastases in up to 40% of N0 patients.",
       "Correct (the exception): there is a lack of evidence that outcomes improve."
      ],
@@ -12848,7 +12919,7 @@
       }
      ],
      "why": [
-      "Not B&L's selection rule.",
+      "The decision comes before surgery and rests on the primary tumour. High-risk patients usually receive radioiodine **as well**.",
       "Low-risk patients are the ones in whom it is not recommended.",
       "Routine use leads to high morbidity without proven benefit.",
       "In the young, nodal spread does not affect survival.",
@@ -12990,7 +13061,7 @@
      ],
      "why": [
       "Suppression is now risk-stratified, and biochemical hyperthyroidism is avoided.",
-      "Reversed.",
+      "This swaps the groups: suppression is worth its cardiac and bone risks only when recurrence is likely.",
       "Correct.",
       "Suppression is still used for high-risk patients.",
       "Making patients hyperthyroid is avoided; low-risk patients still need replacement if hypothyroid."
@@ -13032,7 +13103,7 @@
      "ask": "Why must all normal thyroid tissue be removed before radioiodine treatment for thyroid cancer?",
      "options": [
       "So that radioiodine does not cause radiation thyroiditis and storm",
-      "So that residual microscopic disease and metastases receive an optimal dose",
+      "So that residual disease and metastases receive an optimal dose",
       "So that serum thyroglobulin falls before the dose is given",
       "So that TSH can be suppressed safely during the treatment",
       "So that the recurrent nerves are not damaged by the radiation"
@@ -13066,11 +13137,11 @@
       }
      ],
      "why": [
-      "Not B&L's reason.",
+      "Thyroiditis can follow treatment of a large remnant, but preventing it is a side benefit, not the purpose.",
       "Correct.",
       "Not the purpose of removing normal tissue.",
       "TSH must be high, not suppressed, for radioiodine to work.",
-      "Not B&L's reason."
+      "Radioiodine acts within iodine-trapping cells over a very short range, and nerve damage is not a usual concern."
      ],
      "objective": "Radioiodine needs total thyroidectomy (and removal of gross neck disease) so that cancer, not normal tissue, takes up the dose.",
      "ref": "Radioiodine, p. 870; Isotope scanning, p. 854"
@@ -13108,7 +13179,7 @@
      "ask": "Radioiodine needs a high TSH to drive iodine into cells. How is this achieved?",
      "options": [
       "Continuing suppressive thyroxine and giving extra oral iodine beforehand",
-      "Withdrawing thyroxine to make the patient hypothyroid, or injecting recombinant TSH",
+      "Withdrawing thyroxine, or injecting recombinant TSH",
       "Giving carbimazole for 6 weeks beforehand to block hormone synthesis",
       "Giving a high-iodine diet for 2 weeks, then stopping thyroxine",
       "Injecting thyrotrophin-releasing hormone (TRH) on the day of treatment"
@@ -13124,7 +13195,7 @@
       "Correct.",
       "Carbimazole has no place here.",
       "A low-iodine diet is used beforehand, not a high one.",
-      "Not B&L's method."
+      "TRH acts only through the pituitary, which thyroxine has suppressed, so the rise in TSH would be small and brief."
      ],
      "objective": "High TSH for radioiodine: thyroxine withdrawal (hypothyroidism) or recombinant TSH injection.",
      "beyond": "A low-iodine diet for 1–2 weeks and avoidance of iodinated contrast beforehand improve uptake. Recombinant human TSH (thyrotropin alfa) avoids weeks of hypothyroid symptoms.",
@@ -13149,7 +13220,7 @@
      ],
      "why": [
       "Not the purpose; parathyroids do not take up iodine.",
-      "Not the purpose.",
+      "Urinary excretion matters for radiation safety, but it is not measured by a whole-body scan.",
       "Correct.",
       "Not the stated purpose, although risk does guide thyroxine dosing.",
       "Completion thyroidectomy comes before radioiodine."
@@ -13178,7 +13249,7 @@
       "Correct.",
       "Right definition, wrong setting: it develops with age and repeated recurrence.",
       "The defining loss is iodine avidity, not thyroglobulin.",
-      "Not the definition.",
+      "TSH suppression is a thyroxine treatment and has nothing to do with iodine uptake. Young patients' tumours usually **keep** their iodine avidity.",
       "Not a real entity in this sense."
      ],
      "objective": "Radioiodine-refractory DTC: lost iodine avidity, typically older patients with multiply recurrent disease; EBRT occasionally.",
@@ -13366,7 +13437,8 @@
      "objective": "Resectable recurrent DTC: surgery, normally followed by further radioiodine.",
      "ref": "Thyroglobulin, p. 870; Radioiodine, p. 870"
     }
-   ]
+   ],
+   "pdf": "20-21"
   },
   {
    "id": "s16",
@@ -13602,7 +13674,7 @@
      ],
      "why": [
       "It is used in familial disease too, including monitoring relatives.",
-      "Reversed.",
+      "This is upside down: the marker follows the amount of tumour, so removing the tumour lowers it.",
       "It is a follow-up marker as well.",
       "Medullary carcinoma is not TSH-dependent.",
       "Correct."
@@ -13613,13 +13685,13 @@
     {
      "id": "55-16-8",
      "stem": "",
-     "ask": "How often does diarrhoea occur in medullary carcinoma, and what is it attributed to?",
+     "ask": "What is thought to cause the diarrhoea that occurs in medullary carcinoma?",
      "options": [
-      "About 30%; calcitonin acting on the gut",
-      "About 30%; 5-hydroxytryptamine or prostaglandins",
-      "About 5%; 5-hydroxytryptamine or prostaglandins",
-      "About 70%; vasoactive intestinal peptide",
-      "About 30%; gastrin-driven acid hypersecretion"
+      "Bile salts escaping into the colon",
+      "5-hydroxytryptamine or prostaglandins",
+      "Hypocalcaemia caused by calcitonin",
+      "Excess thyroxine made by the tumour",
+      "Gastrin-driven acid hypersecretion"
      ],
      "answer": 1,
      "exp": [
@@ -13628,13 +13700,13 @@
       }
      ],
      "why": [
-      "Right frequency, but B&L attributes it to 5-HT or prostaglandins.",
-      "Correct.",
-      "Right mediators, wrong frequency.",
-      "VIP causes watery diarrhoea in VIPoma; not B&L's figure.",
-      "Gastrin is the Zollinger–Ellison mechanism."
+      "Bile salt diarrhoea follows disease or resection of the **terminal ileum**.",
+      "Correct. The tumour cells produce these mediators; diarrhoea is a feature in about **30%** of cases.",
+      "Calcitonin is high, but serum calcium usually stays normal, and hypocalcaemia causes tetany rather than diarrhoea.",
+      "C cells do not make thyroxine. Diarrhoea from excess thyroxine is a feature of **thyrotoxicosis**.",
+      "This is the mechanism in **Zollinger–Ellison syndrome** (gastrinoma), a feature of MEN 1."
      ],
-     "objective": "MTC diarrhoea: ~30%, from 5-HT or prostaglandins.",
+     "objective": "Diarrhoea in medullary carcinoma (about 30%): 5-HT or prostaglandins from the tumour, as in carcinoid.",
      "beyond": "Calcitonin gene-related peptide and calcitonin itself are also thought to contribute; diarrhoea usually indicates advanced (often hepatic) disease.",
      "ref": "Medullary carcinoma, pp. 870–871"
     },
@@ -13712,8 +13784,8 @@
       }
      ],
      "why": [
-      "Not B&L's description.",
-      "Reversed.",
+      "Women predominate in **papillary and follicular** carcinoma; medullary carcinoma has no such pattern.",
+      "This swaps the two forms: inherited disease shows itself early, and sporadic disease can appear at any age.",
       "Sporadic disease has no sex predominance.",
       "Correct.",
       "Familial disease affects the young."
@@ -13725,13 +13797,13 @@
     {
      "id": "55-16-12",
      "stem": "",
-     "ask": "How often are lymph nodes involved in medullary carcinoma?",
+     "ask": "Which pattern of spread is typical of medullary thyroid carcinoma?",
      "options": [
-      "5–10%",
-      "15–20%",
-      "30–35%",
-      "55–60%",
-      "90–95%"
+      "Blood-borne spread common; nodal spread rare",
+      "Local invasion only; nodal and blood-borne spread rare",
+      "Nodal spread common; blood-borne spread rare",
+      "Nodal and blood-borne spread both common",
+      "Nodal spread late; blood-borne spread absent"
      ],
      "answer": 3,
      "fixedOrder": true,
@@ -13741,13 +13813,13 @@
       }
      ],
      "why": [
-      "Too low.",
-      "Too low.",
-      "Too low; 30% is the diarrhoea figure.",
-      "Correct.",
-      "Too high."
+      "This describes **follicular** carcinoma, which favours bone and lung and rarely involves nodes.",
+      "Spread is often present early: even small tumours confined to the gland may already have metastasised.",
+      "This describes **papillary** carcinoma: nodes often, distant metastases uncommonly.",
+      "Correct. Nodes are involved in **55–60%** of cases, and blood-borne metastases are common.",
+      "Nodes are often involved by the time of diagnosis, and this virtually ends the prospect of cure."
      ],
-     "objective": "MTC: nodes involved in 55–60%; blood-borne spread common.",
+     "objective": "Medullary carcinoma spreads both ways: nodes in 55–60%, and blood-borne metastases are common.",
      "ref": "Medullary carcinoma, pp. 870–871"
     },
     {
@@ -13771,8 +13843,8 @@
       "It is not TSH-dependent.",
       "Correct.",
       "It does not take up iodine.",
-      "Not B&L's reason.",
-      "Not B&L's reason."
+      "The first half is right, but radioiodine cannot harm or help a tumour that does not take it up; storm is a risk of thyrotoxicosis.",
+      "C cells have no means of trapping iodine, and calcitonin has no action against radioiodine."
      ],
      "objective": "MTC is not TSH-dependent and does not take up radioiodine: surgery is the main treatment.",
      "beyond": "For progressive metastatic MTC, the RET-selective inhibitors selpercatinib and pralsetinib, and the multikinase inhibitors vandetanib and cabozantinib, are used.",
@@ -13810,11 +13882,11 @@
      "stem": "A 35-year-old woman has had a total thyroidectomy for medullary carcinoma. Germline testing shows a RET mutation, and she has a 4-year-old son.",
      "ask": "How should her son be managed?",
      "options": [
-      "Annual neck ultrasound from age 18, operating only if a nodule appears",
+      "Annual neck ultrasound from age 18, operating if a nodule appears",
       "Genetic testing, with thyroidectomy timed by the risk of his mutation",
-      "Total thyroidectomy now, without testing, as all children are at risk",
+      "Total thyroidectomy now, without testing, as his mother is affected",
       "Serum thyroglobulin every year, operating if it starts to rise",
-      "No action until he develops diarrhoea or a neck lump"
+      "Observation until he develops diarrhoea or a neck lump"
      ],
      "answer": 1,
      "exp": [
@@ -13823,11 +13895,11 @@
       }
      ],
      "why": [
-      "Waiting for a nodule is too late; even small familial tumours may already have spread.",
+      "Waiting for a nodule is too late: even a small familial tumour may already have spread. Follow-up of low-risk carriers is by calcitonin.",
       "Correct.",
-      "Testing comes first; only mutation carriers (50%) need surgery.",
+      "Testing comes first: each child has a 50% chance of **not** carrying the mutation, and then needs no surgery.",
       "Thyroglobulin is a follicular-cell marker; calcitonin is used for MTC.",
-      "Waiting for symptoms means advanced disease."
+      "A lump or diarrhoea means established, often incurable, disease; the aim is to operate before cancer develops."
      ],
      "objective": "Familial MTC: genetic screening of relatives; prophylactic thyroidectomy timed by mutation risk (infancy for the highest).",
      "beyond": "ATA 2015 risk levels: highest (M918T, MEN 2B) thyroidectomy in the first year; high (codon 634, A883F) by age 5; moderate (others) when calcitonin rises.",
@@ -13946,10 +14018,10 @@
      ],
      "why": [
       "Correct.",
-      "Not B&L's statement.",
-      "Not B&L's statement.",
+      "Medullary carcinoma is recognised by its 'cell balls', amyloid and calcitonin; it was not the usual source of confusion.",
+      "Hürthle cells are large, with pink granular cytoplasm, quite unlike small, round lymphoid cells.",
       "Riedel's mimics anaplastic carcinoma clinically, not lymphoma histologically.",
-      "Not B&L's statement."
+      "A follicular adenoma is an encapsulated benign nodule; it does not grow rapidly or infiltrate as lymphoma does."
      ],
      "objective": "Thyroid lymphoma was once called small round-cell anaplastic carcinoma.",
      "ref": "Malignant lymphoma, p. 871"
@@ -14005,7 +14077,7 @@
       }
      ],
      "why": [
-      "Not B&L's approach.",
+      "Cutting through tumour into the airway invites bleeding and a stoma that will not heal; lymphoma shrinks so quickly with treatment that it is rarely needed.",
       "Radical surgery is unnecessary in lymphoma.",
       "Correct.",
       "Fine-needle aspiration is poor at typing lymphoma; it has already failed.",
@@ -14073,7 +14145,7 @@
       "Nodal involvement worsens the outlook.",
       "Prognosis is good, and widespread disease is worse.",
       "Radical surgery is unnecessary.",
-      "Not B&L's statement."
+      "Most patients are older, with longstanding thyroiditis, and still do well. The **extent** of disease decides the prognosis."
      ],
      "objective": "Thyroid lymphoma: good prognosis, best without cervical nodes; worse as part of systemic lymphoma.",
      "ref": "Malignant lymphoma, p. 871"
@@ -14132,16 +14204,17 @@
       }
      ],
      "why": [
-      "True.",
-      "True.",
+      "True: the mass can shrink within days of external beam radiotherapy.",
+      "True: longstanding autoimmune thyroiditis is the usual setting.",
       "Correct (the exception): radical surgery is unnecessary.",
-      "True.",
+      "True: disease confined to the gland does best; widespread lymphoma does worse.",
       "True: hence the importance of biopsy."
      ],
      "objective": "Thyroid lymphoma is treated non-surgically once biopsy-proven; surgery is for diagnosis only.",
      "ref": "Malignant lymphoma, p. 871"
     }
-   ]
+   ],
+   "pdf": "21-22"
   },
   {
    "id": "s17",
@@ -14270,8 +14343,8 @@
      ],
      "why": [
       "Riedel's is fibrosing, not lymphocytic.",
-      "Not B&L's association.",
-      "Not B&L's association.",
+      "Anaplastic carcinoma arises de novo or from a papillary or poorly differentiated cancer, not in a lymphocytic gland. The tumour linked with thyroiditis is **lymphoma**.",
+      "Medullary carcinoma arises from C cells and shows amyloid; lymphocytic thyroiditis is not part of the picture.",
       "Correct.",
       "A developmental remnant, not associated."
      ],
@@ -14365,11 +14438,11 @@
       }
      ],
      "why": [
-      "Not B&L's association.",
+      "Irradiation in childhood is linked with later **papillary carcinoma**.",
       "Bacterial infection causes acute suppurative thyroiditis (Table 55.3), not de Quervain's.",
       "Correct.",
       "Iodine load can cause thyrotoxicosis (Jod-Basedow), not de Quervain's.",
-      "Not B&L's association."
+      "FNAC is one way to **confirm** the diagnosis; it does not cause the disease."
      ],
      "objective": "De Quervain's (subacute granulomatous) thyroiditis may follow a viral infection.",
      "beyond": "Mumps, coxsackie, influenza and SARS-CoV-2 have been implicated; there is an HLA-B35 association.",
@@ -14468,7 +14541,7 @@
       "Graves' disease does not follow.",
       "The course is months, not days, and a hypothyroid phase is common.",
       "That suggests Riedel's thyroiditis.",
-      "Not B&L's description.",
+      "Repeated toxicity suggests **Graves' disease** or a toxic nodular goitre. In de Quervain's the toxicity is brief, from leaking stored hormone.",
       "Correct."
      ],
      "objective": "De Quervain's: self-limiting over months; often a temporary hypothyroid phase, then recovery.",
@@ -14478,13 +14551,13 @@
     {
      "id": "55-17-8",
      "stem": "",
-     "ask": "In de Quervain's thyroiditis, what proportions present acutely and with no symptoms other than the goitre?",
+     "ask": "Besides the usual painful illness, how do about one-third of patients with de Quervain's thyroiditis present?",
      "options": [
-      "About half acute and very painful; about half with the goitre alone",
-      "About one-third acute and very painful; about 10% with the goitre alone",
-      "About 10% acute and very painful; about two-thirds with the goitre alone",
-      "About 10% acute and very painful; about one-third with the goitre alone",
-      "About 90% acute and very painful; about 10% with the goitre alone"
+      "With hypothyroidism and no goitre",
+      "With airway obstruction from the goitre",
+      "With a single toxic nodule on scanning",
+      "With a goitre and no other symptoms",
+      "With enlarged neck nodes and no goitre"
      ],
      "answer": 3,
      "exp": [
@@ -14493,13 +14566,13 @@
       }
      ],
      "why": [
-      "Not B&L's figures.",
-      "The two figures are swapped.",
-      "One-third, not two-thirds, have the goitre alone.",
-      "Correct.",
-      "Not B&L's figures."
+      "Hypothyroidism without a goitre is primary **myxoedema**, the end stage of autoimmune thyroiditis.",
+      "Airway symptoms suggest **Riedel's** thyroiditis, a retrosternal goitre or an invasive cancer.",
+      "Iodine uptake is **low** in de Quervain's; a single hot focus means a toxic adenoma.",
+      "Correct. **One-third** are asymptomatic but for the goitre; at the other extreme, about **10%** have an acute, very painful onset.",
+      "Neck nodes with a normal-feeling thyroid suggest an occult **papillary carcinoma**."
      ],
-     "objective": "De Quervain's: ~10% acute and very painful (± hyperthyroid); ~one-third painless goitre only.",
+     "objective": "De Quervain's: usually subacute and painful; about 10% acute and very painful; one-third a goitre only.",
      "ref": "Granulomatous thyroiditis (subacute, de Quervain's), p. 872"
     },
     {
@@ -14523,7 +14596,7 @@
       "True: FNAC shows granulomas and giant cells.",
       "Correct (the exception): antibodies are absent in de Quervain's.",
       "True: a rapid symptomatic response supports the diagnosis.",
-      "True: uptake is low.",
+      "True: damaged follicles cannot trap iodine, so uptake is low; in Graves' disease it is high.",
       "True: inflammatory markers are raised."
      ],
      "objective": "De Quervain's is supported by FNAC, low iodine uptake, raised inflammatory markers and a rapid steroid response; antibodies are absent.",
@@ -14587,30 +14660,34 @@
     {
      "id": "55-17-12",
      "stem": "",
-     "ask": "Roughly what proportion of goitres are due to Riedel's thyroiditis?",
+     "ask": "What is the probable nature of Riedel's thyroiditis?",
      "options": [
-      "0.05%",
-      "0.5%",
-      "5%",
-      "10%",
-      "25%"
+      "A post-viral inflammation",
+      "A collagen disease",
+      "A slow bacterial infection",
+      "A low-grade sarcoma",
+      "A clotting disorder of thyroid veins"
      ],
      "answer": 1,
      "fixedOrder": true,
      "exp": [
       {
+       "p": "In Riedel's thyroiditis the gland is replaced by **cellular fibrous tissue** that spreads through the capsule into the muscles, parathyroids, recurrent nerves and carotid sheath. Similar fibrosis may occur in the retroperitoneum and mediastinum, which points to a **generalised connective tissue process** and not to a disease of the thyroid alone."
+      },
+      {
        "p": "B&L: Riedel's thyroiditis 'is **very rare**, accounting for **0.5% of goitres**'."
       }
      ],
      "why": [
-      "Too low.",
-      "Correct.",
-      "Too high for a 'very rare' condition.",
-      "Too high.",
-      "Too high."
+      "A preceding viral infection points to **de Quervain's** thyroiditis, which is painful and self-limiting.",
+      "Correct. It is a very rare condition (0.5% of goitres) of invasive fibrosis, probably a collagen disease.",
+      "Chronic infection of the thyroid (tuberculous or syphilitic) is a separate, rare group.",
+      "It can feel and behave like a cancer because the fibrosis invades neighbouring structures, but there are no malignant cells.",
+      "The veins may be encased by the fibrous tissue, but thrombosis is not the cause."
      ],
-     "objective": "Riedel's thyroiditis: very rare, ~0.5% of goitres.",
-     "ref": "Riedel's thyroiditis, p. 872"
+     "objective": "Riedel's thyroiditis: very rare (0.5% of goitres), invasive fibrosis, probably a collagen disease.",
+     "ref": "Riedel's thyroiditis, p. 872",
+     "beyond": "Riedel's thyroiditis is now usually grouped with IgG4-related disease. For a B&L-based exam, give 'collagen disease'."
     },
     {
      "id": "55-17-13",
@@ -14884,7 +14961,7 @@
       "Hashimoto's – absent; de Quervain's – raised titres",
       "Hashimoto's – raised titres; de Quervain's – absent",
       "Hashimoto's – absent; de Quervain's – absent",
-      "Hashimoto's – raised only in men; de Quervain's – absent"
+      "Hashimoto's – TSH-receptor antibodies; de Quervain's – absent"
      ],
      "answer": 2,
      "exp": [
@@ -14936,15 +15013,16 @@
      ],
      "why": [
       "Antibodies are absent in de Quervain's.",
-      "Reversed.",
+      "This swaps the two: Hashimoto's is the autoimmune disease, and de Quervain's follows a viral infection.",
       "Correct.",
       "Hashimoto's usually has raised titres.",
-      "Not a sex-dependent finding."
+      "TSH-receptor antibodies belong to **Graves' disease**; Hashimoto's shows raised TPO and thyroglobulin antibodies."
      ],
      "objective": "Antibodies: raised in Hashimoto's, absent in de Quervain's.",
      "ref": "Chronic lymphocytic (autoimmune) thyroiditis (Hashimoto's disease), pp. 871–872; Granulomatous thyroiditis (subacute, de Quervain's), p. 872"
     }
-   ]
+   ],
+   "pdf": "22-23"
   }
  ]
 }

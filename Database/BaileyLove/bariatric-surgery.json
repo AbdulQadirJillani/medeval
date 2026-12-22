@@ -79,7 +79,7 @@
     {
      "id": "68-1-1",
      "stem": "",
-     "ask": "According to the WHO definition quoted in Bailey & Love, an adult is classed as having obesity at a BMI of:",
+     "ask": "By the WHO definition, an adult is classed as having obesity at a BMI of:",
      "options": [
       "≥ 23 kg/m²",
       "≥ 25 kg/m²",
@@ -149,7 +149,7 @@
     {
      "id": "68-1-2",
      "stem": "A 35-year-old woman is 1.60 m tall and weighs 92 kg.",
-     "ask": "How is her weight status classified (Table 68.1)?",
+     "ask": "How is her weight status classified?",
      "options": [
       "Overweight",
       "Class 1 obesity",
@@ -215,13 +215,13 @@
     {
      "id": "68-1-3",
      "stem": "",
-     "ask": "B&L uses the phrase 'severe and complex obesity' for patients with:",
+     "ask": "Which patients does the phrase 'severe and complex obesity' describe?",
      "options": [
-      "BMI ≥ 35 kg/m² with obesity-related disease, or BMI ≥ 40 kg/m² by itself",
-      "BMI ≥ 30 kg/m² with any obesity-related disease",
-      "BMI ≥ 40 kg/m² with obesity-related disease only",
-      "BMI ≥ 49.9 kg/m² regardless of comorbidity",
-      "BMI ≥ 35 kg/m² regardless of comorbidity"
+      "BMI ≥ 40 alone, or ≥ 35 with obesity-related disease",
+      "BMI ≥ 35 alone, or ≥ 30 with obesity-related disease",
+      "BMI ≥ 40 only when obesity-related disease is present",
+      "BMI ≥ 50 alone, or ≥ 40 with obesity-related disease",
+      "BMI ≥ 35 in any patient, with or without other disease"
      ],
      "answer": 0,
      "exp": [
@@ -270,10 +270,10 @@
      ],
      "why": [
       "Correct. ≥ 35 with comorbidity, or ≥ 40 alone.",
-      "BMI 30–34.9 with recent-onset type 2 diabetes is a NICE criterion for *considering* assessment, not the definition of severe and complex obesity.",
-      "At ≥ 40 no comorbidity is needed.",
-      "≥ 49.9 is 'super-obesity'.",
-      "At 35–39.9, obesity-related disease must be present."
+      "Both thresholds are one class too low. BMI 30–34.9 with recent-onset type 2 diabetes is a NICE trigger for **considering** assessment, not part of this definition.",
+      "At BMI ≥ 40 no obesity-related disease is needed; it is required only at 35–39.9.",
+      "Both thresholds are one step too high. A BMI of about 50 marks 'super-obesity'.",
+      "At BMI 35–39.9 an obesity-related disease must also be present."
      ],
      "objective": "Severe and complex obesity = BMI ≥ 35 + comorbidity, or BMI ≥ 40 alone.",
      "beyond": "Older texts call BMI ≥ 40 (or ≥ 35 with comorbidity) 'morbid obesity'; the term is now avoided as stigmatising.",
@@ -282,7 +282,7 @@
     {
      "id": "68-1-4",
      "stem": "",
-     "ask": "In B&L, the term 'super-obesity' is commonly used to describe a BMI of:",
+     "ask": "The term 'super-obesity' is commonly used to describe a BMI of:",
      "options": [
       "≥ 35 kg/m²",
       "≥ 40 kg/m²",
@@ -338,7 +338,7 @@
      "why": [
       "35 is the start of class 2.",
       "40 is the start of class 3.",
-      "45 has no defined label in B&L.",
+      "45 lies within class 3 obesity and has no label of its own.",
       "Correct. Super-obesity: BMI ≥ 49.9 (≈ 50).",
       "≥ 60 is sometimes called 'super-super-obesity' (not in B&L)."
      ],
@@ -349,7 +349,7 @@
     {
      "id": "68-1-5",
      "stem": "",
-     "ask": "According to B&L, obesity in children is defined as a BMI at or above the:",
+     "ask": "Obesity in children is defined as a BMI at or above the:",
      "options": [
       "75th centile",
       "85th centile",
@@ -378,13 +378,13 @@
     {
      "id": "68-1-6",
      "stem": "",
-     "ask": "B&L states that severe obesity reduces life expectancy by about:",
+     "ask": "By about how much does severe obesity reduce life expectancy?",
      "options": [
       "1–2 years",
       "2–4 years",
       "5–20 years",
       "20–30 years",
-      "It does not reduce life expectancy once diabetes is controlled"
+      "Not at all, once diabetes is controlled"
      ],
      "answer": 2,
      "fixedOrder": true,
@@ -394,10 +394,10 @@
       }
      ],
      "why": [
-      "Far too small.",
-      "Too small.",
+      "This understates it. Severe obesity raises deaths from cardiovascular disease and cancer, so the loss is measured in many years.",
+      "A loss of 2–4 years is closer to estimates for class 1 obesity (BMI 30–35), not severe obesity.",
       "Correct. 5–20 years.",
-      "Overstates the figure B&L gives.",
+      "This overstates the upper end of the range, which is 20 years.",
       "The excess mortality is not confined to diabetes; obesity also raises cancer and cardiovascular risk."
      ],
      "objective": "Severe obesity shortens life by 5–20 years.",
@@ -408,10 +408,10 @@
      "stem": "",
      "ask": "Which is the most common genetic form of severe obesity?",
      "options": [
-      "Leptin deficiency",
-      "Prader–Willi syndrome",
-      "Leptin receptor deficiency",
-      "Pro-opiomelanocortin (POMC) deficiency",
+      "Congenital leptin (LEP) deficiency",
+      "Prader–Willi syndrome (15q11–q13 loss)",
+      "Leptin receptor (LEPR) deficiency",
+      "Pro-opiomelanocortin gene (POMC) deficiency",
       "Melanocortin-4 receptor (MC4R) deficiency"
      ],
      "answer": 4,
@@ -423,7 +423,7 @@
      "why": [
       "Congenital leptin deficiency is very rare (treatable with leptin).",
       "Prader–Willi is a chromosomal (imprinting, 15q11–13) syndrome with hyperphagia; it is rarer than MC4R mutations and is not named in B&L.",
-      "Leptin receptor deficiency is rare.",
+      "Leptin receptor deficiency is rare; like leptin deficiency, it blocks the satiety signal before it reaches MC4R.",
       "POMC deficiency is rare (with red hair and adrenal insufficiency).",
       "Correct. MC4R deficiency is the commonest monogenic cause."
      ],
@@ -434,41 +434,44 @@
     {
      "id": "68-1-8",
      "stem": "",
-     "ask": "Heterozygous MC4R mutations are detected in what proportion of patients with severe, early-onset obesity?",
+     "ask": "What does a search for an underlying cause usually show in a person with severe obesity?",
      "options": [
-      "Up to 0.5%",
-      "Up to 1%",
-      "Up to 5%",
-      "Up to 15%",
-      "Up to 30%"
+      "An underlying lack of thyroid hormone",
+      "A heterozygous mutation in the MC4R gene",
+      "No single genetic or hormonal cause",
+      "An excess of cortisol from the adrenals",
+      "A congenital deficiency of leptin"
      ],
      "answer": 2,
      "fixedOrder": true,
      "exp": [
       {
+       "p": "**Few people with obesity have a single identifiable genetic or hormonal basis.** Overweight and obesity can be seen as normal physiological responses to the current food environment."
+      },
+      {
        "p": "B&L: heterozygous mutations in **MC4R** are detected in **up to 5%** of patients with **severe, early-onset obesity**, making MC4R deficiency the commonest genetic form. Even so, the vast majority of patients with obesity have no single identifiable cause."
       }
      ],
      "why": [
-      "Too low.",
-      "Too low.",
-      "Correct. Up to 5%.",
-      "Too high.",
-      "Far too high; most obesity is polygenic/environmental."
+      "Hypothyroidism causes only modest weight gain, much of it fluid, and explains very few cases of severe obesity.",
+      "MC4R mutations are the commonest genetic form, yet are found in only up to 5% of severe, early-onset cases.",
+      "Correct. Few people with obesity have a single identifiable genetic or hormonal basis.",
+      "Cushing's syndrome causes central weight gain, but it is a rare cause; look for bruising, striae and proximal weakness.",
+      "Congenital leptin deficiency is very rare, with severe hunger and obesity from infancy."
      ],
-     "objective": "MC4R mutations: up to 5% of severe early-onset obesity.",
+     "objective": "Most obesity has no single cause; MC4R mutations are found in up to 5% of severe early-onset cases.",
      "ref": "Introduction, p. 1182"
     },
     {
      "id": "68-1-9",
      "stem": "",
-     "ask": "Why does B&L recommend a 'trial of options', with escalation and cessation of treatments, when managing obesity?",
+     "ask": "Why is obesity managed by a trial of options, stopping treatments that fail and escalating when needed?",
      "options": [
-      "Because lifestyle measures must be failed for 5 years before surgery is allowed",
-      "Because response depends mainly on the patient's willpower",
-      "Because surgery is only cost-effective after pharmacotherapy has been tried",
-      "Because genetic testing usually identifies the best treatment",
-      "Because obesity is heterogeneous and there are no robust tools to predict an individual's response to each treatment"
+      "Guidelines require five years of lifestyle treatment before surgery",
+      "Success depends mainly on how motivated the patient remains",
+      "Surgery is cost-effective only after drug treatment has failed",
+      "Genetic testing shows which treatment will suit each patient",
+      "Response varies, and no robust tool can predict it in an individual"
      ],
      "answer": 4,
      "exp": [
@@ -490,7 +493,7 @@
      ],
      "why": [
       "No fixed time period is stated; NICE asks that non-surgical measures have been tried without adequate weight loss.",
-      "B&L says the opposite: the response is biological, not volitional.",
+      "The response to treatment is biological, not volitional.",
       "Surgery is cost-effective in its own right compared with non-surgical options.",
       "Few patients have a single genetic cause, and no tool predicts response.",
       "Correct. Heterogeneous disease + no predictive tools → trial of options."
@@ -502,7 +505,7 @@
     {
      "id": "68-1-10",
      "stem": "",
-     "ask": "Each of the following is listed in B&L as associated with severe and complex obesity EXCEPT:",
+     "ask": "Each of the following is associated with severe and complex obesity EXCEPT:",
      "options": [
       "Polycystic ovary syndrome",
       "Hyperthyroidism",
@@ -568,13 +571,13 @@
     {
      "id": "68-1-11",
      "stem": "",
-     "ask": "Which definition of bariatric surgery does B&L give?",
+     "ask": "What does bariatric surgery consist of?",
      "options": [
-      "Any operation performed on a patient with BMI ≥ 40 kg/m²",
-      "Surgery whose sole aim is remission of type 2 diabetes",
-      "Removal of subcutaneous fat to improve body contour",
-      "Surgery that limits food intake by reducing gastric volume only",
-      "Manipulation of the stomach and/or small bowel to achieve weight loss and control of obesity-related disease"
+      "Any major operation performed on a patient with a BMI ≥ 40 kg/m²",
+      "Bowel surgery performed solely to put type 2 diabetes into remission",
+      "Removal of subcutaneous fat to reduce weight and improve body contour",
+      "Reduction of gastric volume alone, so that food intake is restricted",
+      "Gastric and/or small bowel surgery for weight and related disease"
      ],
      "answer": 4,
      "exp": [
@@ -599,7 +602,7 @@
      "options": [
       "5–10% of body weight",
       "10–15% of body weight",
-      "25–35% of body weight (usually at least 15 kg)",
+      "25–35% of body weight",
       "50–60% of body weight",
       "70–80% of body weight"
      ],
@@ -615,8 +618,8 @@
      ],
      "why": [
       "That is the range achieved by lifestyle measures or older drugs.",
-      "Still too low for surgery.",
-      "Correct. 25–35% (≥ 15 kg) at 1 year.",
+      "About what drug treatment with a GLP-1 agonist such as semaglutide achieves; surgery does better.",
+      "Correct. 25–35% of body weight, usually at least 15 kg, at 1 year.",
       "That is the 3-year **%EWL** after sleeve or bypass, not % of body weight.",
       "That is the 3-year **%EWL** after BPD/DS or SADI-S."
      ],
@@ -627,41 +630,44 @@
     {
      "id": "68-1-13",
      "stem": "",
-     "ask": "Long-term follow-up shows weight-loss maintenance after bariatric surgery at 20 years of about:",
+     "ask": "What usually happens to weight over the 20 years after bariatric surgery?",
      "options": [
-      "0–5%",
-      "5–10%",
-      "15–25%",
-      "35–45%",
-      "50–60%"
+      "Full regain, back to the weight before surgery",
+      "Full regain, then a rise above the starting weight",
+      "Some regain, but a substantial loss is maintained",
+      "No regain, so that the one-year loss is preserved",
+      "Further loss, until a normal weight is reached"
      ],
      "answer": 2,
      "fixedOrder": true,
      "exp": [
       {
+       "p": "Weight loss is **25–35% of body weight at 1 year** and is maintained at **15–25% after 20 years**. So there is some regain, but most of the benefit lasts, because surgery appears to 'reset' the homeostatic set point."
+      },
+      {
        "p": "B&L: **sustained weight-loss maintenance at 15–25% after 20 years**, shown by the non-randomised **SOS** study. Most dieters, by contrast, regain all their weight because basal metabolic rate falls with calorie restriction."
       }
      ],
      "why": [
-      "That describes dieting, where most people regain all their weight.",
-      "Too low.",
-      "Correct. 15–25% maintained at 20 years.",
-      "Exceeds even the 1-year figure (25–35%).",
-      "That is the 3-year %EWL for sleeve/bypass, a different measure."
+      "That is the usual outcome of **dieting**, where a falling metabolic rate returns weight to its old set point.",
+      "Overshoot can follow repeated dieting; after surgery the average patient stays well below the starting weight.",
+      "Correct. The loss is 25–35% at 1 year and 15–25% at 20 years.",
+      "Some regain is usual: 25–35% loss at 1 year becomes 15–25% in the long term.",
+      "Loss is greatest in the first year or two, and many patients still have a BMI above normal."
      ],
-     "objective": "Weight-loss maintenance after surgery: 15–25% at 20 years (SOS).",
+     "objective": "After surgery: 25–35% loss at 1 year, 15–25% still maintained at 20 years.",
      "ref": "Rationale and Summary box 68.1, p. 1183"
     },
     {
      "id": "68-1-14",
      "stem": "",
-     "ask": "What is the longest follow-up reported, according to B&L, in a randomised controlled trial of bariatric surgery versus intensive lifestyle intervention?",
+     "ask": "What does the evidence from trials of bariatric surgery versus intensive lifestyle intervention show?",
      "options": [
-      "1 year",
-      "2 years",
-      "5 years",
-      "10 years",
-      "20 years"
+      "RCTs all favour surgery, and they extend beyond 20 years",
+      "RCTs are split, with about half favouring lifestyle change",
+      "RCTs all favour surgery, but 20-year data are not randomised",
+      "RCTs favour surgery at 1 year, but lifestyle change by 5 years",
+      "RCTs show better weight but worse quality of life after surgery"
      ],
      "answer": 2,
      "fixedOrder": true,
@@ -702,14 +708,14 @@
       }
      ],
      "why": [
-      "Too short.",
-      "Too short.",
-      "Correct. 5 years (per B&L).",
-      "10-year data come from the non-randomised SOS study (mortality at mean 10 years) in B&L.",
-      "20-year data are from SOS, which was not randomised."
+      "All RCTs do favour surgery, but the 20-year results come from SOS, which was not randomised.",
+      "The RCTs agree with one another: all of them favour surgery.",
+      "Correct. RCTs all favour surgery; the 20-year data come from the non-randomised SOS study.",
+      "The advantage of surgery was still present at 5 years.",
+      "Quality of life improves after surgery, along with weight and obesity-related disease."
      ],
-     "objective": "Per B&L, RCT follow-up reaches 5 years; 20-year data are from the non-randomised SOS study.",
-     "beyond": "This is now out of date: Mingrone et al. published 10-year RCT follow-up (Lancet 2021), with durable diabetes remission in many surgical patients, and pooled US RCT data (ARMMS-T2D) report 7–12-year outcomes. For a B&L-based exam give 5 years.",
+     "objective": "RCTs (follow-up to 5 years) all favour surgery; the 20-year data are from the non-randomised SOS study.",
+     "beyond": "The 5-year limit on RCT follow-up is now out of date: Mingrone et al. published 10-year RCT follow-up (Lancet 2021), with durable diabetes remission in many surgical patients, and pooled US RCT data (ARMMS-T2D) report 7–12-year outcomes. For a B&L-based exam give 5 years.",
      "ref": "Rationale, p. 1183"
     },
     {
@@ -717,11 +723,11 @@
      "stem": "",
      "ask": "Why was the Swedish Obese Subjects (SOS) study not randomised?",
      "options": [
-      "When it was conceived in 1987 all surgery was by laparotomy, and randomising between best medical therapy and surgery was considered unethical",
-      "Too few patients were available to randomise",
-      "Patients refused to accept medical treatment",
-      "The funding body required a registry design",
-      "Randomisation was impossible because all patients had diabetes"
+      "When it began in 1987, randomising to open surgery was thought unethical",
+      "Too few eligible patients could be recruited to form two groups",
+      "Patients in the control group would not accept medical treatment",
+      "Its funding covered a national registry rather than a controlled trial",
+      "Every participant had diabetes, so no fair control group existed"
      ],
      "answer": 0,
      "exp": [
@@ -775,11 +781,11 @@
      "stem": "",
      "ask": "What was the primary end point of the SOS study, and when was a significant difference first found?",
      "options": [
-      "Diabetes remission; at 2 years",
-      "Cardiovascular events; at 20 years",
-      "Weight loss; at 1 year",
-      "Cancer incidence; at 5 years",
-      "Overall mortality; at a mean follow-up of 10 years"
+      "Diabetes remission; at a mean of 2 years",
+      "Cardiovascular events; at a mean of 20 years",
+      "Percentage weight loss; at a mean of 1 year",
+      "Cancer incidence; at a mean of 5 years",
+      "Overall mortality; at a mean of 10 years"
      ],
      "answer": 4,
      "exp": [
@@ -937,11 +943,11 @@
       }
      ],
      "why": [
-      "Not stated in B&L.",
+      "Few adolescents die within 3–4 years, so a survival difference could not appear this early.",
       "Correct. Type 2 diabetes: survival benefit within 3–4 years.",
-      "Not stated.",
+      "A very high BMI raises operative risk (BMI ≥ 50 scores on the OS-MRS); it is not the group with this early benefit.",
       "OSA appears in SOREG data as a risk factor for **anastomotic leak**, not this finding.",
-      "Not stated."
+      "Older age raises operative risk; the early survival benefit was linked to diabetes, not to age."
      ],
      "objective": "SOREG: mortality falls within 3–4 years of surgery in patients with type 2 diabetes.",
      "ref": "Rationale, p. 1183"
@@ -949,13 +955,13 @@
     {
      "id": "68-1-19",
      "stem": "",
-     "ask": "Which of the following was reported by the SOS study at 15 years of follow-up?",
+     "ask": "What did the SOS study report in the surgical group at 15 years of follow-up?",
      "options": [
-      "A lower incidence of both microvascular and macrovascular complications in the surgical group",
-      "A higher cancer incidence after surgery",
-      "No difference in diabetes incidence between groups",
-      "Full weight regain in most surgical patients",
-      "Higher overall mortality in the surgical group"
+      "Fewer microvascular and macrovascular complications",
+      "A higher incidence of newly diagnosed cancers",
+      "The same incidence of new diabetes as in controls",
+      "Full weight regain in most of the surgical patients",
+      "A higher overall mortality than in the controls"
      ],
      "answer": 0,
      "exp": [
@@ -1007,13 +1013,13 @@
     {
      "id": "68-1-20",
      "stem": "",
-     "ask": "B&L's explanation of why most people regain weight after dieting is that:",
+     "ask": "Which physiological change explains why most people regain what they lose by dieting?",
      "options": [
-      "Basal metabolic rate falls with calorie restriction, so weight returns to the previous homeostatic set point",
-      "Basal metabolic rate rises after dieting, increasing appetite",
-      "Dieting increases insulin sensitivity, promoting fat storage",
-      "Most patients have an MC4R mutation",
-      "Patients lack willpower to sustain the diet"
+      "Basal metabolic rate falls, returning weight to its previous set point",
+      "Basal metabolic rate rises, which then drives up the appetite",
+      "Insulin sensitivity rises, so that more fat is laid down again",
+      "An underlying MC4R mutation keeps appetite high in most of them",
+      "Gastric capacity increases, so that larger meals are needed"
      ],
      "answer": 0,
      "exp": [
@@ -1031,9 +1037,9 @@
      "why": [
       "Correct. Falling BMR → regain to the set point.",
       "BMR falls, not rises — the hypo/hyper trap.",
-      "Not B&L's explanation.",
+      "Better insulin sensitivity is a benefit of weight loss; it does not drive the regain.",
       "MC4R mutations are found in at most ~5% of severe early-onset obesity.",
-      "B&L stresses that the response is biological, not volitional."
+      "Dieting does not enlarge the stomach. Regain is driven by energy balance, and it is biological rather than a failure of will."
      ],
      "objective": "Dieting lowers BMR → regain to set point; surgery 'resets' the set point.",
      "ref": "Rationale for surgery, Summary box 68.1, p. 1183"
@@ -1041,7 +1047,7 @@
     {
      "id": "68-1-21",
      "stem": "",
-     "ask": "Which wording does B&L recommend when referring to a patient with a BMI of 45 kg/m²?",
+     "ask": "Which wording is recommended when referring to a patient with a BMI of 45 kg/m²?",
      "options": [
       "'Obese patient'",
       "'Morbidly obese patient'",
@@ -1068,13 +1074,13 @@
     {
      "id": "68-1-22",
      "stem": "",
-     "ask": "B&L gives which reasons for bariatric surgery reaching only a fraction of those who could benefit?",
+     "ask": "What largely explains why bariatric surgery reaches only a fraction of those who could benefit?",
      "options": [
-      "High operative mortality and poor long-term results",
-      "Inequalities in healthcare prioritisation, misconceptions and obesity stigma",
-      "Lack of evidence of cost-effectiveness",
-      "Most eligible patients are medically unfit for surgery",
-      "Absence of national guidelines on eligibility"
+      "High operative mortality, brief results and patient refusal",
+      "Inequalities in provision, public misconceptions and obesity stigma",
+      "Poor cost-effectiveness, weak trials and uncertain benefit",
+      "Medical unfitness, older age and severe psychiatric illness",
+      "Absent guidelines, unclear thresholds and untrained surgeons"
      ],
      "answer": 1,
      "exp": [
@@ -1092,7 +1098,8 @@
      "objective": "Surgery is under-used because of inequality, misconceptions and stigma — not because of risk or cost.",
      "ref": "Rationale for surgery, p. 1183"
     }
-   ]
+   ],
+   "pdf": "1-2"
   },
   {
    "id": "s2",
@@ -1104,11 +1111,11 @@
      "stem": "",
      "ask": "Why are the terms 'metabolic' or 'diabetes' surgery increasingly used alongside, or instead of, 'bariatric surgery'?",
      "options": [
-      "Because the operations are now performed mainly on patients of normal weight",
-      "Because surgery improves the metabolic syndrome so effectively, with weight loss a welcome additional effect",
-      "Because the operations work purely by malabsorption",
-      "Because 'bariatric' is no longer accepted by NICE",
-      "Because the operations cure type 1 diabetes"
+      "The operations are now done mainly in patients of normal weight",
+      "Surgery greatly improves the metabolic syndrome, not only body weight",
+      "The operations work purely by causing malabsorption of nutrients",
+      "The word 'bariatric' has been withdrawn from national guidelines",
+      "Surgery restores beta cells and so cures type 1 diabetes as well"
      ],
      "answer": 1,
      "exp": [
@@ -1137,11 +1144,11 @@
     {
      "id": "68-2-2",
      "stem": "",
-     "ask": "B&L describes type 2 diabetes as part of the 'metabolic syndrome'. Each of the following is listed by B&L as part of that syndrome EXCEPT:",
+     "ask": "Each of the following is part of the metabolic syndrome EXCEPT:",
      "options": [
       "High blood pressure",
       "Dyslipidaemia",
-      "Polycystic ovary syndrome",
+      "Central obesity",
       "Osteoarthritis",
       "Type 2 diabetes"
      ],
@@ -1152,11 +1159,11 @@
       }
      ],
      "why": [
-      "Listed (true pairing).",
-      "Listed (true pairing).",
-      "Listed by B&L (true pairing), although formal definitions do not use it as a criterion.",
+      "True: raised blood pressure is a core component.",
+      "True: high triglycerides and low HDL cholesterol are core components.",
+      "True: a raised waist circumference is a core criterion in the formal definitions.",
       "Correct. Arthritis is obesity-related (Table 68.2) but not part of the metabolic syndrome.",
-      "Listed (true pairing): T2DM is part of the syndrome."
+      "True: type 2 diabetes, or raised fasting glucose, is a core component."
      ],
      "objective": "B&L's metabolic syndrome: T2DM, hypertension, dyslipidaemia, PCOS.",
      "beyond": "Formal definitions (NCEP ATP III / harmonised IDF criteria) need 3 of 5: raised waist circumference (ethnic-specific, e.g. ≥ 90 cm men / ≥ 80 cm women for South Asians), triglycerides ≥ 1.7 mmol/L, low HDL (< 1.0 men / < 1.3 mmol/L women), BP ≥ 130/85 mmHg, fasting glucose ≥ 5.6 mmol/L. PCOS is associated but is not a criterion.",
@@ -1165,7 +1172,7 @@
     {
      "id": "68-2-3",
      "stem": "",
-     "ask": "According to B&L, control of type 2 diabetes improves with weight loss mainly because of:",
+     "ask": "Control of type 2 diabetes improves with weight loss mainly because of:",
      "options": [
       "An increase in pancreatic beta-cell mass",
       "Reduced intestinal glucose absorption",
@@ -1206,9 +1213,9 @@
       }
      ],
      "why": [
-      "Not B&L's explanation.",
+      "Weight loss does not regrow beta cells; it lowers the demand on them by improving insulin resistance.",
       "Not B&L's explanation; the common operations do not cause malabsorption.",
-      "Not stated by B&L.",
+      "Glucagon may fall as GLP-1 rises after surgery, but the effect of the lost weight itself is on insulin resistance.",
       "That is how SGLT2 inhibitors work, not how weight loss acts.",
       "Correct. Weight loss improves insulin resistance."
      ],
@@ -1218,13 +1225,13 @@
     {
      "id": "68-2-4",
      "stem": "A 48-year-old man with type 2 diabetes on insulin has a Roux-en-Y gastric bypass. By day 5, before he has lost much weight, his insulin requirement has fallen sharply.",
-     "ask": "Which explanation fits B&L's account?",
+     "ask": "Which best explains this early improvement?",
      "options": [
-      "It reflects weight loss alone; improvement cannot occur before weight is lost",
-      "Surgical stress raises endogenous insulin secretion",
-      "Caloric restriction plus changes in gut hormones, particularly GLP-1, and bile acids",
-      "Malabsorption of carbohydrate in the bypassed duodenum",
-      "Reduced insulin absorption after laparoscopy"
+      "Weight loss alone, as nothing else improves diabetes control",
+      "Surgical stress, which raises the release of the body's own insulin",
+      "Caloric restriction together with changes in gut hormones",
+      "Malabsorption of carbohydrate because the duodenum is bypassed",
+      "Slower absorption of injected insulin after a laparoscopy"
      ],
      "answer": 2,
      "exp": [
@@ -1259,11 +1266,11 @@
       }
      ],
      "why": [
-      "B&L says the opposite: improvement occurs before meaningful weight loss.",
+      "The improvement appears before meaningful weight loss, so weight loss alone cannot explain it.",
       "Surgical stress raises counter-regulatory hormones and worsens glycaemia.",
-      "Correct. Caloric restriction + GLP-1 (gut hormones) + bile acids.",
+      "Correct. Caloric restriction plus gut hormones, particularly GLP-1; bile acids are also involved.",
       "Gastric bypass with a short biliary limb does not cause protein–calorie malabsorption (Table 68.5).",
-      "Not a recognised mechanism."
+      "Slower insulin absorption would raise the requirement, not lower it."
      ],
      "objective": "T2DM improves within days of surgery, before weight loss — caloric restriction, GLP-1 and bile acids.",
      "beyond": "After bypass, nutrients reach the distal small bowel quickly, stimulating L cells to secrete GLP-1 and PYY (the 'hindgut hypothesis'); exclusion of the duodenum may also help (the 'foregut hypothesis'). In practice, insulin and sulfonylureas are reduced or stopped from the day of surgery to avoid hypoglycaemia.",
@@ -1272,13 +1279,13 @@
     {
      "id": "68-2-5",
      "stem": "",
-     "ask": "Which gut hormone does B&L single out as having 'provoked much interest' in explaining improved glucose metabolism after bariatric surgery?",
+     "ask": "Which gut hormone is thought to contribute most to better glucose metabolism after bariatric surgery?",
      "options": [
       "Ghrelin",
       "Gastrin",
       "Cholecystokinin",
-      "Glucagon-like peptide 1 (GLP-1)",
-      "Secretin"
+      "Glucagon-like peptide 1",
+      "Vasoactive intestinal peptide"
      ],
      "answer": 3,
      "exp": [
@@ -1316,8 +1323,8 @@
       "Ghrelin is a hunger hormone from the fundus; B&L does not discuss it here.",
       "Gastrin stimulates acid secretion, not insulin.",
       "CCK drives gallbladder contraction and pancreatic enzyme secretion.",
-      "Correct. GLP-1.",
-      "Secretin drives pancreatic bicarbonate secretion."
+      "Correct. GLP-1 is an incretin that restores the first-phase insulin response after eating.",
+      "VIP relaxes smooth muscle and increases intestinal secretion; in excess (VIPoma) it causes watery diarrhoea."
      ],
      "objective": "GLP-1 is the key gut hormone in the metabolic effects of surgery.",
      "beyond": "GLP-1 is made by intestinal L cells, mostly in the distal ileum and colon. Its therapeutic analogues (liraglutide, semaglutide) and the dual GIP/GLP-1 agonist tirzepatide are now major anti-obesity and antidiabetic drugs.",
@@ -1326,13 +1333,13 @@
     {
      "id": "68-2-6",
      "stem": "",
-     "ask": "How does GLP-1 act, as described by B&L?",
+     "ask": "How does GLP-1 improve glucose control?",
      "options": [
-      "It stimulates pancreatic alpha cells to release glucagon",
-      "It is an incretin that stimulates beta cells to restore the normal first-phase insulin response after eating",
-      "It restores the second-phase insulin response only during fasting",
-      "It increases hepatic gluconeogenesis",
-      "It delays bile acid secretion"
+      "It stimulates alpha cells to raise glucagon release after meals",
+      "It stimulates beta cells to restore first-phase insulin after meals",
+      "It restores second-phase insulin release, but only during fasting",
+      "It stimulates the liver to increase its output of glucose",
+      "It blocks the re-uptake of bile acids in the terminal ileum"
      ],
      "answer": 1,
      "exp": [
@@ -1343,9 +1350,9 @@
      "why": [
       "GLP-1 suppresses glucagon; it does not stimulate alpha cells.",
       "Correct. Incretin → beta cells → first-phase insulin after meals.",
-      "Trap: B&L says **first**-phase, and **after eating**, not fasting.",
+      "Trap: GLP-1 restores the **first** phase, and does so **after eating**, not during fasting.",
       "GLP-1 lowers hepatic glucose output.",
-      "Bile acids are a separate mechanism named by B&L, not a GLP-1 action."
+      "Bile acids are a separate mechanism; GLP-1 acts on the pancreas."
      ],
      "objective": "GLP-1 = incretin that restores the first-phase insulin response after meals.",
      "beyond": "Other GLP-1 actions (not in B&L): glucagon suppression, slowed gastric emptying and central appetite suppression. The incretin effect is glucose-dependent, so GLP-1 alone rarely causes hypoglycaemia.",
@@ -1354,7 +1361,7 @@
     {
      "id": "68-2-7",
      "stem": "",
-     "ask": "Apart from caloric restriction and gut hormones, what else does B&L state is involved in the effects of surgery on glucose metabolism?",
+     "ask": "Apart from caloric restriction and gut hormones, what else is involved in the effect of surgery on glucose metabolism?",
      "options": [
       "Thyroid hormone",
       "Pancreatic lipase",
@@ -1395,10 +1402,10 @@
       }
      ],
      "why": [
-      "Not mentioned.",
-      "Not mentioned.",
-      "Not mentioned.",
-      "Not mentioned.",
+      "Thyroid hormone sets the basal metabolic rate; it does not mediate the glycaemic benefit of surgery.",
+      "Lipase digests fat; losing its action causes steatorrhoea, not better glucose control.",
+      "Acid exposure falls after bypass, which impairs iron and vitamin B12 absorption rather than changing glucose control.",
+      "Cortisol raises blood glucose, and it rises with surgical stress.",
       "Correct. Bile acids."
      ],
      "objective": "Mechanisms of metabolic improvement: caloric restriction, gut hormones (GLP-1) and bile acids.",
@@ -1408,7 +1415,7 @@
     {
      "id": "68-2-8",
      "stem": "",
-     "ask": "How does B&L define diabetes 'remission' after bariatric surgery?",
+     "ask": "How is diabetes 'remission' defined after bariatric surgery?",
      "options": [
       "HbA1c below 48 mmol/mol while still on metformin",
       "Off insulin but still on oral hypoglycaemic agents",
@@ -1436,13 +1443,13 @@
     {
      "id": "68-2-9",
      "stem": "",
-     "ask": "According to B&L, what is the ultimate goal of metabolic surgery in type 2 diabetes?",
+     "ask": "What is the ultimate goal of metabolic surgery in type 2 diabetes?",
      "options": [
-      "To reduce cardiovascular risk and improve survival",
-      "To cure diabetes permanently",
-      "To achieve normal BMI",
-      "To eliminate the need for follow-up",
-      "To reduce HbA1c to below 5%"
+      "To reduce cardiovascular risk and so improve long-term survival",
+      "To cure diabetes so that no more follow-up is needed",
+      "To bring the patient's BMI back into the normal range",
+      "To remove the need for vitamin and mineral supplements",
+      "To lower HbA1c as far below the normal range as possible"
      ],
      "answer": 0,
      "exp": [
@@ -1452,10 +1459,10 @@
      ],
      "why": [
       "Correct. Lower CV risk and better survival.",
-      "The 'cure' claim of the early 2000s has been abandoned; T2DM is a chronic disease.",
+      "The early claims of a 'cure' have been dropped: type 2 diabetes is chronic, and at least an annual review is needed.",
       "Normal BMI is rarely achieved and is not the stated goal.",
-      "Lifelong follow-up is required (annual diabetes review at least).",
-      "Not a stated target; lowering HbA1c is the means, not the end."
+      "Supplements and monitoring are lifelong after surgery.",
+      "Lowering HbA1c is the means, not the end, and driving it below normal risks hypoglycaemia."
      ],
      "objective": "Metabolic surgery aims at lower HbA1c and insulin resistance → lower CV risk and better survival.",
      "ref": "Metabolic surgery, p. 1183"
@@ -1463,13 +1470,13 @@
     {
      "id": "68-2-10",
      "stem": "",
-     "ask": "What did the SOS study show about diabetes?",
+     "ask": "What did the SOS study show about type 2 diabetes after surgery?",
      "options": [
-      "Remission in patients with diabetes, and a decreased incidence of diabetes in those without",
-      "Remission in patients with diabetes, but no effect on new cases in those without",
-      "No remission, but slower progression",
-      "An increased incidence of diabetes after surgery",
-      "Effects only in patients treated with insulin"
+      "Remission in those with it, and fewer new cases in those without",
+      "Remission in those with it, but no fewer new cases in those without",
+      "No remission in those with it, but slower progression of disease",
+      "Remission in those with it, but more new cases in those without",
+      "No remission in those with it, but fewer new cases in those without"
      ],
      "answer": 0,
      "exp": [
@@ -1479,10 +1486,10 @@
      ],
      "why": [
       "Correct. Remission and prevention.",
-      "Prevention was also shown.",
-      "Remission did occur.",
-      "Incidence fell.",
-      "No such restriction is described."
+      "Half right: new cases also fell in patients without diabetes.",
+      "Patients with diabetes did go into remission.",
+      "Half right: the number of new cases fell after surgery; it did not rise.",
+      "Half right: prevention was shown, but so was remission."
      ],
      "objective": "SOS: surgery induces remission of T2DM and prevents new cases.",
      "ref": "Metabolic surgery, p. 1183"
@@ -1548,7 +1555,7 @@
       }
      ],
      "why": [
-      "Not a figure in B&L.",
+      "Lower than either reported ratio. Surgery is good value, but it was not this cheap per QALY.",
       "Trap: £1367 is for BMI **30 to < 40**.",
       "Correct. £2000–4000/QALY for BMI ≥ 40.",
       "£20 000 is the **willingness-to-pay** threshold used in the analysis, not the ICER.",
@@ -1561,13 +1568,13 @@
     {
      "id": "68-2-12",
      "stem": "",
-     "ask": "In the same HTA analysis, the ICER for patients with BMI between 30 and < 40 kg/m² was:",
+     "ask": "How did the value for money of surgery at BMI 30 to < 40 kg/m² compare with that at BMI ≥ 40 kg/m²?",
      "options": [
-      "£1367 per QALY",
-      "£4000 per QALY",
-      "£12 500 per QALY",
-      "£20 000 per QALY",
-      "Surgery was not cost-effective in this group"
+      "Better value, with a lower cost per QALY gained",
+      "Worse value, with a higher cost per QALY gained",
+      "Equal value, with the same cost per QALY gained",
+      "Worse value, unless a cheaper operation is chosen",
+      "No value, as the cost exceeded the accepted limit"
      ],
      "answer": 0,
      "fixedOrder": true,
@@ -1619,11 +1626,11 @@
       }
      ],
      "why": [
-      "Correct. £1367/QALY.",
-      "£4000 is the upper end for BMI ≥ 40.",
-      "Not a figure in B&L.",
-      "£20 000 is the willingness-to-pay threshold.",
-      "Surgery was cost-effective at all BMI levels studied."
+      "Correct. £1367 per QALY, against £2000–4000 at BMI ≥ 40.",
+      "Reversed: the higher ratio (£2000–4000 per QALY) was at BMI ≥ 40.",
+      "The ratios differed: £1367 against £2000–4000 per QALY.",
+      "The cost per QALY was lower in this group, without any such condition.",
+      "£1367 per QALY is far below the £20 000 that a decision-maker might pay."
      ],
      "objective": "Surgery is even more cost-effective at BMI 30 to < 40 (£1367/QALY).",
      "ref": "Cost-effectiveness, p. 1184"
@@ -1631,17 +1638,20 @@
     {
      "id": "68-2-13",
      "stem": "",
-     "ask": "If a decision-maker is willing to pay £20 000 for an additional QALY, what was the reported probability that bariatric surgery is cost-effective over a 20-year horizon?",
+     "ask": "In a cost-effectiveness study of bariatric surgery, what does the incremental cost-effectiveness ratio (ICER) measure?",
      "options": [
-      "25%",
-      "50%",
-      "75%",
-      "90%",
-      "100%"
+      "Total cost of the operation for each patient treated",
+      "Extra QALYs gained for each operation performed",
+      "Money saved per patient in the first year after surgery",
+      "Cost of each kilogram of weight lost by the patient",
+      "Extra cost of each additional QALY that is gained"
      ],
      "answer": 4,
      "fixedOrder": true,
      "exp": [
+      {
+       "p": "The **ICER** is the **extra cost of a treatment divided by the extra QALYs it gains**, compared with the alternative. It is then judged against the amount a decision-maker is willing to pay for one QALY."
+      },
       {
        "p": "B&L: at a maximum willingness to pay of **£20 000 per QALY**, the probability of surgery being cost-effective over 20 years, compared with non-surgical interventions, was **100%**."
       },
@@ -1689,25 +1699,25 @@
       }
      ],
      "why": [
-      "Too low.",
-      "Too low.",
-      "Too low.",
-      "Too low.",
-      "Correct. 100%."
+      "Total cost says nothing about benefit; the ICER sets the **extra** cost against the extra benefit.",
+      "This is only the bottom half of the ratio, with no cost in it.",
+      "Savings on drugs explain why the operation pays for itself in 1–2 years, but that is not the ICER.",
+      "Kilograms lost ignore survival and quality of life, which the QALY combines.",
+      "Correct. ICER = extra cost ÷ extra QALYs, compared with the alternative."
      ],
-     "objective": "At £20 000/QALY, surgery is cost-effective with 100% probability over 20 years.",
+     "objective": "ICER = extra cost ÷ extra QALYs; surgery (£1367–4000) is far below the £20 000/QALY limit.",
      "ref": "Cost-effectiveness, p. 1184"
     },
     {
      "id": "68-2-14",
      "stem": "",
-     "ask": "B&L compares the cost-effectiveness of bariatric surgery with which established interventions?",
+     "ask": "The cost-effectiveness of bariatric surgery is similar to that of which established interventions?",
      "options": [
-      "Coronary artery bypass grafting and renal dialysis",
-      "Breast screening and cervical screening",
-      "Liver transplantation and dialysis",
-      "Stopping smoking and routine statin therapy for primary prevention of cardiovascular disease",
-      "Hip replacement and cataract surgery"
+      "Coronary artery bypass grafting and long-term renal dialysis",
+      "Biological drugs and third-line cancer chemotherapy",
+      "Liver transplantation and lifelong immunosuppression",
+      "Stopping smoking and routine statin therapy for primary prevention",
+      "Prolonged intensive care and home ventilation"
      ],
      "answer": 3,
      "exp": [
@@ -1758,11 +1768,11 @@
       }
      ],
      "why": [
-      "Not B&L's comparison (dialysis is notably poor value).",
-      "Not B&L's comparison.",
-      "Not B&L's comparison.",
+      "Dialysis is notably expensive for each QALY gained, unlike bariatric surgery.",
+      "These are among the costliest treatments per QALY and often need special funding.",
+      "Transplantation brings large benefits, but at a high cost that continues for life.",
       "Correct. Smoking cessation and primary-prevention statins.",
-      "Not B&L's comparison."
+      "Long-term organ support is very costly for each QALY gained."
      ],
      "objective": "Bariatric surgery is as cost-effective as smoking cessation and primary-prevention statins.",
      "ref": "Cost-effectiveness, p. 1184"
@@ -1776,7 +1786,7 @@
       "Within 1–2 years, from reduced medication costs",
       "Within 5–10 years, from fewer hospital admissions",
       "Within 20 years, from reduced cancer treatment",
-      "It is never recouped; it is justified only by quality of life"
+      "Never; it is justified only by better quality of life"
      ],
      "answer": 1,
      "exp": [
@@ -1829,7 +1839,7 @@
      "why": [
       "Too short, and not the stated source of saving.",
       "Correct. 1–2 years, reduced medication costs.",
-      "Too long.",
+      "Savings on drugs begin soon after surgery, so the cost is recovered well before 5 years.",
       "Too long; 20 years is the time horizon of the HTA model, not the payback period.",
       "Surgery is cost saving over a lifetime."
      ],
@@ -1839,7 +1849,7 @@
     {
      "id": "68-2-16",
      "stem": "",
-     "ask": "Cost-effectiveness studies of bariatric surgery assess direct or indirect healthcare costs. Which benefit does B&L describe as a cost-free 'add-on' NOT captured by these studies?",
+     "ask": "Cost-effectiveness studies of bariatric surgery count direct or indirect healthcare costs. Which benefit do they leave out?",
      "options": [
       "Return to paid work",
       "Fewer hospital admissions",
@@ -1969,12 +1979,13 @@
       "Correct. Cost saving over a lifetime.",
       "It is cost saving, not merely neutral.",
       "The benefit is lifelong; savings start in the shorter term.",
-      "Not stated; the review concluded it is cost saving."
+      "Revisional surgery adds cost, but the review still found surgery cost saving over a lifetime."
      ],
      "objective": "Bariatric surgery is cost saving over a lifetime.",
      "ref": "Cost-effectiveness, p. 1184; Summary box 68.2"
     }
-   ]
+   ],
+   "pdf": "2-3"
   },
   {
    "id": "s3",
@@ -2003,7 +2014,7 @@
       "NICE published CG189 in 2014.",
       "WHO defines overweight/obesity by BMI but did not set surgical criteria.",
       "IFSO's Asia-Pacific chapter set lower thresholds for Asians, later.",
-      "Not the originator."
+      "The ADA now supports metabolic surgery for type 2 diabetes, but it did not set the 1991 criteria."
      ],
      "objective": "NIH 1991 set the first surgical criteria, in the open-surgery era.",
      "beyond": "The 1991 NIH criteria were BMI ≥ 40, or ≥ 35 with serious comorbidity. ASMBS/IFSO replaced them in 2022 (surgery recommended at BMI ≥ 35 regardless of comorbidity; considered at 30–34.9 with metabolic disease; Asians offered surgery at BMI > 27.5).",
@@ -2012,13 +2023,13 @@
     {
      "id": "68-3-2",
      "stem": "",
-     "ask": "Before recommending bariatric surgery for severe obesity, NICE (as described in B&L) advises that:",
+     "ask": "What does NICE's 2014 guidance (CG189) expect before bariatric surgery is considered for severe obesity?",
      "options": [
-      "All non-surgical measures have been tried without adequate weight loss being achieved or maintained, with commitment to long-term follow-up and behaviour change",
-      "The patient must have type 2 diabetes",
-      "The patient must lose 10% of body weight with diet first",
-      "The patient must have failed at least two anti-obesity drugs",
-      "The patient must be under 60 years old"
+      "Failed non-surgical measures and commitment to long-term follow-up",
+      "A diagnosis of type 2 diabetes made within the previous ten years",
+      "Loss of 10% of body weight by diet, to show likely adherence",
+      "Failure of at least two anti-obesity drugs, each taken for three months",
+      "Age below 60 years and no history of a mental health disorder"
      ],
      "answer": 0,
      "exp": [
@@ -2061,11 +2072,11 @@
       }
      ],
      "why": [
-      "Correct. Non-surgical measures tried + commitment to follow-up.",
+      "Correct. Non-surgical measures tried without adequate or lasting weight loss, plus commitment to follow-up and behaviour change.",
       "Diabetes is not required at BMI ≥ 40 (or ≥ 35 with other comorbidity); it lowers the threshold.",
       "No such pre-operative target is set by NICE (a liver-shrinkage diet is a separate surgical preparation).",
-      "No drug-failure rule is given.",
-      "No upper age limit is stated."
+      "Non-surgical measures should have failed, but no number of drugs and no drug duration is laid down.",
+      "No upper age limit is stated, and a mental health history calls for assessment and support rather than exclusion."
      ],
      "objective": "NICE (B&L): non-surgical measures tried and failed + commitment to long-term follow-up.",
      "beyond": "NICE CG189 was replaced in January 2025 by NICE NG246 (Overweight and obesity management). Its referral criteria: BMI ≥ 40, or 35–39.9 with a significant condition that could improve with weight loss (e.g. type 2 diabetes, OSA), plus agreement to long-term follow-up; thresholds 2.5 kg/m² lower for South Asian, Chinese, other Asian, Middle Eastern, Black African and African-Caribbean people; expedited assessment for recent-onset T2DM (≤ 10 years) at BMI ≥ 35, considered at 30–34.9 (≈ 27.5 for those ethnic groups). NG246 no longer makes previous non-surgical attempts a precondition and has no separate BMI > 50 'option of choice' statement. ASMBS/IFSO 2022: surgery recommended at BMI ≥ 35 regardless of comorbidity, considered at 30–34.9 with metabolic disease, offered to Asians at BMI > 27.5. For a B&L-based exam, give the Table 68.3 answer.",
@@ -2074,7 +2085,7 @@
     {
      "id": "68-3-3",
      "stem": "A 39-year-old man has a BMI of 42 kg/m². He has no obesity-related disease. Supervised diet and exercise programmes have not produced lasting weight loss, and he is committed to long-term follow-up.",
-     "ask": "According to NICE guidance in Table 68.3, which is correct?",
+     "ask": "Under NICE's 2014 guidance (CG189), which is correct?",
      "options": [
       "He is not eligible because he has no comorbidity",
       "He is eligible only if he is of Asian origin",
@@ -2136,13 +2147,13 @@
     {
      "id": "68-3-4",
      "stem": "A 45-year-old woman with a BMI of 37 kg/m² was diagnosed with type 2 diabetes 4 years ago.",
-     "ask": "What does NICE (Table 68.3) recommend?",
+     "ask": "What does NICE recommend about assessment for bariatric surgery?",
      "options": [
-      "No assessment: her BMI is below 40",
-      "Consider an assessment",
-      "Refer only after 10 years of diabetes",
-      "Surgery is the option of choice",
-      "Offer an expedited assessment for bariatric surgery"
+      "Make no assessment, as her BMI is below 40",
+      "Consider an assessment, without priority",
+      "Refer once she has had diabetes for 10 years",
+      "Treat surgery as the option of choice",
+      "Offer an expedited assessment"
      ],
      "answer": 4,
      "exp": [
@@ -2198,13 +2209,13 @@
     {
      "id": "68-3-5",
      "stem": "A 50-year-old white British man with a BMI of 32 kg/m² was diagnosed with type 2 diabetes 3 years ago.",
-     "ask": "What does NICE (Table 68.3) recommend?",
+     "ask": "What does NICE recommend about assessment for bariatric surgery?",
      "options": [
-      "He is not eligible for assessment at any BMI below 35",
-      "Consider an assessment for bariatric surgery",
+      "Make no assessment at a BMI below 35",
+      "Consider an assessment",
       "Offer an expedited assessment",
-      "Surgery is the option of choice",
-      "Surgery only if he also has hypertension"
+      "Treat surgery as the option of choice",
+      "Assess only if he also has hypertension"
      ],
      "answer": 1,
      "exp": [
@@ -2262,11 +2273,11 @@
      "stem": "",
      "ask": "Why do the IFSO Asia-Pacific criteria use lower BMI thresholds for Asian patients?",
      "options": [
-      "Because Asian patients have lower operative risk",
-      "Because Asian patients are shorter, which inflates BMI",
-      "Because Asian populations are susceptible to type 2 diabetes at a lower BMI",
-      "Because surgery is cheaper in Asia",
-      "Because Asian patients absorb fewer calories"
+      "Asian patients have a lower operative risk at a given BMI",
+      "Shorter stature makes the BMI of Asian patients read falsely high",
+      "Asian populations develop type 2 diabetes at a lower BMI",
+      "Malabsorptive operations work less well at a higher BMI",
+      "Asian patients have more nutritional deficiency at a high BMI"
      ],
      "answer": 2,
      "exp": [
@@ -2309,11 +2320,11 @@
       }
      ],
      "why": [
-      "Not the reason given.",
+      "Operative risk depends on factors such as age, BMI ≥ 50, male sex, hypertension and DVT/PE risk, not on Asian ethnicity.",
       "Height is already accounted for in BMI; the issue is more visceral fat at a given BMI.",
       "Correct. Diabetes risk at lower BMI.",
-      "Not the reason given.",
-      "Not the reason given."
+      "Operations such as BPD/DS give the greatest weight loss and are often used at the highest BMIs.",
+      "Deficiency is common in obesity in every population. It is treated with supplements and does not set the threshold."
      ],
      "objective": "Asian thresholds are lower because T2DM develops at a lower BMI.",
      "beyond": "NICE NG246 (2025): thresholds 2.5 kg/m² lower for South Asian, Chinese, other Asian, Middle Eastern, Black African and African-Caribbean people (e.g. ≈ 37.5, or 32.5 with a qualifying condition; ≈ 27.5 for recent-onset T2DM). ASMBS/IFSO 2022: in Asians, BMI > 25 suggests clinical obesity and surgery should be offered at BMI > 27.5.",
@@ -2322,7 +2333,7 @@
     {
      "id": "68-3-7",
      "stem": "",
-     "ask": "According to Table 68.3, at what BMI is bariatric surgery the option of choice for adults when other interventions have not been effective?",
+     "ask": "Under NICE's 2014 guidance (CG189), above what BMI is bariatric surgery the option of choice for adults when other interventions have not been effective?",
      "options": [
       "> 35 kg/m²",
       "> 40 kg/m²",
@@ -2374,9 +2385,9 @@
      "why": [
       "≥ 35 + recent T2DM → offer expedited assessment.",
       "≥ 40 → surgery is an option, not the option of choice.",
-      "No threshold at 45.",
+      "45 is the **age** (in years) that scores on the OS-MRS, not a BMI threshold.",
       "Correct. BMI > 50.",
-      "No threshold at 60."
+      "BMI ≥ 60 is sometimes called 'super-super-obesity', but the option-of-choice threshold is already passed at 50."
      ],
      "objective": "BMI > 50: surgery is the option of choice (CG189).",
      "beyond": "NICE CG189 was replaced in January 2025 by NICE NG246 (Overweight and obesity management). Its referral criteria: BMI ≥ 40, or 35–39.9 with a significant condition that could improve with weight loss (e.g. type 2 diabetes, OSA), plus agreement to long-term follow-up; thresholds 2.5 kg/m² lower for South Asian, Chinese, other Asian, Middle Eastern, Black African and African-Caribbean people; expedited assessment for recent-onset T2DM (≤ 10 years) at BMI ≥ 35, considered at 30–34.9 (≈ 27.5 for those ethnic groups). NG246 no longer makes previous non-surgical attempts a precondition and has no separate BMI > 50 'option of choice' statement. ASMBS/IFSO 2022: surgery recommended at BMI ≥ 35 regardless of comorbidity, considered at 30–34.9 with metabolic disease, offered to Asians at BMI > 27.5. For a B&L-based exam, give the Table 68.3 answer.",
@@ -2385,13 +2396,13 @@
     {
      "id": "68-3-8",
      "stem": "",
-     "ask": "Before referral to a surgical team, NICE requires that people meeting the eligibility criteria:",
+     "ask": "Before referral to a surgical team, what does NICE require for people who meet the eligibility criteria?",
      "options": [
-      "Have tried at least one weight-loss drug for 12 months",
-      "Have been reviewed by a cardiologist",
-      "Have an upper GI endoscopy",
-      "Have lost 10% of their weight",
-      "Are receiving, or will receive, assessment in a specialist weight management service"
+      "Twelve months of treatment with an anti-obesity drug",
+      "Review by a cardiologist, with an exercise stress test",
+      "Upper gastrointestinal endoscopy with gastric biopsy",
+      "Supervised loss of at least a tenth of body weight",
+      "Assessment in a specialist weight management service"
      ],
      "answer": 4,
      "exp": [
@@ -2434,9 +2445,9 @@
       }
      ],
      "why": [
-      "No such rule.",
+      "Non-surgical measures should have been tried, but no drug or duration is laid down.",
       "Cardiology is an optional MDT member, not a requirement.",
-      "Not a NICE requirement in B&L.",
+      "Some units do an endoscopy before surgery, but it is not a condition of referral.",
       "Not a NICE requirement (a liver shrinkage diet is a separate preparation).",
       "Correct. Specialist weight management service first."
      ],
@@ -2447,13 +2458,13 @@
     {
      "id": "68-3-9",
      "stem": "",
-     "ask": "NICE estimated that, of the people fulfilling eligibility criteria, about what proportion would have no medical or psychological reason making them unfit for surgery?",
+     "ask": "What did NICE estimate about people who meet the eligibility criteria for bariatric surgery?",
      "options": [
-      "10%",
-      "25%",
-      "50%",
-      "80%",
-      "95%"
+      "Few are fit for it, but most would want it",
+      "Few are fit for it, and few would want it",
+      "Most are fit for it, and most would want it",
+      "Most are fit for it, but few would want it",
+      "Half are fit for it, and all of these want it"
      ],
      "answer": 3,
      "fixedOrder": true,
@@ -2463,19 +2474,19 @@
       }
      ],
      "why": [
-      "Trap: 10% is the proportion who might **want** surgery.",
-      "Too low.",
-      "Too low.",
-      "Correct. About 80% are fit.",
-      "Too high."
+      "Both halves are reversed: about 80% are fit, and perhaps 10% of these might want it.",
+      "Half right: demand is low, but about 80% have no medical or psychological bar to surgery.",
+      "Half right: most are fit, but only perhaps 10% of them might want it, even if physicians recommended it.",
+      "Correct. About 80% are fit; perhaps 10% of these might want it.",
+      "This underestimates fitness (about 80%) and greatly overestimates demand."
      ],
-     "objective": "~80% of eligible people are fit for surgery; perhaps 10% of them might want it.",
+     "objective": "About 80% of eligible people are fit for surgery, but only perhaps 10% of these might want it.",
      "ref": "Eligibility, p. 1184"
     },
     {
      "id": "68-3-10",
      "stem": "",
-     "ask": "Each of the following is listed in B&L as a member of the NICE-accredited bariatric multidisciplinary team EXCEPT:",
+     "ask": "Each of the following is a listed member of the bariatric multidisciplinary team in NICE-accredited guidance EXCEPT:",
      "options": [
       "Dietician",
       "Appropriately trained mental health professional",
@@ -2526,11 +2537,11 @@
       }
      ],
      "why": [
-      "Listed (true pairing).",
-      "Listed (true pairing).",
-      "Listed (true pairing).",
+      "True: the dietician runs the liver shrinkage diet, education and long-term nutritional care.",
+      "True: mental health is assessed before surgery and supported afterwards.",
+      "True: the radiologist provides contrast swallows and CT when a leak or internal hernia is suspected.",
       "Correct. Not in Table 68.4.",
-      "Listed (true pairing)."
+      "True: the anaesthetist assesses risk, including obstructive sleep apnoea."
      ],
      "objective": "Bariatric MDT: physician, dietician, nurse, mental health, surgeon, anaesthetist, radiologist ± others.",
      "beyond": "Body contouring (e.g. abdominoplasty) is often needed after massive weight loss, but plastic surgeons are not core MDT members in B&L.",
@@ -2539,7 +2550,7 @@
     {
      "id": "68-3-11",
      "stem": "",
-     "ask": "In the bariatric MDT (Table 68.4), the bariatric physician in secondary care is usually a:",
+     "ask": "In the bariatric MDT, the bariatric physician in secondary care is usually a:",
      "options": [
       "Gastroenterologist",
       "Diabetologist",
@@ -2590,7 +2601,7 @@
       }
      ],
      "why": [
-      "Not named by B&L.",
+      "Gastroenterologists may help with endoscopic treatment of leaks, but the lead physician usually comes from diabetes care.",
       "Correct. Usually a diabetologist.",
       "Cardiology is one of the 'other secondary care specialties'.",
       "Mental health input comes from an appropriately trained mental health professional.",
@@ -2602,13 +2613,13 @@
     {
      "id": "68-3-12",
      "stem": "",
-     "ask": "Which two risk scores does B&L suggest the MDT can use to discuss prognosis without surgery and the risk of complications?",
+     "ask": "Which two scores can help a bariatric MDT discuss prognosis without surgery and the risk of complications?",
      "options": [
       "APACHE II and POSSUM",
-      "ASA grade and Glasgow score",
+      "ASA and Imrie",
       "Child–Pugh and MELD",
-      "Edmonton Obesity Staging System (EOSS) and Obesity Surgery–Mortality Risk Score (OS-MRS)",
-      "STOP-BANG and Wells score"
+      "EOSS and OS-MRS",
+      "STOP-BANG and Wells"
      ],
      "answer": 3,
      "exp": [
@@ -2651,11 +2662,11 @@
       }
      ],
      "why": [
-      "General critical-care and surgical scores, not named here.",
-      "ASA is general; Glasgow (Imrie) scores pancreatitis.",
-      "Liver disease scores.",
-      "Correct. EOSS and OS-MRS.",
-      "STOP-BANG screens for OSA and Wells for VTE; neither is named by B&L."
+      "APACHE II scores critical illness and POSSUM general surgical risk; neither is specific to obesity.",
+      "ASA grades general fitness for anaesthesia; the Imrie (Glasgow) score grades acute pancreatitis.",
+      "Both score the severity of chronic liver disease.",
+      "Correct. Edmonton Obesity Staging System (EOSS) and Obesity Surgery–Mortality Risk Score (OS-MRS).",
+      "STOP-BANG screens for obstructive sleep apnoea and Wells estimates the probability of DVT or PE."
      ],
      "objective": "EOSS (prognosis without surgery) and OS-MRS (surgical risk) guide MDT discussion.",
      "beyond": "The original OS-MRS (DeMaria 2007) groups scores as class A 0–1 (low risk), class B 2–3 (intermediate), class C 4–5 (high risk); VTE risk was defined as previous VTE, IVC filter, right heart failure/pulmonary hypertension, or hypoventilation. Modern mortality is lower. The Edmonton Obesity Staging System (EOSS) stages 0–4 by medical, mental and functional impact rather than BMI.",
@@ -2729,7 +2740,7 @@
     {
      "id": "68-3-14",
      "stem": "",
-     "ask": "Why do male sex and hypertension each score a point in the OS-MRS, according to B&L?",
+     "ask": "Why do male sex and hypertension each score a point in the OS-MRS?",
      "options": [
       "Both increase bleeding risk",
       "Both reflect central obesity",
@@ -2778,11 +2789,11 @@
       }
      ],
      "why": [
-      "Not B&L's explanation.",
+      "Bleeding risk depends more on anticoagulants and technique; it is not why these two factors score.",
       "Correct. Central obesity.",
-      "Not B&L's explanation.",
+      "Nutritional deficiency depends mainly on the operation chosen, not on sex or blood pressure.",
       "OSA is a separate risk factor (anastomotic leak), not the reason given.",
-      "Not B&L's explanation."
+      "The score predicts death after surgery, not how much weight is lost."
      ],
      "objective": "Male sex and hypertension score on OS-MRS because they reflect central obesity.",
      "ref": "Principles of setting up a service, p. 1184"
@@ -2790,13 +2801,13 @@
     {
      "id": "68-3-15",
      "stem": "A 52-year-old man listed for gastric bypass reports loud snoring, witnessed apnoeas and daytime sleepiness.",
-     "ask": "Why does B&L recommend actively investigating this before surgery?",
+     "ask": "Why should this be actively investigated before surgery?",
      "options": [
-      "Swedish registry data show obstructive sleep apnoea is a risk factor for anastomotic leak, and CPAP might reduce the risk",
-      "Obstructive sleep apnoea is a contraindication to bariatric surgery",
-      "Sleep apnoea predicts poor weight loss",
-      "Sleep apnoea requires an open rather than laparoscopic approach",
-      "Sleep apnoea is the main cause of death after bariatric surgery"
+      "It raises the risk of anastomotic leak, which CPAP treatment may lower",
+      "It is a contraindication, so surgery would have to be cancelled",
+      "It predicts poor weight loss, so a malabsorptive operation is needed",
+      "It makes laparoscopy unsafe, so an open approach is needed",
+      "It is the leading cause of death after bariatric surgery"
      ],
      "answer": 0,
      "exp": [
@@ -2805,9 +2816,9 @@
       }
      ],
      "why": [
-      "Correct. OSA → leak risk (SOREG); treat with CPAP.",
+      "Correct. Obstructive sleep apnoea is a risk factor for leak in Swedish registry data; CPAP might reduce that risk.",
       "OSA is a risk factor to treat, not a contraindication (and it often improves after surgery).",
-      "Not B&L's reason.",
+      "Sleep apnoea does not dictate the operation, and it usually improves as weight falls.",
       "Laparoscopy remains standard.",
       "The main cause of death is DVT/PE."
      ],
@@ -2818,13 +2829,13 @@
     {
      "id": "68-3-16",
      "stem": "",
-     "ask": "IFSO and the ASMBS recommend that a bariatric unit performs how many cases per year?",
+     "ask": "What annual volume do IFSO and the ASMBS recommend for a bariatric unit?",
      "options": [
-      "25–50 cases, by one surgeon",
-      "50–75 cases",
-      "100–125 cases, with at least two surgeons each performing 50 or more",
-      "200–250 cases, with at least four surgeons",
-      "There is no recommended volume"
+      "25–50 cases, shared between two or more surgeons",
+      "50–75 cases, with one surgeon performing most of them",
+      "100–125 cases, with at least two surgeons each doing 50 or more",
+      "200–250 cases, with four surgeons doing at least 50 each",
+      "No set volume, provided that results are audited yearly"
      ],
      "answer": 2,
      "fixedOrder": true,
@@ -2841,11 +2852,11 @@
       }
      ],
      "why": [
-      "Too low, and a single surgeon is below the two-surgeon standard.",
-      "Too low.",
+      "This is less than the minimum for a single surgeon (50 a year).",
+      "Fifty is the minimum **per surgeon**; the unit needs about twice that, from at least two surgeons.",
       "Correct. 100–125/year; ≥ 2 surgeons doing ≥ 50 each.",
-      "Not the stated figure.",
-      "A volume is recommended."
+      "The per-surgeon minimum is right, but only two such surgeons are needed.",
+      "Audit and registries are recommended as well, but a unit volume is stated."
      ],
      "objective": "Unit volume: 100–125 cases/year, ≥ 2 surgeons each doing ≥ 50.",
      "ref": "Principles of setting up a service, pp. 1184–1185; Summary box 68.3"
@@ -2853,7 +2864,7 @@
     {
      "id": "68-3-17",
      "stem": "",
-     "ask": "B&L states that the learning curve for laparoscopic gastric bypass, during which surgeons should be mentored, is about:",
+     "ask": "About how many cases make up the learning curve for gastric bypass, during which a surgeon should be mentored?",
      "options": [
       "10 cases",
       "25 cases",
@@ -2869,11 +2880,11 @@
       }
      ],
      "why": [
-      "Too few.",
-      "Too few.",
+      "Ten cases may be enough for a simple procedure, but bypass needs two laparoscopic anastomoses.",
+      "At 25 cases a surgeon is still on the steep part of the curve, so mentoring must continue.",
       "Trap: 50 is the minimum cases per surgeon per year.",
       "Correct. About 100.",
-      "Too many."
+      "The curve is usually passed by about 100 cases; 250 is far more than needed before independent practice."
      ],
      "objective": "Gastric bypass learning curve ≈ 100 cases, mentored.",
      "ref": "Principles of setting up a service, p. 1184"
@@ -2881,13 +2892,13 @@
     {
      "id": "68-3-18",
      "stem": "",
-     "ask": "Why is a 'liver shrinkage diet' routinely given before bariatric surgery, and for how long at least?",
+     "ask": "Why is a 'liver shrinkage diet' given before bariatric surgery, and for how long at least?",
      "options": [
-      "Because central obesity is associated with a large liver that can make surgery impossible; at least 2 weeks",
-      "To correct vitamin deficiencies; 6 months",
-      "To reduce the risk of gallstones; 3 days",
-      "To prove commitment to the programme; 1 year",
-      "To treat non-alcoholic fatty liver disease before surgery; 2 days"
+      "To shrink a large liver that can block access; 2 weeks",
+      "To correct vitamin and mineral deficiencies; 6 months",
+      "To dissolve gallstones before weight loss begins; 3 days",
+      "To prove commitment to the surgical programme; 12 months",
+      "To reverse fatty liver disease before anaesthesia; 2 days"
      ],
      "answer": 0,
      "exp": [
@@ -2902,7 +2913,7 @@
       "Correct. Large liver from central obesity; at least 2 weeks.",
       "Not the purpose; vitamins are monitored and replaced separately.",
       "Not the purpose, and the duration is wrong.",
-      "Not the purpose.",
+      "Commitment is judged by the MDT during assessment; the diet has a practical surgical aim and lasts weeks.",
       "Too short; the aim is access, not treating NAFLD."
      ],
      "objective": "Liver shrinkage diet ≥ 2 weeks pre-op, especially with central obesity, to shrink a large liver.",
@@ -2914,11 +2925,11 @@
      "stem": "",
      "ask": "Which patient is most likely to need more, supervised, mandatory pre-operative weight loss to make surgery safe?",
      "options": [
-      "A 30-year-old woman, BMI 41, peripheral (gynoid) fat distribution",
-      "A 35-year-old man, BMI 33, recent-onset type 2 diabetes",
-      "A 25-year-old woman, BMI 36, recent-onset type 2 diabetes",
-      "A 40-year-old woman, BMI 38, polycystic ovary syndrome",
-      "A 50-year-old man, BMI 55, central obesity, a dense hard abdomen and obstructive sleep apnoea"
+      "A 30-year-old woman, BMI 41, gynoid fat distribution and knee pain",
+      "A 35-year-old man, BMI 33, recent-onset diabetes and a soft abdomen",
+      "A 25-year-old woman, BMI 36, recent-onset diabetes and PCOS",
+      "A 40-year-old woman, BMI 38, hypertension and gastro-oesophageal reflux",
+      "A 50-year-old man, BMI 55, central obesity and obstructive sleep apnoea"
      ],
      "answer": 4,
      "exp": [
@@ -2929,9 +2940,9 @@
      "why": [
       "Female with peripheral fat: lower risk of a large liver and dense abdomen.",
       "Male, but BMI 33 without the other features.",
-      "Lower BMI and female.",
-      "Lower BMI and female.",
-      "Correct. Male, central obesity, hard abdomen, OSA, BMI > 50."
+      "Lower BMI and female; her diabetes makes her a good candidate but does not make surgery technically unsafe.",
+      "Lower BMI and female; reflux affects the choice of operation, not the need for extra weight loss.",
+      "Correct. Male, central obesity, sleep apnoea and BMI > 50; a very dense, hard abdomen is another warning sign."
      ],
      "objective": "Males with central obesity, a hard abdomen, OSA/diabetes and BMI > 50 need extra supervised weight loss before surgery.",
      "ref": "Principles of setting up a service, p. 1185"
@@ -2939,13 +2950,13 @@
     {
      "id": "68-3-20",
      "stem": "",
-     "ask": "What does B&L say about patient support groups and pre-operative education sessions?",
+     "ask": "Which is true of patient support groups and education sessions before bariatric surgery?",
      "options": [
-      "They are mandated by NICE",
-      "They are not stipulated in national guidance, but every successful unit depends on them; they are best run by bariatric nurses and dieticians",
-      "They are best run by surgeons",
-      "They have been shown to be unnecessary",
-      "They are needed only for revisional surgery"
+      "They are mandatory in every unit under national guidance",
+      "They are best run by bariatric nurses and dieticians",
+      "They are best run by the consultant bariatric surgeons",
+      "They have been replaced by enhanced recovery protocols",
+      "They are needed only by patients having revisional surgery"
      ],
      "answer": 1,
      "exp": [
@@ -2954,10 +2965,10 @@
       }
      ],
      "why": [
-      "B&L says they are not stipulated in national guidance.",
-      "Correct.",
-      "Best run by bariatric nurses and dieticians.",
-      "B&L calls them invaluable.",
+      "They are not stipulated in any national guidance, although every successful unit depends on them.",
+      "Correct. They are not mandated, but every successful unit depends on them.",
+      "Surgeons support them, but nurses and dieticians are best placed to run education on diet and life after surgery.",
+      "Enhanced recovery includes preoperative education; it does not replace it.",
       "They are for all patients."
      ],
      "objective": "Support groups and education: not mandated, but essential; run by nurses and dieticians.",
@@ -2966,13 +2977,13 @@
     {
      "id": "68-3-21",
      "stem": "",
-     "ask": "Which is part of the enhanced recovery after surgery (ERAS) approach to bariatric surgery described in B&L?",
+     "ask": "Which is part of enhanced recovery (ERAS) after bariatric surgery?",
      "options": [
-      "Free access to fluids immediately after surgery and immediate mobilisation",
-      "Routine central venous and arterial lines",
-      "Routine urinary catheterisation for 48 hours",
+      "Free access to fluids and immediate mobilisation",
+      "Routine insertion of central venous and arterial lines",
+      "Urinary catheterisation for the first 48 hours",
       "Nil by mouth until a contrast swallow on day 3",
-      "Bed rest for 24 hours to protect the staple lines"
+      "Bed rest for 24 hours to protect the staple line"
      ],
      "answer": 0,
      "exp": [
@@ -3011,13 +3022,13 @@
     {
      "id": "68-3-22",
      "stem": "",
-     "ask": "After an uncomplicated laparoscopic sleeve gastrectomy, when does a patient usually go home, according to B&L?",
+     "ask": "After an uncomplicated laparoscopic sleeve gastrectomy, when does a patient usually go home?",
      "options": [
-      "Same day",
-      "Postoperative day 2 or 3",
-      "Day 5–7",
-      "Day 10",
-      "After 2 weeks"
+      "On the day of surgery",
+      "On postoperative day 2 or 3",
+      "On postoperative days 5 to 7",
+      "On postoperative day 10",
+      "About 2 weeks after surgery"
      ],
      "answer": 1,
      "fixedOrder": true,
@@ -3030,7 +3041,7 @@
       "Same-day discharge is for gastric banding.",
       "Correct. Day 2–3.",
       "Longer than usual with ERAS.",
-      "Too long.",
+      "Ten days is typical of open major surgery, not of a laparoscopic sleeve with enhanced recovery.",
       "Too long; prolonged stays suggest a complication (e.g. leak)."
      ],
      "objective": "Sleeve/bypass: home day 2–3; band: day case or within 24 h.",
@@ -3039,11 +3050,11 @@
     {
      "id": "68-3-23",
      "stem": "",
-     "ask": "What is the main cause of death after bariatric surgery, according to B&L?",
+     "ask": "What is the main cause of death after bariatric surgery?",
      "options": [
       "Anastomotic leakage",
       "Intra-abdominal bleeding",
-      "Deep vein thrombosis / pulmonary embolism",
+      "Venous thromboembolism",
       "Myocardial infarction",
       "Aspiration pneumonia"
      ],
@@ -3056,9 +3067,9 @@
      "why": [
       "Leaks can be rapidly fatal, but B&L names DVT/PE as the main cause of death.",
       "Bleeding is commoner than leak (2–3%) but is not the main cause of death.",
-      "Correct. DVT/PE.",
-      "Not named by B&L.",
-      "Not named by B&L."
+      "Correct. DVT/PE is the main cause of death.",
+      "Cardiac risk matters in patients with diabetes and hypertension, but fewer deaths are due to it than to DVT/PE.",
+      "Aspiration is a risk at induction in severe obesity, but it is not the leading cause of death."
      ],
      "objective": "DVT/PE is the main cause of death after bariatric surgery; give prophylaxis for ≥ 1 week.",
      "beyond": "Practice includes mechanical prophylaxis, early mobilisation and weight-adjusted LMWH (e.g. enoxaparin 40 mg twice daily at BMI > 40), extended to 2–4 weeks in high-risk patients.",
@@ -3067,7 +3078,7 @@
     {
      "id": "68-3-24",
      "stem": "",
-     "ask": "For how long is thromboprophylaxis usually given after bariatric surgery, according to B&L?",
+     "ask": "For how long is thromboprophylaxis usually given after bariatric surgery?",
      "options": [
       "Until the patient mobilises",
       "24 hours",
@@ -3084,15 +3095,16 @@
      ],
      "why": [
       "Too short for this high-risk group.",
-      "Too short.",
+      "The risk of thrombosis continues after discharge, so one day of prophylaxis is not enough.",
       "Correct. At least a week.",
-      "Too long for routine prophylaxis.",
-      "Not routine."
+      "Three months is a **treatment** course for a provoked DVT or PE, not prophylaxis.",
+      "Lifelong anticoagulation is for selected patients with recurrent or unprovoked thromboembolism."
      ],
      "objective": "Thromboprophylaxis after bariatric surgery: at least 1 week.",
      "ref": "Laparoscopic surgery and enhanced recovery, p. 1185"
     }
-   ]
+   ],
+   "pdf": "3-4"
   },
   {
    "id": "s4",
@@ -3102,13 +3114,13 @@
     {
      "id": "68-4-1",
      "stem": "",
-     "ask": "What does B&L say about the randomised evidence comparing Roux-en-Y gastric bypass with sleeve gastrectomy?",
+     "ask": "How does weight loss after Roux-en-Y gastric bypass compare with that after sleeve gastrectomy?",
      "options": [
-      "Some evidence suggests weight loss is greater with Roux-en-Y gastric bypass",
-      "Sleeve gastrectomy produces clearly greater weight loss",
-      "The two operations have been shown to be identical at 20 years",
-      "No trial has ever compared them",
-      "Gastric bypass causes more protein–calorie malabsorption"
+      "Some evidence suggests that it is greater after bypass",
+      "Long-term trials show that it is clearly greater after sleeve",
+      "Trials with 20 years of follow-up show no difference",
+      "No trial has yet compared the two operations",
+      "It is greater after bypass, owing to calorie malabsorption"
      ],
      "answer": 0,
      "exp": [
@@ -3118,10 +3130,10 @@
      ],
      "why": [
       "Correct. Bypass appears to give more weight loss.",
-      "The reverse of what B&L says.",
+      "The reverse: the evidence, though limited, favours bypass.",
       "There are no RCTs beyond 5 years comparing operations.",
-      "Trials exist (e.g. By-Band-Sleeve), but long-term data are lacking.",
-      "Table 68.5: neither sleeve nor standard bypass causes protein–calorie malabsorption."
+      "Trials do exist (for example By-Band-Sleeve); what is lacking is long-term follow-up.",
+      "Half right: weight loss may be greater, but standard bypass does not cause protein–calorie malabsorption."
      ],
      "objective": "Bypass probably gives more weight loss than sleeve; long-term RCTs are still needed.",
      "beyond": "The SM-BOSS and SLEEVEPASS RCTs (5- and 10-year follow-up) found slightly greater weight loss and less reflux after bypass, with similar quality of life. By-Band-Sleeve has now reported (Lancet Diabetes & Endocrinology, 31 March 2025; full NIHR HTA report January 2026): 1346 patients analysed from 12 NHS hospitals, primary outcomes quality of life (EQ-5D-5L) and ≥ 50% excess weight loss at 3 years. Bypass gave the greatest weight loss, best quality of life and best value for money; the investigators recommend bypass, with sleeve as a secondary option and band not as standard treatment. B&L (written before publication) says it was 'expected to report in 2023'.",
@@ -3130,13 +3142,13 @@
     {
      "id": "68-4-2",
      "stem": "",
-     "ask": "B&L describes the By-Band-Sleeve study as:",
+     "ask": "Which describes the By-Band-Sleeve study?",
      "options": [
-      "A single-centre, two-arm RCT of bypass vs sleeve with 10-year follow-up",
-      "An RCT of surgery versus intensive lifestyle intervention",
-      "A Swedish registry study of 2010 operated patients",
-      "A US cohort study of nearly 8000 gastric bypass patients",
-      "A pragmatic, multicentre, three-arm UK RCT of bypass, banding and sleeve, assessing weight loss and quality of life at 3 years in 1341 patients"
+      "A single-centre UK trial of bypass versus sleeve, followed for 10 years",
+      "A multicentre UK trial of surgery versus intensive lifestyle treatment",
+      "A Swedish non-randomised study of surgery versus usual medical care",
+      "A US cohort study of bypass patients versus population controls",
+      "A multicentre UK trial of bypass, banding and sleeve, assessed at 3 years"
      ],
      "answer": 4,
      "exp": [
@@ -3145,11 +3157,11 @@
       }
      ],
      "why": [
-      "Wrong number of arms, centres and follow-up.",
-      "Those are the surgery vs lifestyle RCTs (longest follow-up 5 years).",
-      "2010 operated patients describes the SOS study (Swedish, non-randomised).",
-      "Nearly 8000 gastric bypass patients is the Utah study.",
-      "Correct."
+      "The setting is right, but it is a multicentre trial with three arms (it includes banding) and a 3-year end point.",
+      "Other RCTs compared surgery with lifestyle treatment; By-Band-Sleeve compares three operations with each other.",
+      "This describes the **SOS** study: 2010 operated patients against 2037 controls.",
+      "This describes the **Utah** study of nearly 8000 gastric bypass patients.",
+      "Correct. Pragmatic, multicentre, three-arm RCT in 1341 patients; outcomes are weight loss and quality of life at 3 years."
      ],
      "objective": "By-Band-Sleeve: UK pragmatic 3-arm RCT (bypass/band/sleeve), weight loss + QoL at 3 years, 1341 patients.",
      "beyond": "By-Band-Sleeve has now reported (Lancet Diabetes & Endocrinology, 31 March 2025; full NIHR HTA report January 2026): 1346 patients analysed from 12 NHS hospitals, primary outcomes quality of life (EQ-5D-5L) and ≥ 50% excess weight loss at 3 years. Bypass gave the greatest weight loss, best quality of life and best value for money; the investigators recommend bypass, with sleeve as a secondary option and band not as standard treatment. B&L (written before publication) says it was 'expected to report in 2023'.",
@@ -3158,7 +3170,7 @@
     {
      "id": "68-4-3",
      "stem": "",
-     "ask": "According to Summary box 68.4, what usually guides the choice of bariatric operation?",
+     "ask": "What usually guides the choice of bariatric operation?",
      "options": [
       "NICE guidance, which specifies the operation for each BMI band",
       "Long-term RCT evidence beyond 10 years",
@@ -3192,7 +3204,7 @@
     {
      "id": "68-4-4",
      "stem": "",
-     "ask": "According to the IFSO Global Registry for 2018, which was the most commonly performed bariatric operation?",
+     "ask": "Which was the most commonly performed bariatric operation worldwide in the 2018 IFSO Global Registry?",
      "options": [
       "Roux-en-Y gastric bypass",
       "One-anastomosis gastric bypass",
@@ -3238,7 +3250,7 @@
      ],
      "why": [
       "Second, at 38%.",
-      "7.6%.",
+      "Third, at 7.6%, although it is a growing operation.",
       "Correct. 46%.",
       "5%, and declining.",
       "Performed in only a few centres."
@@ -3298,7 +3310,7 @@
       "Sleeve is first.",
       "Band is the least common of the four.",
       "Band has declined, and sleeve gained at its expense.",
-      "Correct."
+      "Correct. Sleeve 46%, bypass 38%, OAGB 7.6%, band 5%."
      ],
      "objective": "2018: sleeve 46% > bypass 38% > OAGB 7.6% > band 5%.",
      "ref": "The common operations, p. 1185"
@@ -3355,7 +3367,7 @@
       "OAGB is itself a newer, growing operation.",
       "BPD was never common.",
       "Correct. Mainly at the expense of gastric banding.",
-      "Not discussed in B&L."
+      "Vertical banded gastroplasty had largely been abandoned before the sleeve became popular."
      ],
      "objective": "Sleeve has replaced mainly gastric banding (and, to a lesser extent, bypass).",
      "ref": "The common operations, p. 1185"
@@ -3363,13 +3375,13 @@
     {
      "id": "68-4-7",
      "stem": "",
-     "ask": "According to Table 68.5, which pair of operations both cause protein/calorie malabsorption?",
+     "ask": "Which pair of operations both cause protein/calorie malabsorption?",
      "options": [
-      "Sleeve gastrectomy and gastric band",
-      "One-anastomosis gastric bypass and BPD/DS (or SADI-S)",
-      "Gastric bypass and sleeve gastrectomy",
-      "Gastric band and BPD/DS",
-      "Gastric bypass and gastric band"
+      "Sleeve gastrectomy and adjustable gastric band",
+      "One-anastomosis bypass and duodenal switch",
+      "Roux-en-Y gastric bypass and sleeve gastrectomy",
+      "Adjustable gastric band and duodenal switch",
+      "Roux-en-Y gastric bypass and gastric band"
      ],
      "answer": 1,
      "exp": [
@@ -3421,9 +3433,9 @@
      ],
      "why": [
       "Neither causes protein/calorie malabsorption.",
-      "Correct. OAGB and BPD/DS/SADI-S.",
+      "Correct. OAGB and BPD/DS (and SADI-S).",
       "Neither causes protein/calorie malabsorption (the biliary limb is kept short in bypass).",
-      "Band does not.",
+      "Half right: BPD/DS does, but a band leaves the bowel untouched.",
       "Neither does (bypass only if a long-limb variant: 'malnutrition if long limb bypass', Table 68.6)."
      ],
      "objective": "Malabsorptive (Table 68.5): OAGB and BPD/DS/SADI-S; not sleeve, standard bypass or band.",
@@ -3432,7 +3444,7 @@
     {
      "id": "68-4-8",
      "stem": "",
-     "ask": "Which operation has the lowest 3-year diabetes remission rate in Table 68.5?",
+     "ask": "Which operation has the lowest rate of diabetes remission at 3 years?",
      "options": [
       "Sleeve gastrectomy",
       "Gastric band",
@@ -3489,11 +3501,11 @@
       }
      ],
      "why": [
-      "50%.",
+      "About 50% at 3 years, well above the band.",
       "Correct. 20%.",
-      "80%.",
-      "50%.",
-      "80%."
+      "About 80% at 3 years, among the highest of all.",
+      "About 50% at 3 years, the same as after a sleeve.",
+      "About 80% at 3 years; it is the most malabsorptive operation."
      ],
      "objective": "Gastric band: lowest diabetes remission (20%) and lowest %EWL (40–50%).",
      "ref": "Table 68.5, p. 1185"
@@ -3501,17 +3513,20 @@
     {
      "id": "68-4-9",
      "stem": "",
-     "ask": "Per Table 68.5, what are the 3-year %EWL and diabetes remission rates after sleeve gastrectomy?",
+     "ask": "Across the bariatric operations, which feature goes with the highest rates of diabetes remission at 3 years?",
      "options": [
-      "40–50% EWL; 20% remission",
-      "50–60% EWL; 50% remission",
-      "60–80% EWL; 80% remission",
-      "70–80% EWL; 80% remission",
-      "25–35% EWL; 50% remission"
+      "Absence of nutritional complications",
+      "Protein and calorie malabsorption",
+      "A gastric tube with no bowel bypass",
+      "A small pouch with a short biliary limb",
+      "Hunger control through the vagus nerve alone"
      ],
      "answer": 1,
      "fixedOrder": true,
      "exp": [
+      {
+       "p": "The two groups that cause **protein/calorie malabsorption**, **OAGB** and **BPD/DS or SADI-S**, have the highest diabetes remission at 3 years (**80%**). The price is a higher risk of nutritional complications."
+      },
       {
        "p": "Sleeve gastrectomy and gastric bypass share the same figures in Table 68.5: **50–60% EWL** and **50% diabetes remission** at 3 years, with **no** protein/calorie malabsorption."
       },
@@ -3559,19 +3574,19 @@
       }
      ],
      "why": [
-      "Those are the gastric band figures.",
-      "Correct. Same as gastric bypass.",
-      "Those are the OAGB figures.",
-      "Those are the BPD/DS / SADI-S figures.",
-      "25–35% is total body-weight loss at 1 year, a different measure."
+      "This is an advantage of the **band**, which has the lowest remission rate (20%).",
+      "Correct. OAGB, BPD/DS and SADI-S: remission about 80%.",
+      "This is a **sleeve**: about 50% remission.",
+      "This is standard **Roux-en-Y gastric bypass**: about 50% remission.",
+      "This is the suggested mechanism of the **band**: about 20% remission."
      ],
-     "objective": "Sleeve = bypass in Table 68.5: 50–60% EWL, 50% remission.",
+     "objective": "Diabetes remission at 3 years: malabsorptive operations 80%, sleeve and bypass 50%, band 20%.",
      "ref": "Table 68.5, p. 1185"
     },
     {
      "id": "68-4-10",
      "stem": "A man 1.70 m tall weighed 130 kg before surgery. Three years later he has lost 35 kg.",
-     "ask": "What is his percentage excess weight loss (%EWL), as defined in B&L?",
+     "ask": "What is his percentage excess weight loss (%EWL), taking BMI 25 kg/m² as the upper limit of normal?",
      "options": [
       "About 27%",
       "About 35%",
@@ -3618,9 +3633,9 @@
      "why": [
       "That is % **total** weight loss (35 ÷ 130), the measure physicians prefer.",
       "That is the kilograms lost, not a percentage.",
-      "Arithmetic slip.",
+      "This divides 35 by his weight at BMI 25 (72 kg) instead of by his **excess** weight (58 kg).",
       "Correct. 35 ÷ 57.7 ≈ 61%.",
-      "Too high."
+      "He would have to lose about 46 kg for this; it is the sort of result seen after BPD/DS."
      ],
      "objective": "%EWL = weight lost ÷ (weight − weight at BMI 25); % total weight loss is preferred by physicians.",
      "ref": "Table 68.5 footnote, p. 1185"
@@ -3633,7 +3648,7 @@
       "Gastrin and secretin",
       "Cholecystokinin and motilin",
       "Insulin and glucagon",
-      "Peptide YY (PYY) and GLP-1",
+      "Peptide YY and GLP-1",
       "Somatostatin and VIP"
      ],
      "answer": 3,
@@ -3644,10 +3659,10 @@
      ],
      "why": [
       "Acid and bicarbonate regulators.",
-      "Not named by B&L.",
+      "Cholecystokinin does signal satiety, but motilin drives fasting gut movement; this pair is not the explanation offered.",
       "Pancreatic hormones, not the satiety signals named.",
       "Correct. PYY and GLP-1.",
-      "Not named by B&L."
+      "Somatostatin inhibits the release of other hormones, and VIP relaxes smooth muscle and drives secretion; neither is the satiety signal here."
      ],
      "objective": "PYY and GLP-1 (gut–brain signalling) explain reduced appetite and early satiety.",
      "beyond": "Both PYY and GLP-1 come from L cells in the distal ileum and colon and rise sharply after bypass and sleeve. Ghrelin (from the fundus) falls after sleeve because the fundus is removed.",
@@ -3658,11 +3673,11 @@
      "stem": "",
      "ask": "Sleeve gastrectomy evolved from the 'magenstrasse and mill' operation. In that operation, what were the 'mill' and the 'main street'?",
      "options": [
-      "Mill = antrum; main street = duodenum",
-      "Mill = pylorus; main street = Roux limb",
-      "Mill = divided fundus left in continuity; main street = lesser curve-based tube",
+      "Mill = gastric antrum; main street = first part of duodenum",
+      "Mill = pylorus; main street = Roux limb of jejunum",
+      "Mill = divided fundus; main street = tube along the lesser curve",
       "Mill = gastric pouch; main street = common channel",
-      "Mill = greater curve tube; main street = fundus"
+      "Mill = greater curve tube; main street = divided fundus"
      ],
      "answer": 2,
      "exp": [
@@ -3675,9 +3690,9 @@
       }
      ],
      "why": [
-      "Not the definitions.",
+      "The antrum and duodenum keep their normal continuity; the names refer to the divided upper stomach.",
       "There is no Roux limb.",
-      "Correct.",
+      "Correct. The fundus (mill) was left in continuity with the lesser curve-based tube (main street).",
       "Common channel belongs to BPD/DS terminology.",
       "Reversed: the tube is lesser-curve based."
      ],
@@ -3691,9 +3706,9 @@
      "options": [
       "The first step of a duodenal switch operation",
       "A revision for failed gastric banding",
-      "A treatment for gastric cancer",
-      "An emergency operation for gastric volvulus",
-      "A step before gastric bypass in all patients"
+      "A resection for early gastric cancer",
+      "An emergency operation for volvulus",
+      "A routine first stage of gastric bypass"
      ],
      "answer": 0,
      "exp": [
@@ -3703,9 +3718,9 @@
      ],
      "why": [
       "Correct. First (staged) step of a duodenal switch.",
-      "Not its origin.",
-      "Not its origin.",
-      "Not its origin.",
+      "A sleeve may now follow a failed band, but that is not how the operation began.",
+      "Gastric cancer needs gastrectomy with lymph node dissection, not a sleeve.",
+      "Gastric volvulus is treated by untwisting, repair of any hiatus hernia and fixation.",
       "Not routine; though sleeve can be converted to bypass (e.g. for leaks or reflux)."
      ],
      "objective": "Sleeve began as stage one of BPD/DS and proved effective alone.",
@@ -3764,10 +3779,10 @@
       }
      ],
      "why": [
-      "Far too narrow.",
-      "Too narrow.",
+      "This is the size of a nasogastric tube; a sleeve this narrow would obstruct.",
+      "Still too narrow: a sleeve of this size would risk stenosis and a high-pressure leak.",
       "Correct. 32–36 Fr.",
-      "Too wide for standard practice.",
+      "This is the size used to calibrate a fundoplication wrap; a sleeve this wide would limit weight loss.",
       "A bougie is used to size the tube."
      ],
      "objective": "Sleeve: lesser-curve tube over a 32–36 Fr bougie (larger to reduce leak risk).",
@@ -3848,11 +3863,11 @@
      "imgAlt": "Diagram of a stomach divided into a narrow tube (1) continuous with the pylorus (2) and duodenum, and a separated larger portion (3).",
      "ask": "In the operation shown, why can a staple line leak take months to heal?",
      "options": [
-      "Because bile refluxes into the tube",
-      "Because the Roux limb is too short",
-      "Because the tube has no blood supply",
-      "Because protein–calorie malabsorption prevents healing",
-      "Because structure 2 is intact, so the tube is a high-pressure system"
+      "Bile refluxes into the tube, so it ulcerates",
+      "The Roux limb is short, so tension is high",
+      "The tube has lost its arterial supply",
+      "Malabsorption of protein and calories prevents healing",
+      "Structure 2 is intact, so pressure is high"
      ],
      "answer": 4,
      "exp": [
@@ -3880,10 +3895,10 @@
      "stem": "",
      "ask": "Which long-term concern is particularly associated with sleeve gastrectomy?",
      "options": [
-      "Internal hernia",
-      "Symptomatic reflux and de novo Barrett's oesophagus",
-      "Band erosion into the stomach",
-      "Severe protein–calorie malnutrition",
+      "Internal hernia through a mesenteric defect",
+      "Reflux and de novo Barrett's oesophagus",
+      "Erosion of a band into the stomach",
+      "Severe protein and calorie malnutrition",
       "Dumping from loss of the pylorus"
      ],
      "answer": 1,
@@ -3942,11 +3957,11 @@
      "stem": "",
      "ask": "Which finding has challenged the belief that sleeve gastrectomy works purely as a restrictive procedure?",
      "options": [
-      "Gastric emptying is accelerated rather than delayed after sleeve gastrectomy",
-      "Gastric emptying is delayed after sleeve gastrectomy",
-      "Patients develop protein–calorie malabsorption",
-      "The sleeve dilates to normal stomach size within weeks",
-      "Acid secretion increases"
+      "Gastric emptying is accelerated rather than delayed",
+      "Gastric emptying is delayed rather than accelerated",
+      "Protein and calorie malabsorption develops early",
+      "The sleeve dilates to normal size within weeks",
+      "Gastric acid secretion rises above normal"
      ],
      "answer": 0,
      "exp": [
@@ -3992,8 +4007,8 @@
       "Correct. Emptying is accelerated.",
       "The reverse — a classic 'accelerated vs delayed' trap.",
       "Sleeve causes no protein/calorie malabsorption.",
-      "Not stated by B&L.",
-      "Not stated by B&L."
+      "A sleeve may widen over years, which is one cause of weight regain, but not within weeks.",
+      "Removing much of the acid-secreting stomach lowers acid output."
      ],
      "objective": "Sleeve: emptying is accelerated, so mechanisms are hormonal (and bile salt), not just restriction.",
      "ref": "Sleeve gastrectomy, p. 1186"
@@ -4001,13 +4016,13 @@
     {
      "id": "68-4-19",
      "stem": "",
-     "ask": "Compared with Roux-en-Y gastric bypass, sleeve gastrectomy is described by B&L as:",
+     "ask": "How does sleeve gastrectomy compare with Roux-en-Y gastric bypass?",
      "options": [
-      "More technically challenging",
-      "Requiring two anastomoses",
-      "Associated with more protein–calorie malabsorption",
-      "Less challenging to perform",
-      "Associated with internal hernias"
+      "It is more challenging to perform",
+      "It requires two anastomoses",
+      "It causes more protein–calorie malabsorption",
+      "It is less challenging to perform",
+      "It carries a greater risk of internal hernia"
      ],
      "answer": 3,
      "exp": [
@@ -4050,7 +4065,7 @@
       }
      ],
      "why": [
-      "The reverse.",
+      "Bypass is the harder operation: it needs a pouch, two anastomoses and closure of the hernia spaces.",
       "The sleeve has no anastomosis; RYGB has two.",
       "Neither causes protein/calorie malabsorption.",
       "Correct. Less challenging.",
@@ -4059,7 +4074,8 @@
      "objective": "Sleeve is technically simpler than bypass (no anastomoses).",
      "ref": "Sleeve gastrectomy, p. 1186"
     }
-   ]
+   ],
+   "pdf": "4-5"
   },
   {
    "id": "s5",
@@ -4069,13 +4085,13 @@
     {
      "id": "68-5-1",
      "stem": "",
-     "ask": "Despite the lack of standardisation, most surgeons agree that a Roux-en-Y gastric bypass should include:",
+     "ask": "Most surgeons agree that a Roux-en-Y gastric bypass should include:",
      "options": [
-      "A large horizontal greater curve-based pouch",
-      "A short vertical lesser curvature-based gastric pouch",
+      "A large horizontal pouch based on the greater curve",
+      "A short vertical pouch based on the lesser curve",
       "A long vertical pouch with a loop gastrojejunostomy",
-      "Resection of the bypassed stomach",
-      "A band placed below the pouch"
+      "Resection of the bypassed part of the stomach",
+      "An adjustable band placed just below the pouch"
      ],
      "answer": 1,
      "exp": [
@@ -4088,7 +4104,7 @@
       }
      ],
      "why": [
-      "Not the described pouch.",
+      "The greater curve and fundus stretch easily, so a large pouch here would dilate and weight would return.",
       "Correct. Short, vertical, lesser-curve based.",
       "That describes OAGB.",
       "The bypassed stomach is left in place (it cannot then be reached by standard endoscopy).",
@@ -4100,13 +4116,13 @@
     {
      "id": "68-5-2",
      "stem": "",
-     "ask": "Each of the following statements about the technique of Roux-en-Y gastric bypass is correct according to B&L EXCEPT:",
+     "ask": "Each of the following statements about the technique of Roux-en-Y gastric bypass is correct EXCEPT:",
      "options": [
-      "The pouch–jejunostomy can be made with a linear stapler with suture closure of the defect, a circular stapler, or entirely hand sewn",
-      "A leak test is routinely performed",
+      "The gastrojejunostomy may be stapled, or sewn by hand",
+      "A leak test is performed routinely",
       "The Roux limb can be retrocolic or antecolic",
-      "Bowel continuity is restored by a 'Y' jejunojejunostomy",
-      "The biliary limb is made long, over 150 cm, to increase malabsorption"
+      "A 'Y' jejunojejunostomy restores bowel continuity",
+      "The biliary limb is made long, over 150 cm"
      ],
      "answer": 4,
      "exp": [
@@ -4156,9 +4172,9 @@
       }
      ],
      "why": [
-      "True: all three techniques are described.",
+      "True: a linear stapler with suture closure of the defect, a circular stapler and an entirely hand-sewn join are all used.",
       "True: a leak test is routine.",
-      "True: either route is used.",
+      "True: the limb can pass behind or in front of the transverse colon; the retrocolic route creates an extra mesocolic defect.",
       "True: the 'Y' gives the operation its name.",
       "Correct. False: the biliary limb is kept **short**, to limit vitamin and mineral deficiencies (standard RYGB causes no protein/calorie malabsorption)."
      ],
@@ -4245,7 +4261,7 @@
      "stem": "",
      "img": "img/f68-2q.png",
      "imgAlt": "Diagram of a gastric bypass with five numbered structures: 1 small upper pouch, 2 separated remnant stomach, 3 limb joined to the pouch, 4 distal bowel, 5 limb continuing from the duodenum.",
-     "ask": "What is the usual length of limb 3, according to B&L?",
+     "ask": "What is the usual length of limb 3?",
      "options": [
       "25–50 cm",
       "50–75 cm",
@@ -4306,8 +4322,8 @@
       }
      ],
      "why": [
-      "Too short.",
-      "Too short.",
+      "A Roux limb this short would risk bile refluxing up to the pouch.",
+      "Long enough to keep most bile from the pouch, but shorter than the range used in practice.",
       "Correct. 100–150 cm.",
       "Within the BPD/DS alimentary channel range (100–250 cm), not RYGB.",
       "That is the SADI-S common channel–alimentary limb length."
@@ -4318,13 +4334,13 @@
     {
      "id": "68-5-5",
      "stem": "",
-     "ask": "What does B&L say about the effect of limb length on weight loss after Roux-en-Y gastric bypass?",
+     "ask": "What effect does limb length have on weight loss after Roux-en-Y gastric bypass?",
      "options": [
       "Longer Roux limbs consistently give more weight loss",
-      "Limb length matters only in patients with diabetes",
+      "Limb length matters, but only in patients who have diabetes",
       "Shorter Roux limbs consistently give more weight loss",
-      "There are no consistent data regarding the effect of different limb lengths on weight loss",
-      "A biliary limb over 200 cm is mandatory for diabetes remission"
+      "The data are inconsistent, with no clear effect shown",
+      "A biliary limb over 200 cm is best, if it is tolerated"
      ],
      "answer": 3,
      "exp": [
@@ -4333,11 +4349,11 @@
       }
      ],
      "why": [
-      "Not supported.",
-      "Not stated.",
-      "Not supported.",
-      "Correct.",
-      "The biliary limb is kept short."
+      "Surgeons vary the Roux limb between 100 and 150 cm, but no consistent gain has been shown from the longer end.",
+      "No such difference between patients with and without diabetes has been established.",
+      "No consistent advantage has been shown for shorter limbs either.",
+      "Correct. There are no consistent data on the effect of limb length.",
+      "The biliary limb is kept short, to reduce vitamin and mineral deficiencies."
      ],
      "objective": "No consistent evidence that limb length changes weight loss after RYGB.",
      "ref": "Roux-en-Y gastric bypass, p. 1186"
@@ -4345,13 +4361,13 @@
     {
      "id": "68-5-6",
      "stem": "",
-     "ask": "According to B&L, why do patients mainly lose weight after Roux-en-Y gastric bypass?",
+     "ask": "What is the main reason that patients lose weight after Roux-en-Y gastric bypass?",
      "options": [
-      "Protein–calorie malabsorption from a long biliary limb",
-      "Increased gastric emptying time",
-      "Mechanical restriction by a band",
-      "They eat less owing to a change in appetite, facilitated by changes in satiety gut hormones",
-      "Loss of intrinsic factor"
+      "The biliary limb is long, so calories are malabsorbed",
+      "The gastric pouch empties more slowly than before",
+      "An external band restricts the passage of food",
+      "Satiety gut hormones change, so they eat less",
+      "Loss of intrinsic factor reduces the appetite"
      ],
      "answer": 3,
      "exp": [
@@ -4361,8 +4377,8 @@
      ],
      "why": [
       "Standard RYGB has a short biliary limb and causes no protein/calorie malabsorption.",
-      "Not B&L's mechanism.",
-      "There is no band.",
+      "The small pouch empties quickly into the jejunum, so slower emptying is not the mechanism.",
+      "Standard bypass has no band; restriction by a device belongs to gastric banding.",
       "Correct. Appetite change via satiety gut hormones.",
       "B12 malabsorption is a deficiency risk, not a weight-loss mechanism."
      ],
@@ -4372,12 +4388,12 @@
     {
      "id": "68-5-7",
      "stem": "",
-     "ask": "One-anastomosis gastric bypass (OAGB) was previously known as, and first described by:",
+     "ask": "What was one-anastomosis gastric bypass previously called, and who first described it?",
      "options": [
       "Duodenal switch; Scopinaro",
       "Magenstrasse and mill; Roux",
       "Mini-gastric bypass; Rutledge",
-      "Vertical banded gastroplasty; Mason",
+      "Banded gastric bypass; Mason",
       "SADI-S; Rutledge"
      ],
      "answer": 2,
@@ -4393,9 +4409,9 @@
      "why": [
       "Scopinaro described BPD.",
       "César Roux gave his name to the Roux-en-Y; magenstrasse and mill is the sleeve's ancestor.",
-      "Correct.",
-      "Mason's gastroplasty is not discussed in B&L.",
-      "SADI-S is a different operation."
+      "Correct. Robert Rutledge described the 'mini-gastric bypass'.",
+      "A banded bypass has a ring around the pouch. Mason is linked with the earliest gastric bypasses and vertical banded gastroplasty.",
+      "SADI-S joins the duodenum to the ileum after a sleeve; it is a different operation and not Rutledge's."
      ],
      "objective": "OAGB = 'mini-gastric bypass', described by Rutledge.",
      "beyond": "Mason (vertical banded gastroplasty, 1982) is often called the 'father of obesity surgery'; he also performed early gastric bypasses in the 1960s.",
@@ -4404,13 +4420,13 @@
     {
      "id": "68-5-8",
      "stem": "",
-     "ask": "How does one-anastomosis gastric bypass differ from Roux-en-Y gastric bypass?",
+     "ask": "Which feature distinguishes one-anastomosis gastric bypass from Roux-en-Y gastric bypass?",
      "options": [
-      "It has a shorter gastric pouch and two anastomoses",
-      "It removes the greater curve of the stomach",
-      "It has a longer gastric pouch and a single antecolic loop gastrojejunostomy without a Roux-en-Y",
-      "It anastomoses the duodenum to the ileum",
-      "It uses an adjustable band around the pouch"
+      "A shorter gastric pouch joined to a Roux limb of jejunum",
+      "Removal of the greater curve and fundus",
+      "A longer gastric pouch and a loop gastrojejunostomy",
+      "An anastomosis of the duodenum to the ileum",
+      "An adjustable band placed around the gastric pouch"
      ],
      "answer": 2,
      "exp": [
@@ -4453,9 +4469,9 @@
       }
      ],
      "why": [
-      "That reverses the comparison (RYGB has the short pouch and two anastomoses).",
+      "This describes Roux-en-Y bypass, which has the short pouch and two anastomoses.",
       "That is a sleeve gastrectomy.",
-      "Correct.",
+      "Correct. Longer pouch, single antecolic loop anastomosis, no Roux-en-Y.",
       "That is BPD/DS or SADI-S.",
       "That is a gastric band."
      ],
@@ -4465,13 +4481,13 @@
     {
      "id": "68-5-9",
      "stem": "A 41-year-old woman had a one-anastomosis gastric bypass 2 years ago. She now has persistent burning epigastric and retrosternal pain with bilious regurgitation, poorly responsive to a proton pump inhibitor.",
-     "ask": "Which complication, specifically raised by B&L as a concern after this operation, is most likely?",
+     "ask": "Which complication is most likely?",
      "options": [
-      "Band slippage",
+      "Slippage of a gastric band",
       "Protein–calorie malnutrition",
       "Dumping from loss of the pylorus",
       "Staple line leak at the angle of His",
-      "Symptomatic biliary reflux causing gastritis or oesophagitis"
+      "Symptomatic biliary reflux"
      ],
      "answer": 4,
      "exp": [
@@ -4484,11 +4500,11 @@
       }
      ],
      "why": [
-      "She has no band.",
+      "She has had a bypass, not a band; band slippage causes acute vomiting and dysphagia.",
       "Malabsorption causes weight loss, oedema and diarrhoea, not bilious reflux.",
       "Dumping can follow bypass, but bilious regurgitation points to reflux.",
       "That is the sleeve leak site, and it is an early complication.",
-      "Correct. Bile reflux is the signature concern of OAGB."
+      "Correct. Biliary reflux causing gastritis or oesophagitis is the main concern after OAGB."
      ],
      "objective": "OAGB: bile reflux (gastritis/oesophagitis), marginal ulcers, difficult leaks, possible Barrett's/cancer.",
      "beyond": "Persistent bile reflux after OAGB is usually treated by conversion to Roux-en-Y gastric bypass (or a Braun jejunojejunostomy). Ursodeoxycholic acid and sucralfate are sometimes tried. Many units do endoscopic surveillance after OAGB.",
@@ -4497,13 +4513,13 @@
     {
      "id": "68-5-10",
      "stem": "",
-     "ask": "Why does B&L consider anastomotic leaks after one-anastomosis gastric bypass a particular management concern?",
+     "ask": "Why are anastomotic leaks after one-anastomosis gastric bypass a particular concern?",
      "options": [
-      "Because the anastomosis is retrocolic",
-      "Because of the potentially high volume of biliary and pancreatic secretions passing the anastomosis",
-      "Because the pylorus is intact, creating a high-pressure system",
-      "Because the band erodes into the anastomosis",
-      "Because leaks always present after 30 days"
+      "The anastomosis lies behind the transverse colon",
+      "Large volumes of bile and pancreatic juice can escape",
+      "An intact pylorus keeps the gastric pouch under high pressure",
+      "The band may erode into the anastomosis later on",
+      "They usually present late, after the first 30 days"
      ],
      "answer": 1,
      "exp": [
@@ -4517,10 +4533,10 @@
      ],
      "why": [
       "OAGB uses an antecolic loop.",
-      "Correct.",
+      "Correct. Biliary and pancreatic secretions flow past the anastomosis in a loop reconstruction.",
       "The high-pressure system with an intact pylorus explains slow-healing **sleeve** leaks.",
       "No band is used.",
-      "Not stated."
+      "Thirty days is the usual limit for a **sleeve** leak; a bypass patient who is unwell after 24 hours already needs urgent investigation."
      ],
      "objective": "OAGB leaks are harder to manage because bile and pancreatic juice flow through the anastomosis.",
      "ref": "One-anastomosis gastric bypass, p. 1187"
@@ -4530,10 +4546,10 @@
      "stem": "",
      "ask": "Although its use is now declining, why did adjustable gastric banding boost the popularity of bariatric surgery?",
      "options": [
-      "It gave the greatest weight loss of any operation",
-      "It produced the highest diabetes remission rates",
-      "It required no follow-up",
-      "Perioperative safety, lack of nutritional complications, and relative ease and availability",
+      "It gave greater weight loss, and faster, than other operations",
+      "It gave the highest rates of diabetes remission",
+      "It needed little follow-up after the operation",
+      "It was safe, readily available and free of nutritional problems",
       "It was the only operation that could be done laparoscopically"
      ],
      "answer": 3,
@@ -4550,7 +4566,7 @@
       "The band gives the least weight loss (40–50% EWL).",
       "Lowest remission: 20%.",
       "It needs the most follow-up (adjustments).",
-      "Correct.",
+      "Correct. Perioperative safety, no nutritional complications, relative ease and availability.",
       "All modern operations are laparoscopic."
      ],
      "objective": "Band: safe, no nutritional complications, easy — but the least effective and follow-up intensive.",
@@ -4559,13 +4575,13 @@
     {
      "id": "68-5-12",
      "stem": "",
-     "ask": "Which technique is now standard for placing an adjustable gastric band?",
+     "ask": "Where is an adjustable gastric band placed in current standard practice?",
      "options": [
-      "Perigastric dissection along the greater curve",
-      "Placement around the mid-body of the stomach with a large pouch",
-      "Placement around the pylorus",
-      "The pars flaccida technique, through the window of the lesser omentum, with the band just below the oesophagogastric junction",
-      "Transthoracic placement"
+      "Along the greater curve, by perigastric dissection",
+      "Around the mid-body, leaving a large pouch above it",
+      "Around the pylorus, through the gastrocolic omentum",
+      "Through the pars flaccida, just below the oesophagogastric join",
+      "Around the lower oesophagus, through the chest"
      ],
      "answer": 3,
      "exp": [
@@ -4578,11 +4594,11 @@
       }
      ],
      "why": [
-      "Not the standard technique.",
+      "Perigastric dissection was the older method (on the lesser curve side) and led to more slippage.",
       "The pouch is small and 'virtual'.",
       "The band sits just below the OGJ.",
-      "Correct. Pars flaccida.",
-      "The approach is laparoscopic."
+      "Correct. The pars flaccida is the window of the lesser omentum; the band leaves a small 'virtual' pouch.",
+      "The operation is laparoscopic, through the abdomen, and the band lies on the uppermost stomach, not the oesophagus."
      ],
      "objective": "Band: pars flaccida approach, just below the OGJ, small virtual pouch.",
      "beyond": "The pars flaccida is the thin part of the lesser omentum (hepatogastric ligament). The older perigastric technique, dissecting directly on the stomach wall, had higher slippage rates.",
@@ -4624,13 +4640,13 @@
      "stem": "",
      "img": "img/f68-4q.png",
      "imgAlt": "Diagram of a band (1) around the upper stomach connected by tubing (3) to a disc-shaped device (2); panel b shows sutures over the band.",
-     "ask": "Where is structure 2 routinely fixed, and how is it accessed for adjustments?",
+     "ask": "Where is structure 2 routinely fixed, and what is used to access it?",
      "options": [
-      "To the costal margin; with a standard bevelled needle",
-      "To the rectus sheath in the upper abdomen; with a non-coring Huber needle",
-      "In the subcutaneous fat of the thigh; with a cannula",
-      "To the stomach wall; endoscopically",
-      "To the anterior chest wall; with a spinal needle"
+      "To the costal margin; a standard bevelled needle",
+      "To the rectus sheath; a non-coring Huber needle",
+      "To the fat of the thigh; an intravenous cannula",
+      "To the stomach wall; an endoscopic injector needle",
+      "To the anterior chest wall; a fine spinal needle"
      ],
      "answer": 1,
      "exp": [
@@ -4644,10 +4660,10 @@
      ],
      "why": [
       "A standard bevelled needle would core the port's septum; the site is the rectus sheath.",
-      "Correct.",
-      "Not the site.",
+      "Correct. The port is sutured to the rectus sheath in the upper abdomen.",
+      "The port sits in the upper abdomen, near the band and on firm fascia, so that it is easy to feel and does not flip.",
       "Adjustment is percutaneous through the port.",
-      "Not the site or needle."
+      "Chest-wall ports are used for central venous access, also with a non-coring needle; a band port lies on the rectus sheath."
      ],
      "objective": "Band port: sutured to the upper-abdominal rectus sheath; accessed with a non-coring Huber needle.",
      "beyond": "A Huber needle has a deflected (bent) tip so it parts rather than cores the silicone septum, allowing many punctures; the same needles are used for implantable venous ports.",
@@ -4656,10 +4672,10 @@
     {
      "id": "68-5-15",
      "stem": "",
-     "ask": "How does the adjustable gastric band appear to work, according to B&L?",
+     "ask": "How does the adjustable gastric band appear to work?",
      "options": [
-      "By reducing hunger, probably vagally mediated",
-      "By malabsorption of calories",
+      "By reducing hunger, probably through the vagus",
+      "By malabsorption of calories, mainly in the jejunum",
       "By accelerating gastric emptying",
       "By raising GLP-1 from the distal ileum",
       "By causing food aversion through vomiting"
@@ -4674,7 +4690,7 @@
       "Correct. Reduced hunger, probably vagal.",
       "Band causes no malabsorption (Table 68.5).",
       "That is a sleeve finding.",
-      "Not the band's stated mechanism.",
+      "Raised GLP-1 is linked with bypass and sleeve; the band's effect is thought to be vagal.",
       "Vomiting suggests over-tightening or slippage; the target is appetite control."
      ],
      "objective": "Band: reduces hunger (probably vagally mediated); adjust to the 'sweet spot'.",
@@ -4683,13 +4699,13 @@
     {
      "id": "68-5-16",
      "stem": "",
-     "ask": "Which describes follow-up after adjustable gastric band placement in B&L?",
+     "ask": "What does follow-up after adjustable gastric banding involve?",
      "options": [
-      "A single review at 1 year",
-      "Band consultations to assess eating, with saline injection or aspiration to reach the 'sweet spot'; follow-up monthly to begin with, as needed in the first year, with full MDT support",
-      "Adjustments only under general anaesthetic",
-      "No adjustments; the band is fixed at operation",
-      "Annual endoscopy to adjust the band"
+      "A single review, one year after the operation",
+      "Monthly reviews at first, with saline adjustments",
+      "Adjustments under general anaesthetic every 6 months",
+      "Weight checks alone, as the band is fixed at surgery",
+      "Annual endoscopy, at which the band is tightened"
      ],
      "answer": 1,
      "exp": [
@@ -4698,8 +4714,8 @@
       }
      ],
      "why": [
-      "Far too little.",
-      "Correct.",
+      "Too little follow-up is the main reason that bands fail and are removed.",
+      "Correct. Band consultations assess eating, then saline is injected or aspirated to reach the 'sweet spot', with MDT support.",
       "Adjustments are done in clinic through the port.",
       "The band is adjustable by design.",
       "Adjustment is through the port, not endoscopic."
@@ -4710,7 +4726,7 @@
     {
      "id": "68-5-17",
      "stem": "",
-     "ask": "B&L attributes the wide variation in reported results of gastric banding, and its high removal rate, mainly to:",
+     "ask": "What mainly explains the varied results of gastric banding and its high removal rate?",
      "options": [
       "Surgeon inexperience at placement",
       "Lack of appropriate follow-up",
@@ -4725,10 +4741,10 @@
       }
      ],
      "why": [
-      "Not B&L's main explanation.",
-      "Correct.",
+      "Placement is relatively easy and safe; the difference lies in what happens afterwards.",
+      "Correct. Without regular band adjustment and support, results are poor and bands are removed.",
       "Pars flaccida is the standard (better) technique.",
-      "Not mentioned.",
+      "Genes influence body weight, but no genetic test predicts who will do well with a band.",
       "Port infection is ~1% and early."
      ],
      "objective": "Poor follow-up explains variable band results and high removal rates.",
@@ -4737,13 +4753,13 @@
     {
      "id": "68-5-18",
      "stem": "",
-     "ask": "Biliopancreatic diversion (BPD), described by Scopinaro, differs from other bariatric operations in that it:",
+     "ask": "How does biliopancreatic diversion (BPD) compare with other bariatric operations?",
      "options": [
-      "Gives greater weight loss but a higher nutritional complication rate, acting mainly by malabsorption of calories",
-      "Gives the least weight loss but no nutritional complications",
-      "Acts mainly by reducing hunger through vagal pathways",
-      "Is the commonest operation worldwide",
-      "Requires an adjustable band"
+      "Most weight loss, but most nutritional complications",
+      "Least weight loss, but no nutritional complications",
+      "Moderate weight loss, acting through vagal hunger control",
+      "Moderate weight loss, and the most commonly performed",
+      "Most weight loss, with little need for supplements"
      ],
      "answer": 0,
      "exp": [
@@ -4756,11 +4772,11 @@
       }
      ],
      "why": [
-      "Correct.",
+      "Correct. Described by Scopinaro; it acts mainly by malabsorption of calories.",
       "That describes the band.",
-      "That is the band's suggested mechanism.",
-      "Sleeve is commonest (46%).",
-      "That is gastric banding."
+      "Vagally mediated hunger control is the suggested mechanism of the **band**.",
+      "This describes the **sleeve**, the commonest operation (46% in 2018).",
+      "Half right: it needs a high-protein diet, regular vitamins and minerals, and lifelong monitoring."
      ],
      "objective": "BPD (Scopinaro): most weight loss, most nutritional complications, mainly malabsorptive.",
      "beyond": "The original Scopinaro BPD combined a distal gastrectomy with a long Roux limb and a common channel of about 50 cm; the duodenal switch variant replaced the distal gastrectomy with a sleeve and preserved the pylorus, reducing marginal ulcers and dumping.",
@@ -4829,10 +4845,10 @@
       }
      ],
      "why": [
-      "Correct.",
+      "Correct. The long biliary limb is not measured.",
       "250–300 cm is SADI-S; 100–150 cm is the RYGB Roux limb.",
-      "Swapped and wrong.",
-      "Far too short.",
+      "The first figure is the RYGB **Roux limb**, and 75–125 cm belongs to the common channel, not the alimentary one.",
+      "A common channel this short would cause severe malnutrition.",
       "Only the biliary limb is not measured."
      ],
      "objective": "BPD/DS: common channel 75–125 cm; alimentary 100–250 cm; biliary limb not measured.",
@@ -4863,7 +4879,7 @@
       "Correct. Just distal to the pylorus.",
       "Too distal; bile and pancreatic juice must be diverted.",
       "Dividing at the ampulla would injure the bile and pancreatic ducts.",
-      "It is divided.",
+      "The duodenum has to be divided so that its proximal end can be joined to the ileum.",
       "That describes the original Scopinaro BPD (distal gastrectomy), not the DS variant in B&L."
      ],
      "objective": "BPD/DS: sleeve + duodenum divided just beyond the pylorus → duodenoileostomy + ileoileostomy.",
@@ -4872,13 +4888,13 @@
     {
      "id": "68-5-21",
      "stem": "A 45-year-old woman with BMI 52 kg/m² had a sleeve gastrectomy 6 years ago. She has regained most of the weight lost, and her type 2 diabetes has relapsed.",
-     "ask": "B&L increasingly sees which operation as a definitive procedure in this situation, and what must she commit to afterwards?",
+     "ask": "Which operation is increasingly seen as a definitive procedure here, and what must she commit to afterwards?",
      "options": [
-      "Adjustable gastric band; monthly adjustments only",
-      "Repeat sleeve; no special follow-up",
-      "BPD/DS; a high-protein diet, regular vitamin and mineral supplements and lifelong monitoring",
-      "Gastric balloon; annual review",
-      "Vagotomy; antacids"
+      "Gastric banding; monthly band adjustments",
+      "Repeat sleeve; a low-protein diet",
+      "Duodenal switch; lifelong supplements",
+      "Gastric balloon; an annual review",
+      "Truncal vagotomy; lifelong antacids"
      ],
      "answer": 2,
      "exp": [
@@ -4892,9 +4908,9 @@
      ],
      "why": [
       "Band is the least effective operation and declining.",
-      "Not described by B&L.",
-      "Correct.",
-      "Not discussed in B&L.",
+      "Repeating an operation that has already failed is not the definitive answer, and patients need a **high**-protein diet.",
+      "Correct. BPD/DS, with a high-protein diet, vitamin and mineral supplements and lifelong monitoring.",
+      "A balloon is a temporary device, removed after months, so weight usually returns.",
       "Not a bariatric operation."
      ],
      "objective": "BPD/DS is a definitive option after weight regain post-sleeve; it needs lifelong high-protein diet, supplements and monitoring.",
@@ -4908,11 +4924,11 @@
      "imgAlt": "Diagram of a narrow tubular stomach with the duodenum joined end-to-side to a loop of distal small bowel; the biliopancreatic limb and common channel are labelled.",
      "ask": "Which operation is shown?",
      "options": [
-      "Single-anastomosis duodenoileal bypass with sleeve gastrectomy (SADI-S)",
-      "One-anastomosis gastric bypass",
-      "Biliopancreatic diversion with duodenal switch (BPD/DS)",
-      "Roux-en-Y gastric bypass",
-      "Adjustable gastric band"
+      "SADI-S (single-anastomosis duodenoileal bypass)",
+      "OAGB (one-anastomosis gastric bypass)",
+      "BPD/DS (biliopancreatic diversion with duodenal switch)",
+      "RYGB (Roux-en-Y gastric bypass)",
+      "LAGB (adjustable gastric band)"
      ],
      "answer": 0,
      "exp": [
@@ -4942,13 +4958,13 @@
     {
      "id": "68-5-23",
      "stem": "",
-     "ask": "Which is listed in B&L as a potential advantage of SADI-S over the duodenal switch?",
+     "ask": "What is a potential advantage of SADI-S over the duodenal switch?",
      "options": [
-      "A shorter common channel, giving more malabsorption",
-      "Removal of the pylorus",
-      "Elimination of one anastomosis, with shorter operating time and lower perioperative risk",
-      "No need for a sleeve gastrectomy",
-      "No need for vitamin supplements"
+      "A shorter common channel, so more malabsorption",
+      "Removal of the pylorus, so quicker emptying",
+      "One anastomosis fewer, so a shorter and safer operation",
+      "No sleeve gastrectomy, so no staple line leak",
+      "No malabsorption, so no need for supplements"
      ],
      "answer": 2,
      "exp": [
@@ -5004,9 +5020,9 @@
      "why": [
       "The SADI-S channel (250–300 cm) is longer than the DS common channel (75–125 cm).",
       "The pylorus is preserved.",
-      "Correct.",
-      "A sleeve is part of the operation.",
-      "Table 68.8: BPD/DS and SADI-S need full supplements, possibly at higher doses."
+      "Correct. Less operating time and a lower risk of perioperative complications.",
+      "A sleeve is part of the operation, so its staple line can still leak.",
+      "SADI-S is malabsorptive; it needs full supplements, possibly at higher doses."
      ],
      "objective": "SADI-S: pylorus preserved, one fewer anastomosis, shorter operation, fewer perioperative complications.",
      "ref": "SADI-S, p. 1188"
@@ -5071,7 +5087,7 @@
       }
      ],
      "why": [
-      "Not a figure in B&L.",
+      "Too short to prevent severe malnutrition when it carries all absorption after a single anastomosis.",
       "BPD/DS common channel.",
       "RYGB Roux limb.",
       "BPD/DS alimentary channel.",
@@ -5080,7 +5096,8 @@
      "objective": "Limb-length trap set: RYGB Roux 100–150; DS common 75–125, alimentary 100–250; SADI-S 250–300 cm.",
      "ref": "SADI-S, p. 1188; Fig 68.6"
     }
-   ]
+   ],
+   "pdf": "5-7"
   },
   {
    "id": "s6",
@@ -5090,7 +5107,7 @@
     {
      "id": "68-6-1",
      "stem": "",
-     "ask": "According to Table 68.6, which is the commonest early complication after sleeve gastrectomy?",
+     "ask": "Which is the commonest early complication after sleeve gastrectomy?",
      "options": [
       "Leak at the angle of His",
       "Access port infection",
@@ -5147,13 +5164,13 @@
     {
      "id": "68-6-2",
      "stem": "",
-     "ask": "What is the estimated leak rate at the angle of His after sleeve gastrectomy, compared with the anastomotic leak rate after gastric bypass (Table 68.6)?",
+     "ask": "How do leaks after sleeve gastrectomy compare with anastomotic leaks after gastric bypass?",
      "options": [
-      "Sleeve 1–2%; bypass < 1%",
-      "Sleeve < 1%; bypass 1–2%",
-      "Both 2–3%",
-      "Sleeve 5–10%; bypass 1%",
-      "Both < 0.1%"
+      "Commoner after sleeve, and slow to heal",
+      "Commoner after bypass, and slow to heal",
+      "Equally common, but quicker to heal after sleeve",
+      "Commoner after sleeve, but quick to heal",
+      "Commoner after bypass, but quick to heal"
      ],
      "answer": 0,
      "exp": [
@@ -5192,19 +5209,19 @@
       }
      ],
      "why": [
-      "Correct.",
-      "Swapped.",
-      "2–3% is the bleeding rate for both.",
-      "Far too high.",
-      "< 0.1% is the band's DVT/PE rate."
+      "Correct. Sleeve 1–2%, bypass < 1%; a sleeve leak can take months to heal.",
+      "The rates are reversed: bypass anastomotic leak is < 1%, against 1–2% after a sleeve.",
+      "The rates differ (1–2% against < 1%), and it is the sleeve leak that is slow to heal.",
+      "Half right: a sleeve leak can take months to heal, because the intact pylorus keeps the pressure high.",
+      "The rates are reversed, and leaks after bypass can be rapidly fatal, so they are never a minor problem."
      ],
-     "objective": "Leak: sleeve 1–2% vs bypass < 1%.",
+     "objective": "Leak: sleeve 1–2% (slow to heal, high pressure) vs bypass < 1%.",
      "ref": "Table 68.6, p. 1189"
     },
     {
      "id": "68-6-3",
      "stem": "",
-     "ask": "What is the estimated operative mortality after sleeve gastrectomy or gastric bypass, according to Table 68.6?",
+     "ask": "What is the approximate operative mortality of sleeve gastrectomy or gastric bypass?",
      "options": [
       "0.01%",
       "0.1%",
@@ -5250,11 +5267,11 @@
       }
      ],
      "why": [
-      "Too low.",
+      "Ten times too low; even gastric banding carries 0.05–0.1%.",
       "Correct. 0.1%.",
-      "Ten times too high.",
+      "Ten times too high; about 1% is nearer the leak rate.",
       "That is the bleeding rate.",
-      "Far too high."
+      "This is the level of risk seen in major emergency surgery, not in elective laparoscopic bariatric surgery."
      ],
      "objective": "Mortality: 0.1% (sleeve, bypass); 0.05–0.1% (band).",
      "beyond": "Large registries report 30-day mortality of roughly 0.05–0.1% for sleeve and bypass in modern practice.",
@@ -5263,13 +5280,13 @@
     {
      "id": "68-6-4",
      "stem": "A 38-year-old woman was discharged on day 2 after an uncomplicated laparoscopic sleeve gastrectomy. On day 12 she returns with left upper quadrant and left shoulder-tip pain, fever, a pulse of 128/min and a respiratory rate of 26/min.",
-     "ask": "What is the most appropriate management, according to B&L?",
+     "ask": "What is the most appropriate management?",
      "options": [
-      "Reassure: leaks only occur within 48 hours",
-      "Start a proton pump inhibitor and observe",
-      "Outpatient oral antibiotics and review in a week",
-      "Barium meal in 2 weeks",
-      "Urgent CT scanning and relaparoscopy, with source control by drainage the major goal"
+      "Reassure her, as leaks occur only in the first 48 hours",
+      "Start a proton pump inhibitor and observe on the ward",
+      "Give oral antibiotics and review in clinic in a week",
+      "Arrange a barium meal as an outpatient in two weeks",
+      "Urgent CT and relaparoscopy, with drainage as source control"
      ],
      "answer": 4,
      "exp": [
@@ -5285,7 +5302,7 @@
      ],
      "why": [
       "Leaks present any time up to 30 days.",
-      "Does not treat a septic leak.",
+      "Acid suppression does not treat sepsis from a leak, and observation delays drainage.",
       "Dangerous delay; deterioration can be rapid.",
       "Too slow; urgent CT is needed.",
       "Correct. Urgent CT + relaparoscopy; drainage for source control."
@@ -5297,13 +5314,13 @@
     {
      "id": "68-6-5",
      "stem": "",
-     "ask": "Each of the following is listed by B&L as a reintervention for a staple line leak after sleeve gastrectomy EXCEPT:",
+     "ask": "Each of the following is used to treat a staple line leak after sleeve gastrectomy EXCEPT:",
      "options": [
       "Endoscopic stenting",
       "Endoscopic vacuum therapy",
       "Making a controlled fistula",
       "Conversion to gastric bypass",
-      "Placement of an adjustable gastric band"
+      "Placement of a gastric band"
      ],
      "answer": 4,
      "exp": [
@@ -5312,10 +5329,10 @@
       }
      ],
      "why": [
-      "True pairing: listed.",
-      "True pairing: listed.",
-      "True pairing: listed.",
-      "True pairing: listed (it also lowers the intraluminal pressure).",
+      "True: a stent covers the defect, so that contents bypass it while it heals.",
+      "True: suction on a sponge drains the cavity and encourages it to close.",
+      "True: a controlled fistula turns a free leak into a drained track.",
+      "True: this gives the stomach a low-pressure outlet, which helps the leak to close.",
       "Correct. Not a treatment for a leak."
      ],
      "objective": "Sleeve leak: months in hospital; stent/EVT, controlled fistula, conversion to bypass, fistula enterostomy; nutritional support.",
@@ -5327,11 +5344,11 @@
      "stem": "",
      "ask": "Why do patients with a leak after sleeve or bypass surgery need long-term nutritional support?",
      "options": [
-      "Because the operation always causes malabsorption",
-      "Because oral intake must stop for life",
-      "Because they are severely catabolic after these complications",
-      "To prevent dumping syndrome",
-      "To prevent band slippage"
+      "The operation itself causes protein malabsorption",
+      "Oral intake has to stop permanently after a leak",
+      "These complications leave them severely catabolic",
+      "Dumping syndrome prevents them from eating enough",
+      "Slippage of the sleeve blocks the gastric outlet"
      ],
      "answer": 2,
      "exp": [
@@ -5341,10 +5358,10 @@
      ],
      "why": [
       "Sleeve and standard bypass do not cause protein/calorie malabsorption.",
-      "Not the case.",
-      "Correct.",
-      "Not the reason.",
-      "Not relevant."
+      "Oral intake may be limited while a leak heals, but it is resumed afterwards.",
+      "Correct. Sepsis and repeated interventions cause severe catabolism, despite the patient's obesity.",
+      "Dumping follows rapid emptying of sugary food; it is managed by diet and is not the reason here.",
+      "Slippage is a complication of a **band**, not of a sleeve."
      ],
      "objective": "Septic complications make patients severely catabolic → long-term nutritional support.",
      "ref": "Complications, p. 1188"
@@ -5352,13 +5369,13 @@
     {
      "id": "68-6-7",
      "stem": "",
-     "ask": "Which complications after Roux-en-Y or one-anastomosis gastric bypass does B&L describe as potentially life-threatening?",
+     "ask": "Which early complications after Roux-en-Y or one-anastomosis gastric bypass can be life-threatening?",
      "options": [
-      "Dumping, hair loss and constipation",
-      "Anastomotic leakage, bleeding and closed loop obstruction",
-      "Port infection and tubing leak",
-      "Reflux and Barrett's oesophagus",
-      "Gallstones and kidney stones"
+      "Dumping syndrome, hair loss and severe constipation",
+      "Anastomotic leak, bleeding and closed loop obstruction",
+      "Access port infection, tubing leak and band slippage",
+      "Gastro-oesophageal reflux and de novo Barrett's oesophagus",
+      "Gallstones, kidney stones and chronic abdominal pain"
      ],
      "answer": 1,
      "exp": [
@@ -5397,11 +5414,11 @@
       }
      ],
      "why": [
-      "Not life-threatening early complications.",
-      "Correct.",
-      "Band complications.",
-      "Late sleeve concerns.",
-      "Not discussed in this chapter."
+      "Dumping and hair loss are distressing but later and not dangerous in the first days.",
+      "Correct. All three can deteriorate quickly and need urgent action.",
+      "These are complications of a **gastric band**, which has no anastomosis.",
+      "These are long-term concerns, mainly after **sleeve** gastrectomy.",
+      "These are later problems after bypass, not early killers."
      ],
      "objective": "Bypass: leak, bleeding and closed loop obstruction can kill.",
      "ref": "Complications, p. 1188; Table 68.6"
@@ -5411,11 +5428,11 @@
      "stem": "Twenty-six hours after a laparoscopic Roux-en-Y gastric bypass, a 50-year-old man says he 'feels something terrible is going to happen'. His pulse is 118/min, temperature 37.4 °C and blood pressure 130/80 mmHg. His abdomen is soft and only mildly tender around the port sites.",
      "ask": "What is the most appropriate next step?",
      "options": [
-      "Reassure him: the soft abdomen excludes a leak",
-      "Arrange elective endoscopy in 6 weeks",
-      "Increase analgesia and review the next morning",
-      "Discharge with follow-up in clinic",
-      "Urgent oral contrast X-ray swallow or CT scanning and/or relaparoscopy"
+      "Reassure him, as the soft abdomen excludes a leak",
+      "Arrange an elective upper endoscopy within 6 weeks",
+      "Increase analgesia and review him the next morning",
+      "Discharge him with follow-up in the clinic in a week",
+      "Urgent contrast swallow or CT, and/or relaparoscopy"
      ],
      "answer": 4,
      "exp": [
@@ -5431,10 +5448,10 @@
      ],
      "why": [
       "B&L warns that abdominal examination can be very misleading in these patients.",
-      "Far too late.",
+      "A leak can kill within hours to days, so an elective test is no use here.",
       "Delay is dangerous; deterioration can be very rapid.",
       "He is unwell after 24 hours; discharge is unsafe.",
-      "Correct."
+      "Correct. Any bypass patient who is not well after 24 hours needs this."
      ],
      "objective": "Bypass patient not well after 24 h → urgent contrast swallow/CT and/or relaparoscopy; don't trust the abdomen.",
      "beyond": "A sustained tachycardia (> 120/min) is often the earliest and most reliable sign of a leak in patients with obesity; a rising CRP helps. CT is done with oral and IV contrast. Endoscopic options include covered stents, internal pigtail drainage and endoscopic vacuum therapy (EVT); chronic sleeve fistulas may need conversion to Roux-en-Y bypass or fistulo-jejunostomy.",
@@ -5443,7 +5460,7 @@
     {
      "id": "68-6-9",
      "stem": "",
-     "ask": "Apart from tachycardia, which symptom does B&L highlight as possibly the only clue to an anastomotic leak after gastric bypass?",
+     "ask": "Apart from tachycardia, which symptom may be the only clue to an anastomotic leak after gastric bypass?",
      "options": [
       "A feeling of 'impending doom'",
       "Severe generalised peritonism",
@@ -5458,10 +5475,10 @@
       }
      ],
      "why": [
-      "Correct.",
+      "Correct. There may be few other overt features of sepsis.",
       "Peritonism is often absent or masked in patients with obesity.",
       "Suggests bleeding, not leak.",
-      "Not the symptom B&L highlights.",
+      "Shoulder-tip pain can come from laparoscopic gas or a subphrenic collection, but it is not the lone warning symptom described.",
       "Not a feature of a leak."
      ],
      "objective": "A sense of 'impending doom' may be the only clue to a leak after bypass.",
@@ -5470,13 +5487,13 @@
     {
      "id": "68-6-10",
      "stem": "",
-     "ask": "Which early complication is listed in Table 68.6 for gastric bypass but not for sleeve gastrectomy?",
+     "ask": "Which early complication is typical of gastric bypass rather than of sleeve gastrectomy?",
      "options": [
-      "Unspecified obstruction (1–2%)",
-      "DVT/PE",
-      "Intra-abdominal bleed",
-      "Leak",
-      "Death"
+      "Intestinal obstruction",
+      "Pulmonary embolism",
+      "Intra-abdominal bleeding",
+      "Leakage and sepsis",
+      "Access port infection"
      ],
      "answer": 0,
      "exp": [
@@ -5515,11 +5532,11 @@
       }
      ],
      "why": [
-      "Correct.",
-      "Both: < 1%.",
-      "Both: 2–3%.",
-      "Both (sleeve 1–2%, bypass < 1%).",
-      "Both: 0.1%."
+      "Correct. Early obstruction (1–2%) follows bypass, which has bowel anastomoses.",
+      "DVT/PE occurs in < 1% after both operations.",
+      "Bleeding occurs in 2–3% after both operations.",
+      "A leak can follow both: 1–2% after sleeve, < 1% after bypass.",
+      "This belongs to the gastric band (1%)."
      ],
      "objective": "Bypass alone lists early obstruction (1–2%).",
      "ref": "Table 68.6, p. 1189"
@@ -5527,12 +5544,12 @@
     {
      "id": "68-6-11",
      "stem": "",
-     "ask": "Which is the commonest early complication after gastric banding in Table 68.6?",
+     "ask": "Which is the commonest early complication after gastric banding?",
      "options": [
       "Anastomotic leak",
-      "Intra-abdominal bleed (2–3%)",
-      "Access port infection (1%)",
-      "Slippage",
+      "Intra-abdominal bleeding",
+      "Access port infection",
+      "Slippage of the band",
       "Erosion into the stomach"
      ],
      "answer": 2,
@@ -5573,10 +5590,10 @@
      ],
      "why": [
       "There is no anastomosis.",
-      "Listed for sleeve and bypass.",
-      "Correct. 1%.",
-      "Late complication.",
-      "Late complication."
+      "Bleeding (2–3%) follows sleeve and bypass; banding has no gastric staple line and little dissection.",
+      "Correct. About 1%.",
+      "Slippage is a **late** complication; gastrogastric sutures reduce it.",
+      "Erosion is a **late** complication, as the band works its way through the gastric wall."
      ],
      "objective": "Band early: port infection 1%, DVT/PE < 0.1%; slippage and erosion are late.",
      "ref": "Complications, p. 1188; Table 68.6"
@@ -5584,7 +5601,7 @@
     {
      "id": "68-6-12",
      "stem": "",
-     "ask": "Which is a recognised late complication of an adjustable gastric band (Table 68.6)?",
+     "ask": "Which is a recognised late complication of an adjustable gastric band?",
      "options": [
       "Internal hernia",
       "Erosion into the stomach",
@@ -5630,7 +5647,7 @@
      ],
      "why": [
       "Late complication of gastric bypass.",
-      "Correct.",
+      "Correct. Others are slippage, tubing leak, band infection and intolerance.",
       "Late complication of sleeve gastrectomy.",
       "Late complication of gastric bypass.",
       "Late complication of long-limb bypass."
@@ -5644,11 +5661,11 @@
      "stem": "",
      "ask": "Why is the incidence of late complications after bariatric surgery difficult to estimate?",
      "options": [
-      "Because late complications are very rare",
-      "Because they occur only after 20 years",
-      "Because they are not recorded in national registries by law",
-      "Because so many patients are lost to follow-up",
-      "Because CT detects all of them"
+      "They are too rare to be counted reliably",
+      "They appear only after 20 years or more",
+      "Registries are not allowed to record them",
+      "So many patients are lost to follow-up over the years",
+      "They are hidden by improvement in other diseases"
      ],
      "answer": 3,
      "exp": [
@@ -5657,11 +5674,11 @@
       }
      ],
      "why": [
-      "Not B&L's reason.",
+      "Late problems such as internal hernia, reflux and weight regain are well recognised, not rare curiosities.",
       "Not the case (e.g. internal hernia at 2–3 years).",
       "Registry submission is recommended, not banned.",
-      "Correct.",
-      "CT has a high false-negative rate for internal hernia."
+      "Correct. Patients who are not followed up are not counted.",
+      "Diabetes and hypertension do improve, but this does not mask an internal hernia, ulcer or reflux."
      ],
      "objective": "Loss to follow-up hides the true rate of late complications.",
      "ref": "Complications, p. 1188"
@@ -5669,13 +5686,13 @@
     {
      "id": "68-6-14",
      "stem": "",
-     "ask": "Why do internal hernias develop after gastric bypass, according to B&L?",
+     "ask": "Why do internal hernias develop after gastric bypass?",
      "options": [
-      "Because of band slippage",
-      "Because the pylorus is removed",
-      "Because hernia spaces open up as weight is lost",
-      "Because of port-site infection",
-      "Because of gastric emptying acceleration"
+      "Band slippage drags the small bowel upwards",
+      "Removal of the pylorus leaves a large defect",
+      "Mesenteric spaces open up as fat and weight are lost",
+      "Port-site infection weakens the abdominal wall",
+      "Rapid gastric emptying distends the Roux limb"
      ],
      "answer": 2,
      "exp": [
@@ -5686,9 +5703,9 @@
      "why": [
       "No band in a bypass.",
       "The pylorus is not removed in a bypass.",
-      "Correct.",
-      "Not a cause of internal hernia.",
-      "Not relevant."
+      "Correct. Loss of mesenteric fat widens the spaces.",
+      "This can lead to a port-site (incisional) hernia, which is external, not internal.",
+      "Rapid emptying can cause dumping; it does not create a mesenteric defect."
      ],
      "objective": "Internal hernias after bypass: mesenteric spaces open up as weight (fat) is lost; close defects routinely.",
      "beyond": "Internal hernia sites after antecolic RYGB: Petersen's space (between the Roux limb mesentery and the transverse mesocolon) and the jejunojejunostomy mesenteric defect; plus the mesocolic window after a retrocolic Roux limb. CT signs: the mesenteric 'swirl' sign (most sensitive), 'mushroom' sign, clustered small bowel. A Swedish RCT (Stenberg, Lancet 2016) showed defect closure roughly halves reoperation for small bowel obstruction. Pregnancy after bypass is a recognised setting for internal hernia.",
@@ -5697,13 +5714,13 @@
     {
      "id": "68-6-15",
      "stem": "A 34-year-old woman had a laparoscopic Roux-en-Y gastric bypass 2½ years ago and has lost 45 kg. She presents with severe, intermittent cramping abdominal pain. Blood tests are normal and a contrast CT reported by a consultant radiologist shows no abnormality.",
-     "ask": "What is the most appropriate next step, according to B&L?",
+     "ask": "What is the most appropriate next step?",
      "options": [
-      "Reassure and discharge, since the CT is normal",
-      "Upper GI endoscopy only",
-      "Repeat CT in 6 months",
-      "Laparoscopy as a high priority, because CT has a high false-negative rate for internal hernia",
-      "Refer to a psychiatrist for functional pain"
+      "Reassure and discharge her, as the CT is normal",
+      "Arrange upper gastrointestinal endoscopy alone",
+      "Repeat the CT scan in 6 months if pain persists",
+      "Proceed to laparoscopy as a high priority, despite the CT",
+      "Refer her to a psychiatrist for functional pain"
      ],
      "answer": 3,
      "exp": [
@@ -5721,7 +5738,7 @@
       "A normal CT does not exclude internal hernia.",
       "Endoscopy cannot exclude internal hernia (it may help with marginal ulcer).",
       "Delay risks strangulation of a closed loop.",
-      "Correct.",
+      "Correct. CT has a high false-negative rate for internal hernia, so a normal scan does not exclude it.",
       "Organic causes must be excluded first; chronic abdominal pain is a recognised late complication, but internal hernia must not be missed."
      ],
      "objective": "Cramping pain 2–3 years after bypass with normal CT → prompt laparoscopy for internal hernia.",
@@ -5731,13 +5748,13 @@
     {
      "id": "68-6-16",
      "stem": "",
-     "ask": "What is now the standard of care to prevent internal hernia after Roux-en-Y gastric bypass?",
+     "ask": "What is now standard of care during Roux-en-Y gastric bypass to prevent later internal hernia?",
      "options": [
-      "Retrocolic routing of the Roux limb in all cases",
-      "Avoiding weight loss above 20 kg",
-      "Placement of a mesh around the pouch",
-      "Routine CT at 1 year",
-      "Closure of the internal hernia spaces"
+      "Retrocolic routing of the Roux limb",
+      "Limiting weight loss to 20 kg",
+      "Wrapping a mesh around the pouch",
+      "Routine CT scanning at 1 year",
+      "Closing the mesenteric spaces"
      ],
      "answer": 4,
      "exp": [
@@ -5748,9 +5765,9 @@
      "why": [
       "Retrocolic routing creates an additional mesocolic defect; either route is acceptable (B&L).",
       "Weight loss is the aim; it is what opens the spaces, so they are closed.",
-      "Not described.",
+      "Mesh is used for abdominal wall hernias; around a gastric pouch it could erode, and the spaces lie elsewhere.",
       "CT has a high false-negative rate for internal hernia.",
-      "Correct."
+      "Correct. Closure of the internal hernia spaces is standard of care."
      ],
      "objective": "Close the mesenteric defects at RYGB.",
      "beyond": "Internal hernia sites after antecolic RYGB: Petersen's space (between the Roux limb mesentery and the transverse mesocolon) and the jejunojejunostomy mesenteric defect; plus the mesocolic window after a retrocolic Roux limb. CT signs: the mesenteric 'swirl' sign (most sensitive), 'mushroom' sign, clustered small bowel. A Swedish RCT (Stenberg, Lancet 2016) showed defect closure roughly halves reoperation for small bowel obstruction. Pregnancy after bypass is a recognised setting for internal hernia.",
@@ -5759,7 +5776,7 @@
     {
      "id": "68-6-17",
      "stem": "",
-     "ask": "Which late complication of gastric bypass in Table 68.6 is linked to a long limb bypass?",
+     "ask": "Which late complication of gastric bypass is linked specifically to a long limb?",
      "options": [
       "Malnutrition",
       "Internal hernia",
@@ -5804,7 +5821,7 @@
       }
      ],
      "why": [
-      "Correct.",
+      "Correct. A long limb leaves less bowel for absorption.",
       "Occurs with any bypass (mesenteric spaces open).",
       "Anastomotic ulcer/stricture can follow any bypass.",
       "Weight regain can follow any operation.",
@@ -5816,10 +5833,10 @@
     {
      "id": "68-6-18",
      "stem": "",
-     "ask": "Which late complication is listed in Table 68.6 after sleeve gastrectomy?",
+     "ask": "Which is a recognised late complication of sleeve gastrectomy?",
      "options": [
       "Internal hernia",
-      "Anastomotic ulcer",
+      "Anastomotic ulceration",
       "Tubing leak",
       "Barrett's oesophagus",
       "Malnutrition"
@@ -5861,11 +5878,11 @@
       }
      ],
      "why": [
-      "Bypass (no mesenteric defects in a sleeve).",
-      "Bypass (a sleeve has no anastomosis).",
-      "Band.",
-      "Correct.",
-      "Long-limb bypass."
+      "This follows **bypass**; a sleeve creates no mesenteric defects.",
+      "This follows **bypass**; a sleeve has no anastomosis.",
+      "This is a problem of the **gastric band** and its port.",
+      "Correct. It follows long-term reflux from the high-pressure tube.",
+      "This is linked with long-limb **bypass**; a sleeve does not cause protein–calorie malabsorption."
      ],
      "objective": "Sleeve late: reflux, Barrett's, weight regain.",
      "ref": "Table 68.6, p. 1189"
@@ -5873,11 +5890,11 @@
     {
      "id": "68-6-19",
      "stem": "",
-     "ask": "Which late complication of gastric bypass is associated with the anastomosis itself?",
+     "ask": "Which late complication of gastric bypass arises at the join between pouch and jejunum?",
      "options": [
-      "Slippage",
-      "Anastomotic ulcer/stricture",
-      "Erosion into the stomach",
+      "Slippage of the band",
+      "Ulceration or stricture",
+      "Band erosion into the stomach",
       "Gastro-oesophageal reflux",
       "Port infection"
      ],
@@ -5918,11 +5935,11 @@
       }
      ],
      "why": [
-      "Band.",
-      "Correct.",
-      "Band.",
-      "Sleeve.",
-      "Band, early."
+      "Slippage is a late complication of the **gastric band**.",
+      "Correct. Anastomotic (marginal) ulcer or stricture.",
+      "Erosion is a late complication of the **gastric band**.",
+      "Reflux is a late problem after **sleeve** gastrectomy.",
+      "Port infection is an early complication of the **gastric band**."
      ],
      "objective": "Bypass late: anastomotic (marginal) ulcer or stricture.",
      "beyond": "Marginal ulcer risk factors: smoking, NSAIDs, steroids, diabetes and (in some series) H. pylori; many units give a PPI for 3–6 months after bypass. Strictures are usually treated by endoscopic balloon dilatation.",
@@ -5931,13 +5948,13 @@
     {
      "id": "68-6-20",
      "stem": "",
-     "ask": "Table 68.6 gives DVT/PE rates of < 1% after sleeve and bypass. How does this fit with B&L's statement about mortality after bariatric surgery?",
+     "ask": "After sleeve gastrectomy or gastric bypass, which early complication is commonest, and which causes most deaths?",
      "options": [
-      "DVT/PE never causes death after bariatric surgery",
-      "Leak is the main cause of death",
-      "Although uncommon, DVT/PE is the main cause of death, ahead of leakage or bleeding",
-      "Bleeding is the main cause of death",
-      "DVT/PE occurs only after banding"
+      "Leak is commonest; bleeding causes most deaths",
+      "Bleeding is commonest; leak causes most deaths",
+      "Bleeding is commonest; DVT/PE causes most deaths",
+      "DVT/PE is commonest; it also causes most deaths",
+      "Leak is commonest; DVT/PE causes most deaths"
      ],
      "answer": 2,
      "exp": [
@@ -5976,16 +5993,17 @@
       }
      ],
      "why": [
-      "It is the main cause of death.",
-      "Leaks are more frequent but not the main cause of death.",
-      "Correct.",
-      "Bleeding is the commonest early complication (2–3%) but not the main killer.",
-      "DVT/PE is listed for all three operations."
+      "Bleeding (2–3%) is commoner than leak (up to 2%), and it is not the main cause of death.",
+      "Half right: bleeding is commonest, but more deaths are due to DVT/PE than to leakage.",
+      "Correct. Bleeding 2–3%; DVT/PE < 1%, but the main cause of death.",
+      "Half right: DVT/PE causes most deaths, but it occurs in fewer than 1%.",
+      "Half right: DVT/PE causes most deaths, but leak is less common than bleeding."
      ],
      "objective": "Frequency ≠ lethality: bleeding is commonest, but DVT/PE kills most.",
      "ref": "Laparoscopic surgery and enhanced recovery, p. 1185; Table 68.6"
     }
-   ]
+   ],
+   "pdf": "7-8"
   },
   {
    "id": "s7",
@@ -5995,13 +6013,13 @@
     {
      "id": "68-7-1",
      "stem": "",
-     "ask": "What does B&L say is needed to improve the reporting of bariatric surgery outcomes?",
+     "ask": "What is needed to make studies of the results of bariatric surgery comparable?",
      "options": [
-      "Reporting weight loss alone, in kilograms",
-      "Abandoning registries in favour of single-centre series",
-      "Reporting only 30-day mortality",
-      "Standardising clinician-reported outcomes and patient-reported outcome measures (PROMs) into an agreed core outcome set that includes risk stratification",
-      "Using %EWL as the only outcome"
+      "Weight loss in kilograms as the single outcome",
+      "Single-centre series in place of national registries",
+      "Thirty-day mortality as the single outcome",
+      "An agreed core set of clinician- and patient-reported outcomes",
+      "%EWL as the standard outcome in every study"
      ],
      "answer": 3,
      "exp": [
@@ -6010,10 +6028,10 @@
       }
      ],
      "why": [
-      "Too narrow.",
-      "B&L wants registries expanded.",
-      "Too narrow.",
-      "Correct.",
+      "Kilograms ignore starting weight, obesity-related disease and quality of life.",
+      "Registries are encouraged, because they give larger and longer-term data than single centres.",
+      "Operative mortality is very low (about 0.1%), so on its own it says little about benefit.",
+      "Correct. Clinician-reported and patient-reported outcome measures (PROMs), with risk stratification.",
       "%EWL is one measure; physicians prefer % weight loss."
      ],
      "objective": "Outcome reporting needs a core outcome set (clinician-reported + PROMs, with risk stratification).",
@@ -6023,13 +6041,13 @@
     {
      "id": "68-7-2",
      "stem": "",
-     "ask": "What is the main purpose of shared care arrangements between surgeons, physicians and primary care after bariatric surgery, as described in B&L?",
+     "ask": "What is the main purpose of shared care arrangements between surgeons, physicians and primary care after bariatric surgery?",
      "options": [
-      "To reduce diabetes and hypertension medications appropriately as weight is lost",
-      "To arrange revisional surgery",
-      "To adjust gastric bands",
-      "To perform annual endoscopy",
-      "To arrange plastic surgery"
+      "To adjust diabetes and hypertension drugs as weight falls",
+      "To plan revisional surgery when weight is regained years later",
+      "To adjust gastric bands without a return to hospital",
+      "To arrange surveillance endoscopy for every patient",
+      "To arrange body contouring once weight is stable"
      ],
      "answer": 0,
      "exp": [
@@ -6044,11 +6062,11 @@
       }
      ],
      "why": [
-      "Correct.",
-      "Not the stated purpose.",
+      "Correct. Doses must be reduced appropriately as weight is lost.",
+      "Some patients do need revision, but that is decided by the surgical team, not the main aim of shared care.",
       "Done by the specialist band team.",
-      "Not stated.",
-      "Not stated."
+      "Endoscopy is used when there are symptoms or a specific risk, not as the purpose of shared care.",
+      "Body contouring may help loose skin later, but it is not why shared care is set up."
      ],
      "objective": "Shared care: down-titrate diabetes and BP drugs as weight falls; annual diabetes review at least.",
      "beyond": "Insulin and sulfonylureas usually need immediate reduction to avoid hypoglycaemia; SGLT2 inhibitors are often stopped peri-operatively (risk of euglycaemic ketoacidosis with low intake).",
@@ -6059,11 +6077,11 @@
      "stem": "",
      "ask": "How often should a patient with type 2 diabetes be reviewed after bariatric surgery, at minimum?",
      "options": [
-      "Only until remission",
-      "Monthly for life",
-      "Every 5 years",
-      "Only if symptomatic",
-      "At least annually"
+      "Until remission, then no further review",
+      "Every month for life",
+      "At least every 5 years",
+      "When symptoms return",
+      "At least once a year"
      ],
      "answer": 4,
      "exp": [
@@ -6073,10 +6091,10 @@
      ],
      "why": [
       "Remission can be lost; review continues.",
-      "Not required.",
-      "Too infrequent.",
-      "Review is routine.",
-      "Correct."
+      "Monthly review belongs to the early months after a gastric **band**, for adjustments.",
+      "Five years is long enough for relapse or complications to go unnoticed.",
+      "Diabetes can relapse silently, so review is planned rather than symptom-led.",
+      "Correct. An annual review is the minimum, even in remission."
      ],
      "objective": "Annual review for every patient with diabetes after surgery.",
      "beyond": "Annual review includes HbA1c, BP, lipids, renal function and retinal screening (retinopathy can worsen with rapid glycaemic improvement).",
@@ -6085,13 +6103,13 @@
     {
      "id": "68-7-4",
      "stem": "",
-     "ask": "Which statement about micronutrient deficiency after bariatric surgery is correct, according to B&L?",
+     "ask": "Which statement about micronutrient deficiency after bariatric surgery is correct?",
      "options": [
-      "Only malabsorptive operations cause vitamin deficiencies",
-      "Deficiencies stop after the first year",
-      "Patients with obesity are never deficient before surgery",
-      "Gastric banding requires no supplements",
-      "Even operations without protein–calorie malabsorption can cause severe vitamin and mineral deficiencies, amplifying deficiencies already caused by obesity"
+      "It is confined to malabsorptive operations",
+      "It is a risk in the first year and then resolves",
+      "It is new, as obesity itself causes no deficiency",
+      "It does not occur after gastric banding",
+      "It can occur even without protein–calorie malabsorption"
      ],
      "answer": 4,
      "exp": [
@@ -6100,11 +6118,11 @@
       }
      ],
      "why": [
-      "Sleeve and bypass also cause deficiencies.",
+      "Sleeve gastrectomy, short-limb bypass and even banding can be followed by micronutrient deficiency.",
       "Monitoring is lifelong.",
-      "Obesity itself causes deficiencies (e.g. vitamin D, iron).",
+      "Obesity itself causes deficiencies (such as vitamin D and iron), which surgery then makes worse.",
       "Band patients need a multivitamin/mineral, vitamin D and iron (± thiamine).",
-      "Correct."
+      "Correct. It follows even sleeve, short-limb bypass and band, and can be severe."
      ],
      "objective": "No protein–calorie malabsorption ≠ no micronutrient deficiency; obesity causes deficiencies too.",
      "ref": "Follow-up and a shared care model of chronic disease, p. 1189"
@@ -6161,13 +6179,13 @@
     {
      "id": "68-7-6",
      "stem": "",
-     "ask": "What is the minimum frequency of assessment after bariatric surgery recommended in B&L?",
+     "ask": "What is the minimum frequency of assessment after bariatric surgery?",
      "options": [
-      "Monthly in year 1, then every 2 years",
-      "3–6-monthly in year 1, 6–12-monthly in year 2, then at least annually",
-      "Annually from the start",
-      "6–12-monthly in year 1, 3–6-monthly in year 2, then stop",
-      "Only at 1 and 5 years"
+      "Monthly in year 1, 3-monthly in year 2, then every 2 years",
+      "3–6-monthly in year 1, 6–12-monthly in year 2, then annually",
+      "Annually in years 1 and 2, then every 5 years",
+      "6–12-monthly in year 1, 3–6-monthly in year 2, then annually",
+      "3–6-monthly in year 1, 6–12-monthly in year 2, then discharge"
      ],
      "answer": 1,
      "fixedOrder": true,
@@ -6199,11 +6217,11 @@
       }
      ],
      "why": [
-      "Monthly is the early **band adjustment** schedule; follow-up never stops.",
-      "Correct.",
-      "Too infrequent in year 1.",
-      "Reversed, and follow-up is lifelong.",
-      "Too infrequent."
+      "Monthly visits are the early schedule for **band adjustment**; later review must be at least yearly.",
+      "Correct. After the second year, at least once a year for life.",
+      "Most weight loss and most drug changes happen in the first year, so yearly review is not enough then.",
+      "Years 1 and 2 are reversed: the closest follow-up is in the first year.",
+      "The first two years are right, but follow-up is lifelong."
      ],
      "objective": "Follow-up: 3–6-monthly (year 1), 6–12-monthly (year 2), then at least annually.",
      "ref": "Follow-up and a shared care model of chronic disease, p. 1189"
@@ -6211,13 +6229,13 @@
     {
      "id": "68-7-7",
      "stem": "A 27-year-old sexually active woman had a Roux-en-Y gastric bypass 4 months ago. She has polycystic ovary syndrome and was told before surgery that she was unlikely to conceive.",
-     "ask": "Which supplement does B&L say should be considered, and why is it especially important for her?",
+     "ask": "Which supplement should be considered, and why is it especially important for her?",
      "options": [
-      "Vitamin K, because bypass causes coagulopathy",
-      "Folic acid, because of the risk of neural tube defects, and because fertility often improves after surgery",
-      "Iodine, because of goitre risk",
-      "Vitamin C, because of scurvy risk",
-      "None: she is unlikely to conceive"
+      "Vitamin K, because bypass often causes bleeding",
+      "Folic acid, because of the risk of neural tube defects",
+      "Iodine, because of the risk of goitre",
+      "Vitamin C, because of the risk of scurvy",
+      "None, because she is unlikely to conceive"
      ],
      "answer": 1,
      "exp": [
@@ -6227,9 +6245,9 @@
      ],
      "why": [
       "Vitamin K is monitored if there is concern, but is not the issue here.",
-      "Correct.",
-      "Not discussed in B&L.",
-      "Not discussed in B&L.",
+      "Correct. Fertility often improves after surgery, so pregnancy is more likely than she was told.",
+      "Iodine deficiency causes goitre, but it is not a specific consequence of gastric bypass.",
+      "Scurvy comes from a diet without fruit and vegetables; it is not the specific risk here.",
       "The opposite: fertility often improves after surgery."
      ],
      "objective": "Sexually active women of childbearing age: folic acid (neural tube defects); fertility improves after surgery.",
@@ -6239,13 +6257,13 @@
     {
      "id": "68-7-8",
      "stem": "",
-     "ask": "Which mental health risk does B&L specifically mention after gastric bypass?",
+     "ask": "Which mental health risk is slightly increased after gastric bypass?",
      "options": [
-      "A greatly increased risk of schizophrenia",
-      "Dementia within 5 years",
-      "A reduced risk of depression in all patients",
-      "No change in mental health",
-      "A slightly increased risk of suicide"
+      "Schizophrenia",
+      "Early-onset dementia",
+      "Panic disorder",
+      "Mania",
+      "Suicide"
      ],
      "answer": 4,
      "exp": [
@@ -6254,11 +6272,11 @@
       }
      ],
      "why": [
-      "Not stated.",
-      "Not stated.",
-      "Not stated; some patients worsen.",
-      "Not stated.",
-      "Correct."
+      "Surgery is not known to cause schizophrenia; existing illness needs assessment before surgery.",
+      "Dementia is not an expected effect, though thiamine or vitamin B12 deficiency can cause confusion or memory loss.",
+      "Anxiety is common in these patients, but it is not the specific risk reported after bypass.",
+      "Drug absorption can change after bypass in patients with bipolar disorder, but surgery is not known to cause mania.",
+      "Correct. The increase is slight, and the MDT must support patients with severe mental health issues."
      ],
      "objective": "Slightly increased suicide risk after gastric bypass: MDT mental health support.",
      "beyond": "Alcohol use disorder is also more common after RYGB and sleeve, partly because alcohol is absorbed faster and peaks higher. Self-harm risk should be screened before and after surgery.",
@@ -6267,7 +6285,7 @@
     {
      "id": "68-7-9",
      "stem": "",
-     "ask": "According to BOMSS guidance (Table 68.7), which test is part of the baseline blood tests for all patients before bariatric surgery?",
+     "ask": "In BOMSS guidance, which test is part of the baseline blood tests for all patients before bariatric surgery?",
      "options": [
       "Parathormone",
       "Selenium",
@@ -6305,10 +6323,10 @@
      ],
      "why": [
       "Correct. PTH (with vitamin D and calcium) is baseline.",
-      "Only if concern, after surgery.",
-      "Only if concern, after surgery.",
-      "Annually after sleeve/bypass, not baseline.",
-      "Annually after sleeve/bypass, not baseline."
+      "Selenium is checked after surgery if there is concern, such as unexplained fatigue or heart failure.",
+      "Vitamin A is checked after surgery if there is concern, such as night blindness or steatorrhoea.",
+      "Copper is checked once a year after sleeve, bypass or duodenal switch.",
+      "Zinc is checked with copper in the annual tests after stapled operations, not at baseline."
      ],
      "objective": "Baseline: FBC/haematinics, U&E, LFTs, vitamin D, Ca, PTH, HbA1c, lipids.",
      "beyond": "Vitamin D deficiency with secondary hyperparathyroidism is very common in patients with obesity before surgery (vitamin D is sequestered in fat).",
@@ -6317,7 +6335,7 @@
     {
      "id": "68-7-10",
      "stem": "",
-     "ask": "After gastric banding, which test is included in the annual blood tests recommended by BOMSS (Table 68.7)?",
+     "ask": "After gastric banding, which test is included in the annual blood tests in BOMSS guidance?",
      "options": [
       "HbA1c",
       "Parathormone",
@@ -6354,11 +6372,11 @@
       }
      ],
      "why": [
-      "Correct.",
-      "Added after sleeve/bypass/BPD-DS/SADI-S.",
-      "Added after sleeve/bypass/BPD-DS/SADI-S.",
-      "Added after sleeve/bypass/BPD-DS/SADI-S.",
-      "Only if concern, after sleeve/bypass/BPD-DS/SADI-S."
+      "Correct. With full blood count, urea and electrolytes, fasting glucose and lipids.",
+      "Parathormone is followed with calcium and vitamin D after sleeve, bypass and duodenal switch.",
+      "Zinc is checked yearly after sleeve, bypass and duodenal switch, where its absorption may fall.",
+      "Copper deficiency (anaemia, myelopathy) is a concern after sleeve, bypass and duodenal switch, not after a band.",
+      "Selenium is checked only if there is concern, and only after the stapled operations."
      ],
      "objective": "Band: annual FBC, U&E, HbA1c, fasting glucose, lipids.",
      "ref": "Table 68.7, p. 1189"
@@ -6403,11 +6421,11 @@
       }
      ],
      "why": [
-      "3, 6, 12 months.",
-      "3, 6, 12 months.",
+      "Ferritin is checked from 3 months, as iron deficiency is common, especially in menstruating women.",
+      "Folate is checked from 3 months; body stores last only a few months.",
       "Correct. B12: 6, 12 months, then annually.",
-      "3, 6, 12 months.",
-      "3, 6, 12 months."
+      "Vitamin D is checked from 3 months, with calcium and parathormone, to protect bone.",
+      "Parathormone is checked from 3 months; a rise is an early sign of poor calcium or vitamin D absorption."
      ],
      "objective": "After sleeve/bypass: most tests at 3, 6, 12 months; B12 from 6 months.",
      "beyond": "Liver B12 stores last 3–5 years, but deficiency can appear earlier after bypass (no intrinsic factor contact, low acid). In practice (BOMSS 2020 update), after sleeve or bypass patients take a comprehensive multivitamin and mineral supplement (which supplies zinc, copper, selenium and vitamins A, E, K), vitamin B12 (commonly IM every 3 months), iron and folic acid, and calcium with vitamin D; separate fat-soluble vitamin supplements are mainly needed after BPD/DS or SADI-S.",
@@ -6416,13 +6434,13 @@
     {
      "id": "68-7-12",
      "stem": "",
-     "ask": "How often are zinc and copper checked after sleeve gastrectomy, gastric bypass, BPD/DS or SADI-S (Table 68.7)?",
+     "ask": "How often are zinc and copper checked after sleeve gastrectomy or gastric bypass?",
      "options": [
-      "Never",
-      "Annually",
-      "Only at baseline",
+      "Once every 5 years",
+      "Once every year",
+      "Once, at baseline",
       "Every 3 months",
-      "Only if there is concern"
+      "When there is concern"
      ],
      "answer": 1,
      "exp": [
@@ -6453,11 +6471,11 @@
       }
      ],
      "why": [
-      "They are checked.",
+      "Deficiency could go unnoticed for years at this interval.",
       "Correct. Annually.",
-      "Not part of the baseline list.",
-      "Too often.",
-      "That applies to vitamins A, E, K and selenium."
+      "Zinc and copper are not in the baseline list; they are followed after surgery.",
+      "Three-monthly is too often; at 3 months the tests are liver function, ferritin, folate, vitamin D, calcium and parathormone.",
+      "This applies to vitamins A, E, K and selenium."
      ],
      "objective": "Zinc and copper: annually; A, E, K and selenium: if concern.",
      "beyond": "Copper deficiency can cause anaemia, neutropenia and a myeloneuropathy that mimics B12 deficiency; excessive zinc supplementation can induce copper deficiency.",
@@ -6466,13 +6484,13 @@
     {
      "id": "68-7-13",
      "stem": "Three years after a BPD/DS, a 46-year-old man reports difficulty seeing in dim light, and pale, bulky, foul-smelling stools.",
-     "ask": "According to Table 68.7, which additional tests are indicated?",
+     "ask": "Which additional blood tests are indicated?",
      "options": [
-      "Vitamin C and iodine",
-      "Thyroid function only",
-      "Serum amylase",
+      "Vitamin C and iodine levels",
+      "Thyroid function and cortisol",
+      "Serum amylase and lipase",
       "Vitamins A, E, K and selenium",
-      "No tests: these symptoms are expected"
+      "None, as this is expected"
      ],
      "answer": 3,
      "exp": [
@@ -6503,11 +6521,11 @@
       }
      ],
      "why": [
-      "Not in BOMSS guidance.",
-      "Not indicated by these symptoms.",
-      "Not relevant.",
-      "Correct.",
-      "They need investigation and treatment."
+      "Vitamin C lack causes bleeding gums and poor healing, and iodine lack causes goitre; neither fits night blindness.",
+      "Thyroid or cortisol disease does not explain night blindness with steatorrhoea.",
+      "These detect acute pancreatitis; his steatorrhoea comes from the short common channel.",
+      "Correct. Night blindness suggests vitamin A deficiency, and steatorrhoea means fat-soluble vitamins are being lost.",
+      "These are signs of malabsorption and fat-soluble vitamin deficiency, which need testing and treatment."
      ],
      "objective": "Night blindness/steatorrhoea after BPD/DS → check vitamins A, E, K and selenium.",
      "beyond": "Selenium deficiency can cause a cardiomyopathy (hence 'heart failure' in the list); vitamin E deficiency causes neuropathy and ataxia; vitamin K deficiency causes coagulopathy.",
@@ -6516,7 +6534,7 @@
     {
      "id": "68-7-14",
      "stem": "A 33-year-old woman with a gastric band presents with 3 weeks of persistent vomiting.",
-     "ask": "Which supplement does BOMSS specifically recommend in this situation (Table 68.8)?",
+     "ask": "Which supplement does BOMSS guidance specifically recommend in this situation?",
      "options": [
       "Vitamin A",
       "Selenium",
@@ -6553,11 +6571,11 @@
       }
      ],
      "why": [
-      "Not the specific recommendation for vomiting.",
-      "Added after sleeve/bypass; not the issue here.",
+      "Vitamin A deficiency causes night blindness, usually after malabsorptive operations.",
+      "Selenium deficiency can cause fatigue and heart failure; it is not the danger of short-term vomiting.",
       "Correct. Thiamine if vomiting.",
-      "Added after sleeve/bypass; not the issue here.",
-      "Added after sleeve/bypass; not the issue here."
+      "Copper deficiency causes anaemia and myelopathy over months to years.",
+      "Vitamin K deficiency causes bleeding and follows fat malabsorption, which a band does not cause."
      ],
      "objective": "Vomiting after bariatric surgery → thiamine (prevent Wernicke's).",
      "beyond": "Vomiting after a band also raises concern for slippage or an over-tight band: deflate and investigate. Give thiamine before any IV glucose; if Wernicke's is suspected, use high-dose IV thiamine (e.g. Pabrinex).",
@@ -6566,12 +6584,12 @@
     {
      "id": "68-7-15",
      "stem": "",
-     "ask": "BOMSS (Table 68.8) recommends each of the following routinely after sleeve gastrectomy or gastric bypass EXCEPT:",
+     "ask": "Each of the following is recommended after sleeve gastrectomy or gastric bypass EXCEPT:",
      "options": [
       "Vitamin B12",
-      "Folic acid",
+      "Folic acid supplements",
       "Zinc and copper",
-      "Pancreatic enzyme replacement",
+      "Pancreatic enzymes",
       "Selenium"
      ],
      "answer": 3,
@@ -6603,11 +6621,11 @@
       }
      ],
      "why": [
-      "True pairing: listed.",
-      "True pairing: listed.",
-      "True pairing: listed.",
-      "Correct. Not in Table 68.8.",
-      "True pairing: listed."
+      "True: B12 absorption falls, because less acid and intrinsic factor reach the food.",
+      "True: folic acid is given, and matters most in women who may become pregnant.",
+      "True: both are absorbed mainly in the upper small bowel and can become deficient.",
+      "Correct. Pancreatic enzymes are for exocrine insufficiency, for example in chronic pancreatitis.",
+      "True: selenium is included; its deficiency can affect the heart muscle."
      ],
      "objective": "Sleeve/bypass: banding supplements + selenium, copper, zinc, folic acid, B12, A, E, K.",
      "beyond": "In practice (BOMSS 2020 update), after sleeve or bypass patients take a comprehensive multivitamin and mineral supplement (which supplies zinc, copper, selenium and vitamins A, E, K), vitamin B12 (commonly IM every 3 months), iron and folic acid, and calcium with vitamin D; separate fat-soluble vitamin supplements are mainly needed after BPD/DS or SADI-S.",
@@ -6616,7 +6634,7 @@
     {
      "id": "68-7-16",
      "stem": "",
-     "ask": "After which operations may higher doses of supplements be required, according to Table 68.8?",
+     "ask": "After which operations may higher doses of vitamin and mineral supplements be needed?",
      "options": [
       "Gastric banding",
       "Sleeve gastrectomy",
@@ -6655,9 +6673,9 @@
      "why": [
       "Banding needs the least supplementation.",
       "Standard doses.",
-      "Not equal.",
+      "Needs rise with malabsorption, so they differ between operations.",
       "Standard doses (long-limb bypass carries malnutrition risk).",
-      "Correct."
+      "Correct. These operations are the most malabsorptive."
      ],
      "objective": "BPD/DS and SADI-S may need higher-dose supplements.",
      "ref": "Table 68.8, p. 1190"
@@ -6665,7 +6683,7 @@
     {
      "id": "68-7-17",
      "stem": "",
-     "ask": "Which is a supplement recommended after gastric banding in Table 68.8?",
+     "ask": "Which supplement is recommended after gastric banding?",
      "options": [
       "Iron",
       "Vitamin B12",
@@ -6702,11 +6720,11 @@
       }
      ],
      "why": [
-      "Correct.",
-      "Added after sleeve/bypass.",
-      "Added after sleeve/bypass.",
-      "Added after sleeve/bypass.",
-      "Added after sleeve/bypass."
+      "Correct. With a multivitamin and mineral supplement and vitamin D, plus thiamine if vomiting.",
+      "B12 is added after sleeve and bypass, where acid and intrinsic factor are reduced; a band leaves them intact.",
+      "Selenium is added after sleeve, bypass and duodenal switch.",
+      "These fat-soluble vitamins matter where fat is malabsorbed, which a band does not cause.",
+      "Extra zinc is added after sleeve, bypass and duodenal switch."
      ],
      "objective": "Band: multivitamin/mineral, thiamine if vomiting, vitamin D, iron.",
      "ref": "Table 68.8, p. 1190"
@@ -6714,13 +6732,13 @@
     {
      "id": "68-7-18",
      "stem": "",
-     "ask": "According to B&L, the first step in removing barriers to more bariatric surgery would be understanding that the obesity epidemic is driven by:",
+     "ask": "What mainly drives the current obesity epidemic?",
      "options": [
-      "A lack of willpower",
-      "Thyroid disease",
-      "Single-gene mutations in most patients",
-      "A change in the environment towards becoming 'obesogenic'",
-      "Lack of surgeons"
+      "A general lack of willpower",
+      "Undiagnosed thyroid disease",
+      "Inherited single-gene mutations in most patients",
+      "An increasingly obesogenic environment",
+      "A shortage of bariatric surgeons"
      ],
      "answer": 3,
      "exp": [
@@ -6730,10 +6748,10 @@
      ],
      "why": [
       "B&L explicitly rejects this.",
-      "Not B&L's explanation.",
+      "Hypothyroidism causes modest weight gain in a few people; it cannot explain an epidemic.",
       "Few patients have a single identifiable genetic cause (MC4R up to 5% of severe early-onset obesity).",
-      "Correct.",
-      "Not the stated barrier."
+      "Correct. Understanding this is the first step in removing prejudice and the barriers to surgery.",
+      "Few eligible people reach surgery, but that affects treatment, not the cause of the epidemic."
      ],
      "objective": "Obesity is driven by an obesogenic environment, not lack of willpower.",
      "ref": "Future challenges, p. 1190"
@@ -6741,13 +6759,13 @@
     {
      "id": "68-7-19",
      "stem": "",
-     "ask": "What does B&L recommend about bariatric surgical registries for the future?",
+     "ask": "Which approach to bariatric surgical registries is recommended for the future?",
      "options": [
-      "Registries should be voluntary and limited to large units",
-      "All surgeons should contribute results to national registries, ideally linked to other records such as diabetes databases, so long-term outcomes can be collected outside funded RCTs",
-      "Registries should replace all RCTs",
-      "Registries should record only deaths",
-      "Registries are unnecessary once NICE guidance exists"
+      "Voluntary entry, limited to the largest units",
+      "All surgeons contribute, with links to other data such as diabetes",
+      "Registry data used in place of randomised trials",
+      "Entry of deaths and major complications alone",
+      "Closure, since national guidelines now set the standards"
      ],
      "answer": 1,
      "exp": [
@@ -6756,11 +6774,11 @@
       }
      ],
      "why": [
-      "All surgeons should contribute.",
-      "Correct.",
+      "All surgeons should contribute; data from large units alone would not show the true national picture.",
+      "Correct. National registries monitor safety and trends; links to other records give long-term outcomes outside funded RCTs.",
       "B&L still calls for long-term RCTs.",
       "Too narrow: safety and trends.",
-      "Not stated."
+      "Guidelines set out who should have surgery; registries show how safe and effective it is in practice."
      ],
      "objective": "All surgeons should submit to national registries; link them to diabetes and other records for long-term data.",
      "beyond": "Examples: the UK National Bariatric Surgery Registry (NBSR), the Swedish SOReg, the US MBSAQIP and the IFSO Global Registry (source of the 2018 figures).",
@@ -6769,16 +6787,19 @@
     {
      "id": "68-7-20",
      "stem": "",
-     "ask": "Summary box 68.6 states that patients should be committed to:",
+     "ask": "To what should patients commit for life after bariatric surgery?",
      "options": [
-      "Revisional surgery at 5 years",
-      "Annual endoscopy",
-      "Lifelong vitamin and micronutrient monitoring and replacement",
-      "Stopping all diabetes medication on the day of surgery",
-      "Follow-up for 2 years only"
+      "Planned revision at 5-year intervals",
+      "Yearly surveillance endoscopy",
+      "Vitamin and micronutrient monitoring",
+      "Avoidance of all diabetes medication",
+      "Monthly visits to the surgical team"
      ],
      "answer": 2,
      "exp": [
+      {
+       "p": "Surgery can cause **severe vitamin and mineral deficiencies**, often on top of deficiencies already caused by obesity. The risk does not end, so **monitoring and replacement are lifelong**, whichever operation was done."
+      },
       {
        "list": [
         "Close collaboration between surgeons, physicians and primary care doctors is needed to enable seamless follow-up before and after surgery, with a focus on the **long-term care** of patients",
@@ -6787,16 +6808,17 @@
       }
      ],
      "why": [
-      "Not routine.",
-      "Not stated.",
-      "Correct.",
-      "Medications are reduced appropriately as weight is lost, through shared care.",
-      "Follow-up is lifelong."
+      "Revision is for selected patients, for example with weight regain or a complication.",
+      "Endoscopy is for symptoms or a specific risk, not a yearly duty for all.",
+      "Correct. Monitoring and replacement are both lifelong.",
+      "Drugs are reduced as weight falls, through shared care; some patients still need them.",
+      "Review becomes at least annual after the second year and is shared with primary care."
      ],
      "objective": "Lifelong vitamin and micronutrient monitoring and replacement.",
      "ref": "Summary box 68.6, p. 1190"
     }
-   ]
+   ],
+   "pdf": "8-9"
   }
  ]
 }

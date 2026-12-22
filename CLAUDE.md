@@ -31,9 +31,9 @@ own Suspense, so pages stay prerendered (one empty `BAILOUT_TO_CLIENT_SIDE_RENDE
 page is that component, not a regression). Hobby allows 50k events/month; over that, collection
 pauses and nothing is billed.
 
-Scale: ~59.3k past-paper questions across 364 JSON files (5 years), ~5.5k Bailey & Love questions in
-18 chapter files (259 section quizzes), ~4.9k System Review questions across 17 JSX files (~20 MB),
-90 books. A full build prerenders ~751 pages.
+Scale: ~59.3k past-paper questions across 364 JSON files (5 years), ~6.5k Bailey & Love questions in
+21 chapter files (302 section quizzes), ~4.9k System Review questions across 17 JSX files (~20 MB),
+90 books. A full build prerenders ~797 pages.
 
 ### Route Structure
 
@@ -151,7 +151,7 @@ claude.ai artifact ("Spleen MCQs", …) holding a `data.json` and an `img/` fold
   `sectionRefs(slug)` (`baileyLove.ts`) lists each live section's path and question count.
 - **Section URLs are slugified titles** (`sectionSlug`). Renaming a section in its artifact changes the
   path and orphans saved progress for it; the import reports renamed/removed slugs.
-- **`fixedOrder`** (600 questions, e.g. "8th…12th rib"): `displayOptions(q)` (`quizLogic.ts`) returns
+- **`fixedOrder`** (682 questions, e.g. "8th…12th rib"): `displayOptions(q)` (`quizLogic.ts`) returns
   them unsorted. Every place options are shown, scored, persisted or copied goes through it — never
   call `sortOptions(q.answers)` directly.
 - **Explanation:** `BLExplanation` renders `explain` (paragraphs, lists, tables, figures, a "why"
@@ -177,7 +177,7 @@ claude.ai artifact ("Spleen MCQs", …) holding a `data.json` and an `img/` fold
 - **Importing a new or updated chapter** (Claude does this; the artifacts need the owner's
   claude.ai login): download `data.json` and `img/*` with the artifacts connector, validate (5 unique
   non-empty options, `answer` in range, one `why` per option, every image present), copy the JSON,
-  convert images, run `node scripts/bl-index.mjs`, report slug changes, `npm run build`. The connector returns each image to Claude as a
+  convert images (WebP `quality=80, method=6`), run `node scripts/bl-index.mjs`, report slug changes, `npm run build`. The connector returns each image to Claude as a
   picture (~1k tokens each), so bulk image downloads go to background helper agents.
 
 ### Data Shapes
