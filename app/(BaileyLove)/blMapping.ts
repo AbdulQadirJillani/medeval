@@ -57,11 +57,13 @@ function toBlock(b: Record<string, unknown>, chapterSlug: string): ExplainBlock 
 }
 
 function toQuestion(q: BLQuestion, i: number, info: string, chapterSlug: string): Question {
+  // The question text renders no markup, so a few stray **word** markers would show as asterisks
+  const ask = q.ask.replaceAll("**", "")
   return {
     id: i + 1,
     info,
     // questionKey hashes this, so it must stay stable across imports
-    question: q.stem.trim() ? `${q.stem}\n\n${q.ask}` : q.ask,
+    question: q.stem.trim() ? `${q.stem}\n\n${ask}` : ask,
     answers: q.options.map((option, j) => ({ option, bool: j === q.answer })),
     ...(q.fixedOrder ? { fixedOrder: true } : {}),
     ...(q.img ? { image: { src: imageSrc(chapterSlug, q.img), alt: q.imgAlt ?? "" } } : {}),

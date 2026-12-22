@@ -170,7 +170,8 @@ claude.ai artifact ("Spleen MCQs", …) holding a `data.json` and an `img/` fold
   after every import. `loadChapter` caches parsed chapters per build worker (read-only).
 - **Quiz differences:** the header shows the B&L `info` as written (Past Papers/System Review paths
   are de-hyphenated and capitalised). A blank line in `question` starts a new paragraph
-  (`paragraphRanges`), keeping the stem and the ask apart. No private explanation box: `Format`
+  (`paragraphRanges`), keeping the stem and the ask apart; the ask is bold when
+  there's a stem above it (`boldAsk`; a question with no stem stays normal, the owner's choice), and `**` in an ask is stripped at mapping. No private explanation box: `Format`
   hides it for any question with `explain`.
 - **Elsewhere:** Performance groups sections by chapter (`moduleKey`); Sync's `QUIZ_PATH`, the
   Continue strip, Saved and the sitemap all include `/BaileyLove/`. Bookmarks copy `explain`/`image` and `isBookmark` guards their shapes.

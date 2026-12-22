@@ -1,9 +1,12 @@
 import { Fragment, MouseEvent, ReactNode, useMemo, useState } from "react"
+import { cn } from "@/lib/utils"
 import { markRuns, paragraphRanges, stemWords } from "./quizLogic"
 
 // Tap a word to highlight it, tap again to clear it. A reading aid for the
 // question on screen only: never saved, and Format remounts this on every move.
-const Question = ({ question }: { question: string }) => {
+// boldAsk: the last paragraph is the question itself (Bailey & Love), set in bold
+// so it stands out from the case above it. With no case, nothing is bold.
+const Question = ({ question, boldAsk }: { question: string, boldAsk?: boolean }) => {
   const [marked, setMarked] = useState<ReadonlySet<number>>(new Set())
   const words = useMemo(() => stemWords(question), [question])
   const paragraphs = useMemo(() => paragraphRanges(question), [question])
@@ -35,8 +38,8 @@ const Question = ({ question }: { question: string }) => {
   return (
     // No tap flash: on a single handler it would cover the whole question
     <div className="text-lg sm:text-xl leading-relaxed my-6 text-pretty [-webkit-tap-highlight-color:transparent]" onClick={toggle}>
-      {paragraphs.map(para => (
-        <p key={para.start} className="[&+p]:mt-4">
+      {paragraphs.map((para, p) => (
+        <p key={para.start} className={cn("[&+p]:mt-4", boldAsk && p > 0 && p === paragraphs.length - 1 && "font-semibold")}>
           {markRuns(para.end, marked, para.start).map((run, r) => {
             // Spaces inside a run, so a highlighted phrase is one unbroken band
             const content: ReactNode[] = []

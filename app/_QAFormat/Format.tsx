@@ -218,7 +218,7 @@ function Format({ data, next, back, practice, explanations }: { data: Quiz, next
 
         <ProgressMap statuses={statuses} saved={savedFlags} index={index} open={mapOpen} onOpenChange={setMapOpen} onJump={jump} />
 
-        <Question key={`${index}-${visit}`} question={data[index].question} />
+        <Question key={`${index}-${visit}`} question={data[index].question} boldAsk={!!data[index].explain} />
 
         {data[index].image ? <QuestionImage image={data[index].image} /> : null}
 
