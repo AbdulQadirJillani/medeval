@@ -23,6 +23,26 @@ type Props = {
   setIndex: Dispatch<SetStateAction<number>>
 }
 
+// The inside of the popup, also drawn in the homepage film
+export const ResumeBody = ({ question, right, answered, onResume, onStart }: { question: number, right: number, answered: number, onResume?: () => void, onStart?: () => void }) => (
+  <>
+    <DialogHeader>
+      <DialogTitle>Resume from where you left off?</DialogTitle>
+      <DialogDescription>
+        You left off at question number: {question}
+        <br />
+        Score so far: {right}/{answered}
+      </DialogDescription>
+    </DialogHeader>
+    <Button variant="brand" onClick={onResume}>
+      Resume
+    </Button>
+    <Button variant="brand" onClick={onStart}>
+      Start from beginning
+    </Button>
+  </>
+)
+
 const ResumeModal = ({ pathname, answered, resumeModal, setResumeModal, resumeIndex, score, setClickedOption, setIndex }: Props) => {
   const Resume = () => {
     setResumeModal(false)
@@ -51,20 +71,7 @@ const ResumeModal = ({ pathname, answered, resumeModal, setResumeModal, resumeIn
   return (
     <Dialog open={resumeModal} onOpenChange={setResumeModal}>
       <DialogContent>
-        <DialogHeader>
-          <DialogTitle>Resume from where you left off?</DialogTitle>
-          <DialogDescription>
-            You left off at question number: {resumeIndex.current + 1}
-            <br />
-            Score so far: {score.current}/{answered}
-          </DialogDescription>
-        </DialogHeader>
-        <Button variant="brand" onClick={Resume}>
-          Resume
-        </Button>
-        <Button variant="brand" onClick={StartBegin}>
-          Start from beginning
-        </Button>
+        <ResumeBody question={resumeIndex.current + 1} right={score.current} answered={answered} onResume={Resume} onStart={StartBegin} />
       </DialogContent>
     </Dialog>
   )

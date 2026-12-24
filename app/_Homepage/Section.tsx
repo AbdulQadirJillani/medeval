@@ -1,15 +1,37 @@
-import Carousel from "./Carousel";
+"use client"
+
+import { ReactNode, useEffect, useMemo, useRef, useState } from "react";
 import { CircleCheckBig } from "lucide-react";
+import { cn } from "@/lib/utils";
+import { FilmContext } from "./films/context";
 
 type Props = {
   list: string[],
   heading: string,
-  pics: string[],
   index: number,
+  // The section's film, one part per bullet
+  children: ReactNode,
 };
 
-const Section = ({ list, heading, pics, index }: Props) => {
+const Section = ({ list, heading, index, children }: Props) => {
   const isReversed = index % 2 !== 0; // Reverse layout for odd sections
+  const frame = useRef<HTMLDivElement>(null)
+  const seek = useRef<((part: number) => void) | null>(null)
+  const [near, setNear] = useState(false)
+  const [part, setPart] = useState(-1)
+  const film = useMemo(() => ({ setPart, setSeek: (s: typeof seek.current) => { seek.current = s } }), [])
+
+  // The film's code and pictures load only once the section is about to be seen
+  useEffect(() => {
+    if (!frame.current) return
+    const observer = new IntersectionObserver(([e]) => {
+      if (!e.isIntersecting) return
+      setNear(true)
+      observer.disconnect()
+    }, { rootMargin: "200px" })
+    observer.observe(frame.current)
+    return () => observer.disconnect()
+  }, [])
 
   return (
     <section
@@ -26,29 +48,33 @@ const Section = ({ list, heading, pics, index }: Props) => {
           {heading}
         </h1>
 
-        {/* Features List */}
+        {/* Features List: the point the film is showing lights up, and tapping one jumps to it */}
         <ul className="space-y-3 text-sm sm:text-base lg:text-lg text-muted-foreground">
           {list.map((point, idx) => (
-            <li
-              key={idx}
-              className="flex items-start gap-3 transition-colors duration-200 hover:text-primary"
-            >
-              <div className="flex flex-row items-center gap-2">
-                <CircleCheckBig className="w-5 h-5 text-primary shrink-0" />
+            <li key={idx}>
+              <button
+                type="button"
+                onClick={() => seek.current?.(idx)}
+                className={cn("flex items-center gap-2 text-left rounded-md cursor-pointer transition-colors duration-200 hover:text-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-brand", idx === part && "text-primary")}
+              >
+                <CircleCheckBig className={cn("w-5 h-5 shrink-0 transition-colors duration-200", idx === part ? "text-brand" : "text-primary")} />
                 <span>{point}</span>
-              </div>
+              </button>
             </li>
           ))}
         </ul>
       </div>
 
-      {/* Carousel Section */}
+      {/* Film Section */}
       <div
         className={`relative animate-fadeIn delay-150 ${isReversed ? "sm:order-1" : "sm:order-2"
           }`}
       >
-        <div className="rounded-xl overflow-hidden shadow-accent shadow-xl ring-1 ring-border hover:scale-[1.02] transition-transform duration-300">
-          <Carousel pics={pics} />
+        <div
+          ref={frame}
+          className="relative aspect-[4/5] sm:aspect-[4/3] rounded-xl overflow-hidden shadow-accent shadow-xl ring-1 ring-border bg-linear-135 from-[#d5f4fb] via-[#e9defc] via-55% to-[#fcdcec] dark:from-[#0a3444] dark:via-[#271746] dark:to-[#45152f]"
+        >
+          <FilmContext value={film}>{near && children}</FilmContext>
         </div>
       </div>
     </section>

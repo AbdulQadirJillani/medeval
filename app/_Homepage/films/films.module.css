@@ -1,0 +1,127 @@
+.stage {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+  overflow: hidden;
+}
+
+/* The film sets every frame itself; the components' own transitions would lag behind it */
+.stage * {
+  animation: none !important;
+  transition: none !important;
+}
+
+/* A page of the site. flow-root keeps its top margin inside */
+.sheet {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: flow-root;
+  transform-origin: 0 0;
+  background: var(--background);
+  border-radius: 14px;
+  box-shadow: 0 30px 70px -20px rgb(2 6 24 / 0.45);
+}
+
+.snap {
+  position: absolute;
+  inset: 0 0 auto;
+  visibility: hidden;
+}
+
+/* The transform makes the dialog's position: fixed relative to the stage */
+.dialog {
+  position: absolute;
+  inset: 0;
+  transform: translateZ(0);
+  visibility: hidden;
+}
+
+.count {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  text-align: center;
+}
+
+.count b {
+  font-size: 104px;
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+}
+
+.count span {
+  font-size: 26px;
+}
+
+.stage[data-narrow] .count b {
+  font-size: 70px;
+}
+
+.stage[data-narrow] .count span {
+  font-size: 19px;
+}
+
+.phone {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 250px;
+  max-width: none;
+  border: 7px solid #020618;
+  border-radius: 30px;
+  box-shadow: 0 40px 60px -24px rgb(2 6 24 / 0.6);
+}
+
+.stage[data-narrow] .phone {
+  width: 195px;
+}
+
+.pointer {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 60;
+  opacity: 0;
+}
+
+.pointer > * {
+  position: absolute;
+}
+
+.ripple {
+  left: -30px;
+  top: -30px;
+  width: 60px;
+  height: 60px;
+  border: 3px solid var(--brand);
+  border-radius: 50%;
+}
+
+.dot {
+  left: -24px;
+  top: -24px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgb(2 6 24 / 0.28);
+  box-shadow: 0 0 0 2px #fff;
+}
+
+.arrow {
+  left: 0;
+  top: 0;
+  width: 34px;
+  height: 34px;
+  transform-origin: 4px 3px;
+  filter: drop-shadow(0 3px 4px rgb(2 6 24 / 0.35));
+}
+
+.stage[data-narrow] .arrow,
+.stage:not([data-narrow]) .dot {
+  display: none;
+}

@@ -6,8 +6,9 @@ import { markRuns, paragraphRanges, stemWords } from "./quizLogic"
 // question on screen only: never saved, and Format remounts this on every move.
 // boldAsk: the last paragraph is the question itself (Bailey & Love), set in bold
 // so it stands out from the case above it. With no case, nothing is bold.
-const Question = ({ question, boldAsk }: { question: string, boldAsk?: boolean }) => {
-  const [marked, setMarked] = useState<ReadonlySet<number>>(new Set())
+// initialMarked: words already highlighted, for the homepage film.
+const Question = ({ question, boldAsk, initialMarked }: { question: string, boldAsk?: boolean, initialMarked?: number[] }) => {
+  const [marked, setMarked] = useState<ReadonlySet<number>>(() => new Set(initialMarked))
   const words = useMemo(() => stemWords(question), [question])
   const paragraphs = useMemo(() => paragraphRanges(question), [question])
 
@@ -48,7 +49,8 @@ const Question = ({ question, boldAsk }: { question: string, boldAsk?: boolean }
               <Fragment key={run.start}>
                 {r > 0 && " "}
                 {run.marked
-                  ? <mark className="bg-yellow-200 text-inherit rounded-sm box-decoration-clone dark:bg-yellow-500/40">{content}</mark>
+                  // Not box-decoration-clone: it switches off text-pretty, so tapping a word re-wrapped the stem
+                  ? <mark className="bg-yellow-200 text-inherit rounded-sm dark:bg-yellow-500/40">{content}</mark>
                   : content}
               </Fragment>
             )

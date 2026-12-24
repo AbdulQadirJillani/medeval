@@ -17,10 +17,12 @@ type Props = {
   reveal: boolean,
   // Off in Review and once the correct option is found: nothing left to rule out
   canCrossOut: boolean,
-  onFinishedClick?: () => void
+  onFinishedClick?: () => void,
+  // A still for the homepage film: these options start crossed out, and keys are ignored
+  stillCrossed?: number[]
 }
 
-const Options = ({ options, clickedOption, setClickedOption, questionIndex, score, lock, finished, reveal, canCrossOut, onFinishedClick }: Props) => {
+const Options = ({ options, clickedOption, setClickedOption, questionIndex, score, lock, finished, reveal, canCrossOut, onFinishedClick, stillCrossed }: Props) => {
   // Already in display order (displayOptions): persisted answers in
   // localStorage reference optionIndex within THIS array.
   const sortedOptions = options
@@ -33,7 +35,7 @@ const Options = ({ options, clickedOption, setClickedOption, questionIndex, scor
 
   // Options the student has ruled out. Visual only: never scored or saved, and
   // Format remounts this component on every move, which clears them
-  const [crossed, setCrossed] = useState<ReadonlySet<number>>(new Set())
+  const [crossed, setCrossed] = useState<ReadonlySet<number>>(() => new Set(stillCrossed))
 
   const toggleCross = (optionIndex: number) => {
     // Same as an option tap on a finished paper: bring the results back
@@ -81,6 +83,7 @@ const Options = ({ options, clickedOption, setClickedOption, questionIndex, scor
   // Re-registered every render so the handler never scores against stale
   // alreadyAnswered / clickedOption values.
   useEffect(() => {
+    if (stillCrossed) return
     const onKey = (e: KeyboardEvent) => {
       if (isQuizKeyBlocked(e)) return
       const i = optionIndexForKey(e.key, sortedOptions.length)

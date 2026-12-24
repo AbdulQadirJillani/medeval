@@ -290,7 +290,8 @@ state, are never persisted, and clear on every move: `Format` keys `<Question>` 
 `` `${index}-${visit}` ``, and `visit` bumps in Retake, Review and the first Finish, which can land on (or stay on) the index
 already shown. One click handler on the `<p>` finds the word by `data-i` (a handler per word made
 each word a separate clickable node for screen readers), falling back to the nearest character for
-taps between lines. Clicks are ignored while text is selected, so a double-click or drag-select
+taps between lines. Don't put `box-decoration-clone` back on the `<mark>`: it turns off the
+stem's `text-pretty`, so highlighting a word re-wrapped the lines at some widths. Clicks are ignored while text is selected, so a double-click or drag-select
 doesn't toggle; don't go back to `detail > 1`, which also dropped quick taps on phones.
 
 Each option has a × that crosses it out (faded + line-through; tap again to restore). Same rules as
@@ -400,6 +401,29 @@ folders (pre-`-2` 3rd/4th-year names) are hidden; their routes would redirect ho
 to `#years`, `/BookBank`, `/Maps`. Human-readable labels for quiz paths ("2nd Year · Renal 2 ·
 2024") come from `lib/papers.ts`, shared with the Performance module list.
 
+Below the hero, three `Section`s (Past Papers, Book Bank, Maps) each pair four bullets with a short
+looping **film** (`_Homepage/films/`), drawn by code, not a video. The bullet for the part that's
+playing lights up; tapping one jumps to its part.
+- **Films show the site's real components, never redrawn copies** (the owner rejected those): the
+  year page, book cards and subject tiles are server-rendered in `page.tsx` and passed in;
+  `QuizStill` composes the quiz's own `Header`/`Question`/`Options`/…; the popups use `ResumeBody` and
+  `FinishBody`; the map controls are `RoutePanel`. So UI changes reach the films by themselves.
+  `DialogStill` and the open dropdown share class strings exported from `components/ui/`, because a
+  real Radix dialog or select would trap focus and lock the homepage's scroll.
+- **Three pictures do go stale** and need remaking by hand: `public/homepage/map.webp` (the
+  `#hospital-map` SVG on `/Maps`, screenshotted at 2538 × 2454 with a transparent background) and
+  `phone-light.webp` / `phone-dark.webp` (390 × 780 screenshots of `/BookBank/physiology` and, in dark
+  mode, `/BookBank/surgery`).
+- **Engine:** a script (`PapersFilm.tsx`, …) reads the stage's elements, then draws any time `t`, so
+  looping, pausing and jumping are the same operation. `stage.ts` has the camera (`shots`), pointer and
+  easing; `player.ts` runs it only while on screen. Scripts rerun on resize, so they mustn't add DOM.
+  An element that's gone (`null`) makes the camera or pointer use the sheet's centre instead of crashing.
+- **Loading:** a film's chunk and pictures load when its section is within 200px (`near` in
+  `Section`); nothing of it is in the prerendered HTML. The stage is `inert` and `aria-hidden`.
+  With `prefers-reduced-motion` the film starts paused on its `still` frame.
+- `stillCrossed` (`Options`) and `initialMarked` (`Question`) exist for the films; `stillCrossed` also
+  switches off the answer keys, which would otherwise be captured on the homepage.
+
 ### Theme
 
 Dark mode is client-only. `layout.tsx` injects a blocking inline script that reads `localStorage`
@@ -419,8 +443,7 @@ animated red `<path>` and fits it to the viewBox.
 ### UI Components
 
 shadcn/ui components are in `components/ui/` (button, card, dialog, navigation-menu, select,
-separator, sheet, switch). There's no shadcn chart or carousel: the app uses recharts and embla
-directly. `switch.tsx` is customized to render the
+separator, sheet, switch). There's no shadcn chart: the app uses recharts directly. `switch.tsx` is customized to render the
 local `_NavBar/Sun`/`Moon` icons. `button.tsx` adds a `brand` variant used throughout.
 `lib/utils.ts` exports the `cn` helper. Tailwind CSS v4 with `tw-animate-css`.
 

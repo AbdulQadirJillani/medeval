@@ -12,10 +12,9 @@ import { Button } from "@/components/ui/button"
 import Progress from "../(Performance)/Progress"
 import type { QuizLink } from "./types"
 
-type Props = {
-  finishModal: boolean,
-  setFinishModal: Dispatch<SetStateAction<boolean>>,
-  score: RefObject<number>,
+type BodyProps = {
+  score: number,
+  onClose: () => void,
   totalQuestions: number,
   Retake: () => void,
   next?: QuizLink,
@@ -30,70 +29,83 @@ type Props = {
   }
 }
 
-const FinishModal = ({ finishModal, setFinishModal, score, totalQuestions, Retake, next, back, missedCount, onReview, practice }: Props) => {
-  const percentage = score.current / totalQuestions * 100
+type Props = Omit<BodyProps, "score" | "onClose"> & {
+  finishModal: boolean,
+  setFinishModal: Dispatch<SetStateAction<boolean>>,
+  score: RefObject<number>
+}
+
+// The inside of the results popup, also drawn in the homepage film
+export const FinishBody = ({ score, onClose, totalQuestions, Retake, next, back, missedCount, onReview, practice }: BodyProps) => {
+  const percentage = score / totalQuestions * 100
 
   return (
-    <Dialog open={finishModal} onOpenChange={setFinishModal}>
-      <DialogContent>
-        <DialogHeader>
-          <DialogTitle>Done</DialogTitle>
-          <DialogDescription>
-            Score: {score.current} / {totalQuestions} ({Math.round(percentage)}%)
-          </DialogDescription>
-        </DialogHeader>
-        <Progress className="mx-auto mb-5" percentage={percentage}/>
-        {
-          missedCount > 0 &&
-          <Button variant="brand" onClick={onReview}>
-            Review missed ({missedCount})
-          </Button>
-        }
-        {
-          practice ? (
-            <>
-              {
-                practice.removable > 0 &&
-                <Button variant="brand" onClick={practice.onRemoveRight}>
-                  Remove the {practice.removable} I got right
-                </Button>
-              }
-              <Button variant="brand" onClick={practice.onAgain}>
-                Practise again
+    <>
+      <DialogHeader>
+        <DialogTitle>Done</DialogTitle>
+        <DialogDescription>
+          Score: {score} / {totalQuestions} ({Math.round(percentage)}%)
+        </DialogDescription>
+      </DialogHeader>
+      <Progress className="mx-auto mb-5" percentage={percentage}/>
+      {
+        missedCount > 0 &&
+        <Button variant="brand" onClick={onReview}>
+          Review missed ({missedCount})
+        </Button>
+      }
+      {
+        practice ? (
+          <>
+            {
+              practice.removable > 0 &&
+              <Button variant="brand" onClick={practice.onRemoveRight}>
+                Remove the {practice.removable} I got right
               </Button>
-              <Button variant="outline" onClick={practice.onExit}>
-                Back to Saved
+            }
+            <Button variant="brand" onClick={practice.onAgain}>
+              Practise again
+            </Button>
+            <Button variant="outline" onClick={practice.onExit}>
+              Back to Saved
+            </Button>
+          </>
+        ) : (
+          <>
+            {
+              next &&
+              // Long system names would otherwise widen the whole dialog on phones
+              <Button asChild variant="brand" className="whitespace-normal h-auto min-h-9 py-2 text-center">
+                <Link prefetch={false} href={next.href} onClick={() => onClose()}>
+                  {next.label}
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
               </Button>
-            </>
-          ) : (
-            <>
-              {
-                next &&
-                // Long system names would otherwise widen the whole dialog on phones
-                <Button asChild variant="brand" className="whitespace-normal h-auto min-h-9 py-2 text-center">
-                  <Link prefetch={false} href={next.href} onClick={() => setFinishModal(false)}>
-                    {next.label}
-                    <ArrowRight className="h-4 w-4" />
-                  </Link>
-                </Button>
-              }
-              <Button variant="brand" onClick={Retake}>
-                Retake quiz
+            }
+            <Button variant="brand" onClick={Retake}>
+              Retake quiz
+            </Button>
+            {
+              back &&
+              <Button asChild variant="outline">
+                <Link prefetch={false} href={back.href} onClick={() => onClose()}>
+                  {back.label}
+                </Link>
               </Button>
-              {
-                back &&
-                <Button asChild variant="outline">
-                  <Link prefetch={false} href={back.href} onClick={() => setFinishModal(false)}>
-                    {back.label}
-                  </Link>
-                </Button>
-              }
-            </>
-          )
-        }
-      </DialogContent>
-    </Dialog>
+            }
+          </>
+        )
+      }
+    </>
   )
 }
+
+const FinishModal = ({ finishModal, setFinishModal, score, ...body }: Props) => (
+  <Dialog open={finishModal} onOpenChange={setFinishModal}>
+    <DialogContent>
+      <FinishBody score={score.current} onClose={() => setFinishModal(false)} {...body} />
+    </DialogContent>
+  </Dialog>
+)
 
 export default FinishModal

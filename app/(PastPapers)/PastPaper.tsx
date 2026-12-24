@@ -1,19 +1,14 @@
 import Link from "next/link"
 import { cn } from "@/lib/utils"
 import { labelParts } from "@/lib/papers"
-import { MODULE_ORDER, papersFor } from "./pastPapers"
+import { modulesFor } from "./pastPapers"
 import styles from "./PastPaper.module.css"
 
 // Papers this short are mostly scraping leftovers; still linked, but drawn faint
 const FAINT_BELOW = 5
 
 const PastPaper = ({ annual }: { annual: string }) => {
-  const modules = MODULE_ORDER[annual].map(m => {
-    const papers = papersFor(annual, m)
-    const dated = papers.filter(p => p.tag !== "compiled").reverse()
-    const compiled = papers.find(p => p.tag === "compiled")
-    return { m, dated, compiled, total: compiled?.count ?? dated.reduce((n, p) => n + p.count, 0) }
-  })
+  const modules = modulesFor(annual)
   const total = modules.reduce((n, x) => n + x.total, 0)
 
   return (

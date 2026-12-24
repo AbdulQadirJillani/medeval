@@ -2,14 +2,7 @@
 
 import React, { useEffect, useRef, useState } from 'react';
 import Panzoom, { PanzoomObject } from '@panzoom/panzoom';
-import { Button } from '@/components/ui/button';
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from "@/components/ui/select"
+import RoutePanel from './RoutePanel';
 import { routes } from './routes';
 
 interface HospitalMapProps {
@@ -195,27 +188,7 @@ const Map: React.FC<HospitalMapProps> = ({
 
   return (
     <div className="relative w-full h-full">
-      {showControls && (
-        <div className="absolute top-5 right-5 z-50 bg-background p-3 rounded-lg shadow-accent shadow-lg ring ring-accent">
-          <div className="flex flex-col gap-2">
-            <Button onClick={resetView} size={'sm'} variant="brand">
-              Reset View
-            </Button>
-            <Select onValueChange={handleRouteChange} value={selectedRoute}>
-              <SelectTrigger className='w-full'>
-                <SelectValue placeholder="Select a Route..." />
-              </SelectTrigger>
-              <SelectContent className='h-[40svh]'>
-                {Object.keys(routes).map((key) => (
-                  <SelectItem key={key} value={key}>
-                    {key.charAt(0).toUpperCase() + key.slice(1)}
-                  </SelectItem>
-                ))}
-              </SelectContent>
-            </Select>
-          </div>
-        </div>
-      )}
+      {showControls && <RoutePanel value={selectedRoute} onChange={handleRouteChange} onReset={resetView} />}
       <div id="viewport" className="w-full h-[calc(100svh-68px)] overflow-hidden touch-none">
         <svg
           id="hospital-map"

@@ -1,8 +1,15 @@
+import Books from "./(BookBank)/BookBank/Books";
+import { subjects } from "./(BookBank)/BookBank/subjects";
+import PastPaper from "./(PastPapers)/PastPaper";
 import { MODULE_ORDER } from "./(PastPapers)/pastPapers";
+import LinkGrid from "./_components/LinkGrid";
 import ContinueStrip from "./_Homepage/ContinueStrip";
 import Footer from "./_Homepage/Footer";
 import Hero from "./_Homepage/Hero";
+import { BooksFilm, MapsFilm, PapersFilm } from "./_Homepage/films";
+import { papersSample } from "./_Homepage/films/papersSample";
 import Section from "./_Homepage/Section";
+import physiology from "@/Database/BookBank/physiology.json";
 
 export default function Home() {
   const modules = Object.entries(MODULE_ORDER).flatMap(([year, mods]) => mods.map(m => `${year}/${m}`))
@@ -13,7 +20,6 @@ export default function Home() {
     "Resume anytime, without losing progress",
     "Receive detailed performance insights after each attempt"
   ]
-  const picsP = ["/homepage/slideshow/slide1.png", "/homepage/slideshow/slide2.png", "/homepage/slideshow/slide3.png", "/homepage/slideshow/slide4.png"]
   const indexP = 0
 
   const headingB = 'Book Bank'
@@ -23,7 +29,6 @@ export default function Home() {
     "Organized for quick access throughout your med school journey",
     "Available anytime, anywhere"
   ]
-  const picsB = ["/homepage/slideshow/slide5.png", "/homepage/slideshow/slide6.png", "/homepage/slideshow/slide7.png", "/homepage/slideshow/slide8.png"]
   const indexB = 1
 
   const headingM = 'Campus & Hospital Maps'
@@ -33,16 +38,21 @@ export default function Home() {
     "Find wards and locations instantly using the dropdown",
     "Never get lost again — precise routes for stress-free navigation",
   ]
-  const picsM = ["/homepage/slideshow/slide9.png", "/homepage/slideshow/slide10.png", "/homepage/slideshow/slide11.png", "/homepage/slideshow/slide12.png"]
   const indexM = 2
 
   return (
     <>
       <ContinueStrip modules={modules} />
       <Hero />
-      <Section heading={headingP} list={listP} pics={picsP} index={indexP} />
-      <Section heading={headingB} list={listB} pics={picsB} index={indexB} />
-      <Section heading={headingM} list={listM} pics={picsM} index={indexM} />
+      <Section heading={headingP} list={listP} index={indexP}>
+        <PapersFilm sample={papersSample()} year={<PastPaper annual="1st-year" />} />
+      </Section>
+      <Section heading={headingB} list={listB} index={indexB}>
+        <BooksFilm books={<Books subjects={physiology.slice(0, 8)} />} subjects={<LinkGrid items={subjects} basePath="/BookBank" />} />
+      </Section>
+      <Section heading={headingM} list={listM} index={indexM}>
+        <MapsFilm />
+      </Section>
       <Footer />
     </>
   );

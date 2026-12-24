@@ -46,6 +46,17 @@ export function papersFor(year: string, mod: string): { tag: number | "compiled"
   })
 }
 
+// A year's modules as its page shows them, papers newest first. total counts a
+// module's questions once: the compiled paper, or the sum of the papers when there isn't one.
+export function modulesFor(annual: string) {
+  return MODULE_ORDER[annual].map(m => {
+    const papers = papersFor(annual, m)
+    const dated = papers.filter(p => p.tag !== "compiled").reverse()
+    const compiled = papers.find(p => p.tag === "compiled")
+    return { m, dated, compiled, total: compiled?.count ?? dated.reduce((n, p) => n + p.count, 0) }
+  })
+}
+
 // Every (year, module, tag) tuple available for prerendering.
 export function allRoutes(): { QA: string[] }[] {
   const out: { QA: string[] }[] = []
