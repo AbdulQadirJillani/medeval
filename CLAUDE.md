@@ -52,7 +52,7 @@ organizational — they don't affect URLs. Folders prefixed with `_` (`_NavBar`,
 | `/SystemReview/[system]` | `(SystemReview)/[QA]` | Quiz session |
 | `/BookBank` | `(BookBank)` | Subject list |
 | `/BookBank/[subject]` | `(BookBank)/[subject]` | Book cards for a subject |
-| `/Maps` | `Maps/` | Interactive hospital map |
+| `/Maps` | `Maps/` | 3D hospital map (flat SVG as fallback) |
 | `/Performance` | `(Performance)` | Quiz history dashboard |
 | `/Saved` | `Saved/` | Bookmarked questions; `?practise=all\|<module key>` runs them as a quiz |
 | `/Sync` | `Sync/` | Back up all stored progress to a file and restore it on another device |
@@ -411,7 +411,8 @@ playing lights up; tapping one jumps to its part.
   `DialogStill` and the open dropdown share class strings exported from `components/ui/`, because a
   real Radix dialog or select would trap focus and lock the homepage's scroll.
 - **Three pictures do go stale** and need remaking by hand: `public/homepage/map.webp` (the
-  `#hospital-map` SVG on `/Maps`, screenshotted at 2538 × 2454 with a transparent background) and
+  `#hospital-map` SVG on `/Maps`, screenshotted at 2538 × 2454 with a transparent background; block
+  WebGL first, because the SVG is only visible when 3D can't start) and
   `phone-light.webp` / `phone-dark.webp` (390 × 780 screenshots of `/BookBank/physiology` and, in dark
   mode, `/BookBank/surgery`).
 - **Engine:** a script (`PapersFilm.tsx`, …) reads the stage's elements, then draws any time `t`, so
@@ -437,9 +438,25 @@ stored `true`. (Setting the ref in the read effect doesn't work: both effects ru
 
 `app/Maps/page.tsx` is 10 lines. The inline SVG hospital map lives in `HospitalMapSVG.tsx` (~0.9k
 lines), its names in `labels.ts`, and the ward route path data in `routes.ts`, where ~50 wards are deduped onto 9 shared
-corridor paths. `Map.tsx` provides pan/zoom via `@panzoom/panzoom` plus a dropdown that draws an
-animated red `<path>` and fits it to the visible map; a `ResizeObserver` refits it when a phone is
-rotated (with no route, it keeps the same spot in the middle).
+corridor paths. The page opens in 3D (the owner's choice) and has a flat fallback:
+
+- **Flat map:** the SVG. It's prerendered with `opacity-0` (3D reads its shapes, screen readers its names)
+  and shown only when 3D can't start (`flatOnly`: no WebGL, or the download failed). `Map.tsx` gives it pan/zoom via `@panzoom/panzoom` and draws the
+  picked route as an animated red `<path>`.
+- **3D map** (three.js, ~170 KB gzipped): `Map.tsx` loads `scene.ts` with a dynamic `import()`, so only
+  `/Maps` pays for it; "Loading the map…" shows meanwhile. It opens tilted, with the buildings rising.
+  `scene.ts` has the
+  camera, route and loop; `campus.ts` the buildings, materials and roof text; `ViewControls.tsx` the
+  2D / turn / zoom buttons. Colours for both themes are in `campus.ts`, repainted when `.dark` toggles.
+
+`campus.ts` reads its shapes from the rendered SVG (`SVGLoader`) and tells them apart by fill:
+`#61e6eb` building, `#fac5f3` university ground, `#1a1a1a` entrance arrow. A shape in a new colour is
+missing from 3D. A building is as tall as the highest floor its label names, else 2 floors (a guess);
+`floors` on its entry in `labels.ts` overrides that, and `kind` draws masjids, gardens, the clock tower
+and the roundabout. The owner had a "Walk it" camera from the prototype removed. A frame is drawn only
+when something changed (`dirty`).
+
+The notes on Panzoom and `step` below are about the flat map:
 
 - **Panzoom sits on the root `<svg>`, never on a `<g>` inside it.** It counts in screen pixels, and on
   a phone one map unit is ~0.23px, so on the `<g>` a 100px drag moved the map 23px and zooming drifted.
@@ -448,7 +465,7 @@ rotated (with no route, it keeps the same spot in the middle).
   fixed amount per pixel whatever the zoom. Double-tap is two quick `click`s; some phones never send `dblclick`.
 - **Labels are real text** (`labels.ts`: centre, size, lines), never letter outlines, which made the
   page 228 KB compressed instead of 19. They use the visitor's system font, so widths vary: check a new
-  label fits its box in DejaVu Sans, one of the widest. After changing one, remake
+  label fits its box in DejaVu Sans, one of the widest. Both maps draw from this list. After changing one, remake
   `public/homepage/map.webp` (see Homepage).
 - `RoutePanel` is a bar above the map below `md` and a box in its corner from `md` up. The homepage
   film draws the same component.

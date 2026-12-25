@@ -10,6 +10,10 @@ export type MapLabel = {
   turn?: true,
   // Sits on the page, not on a building, so it follows the theme's text colour
   outside?: true
+  // How tall the building stands in 3D. Without it: the highest floor its text names, else 2
+  floors?: number,
+  // Drawn as something other than a plain building in 3D
+  kind?: "masjid" | "garden" | "clock tower" | "roundabout"
 }
 
 // Every name on the hospital map. The text uses the visitor's own system font, so leave some room in the box.
@@ -30,7 +34,7 @@ export const mapLabels: MapLabel[] = [
   { x: 604.5, y: 578, size: 8.5, text: "CHK Employees\nOPD\nRegistration" },
   { x: 494.5, y: 613.5, size: 12, text: "CHK Pharmacy" },
   { x: 494.5, y: 568.5, size: 16, text: "Cancer Ward" },
-  { x: 353.5, y: 458, size: 16, text: "Ibrahim\nMasjid" },
+  { x: 353.5, y: 458, size: 16, text: "Ibrahim\nMasjid", kind: "masjid" },
   { x: 353.5, y: 581, size: 16, text: "OPD\nCanteen" },
   { x: 105, y: 861, size: 16, text: "Ground floor:\nCardio, M-5,\nPeds ICU, Neonatal ICU\n\n1st floor:\nPeds-2, Peds-3,\nPeds-Cardiology\n\n2nd floor:\nDerma, Psychiatry,\nPeds-surgery", start: true },
   { x: 422.5, y: 758, size: 13, text: "Peds-emergency" },
@@ -67,12 +71,12 @@ export const mapLabels: MapLabel[] = [
   { x: 598, y: 1437.5, size: 15, text: "SIUT OPD" },
   { x: 659.5, y: 1437.5, size: 14, text: "SIUT lab", turn: true },
   { x: 599, y: 1555.5, size: 13.5, text: "SIUT\nwaiting area" },
-  { x: 896.5, y: 1330, size: 16, text: "Civil Masjid" },
+  { x: 896.5, y: 1330, size: 16, text: "Civil Masjid", kind: "masjid" },
   { x: 940.5, y: 1171.5, size: 14, text: "Snack bar", turn: true },
   { x: 873.5, y: 1172.5, size: 8, text: "SIAG\nCounter" },
-  { x: 510.5, y: 1302, size: 8.5, text: "Dolphin\nChowk" },
-  { x: 1164, y: 1250, size: 14, text: "Garden" },
-  { x: 1034.5, y: 1307.5, size: 14, text: "Garden" },
+  { x: 510.5, y: 1302, size: 8.5, text: "Dolphin\nChowk", kind: "roundabout" },
+  { x: 1164, y: 1250, size: 14, text: "Garden", kind: "garden" },
+  { x: 1034.5, y: 1307.5, size: 14, text: "Garden", kind: "garden" },
   { x: 1048, y: 1177, size: 14, text: "Arag\nauditorium" },
   { x: 1217, y: 1141, size: 10.5, text: "Ground floor: Anatomy dept.\n1st floor: Pharma dept.\n2nd floor: Patho dept.", start: true },
   { x: 1426, y: 1141.5, size: 10.5, text: "Ground floor: Research, PG dept.\n1st floor: Physio dept.\n2nd floor: Biochem dept.", start: true },
@@ -81,7 +85,7 @@ export const mapLabels: MapLabel[] = [
   { x: 1585, y: 1261.5, size: 18, text: "NLH-1" },
   { x: 1663.5, y: 1354.5, size: 14, text: "BCR" },
   { x: 1663.5, y: 1262, size: 15, text: "Boys\ncanteen", turn: true },
-  { x: 1342.5, y: 1369, size: 13, text: "Clock\ntower" },
+  { x: 1342.5, y: 1369, size: 13, text: "Clock\ntower", kind: "clock tower" },
   { x: 1000, y: 1435, size: 18, text: "GCR" },
   { x: 1125.5, y: 1435, size: 18, text: "Library" },
   { x: 1028.5, y: 1523, size: 16, text: "Dow Dental\nCollege" },
@@ -93,7 +97,7 @@ export const mapLabels: MapLabel[] = [
   { x: 1496.5, y: 1469.5, size: 18, text: "Admin block" },
   { x: 1563.5, y: 1522.5, size: 12.5, text: "Point\noffice" },
   { x: 1640, y: 1422.5, size: 15, text: "Squash\ncourt" },
-  { x: 1648.5, y: 1479.5, size: 16, text: "DMC\nMasjid" },
+  { x: 1648.5, y: 1479.5, size: 16, text: "DMC\nMasjid", kind: "masjid" },
   { x: 1641.5, y: 1574, size: 16, text: "Dow lab" },
   { x: 1345, y: 1627, size: 14.5, text: "University Entrance", outside: true },
 ]

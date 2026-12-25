@@ -3,7 +3,9 @@
 import React, { useEffect, useRef, useState } from 'react';
 import Panzoom, { PanzoomObject } from '@panzoom/panzoom';
 import RoutePanel from './RoutePanel';
+import ViewControls from './ViewControls';
 import { routes } from './routes';
+import type { MapScene } from './scene';
 
 interface HospitalMapProps {
   children?: React.ReactNode;
@@ -35,6 +37,8 @@ const focusOnPath = (panzoom: PanzoomObject, svg: SVGSVGElement, path: SVGPathEl
   );
 };
 
+// Opens in 3D. The flat SVG map is prerendered but hidden, and only shown where 3D can't start
+// (no WebGL, or the download fails); there it works on its own.
 const Map: React.FC<HospitalMapProps> = ({
   children,
   showControls = true
@@ -43,12 +47,33 @@ const Map: React.FC<HospitalMapProps> = ({
   const svgRef = useRef<SVGSVGElement>(null);
   const routeRef = useRef<SVGPathElement>(null);
   const panzoomRef = useRef<PanzoomObject | null>(null);
+  const hostRef = useRef<HTMLDivElement>(null);
   const [selectedRoute, setSelectedRoute] = useState<string>('');
+  const [scene, setScene] = useState<MapScene | null>(null);
+  const [flatOnly, setFlatOnly] = useState(false);
+
+  useEffect(() => {
+    let left = false;
+    let created: MapScene | null = null;
+    import('./scene').then(({ createScene }) => {
+      if (left || !hostRef.current || !svgRef.current) return;
+      created = createScene(hostRef.current, svgRef.current);
+      setScene(created);
+    }).catch(() => {
+      if (!left) setFlatOnly(true);
+    });
+    return () => {
+      left = true;
+      created?.dispose();
+    };
+  }, []);
+
+  useEffect(() => scene?.setRoute(selectedRoute), [scene, selectedRoute]);
 
   useEffect(() => {
     const viewport = viewportRef.current;
     const svg = svgRef.current;
-    if (!viewport || !svg) return;
+    if (!flatOnly || !viewport || !svg) return;
 
     // On the root <svg>, not a <g>: Panzoom counts in screen pixels, and inside the SVG one unit isn't one pixel
     const panzoom = Panzoom(svg, {
@@ -84,13 +109,13 @@ const Map: React.FC<HospitalMapProps> = ({
       viewport.removeEventListener('click', handleClick);
       panzoom.destroy();
     };
-  }, []);
+  }, [flatOnly]);
 
   // Runs when a ward is picked, and again when the map's area changes size (rotating a phone)
   useEffect(() => {
     const viewport = viewportRef.current;
     const svg = svgRef.current;
-    if (!viewport || !svg) return;
+    if (!flatOnly || !viewport || !svg) return;
     let unit = fit(svg);
     const observer = new ResizeObserver(() => {
       const panzoom = panzoomRef.current;
@@ -104,17 +129,18 @@ const Map: React.FC<HospitalMapProps> = ({
     });
     observer.observe(viewport);
     return () => observer.disconnect();
-  }, [selectedRoute]);
+  }, [flatOnly, selectedRoute]);
 
   const resetView = () => {
     setSelectedRoute('');
-    panzoomRef.current?.reset();
+    if (scene) scene.reset();
+    else panzoomRef.current?.reset();
   };
 
   return (
     <div className="relative flex flex-col w-full h-[calc(100svh-68px)]">
       {showControls && <RoutePanel value={selectedRoute} onChange={setSelectedRoute} onReset={resetView} />}
-      <div id="viewport" ref={viewportRef} className="w-full flex-1 min-h-0 overflow-hidden touch-none">
+      <div id="viewport" ref={viewportRef} className="relative w-full flex-1 min-h-0 overflow-hidden touch-none">
         <svg
           id="hospital-map"
           viewBox="0 0 1691.6931 1635.8258"
@@ -123,6 +149,8 @@ const Map: React.FC<HospitalMapProps> = ({
           height="100%"
           xmlns="http://www.w3.org/2000/svg"
           ref={svgRef}
+          // Hidden from sight only: the 3D map reads its shapes, and screen readers its names
+          className={flatOnly ? undefined : "opacity-0"}
         >
           <g id="map-content">
             {children}
@@ -133,6 +161,11 @@ const Map: React.FC<HospitalMapProps> = ({
             )}
           </g>
         </svg>
+        <div ref={hostRef} aria-hidden className="absolute inset-0" />
+        {!scene && !flatOnly && (
+          <p className="absolute inset-0 grid place-items-center text-muted-foreground">Loading the map…</p>
+        )}
+        {scene && showControls && <ViewControls scene={scene} />}
       </div>
     </div>
   );
