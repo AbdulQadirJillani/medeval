@@ -1,0 +1,4212 @@
+{
+ "chapter": {
+  "num": 90,
+  "title": "Pancreas transplantation",
+  "book": "Bailey & Love",
+  "exam": "Final-year MBBS"
+ },
+ "overview": [
+  {
+   "h": "Why and for whom",
+   "items": [
+    "Aim: **normoglycaemia without insulin** and slower diabetic complications. It improves life expectancy but is **not immediately life-saving**.",
+    "Commonest candidate: **type 1 diabetes with end-stage renal disease**.",
+    "**Hypoglycaemic unawareness** without renal failure → pancreas alone or islets (annual mortality **3–6%**).",
+    "SPK listing: on dialysis or expected within **6 months (GFR < 20 mL/min)**.",
+    "Type 2 diabetes only if not morbidly obese and needing **< 1 unit/kg/day** insulin."
+   ]
+  },
+  {
+   "h": "Types",
+   "items": [
+    "**SPK** (same deceased donor; commonest), **PTA**, **PAK** (after a living or deceased donor kidney).",
+    "**Islets**: infused into the **portal vein** through the liver; still need immunosuppression."
+   ]
+  },
+  {
+   "h": "Donor and preservation",
+   "items": [
+    "**DBD 75%, DCD 25%**. Pancreas = organ most often injured at retrieval; about **half** of those retrieved are used.",
+    "**Static cold storage** is standard; **UW solution** (colloid = hydroxyethyl starch) cut thrombosis and pancreatitis."
+   ]
+  },
+  {
+   "h": "Operation",
+   "items": [
+    "Donor iliac **Y-graft**: external iliac → SMA, internal iliac → splenic artery, common iliac → recipient **right common iliac artery**. Portal vein → **IVC**.",
+    "**Enteric** drainage: head up. **Bladder** drainage: head down, catheter 7–10 days.",
+    "Order: vein → artery → reperfuse and stop bleeding → **duodenal anastomosis last**."
+   ]
+  },
+  {
+   "h": "After the operation",
+   "items": [
+    "Everyone gets **anticoagulation**. Glucose **> 8 mmol/L** → arterial phase CT for thrombosis.",
+    "Systemic venous drainage skips the liver → **high insulin**, may need intravenous glucose for 48 h.",
+    "One in three returns to theatre. Bladder drainage → **bicarbonate loss, acidosis, dehydration, chemical cystitis**; up to 50% need enteric conversion."
+   ]
+  },
+  {
+   "h": "Rejection, drugs and results",
+   "items": [
+    "**Raised glucose is a late sign**. SPK: watch **creatinine**, biopsy the kidney. Bladder-drained: **falling urinary amylase**.",
+    "Induction: **T-cell depletion** (ATG, alemtuzumab). Maintenance: **tacrolimus + mycophenolate**, often steroid-free.",
+    "Graft survival: **SPK > PAK > PTA**. SPK beats deceased donor kidney alone; similar to living donor kidney."
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "title": "Introduction and history",
+   "pages": "1621",
+   "pdf": "1-1",
+   "starts": "INTRODUCTION",
+   "questions": [
+    {
+     "id": "90-1-1",
+     "stem": "",
+     "ask": "What is the primary metabolic aim of pancreas transplantation?",
+     "options": [
+      "Restored fat digestion without enzyme capsules",
+      "Lower insulin needs with the same insulin regimen",
+      "Normal blood glucose without insulin injections",
+      "Reversed insulin resistance without weight loss",
+      "Tighter ketone control without glucose monitoring"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "Type 1 diabetes is a failure of insulin **supply**. A whole pancreas brings working β-cells that sense glucose and release insulin minute by minute. The two aims are **normoglycaemia with freedom from insulin** and **slowing the complications of diabetes** (kidney, eye, nerve and vessel disease)."
+      }
+     ],
+     "why": [
+      "This is the goal of enzyme replacement in chronic pancreatitis. In type 1 diabetes the native pancreas keeps enough exocrine function, so the graft is not placed for digestion.",
+      "A partly working graft may do this, but it falls short of the aim, which is complete **freedom from insulin**.",
+      "Correct.",
+      "Insulin resistance is the problem in type 2 diabetes and is treated by weight loss or bariatric surgery. A new pancreas supplies insulin; it does not make tissues more sensitive to it.",
+      "Ketosis does stop once insulin is secreted again, but this is a by-product, and glucose is still watched closely after transplantation."
+     ],
+     "objective": "Aims of pancreas transplantation: insulin-free normoglycaemia + slower diabetic complications.",
+     "ref": "Introduction, p. 1621"
+    },
+    {
+     "id": "90-1-2",
+     "stem": "",
+     "ask": "Which organ transplant is NOT regarded as an immediately life-saving operation?",
+     "options": [
+      "Heart transplant",
+      "Pancreas transplant",
+      "Liver transplant",
+      "Lung transplant",
+      "Heart–lung transplant"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Insulin injections replace the missing function of the pancreas, so the patient will not die in days or weeks without a graft. The benefit builds up over years: better **quality of life** and longer **life expectancy**. That is why operative risk has to be judged more strictly here than for a failing heart, lung or liver."
+      }
+     ],
+     "why": [
+      "True life-saver: end-stage cardiac failure kills within months, and long-term mechanical support is not available to most patients.",
+      "Correct.",
+      "True life-saver: no machine replaces the liver's synthetic function for long.",
+      "True life-saver: there is no lasting substitute for failed lungs.",
+      "True life-saver: it is reserved for combined end-stage heart and lung disease."
+     ],
+     "objective": "Pancreas transplant prolongs life but is not immediately life-saving, unlike heart, lung or liver.",
+     "ref": "Introduction, p. 1621"
+    },
+    {
+     "id": "90-1-3",
+     "stem": "",
+     "ask": "Which patient is the most typical candidate for pancreas transplantation?",
+     "options": [
+      "Type 1 diabetes with normal renal function",
+      "Diabetes caused by chronic pancreatitis",
+      "Type 2 diabetes with morbid obesity",
+      "Type 1 diabetes with end-stage renal disease",
+      "Type 2 diabetes with end-stage renal disease"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "The commonest recipient has **type 1 diabetes and end-stage renal disease**. This patient needs a kidney, and therefore immunosuppression, anyway, so the pancreas adds benefit without adding a new lifelong drug burden. About 9% of the world's population has diabetes and roughly 10% of them have type 1."
+      }
+     ],
+     "why": [
+      "These patients can have a **pancreas alone**, but only if they have dangerous hypoglycaemia or progressive complications. They are a minority.",
+      "This is type 3c diabetes. It is managed with insulin and enzymes; a donor pancreas is an uncommon choice.",
+      "Insulin resistance would persist after the transplant. Diet and bariatric surgery serve these patients better.",
+      "Correct.",
+      "A carefully selected few receive a combined graft, but most have a kidney transplant only."
+     ],
+     "objective": "Commonest indication = type 1 diabetes + end-stage diabetic kidney disease.",
+     "ref": "Introduction, p. 1621; Summary box 90.1"
+    },
+    {
+     "id": "90-1-4",
+     "stem": "",
+     "ask": "Where and when was the first successful human pancreas transplant performed?",
+     "options": [
+      "Boston, 1954",
+      "Denver, 1963",
+      "Minneapolis, 1966",
+      "Cape Town, 1967",
+      "Cambridge, 1968"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "**Kelly, Lillehei and colleagues** at the University of Minnesota did the first successful pancreas transplant in **1966**. More than 42 000 have now been done worldwide, most of them in the USA."
+      },
+      {
+       "table": {
+        "head": [
+         "Organ",
+         "First human success",
+         "Surgeon and place"
+        ],
+        "rows": [
+         [
+          "Kidney",
+          "1954",
+          "Murray, Boston"
+         ],
+         [
+          "Liver",
+          "1963 (first attempt)",
+          "Starzl, Denver"
+         ],
+         [
+          "**Pancreas**",
+          "**1966**",
+          "**Kelly and Lillehei, Minneapolis**"
+         ],
+         [
+          "Heart",
+          "1967",
+          "Barnard, Cape Town"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Joseph Murray's first successful **kidney** transplant, between identical twins.",
+      "Thomas Starzl's first human **liver** transplant.",
+      "Correct.",
+      "Christiaan Barnard's first human **heart** transplant.",
+      "Roy Calne's first **liver** transplant in Europe."
+     ],
+     "objective": "First pancreas transplant: Kelly and Lillehei, Minnesota, 1966.",
+     "ref": "History, p. 1621",
+     "fixedOrder": true,
+     "beyond": "The dates for the other organs are not in this chapter. The book's footnote names Clarence W Lillehei, the heart surgery pioneer. The pancreas surgeon was his brother, **Richard C Lillehei**."
+    },
+    {
+     "id": "90-1-5",
+     "stem": "",
+     "ask": "How did the arrival of ciclosporin in the mid-1980s improve pancreas transplantation?",
+     "options": [
+      "It lowered the risk of graft thrombosis and bleeding",
+      "It lowered the rejection rate and the need for steroids",
+      "It lowered the sepsis rate and the need for antibiotics",
+      "It lowered the leak rate and the need for reoperation",
+      "It lowered the ischaemic injury and the need for cooling"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Early recipients died of **sepsis and rejection**: weak drugs meant frequent rejection, and the high steroid doses used against it led to infection. **Ciclosporin**, a calcineurin inhibitor, blocks interleukin-2 production by T cells, so it cut rejection **and** allowed lower steroid doses. By 1996 the 1-year survival was 91% for patients and 72% for grafts. Tacrolimus, mycophenolate mofetil and the T-cell-depleting agents (rabbit antithymocyte globulin and alemtuzumab) improved results further in the 1990s and 2000s."
+      }
+     ],
+     "why": [
+      "Fewer thromboses came from better preservation solution and technique. Calcineurin inhibitors, if anything, damage endothelium.",
+      "Correct.",
+      "Sepsis was a major early killer, but ciclosporin is an immunosuppressant and does not prevent infection directly. It helped by reducing the steroid dose.",
+      "Leaks depend on surgical technique and drainage method, not on the drug.",
+      "Ischaemic injury is limited by short storage time and preservation solution. Cooling is still essential."
+     ],
+     "objective": "Ciclosporin = less rejection with less steroid; it turned pancreas transplantation into a practical treatment.",
+     "ref": "History, p. 1621"
+    },
+    {
+     "id": "90-1-6",
+     "stem": "",
+     "ask": "What effect does successful pancreas transplantation have on suitable recipients?",
+     "options": [
+      "Better quality of life but shorter life expectancy",
+      "Better quality of life but unchanged life expectancy",
+      "Unchanged quality of life but longer life expectancy",
+      "Unchanged quality of life and life expectancy",
+      "Better quality of life and longer life expectancy"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "The operation carries **significant morbidity and mortality**, yet most recipients do well, especially after a combined kidney–pancreas transplant. **Both** quality of life and life expectancy improve."
+      }
+     ],
+     "why": [
+      "Operative and immunosuppressive risks are real, but registry data still show a net survival gain in well-chosen patients.",
+      "This is the usual student error: \"not immediately life-saving\" does not mean \"no survival benefit\".",
+      "Freedom from injections, diet limits and hypoglycaemia is one of the clearest gains.",
+      "If this were true, the risk of major surgery could not be justified.",
+      "Correct."
+     ],
+     "objective": "Not an emergency life-saver, but it improves both the quality and the length of life.",
+     "ref": "Introduction, p. 1621"
+    },
+    {
+     "id": "90-1-7",
+     "stem": "",
+     "ask": "What is the realistic expectation for existing diabetic complications after a successful pancreas transplant?",
+     "options": [
+      "Slower progression over the following years",
+      "Complete reversal within the first few months",
+      "Unchanged progression despite normal glucose",
+      "Faster progression because of normal insulin levels",
+      "Complete arrest in the eye but not in the nerve"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "The transplant removes the cause (chronic hyperglycaemia) but not the scar. The stated aim is to **limit progression** of complications, so transplanting before they are advanced gives most benefit."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Established scarring in the retina, nerves and vessels does not clear in months.",
+      "Complications are driven by long exposure to high glucose, so removing it does alter their course.",
+      "Retinopathy can worsen briefly when glucose falls quickly, but the long-term direction is benefit.",
+      "There is no such selective effect. Nerve function often stabilises or improves a little."
+     ],
+     "objective": "Normal glucose halts the driver of complications; it slows damage rather than erasing it.",
+     "ref": "Introduction, p. 1621",
+     "beyond": "Biopsies of native kidneys have shown diabetic lesions regressing, but only after about **10 years** of normoglycaemia (Fioretto, 1998)."
+    },
+    {
+     "id": "90-1-8",
+     "stem": "A 27-year-old man with type 1 diabetes for 9 years asks for a pancreas transplant because he dislikes injections. HbA1c is 6.9%. He has warning symptoms with every low glucose, no severe episodes, normal renal function and normal eyes.",
+     "ask": "What is the most appropriate advice?",
+     "options": [
+      "List him for a pancreas transplant alone",
+      "List him for a combined pancreas and kidney transplant",
+      "Refer him for infusion of isolated islets",
+      "List him now and operate if his HbA1c rises",
+      "Continue insulin and explain the risks of transplantation"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "Transplantation would swap insulin for **major surgery plus lifelong immunosuppression** (infection, cancer, kidney damage from calcineurin inhibitors). With good control, preserved warning symptoms and no complications, the harm outweighs the benefit. A pancreas alone is reserved for patients without renal failure who face **life-threatening hypoglycaemia** or progressive complications."
+      }
+     ],
+     "why": [
+      "This needs life-threatening hypoglycaemia or complications of insulin therapy that endanger him. He has neither.",
+      "His kidneys are normal. A combined graft is for established or imminent renal failure.",
+      "Islets also need lifelong immunosuppression and are for severe hypoglycaemia with unawareness.",
+      "A high HbA1c is first treated by better insulin delivery, not by placing the patient on a waiting list.",
+      "Correct."
+     ],
+     "objective": "In uncomplicated type 1 diabetes, the risks of immunosuppression outweigh those of insulin.",
+     "ref": "Introduction, p. 1621",
+     "beyond": "Insulin pumps with continuous glucose sensors (hybrid closed-loop systems) are now offered before transplantation is considered."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Types of pancreas transplant and islet transplantation",
+   "pages": "1621–1622",
+   "pdf": "1-2",
+   "starts": "Types of solid organ pancreas transplant",
+   "questions": [
+    {
+     "id": "90-2-1",
+     "stem": "",
+     "ask": "Which type of pancreas transplant is performed most often?",
+     "options": [
+      "Pancreas transplant alone",
+      "Simultaneous pancreas and kidney transplant",
+      "Pancreas after deceased donor kidney transplant",
+      "Pancreas after living donor kidney transplant",
+      "Simultaneous deceased pancreas and living kidney transplant"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "**SPK is the commonest type.** Most candidates have type 1 diabetes with renal failure, so one operation under one course of induction immunosuppression treats both organ failures."
+      },
+      {
+       "table": {
+        "head": [
+         "Type",
+         "Pancreas donor",
+         "Kidney",
+         "Typical patient"
+        ],
+        "rows": [
+         [
+          "**SPK**",
+          "Deceased",
+          "Same deceased donor, same operation",
+          "Type 1 diabetes + renal failure"
+         ],
+         [
+          "**PTA**",
+          "Deceased",
+          "None",
+          "Hypoglycaemic unawareness, good kidneys"
+         ],
+         [
+          "**PAK**",
+          "Deceased",
+          "Earlier graft, living or deceased donor",
+          "Working kidney graft, still diabetic"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "For type 1 diabetes with dangerous hypoglycaemia and good kidneys, a much smaller group.",
+      "Correct.",
+      "Possible, but it needs two waiting periods, two operations and two sets of donor antigens.",
+      "Useful when a living kidney donor is available, but less common than the combined operation.",
+      "Rare, because a planned living donor operation has to be fitted around an unplanned deceased donor."
+     ],
+     "objective": "SPK is the commonest; PTA is for unawareness; PAK follows an earlier kidney.",
+     "ref": "Types of solid organ pancreas transplant, p. 1621; Summary box 90.1"
+    },
+    {
+     "id": "90-2-2",
+     "stem": "",
+     "ask": "In a standard simultaneous pancreas–kidney transplant, what is the source of the two organs?",
+     "options": [
+      "Two different deceased donors",
+      "One living related donor",
+      "A deceased donor pancreas and a living donor kidney",
+      "One deceased donor",
+      "A living donor pancreas and a deceased donor kidney"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "Both organs come from the **same deceased donor**. This matters later: because the two grafts share the same HLA antigens, a rising creatinine from the kidney can act as an **alarm for rejection in the pancreas** too."
+      }
+     ],
+     "why": [
+      "This would double the foreign HLA antigens and is not how SPK is defined.",
+      "Segmental living donation has been done but is very rare because of the risk to the donor.",
+      "This is a separate, rarely used option that can shorten the wait.",
+      "Correct.",
+      "Not an established operation. Living pancreas donation has not been widely accepted."
+     ],
+     "objective": "SPK = one deceased donor, two organs, one operation.",
+     "ref": "Types of solid organ pancreas transplant, p. 1621"
+    },
+    {
+     "id": "90-2-3",
+     "stem": "",
+     "ask": "In pancreas-after-kidney transplantation, which donor may have supplied the earlier kidney?",
+     "options": [
+      "A living donor only",
+      "A deceased donor after brain death only",
+      "Either a living or a deceased donor",
+      "The same deceased donor as the pancreas",
+      "A living donor who also gives the pancreas later"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "PAK is a **deceased donor pancreas** placed at a second operation in someone who already has a kidney graft. The kidney may have come from a **living or deceased donor**. The patient is already on immunosuppression, so the pancreas adds surgical risk but little extra drug risk."
+      }
+     ],
+     "why": [
+      "Living donor kidney followed by pancreas is the best-known route, but it is not the only one.",
+      "Brain-dead donors supply most pancreases, but there is no such limit on the earlier kidney.",
+      "Correct.",
+      "That is a simultaneous transplant. The later pancreas comes from a new donor.",
+      "The pancreas in this procedure is from a **deceased** donor."
+     ],
+     "objective": "PAK: kidney first (any donor), deceased donor pancreas later.",
+     "ref": "Types of solid organ pancreas transplant, p. 1622"
+    },
+    {
+     "id": "90-2-4",
+     "stem": "",
+     "ask": "What is the main indication for pancreas transplant alone?",
+     "options": [
+      "Type 1 diabetes with established diabetic nephropathy on dialysis",
+      "Type 1 diabetes with failure of an earlier kidney graft",
+      "Type 1 diabetes with repeated ketoacidosis from missed insulin doses",
+      "Type 2 diabetes with poor control despite high insulin doses",
+      "Type 1 diabetes with repeated hypoglycaemia without warning"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "PTA is primarily for **type 1 diabetes with repeated hypoglycaemia and unawareness** in patients whose kidneys still work. The low glucose itself threatens life, which justifies surgery and immunosuppression without a kidney problem."
+      }
+     ],
+     "why": [
+      "This patient needs a kidney as well, so the choice is SPK, or a living kidney followed by a pancreas.",
+      "Renal failure has returned, so a kidney is needed again.",
+      "Poor adherence is a warning sign: the same patient may miss immunosuppressants and lose the graft.",
+      "High doses mean insulin resistance, which a new pancreas does not correct.",
+      "Correct."
+     ],
+     "objective": "PTA = dangerous hypoglycaemic unawareness + adequate native kidneys.",
+     "ref": "Types of solid organ pancreas transplant, p. 1621; Summary box 90.1"
+    },
+    {
+     "id": "90-2-5",
+     "stem": "",
+     "ask": "What is meant by hypoglycaemic unawareness?",
+     "options": [
+      "Low glucose readings without any clinical effect",
+      "Early morning high glucose after an overnight low",
+      "Sweating and tremor while the glucose is normal",
+      "Confusion about how to treat a recognised low glucose",
+      "Sudden coma or confusion without earlier warning symptoms"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "Normally a falling glucose triggers adrenaline and glucagon, giving **sweating, tremor and palpitations** in time to eat. In long-standing type 1 diabetes this response is lost, and the first sign is **confusion, seizure or coma**. Patients often cannot live alone or hold normal employment."
+      }
+     ],
+     "why": [
+      "The danger is exactly the opposite: the clinical effect is sudden and severe.",
+      "This describes the Somogyi effect.",
+      "These are adrenergic symptoms at a normal level, seen when long-standing high glucose falls quickly.",
+      "The patient has noticed the episode, so awareness is intact.",
+      "Correct."
+     ],
+     "objective": "No warning sweat or tremor: the first sign is coma.",
+     "ref": "Types of solid organ pancreas transplant, pp. 1621–1622",
+     "beyond": "Mechanism: glucagon response to low glucose is lost within a few years of type 1 diabetes; repeated lows and autonomic neuropathy then blunt adrenaline. β-blockers can mask the warning signs too. Severity is graded with the Clarke or Gold score (≥ 4 means impaired awareness)."
+    },
+    {
+     "id": "90-2-6",
+     "stem": "A 36-year-old woman with type 1 diabetes received a kidney from her sister 3 years ago. The graft works well (eGFR 68 mL/min). She has had four episodes of hypoglycaemic coma this year despite an insulin pump.",
+     "ask": "Which type of pancreas transplant would she receive?",
+     "options": [
+      "Simultaneous pancreas and kidney transplant",
+      "Pancreas after kidney transplant",
+      "Pancreas transplant alone",
+      "Segmental pancreas transplant from her sister",
+      "Simultaneous deceased pancreas and living kidney transplant"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "A working kidney graft plus continuing dangerous diabetes = **pancreas after kidney (PAK)**. She already takes immunosuppressants, which removes the main argument against a pancreas graft."
+      }
+     ],
+     "why": [
+      "She has a good kidney graft, so a second kidney would be wasted.",
+      "Correct.",
+      "This name is used when there has been **no** kidney transplant and the native kidneys work.",
+      "Living donor pancreas surgery carries significant risk to the donor and is not widely accepted.",
+      "This combines both operations on one day and is for a patient who still needs a kidney."
+     ],
+     "objective": "Working kidney graft already in place → PAK.",
+     "ref": "Types of solid organ pancreas transplant, p. 1622"
+    },
+    {
+     "id": "90-2-7",
+     "stem": "A 41-year-old man with type 1 diabetes started haemodialysis 2 months ago for diabetic nephropathy. BMI is 24 kg/m2, his cardiac stress test is normal, and he has no living donor.",
+     "ask": "Which transplant should he be listed for?",
+     "options": [
+      "Pancreas alone from a deceased donor",
+      "Pancreas and kidney from one deceased donor",
+      "Kidney alone from a deceased donor",
+      "Pancreas now, followed by a kidney later",
+      "Islet infusion with continued dialysis"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "He is young, lean, fit, on dialysis for diabetic nephropathy, and has no living donor: the standard indication for **SPK**. One operation removes the need for both dialysis and insulin."
+      }
+     ],
+     "why": [
+      "Leaves him on dialysis, and the drugs would be given without correcting his renal failure.",
+      "Correct.",
+      "Treats the uraemia but leaves diabetes to damage the new kidney. Registry survival is worse than with SPK.",
+      "The usual order for staged grafts is kidney first, because dialysis is what shortens life.",
+      "Islets suit patients with severe hypoglycaemia and good renal function."
+     ],
+     "objective": "Type 1 diabetes + renal failure + fit + no living donor → SPK.",
+     "ref": "Types of solid organ pancreas transplant, p. 1621; Indications, p. 1622"
+    },
+    {
+     "id": "90-2-8",
+     "stem": "",
+     "ask": "What is the potential advantage of combining a deceased donor pancreas with a living donor kidney in one operation?",
+     "options": [
+      "A shorter time on the waiting list",
+      "A single set of donor antigens",
+      "An easier theatre schedule",
+      "A lower dose of immunosuppressants",
+      "A longer cold storage limit for the pancreas"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "The patient waits only for a pancreas, not for a pancreas–kidney pair, so the **waiting time may be shorter**. The price is **very difficult logistics**, because living donor surgery has to be arranged at short notice. It is rarely done."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "This is the advantage of standard SPK, where both organs share one donor.",
+      "The reverse is true: the living donor must be ready whenever a deceased donor pancreas appears.",
+      "Two donors mean more foreign HLA antigens, so the drug need is not lower.",
+      "The donor of the kidney has no effect on how long the pancreas tolerates cold."
+     ],
+     "objective": "Deceased pancreas + living kidney: shorter wait, hard logistics, rarely performed.",
+     "ref": "Types of solid organ pancreas transplant, p. 1622"
+    },
+    {
+     "id": "90-2-9",
+     "stem": "",
+     "ask": "Which procedure for type 1 diabetes is NOT a solid organ transplant?",
+     "options": [
+      "Pancreas after kidney transplant",
+      "Pancreas transplant alone",
+      "Islets of Langerhans transplant",
+      "Simultaneous pancreas and kidney transplant",
+      "Deceased pancreas with living donor kidney transplant"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "**Islet transplantation is a cell transplant.** The donor pancreas is digested, the islets are purified, and the suspension is infused. There is no vascular or bowel anastomosis, so bleeding, graft thrombosis and enzyme leak from a transplanted organ are avoided."
+      }
+     ],
+     "why": [
+      "Solid organ: a whole deceased donor pancreas is joined to vessels after an earlier kidney graft.",
+      "Solid organ: a whole vascularised pancreas with a segment of duodenum.",
+      "Correct.",
+      "Solid organ: two vascularised organs from one donor.",
+      "Solid organ: two vascularised organs from two donors."
+     ],
+     "objective": "Islets = infused cells; SPK, PTA and PAK = vascularised whole organs.",
+     "ref": "Types of solid organ pancreas transplant, p. 1622"
+    },
+    {
+     "id": "90-2-10",
+     "stem": "",
+     "ask": "Into which vessel are isolated donor islets infused?",
+     "options": [
+      "Hepatic artery",
+      "Splenic vein",
+      "Inferior vena cava",
+      "Portal vein",
+      "Common iliac artery"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "The islets are infused into the **portal vein**, usually by a **percutaneous transhepatic** puncture under radiological guidance. They lodge in the liver sinusoids, gain a new blood supply there, and release insulin directly into the liver, much as native islets do."
+      }
+     ],
+     "why": [
+      "The liver is the target, but through its low-pressure venous inflow. Arterial infusion is used for tumour chemoembolisation.",
+      "The normal route by which native islets drain; it is not used for access.",
+      "The usual outlet for the vein of a **whole pancreas** graft.",
+      "Correct.",
+      "The usual inflow for a **whole pancreas** graft."
+     ],
+     "objective": "Islets → portal vein → lodge in the liver.",
+     "ref": "Types of solid organ pancreas transplant, p. 1622",
+     "beyond": "Risks to know: bleeding from the liver puncture, portal vein thrombosis, and loss of many islets in the first hours from an immediate blood-mediated inflammatory reaction. Portal pressure is measured during infusion and heparin is given."
+    },
+    {
+     "id": "90-2-11",
+     "stem": "",
+     "ask": "Which benefit of islet transplantation has been the most consistent since the early results?",
+     "options": [
+      "Lasting freedom from insulin injections",
+      "Freedom from immunosuppressive drugs",
+      "Protection from severe hypoglycaemia",
+      "Recovery from diabetic nephropathy",
+      "Relief of exocrine insufficiency"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "Even a small number of working islets senses glucose and switches insulin off when it falls. So islets reliably **protect against dangerous hypoglycaemia and improve control**, even in patients who still need some insulin. Success has improved, and some series report **50% insulin-independent at 5 years**."
+      }
+     ],
+     "why": [
+      "This was uncommon in early series. Some later series report about half of patients insulin-free at 5 years.",
+      "Islets are foreign tissue and are rejected without them.",
+      "Correct.",
+      "Not an established effect. Calcineurin inhibitors may even harm the kidneys.",
+      "Only islets are infused; the enzyme-producing tissue is discarded."
+     ],
+     "objective": "Islets: judge success by freedom from severe hypoglycaemia, not only by freedom from insulin.",
+     "ref": "Types of solid organ pancreas transplant, p. 1622",
+     "beyond": "Two or more donor pancreases are often needed for one recipient. Islets grown from stem cells (zimislecel) made most patients in an early trial insulin-free at 1 year (2025), still with immunosuppression."
+    },
+    {
+     "id": "90-2-12",
+     "stem": "",
+     "ask": "Which requirement is shared by islet transplantation and whole pancreas transplantation?",
+     "options": [
+      "Long-term immunosuppression",
+      "A midline laparotomy",
+      "An arterial anastomosis",
+      "Drainage of exocrine juice",
+      "A donor iliac Y-graft"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Both are **allografts**, so both are rejected unless T cells are suppressed for as long as the graft works. This is why neither is offered to people whose diabetes is well managed with insulin."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Needed for the whole organ. Islets go in through a needle in the liver.",
+      "Only a whole organ needs one. Islets are first nourished by portal blood, then grow new vessels.",
+      "Only the whole organ makes juice that must be led to bowel or bladder.",
+      "Used to join the two arteries of a whole pancreas graft."
+     ],
+     "objective": "Islets spare the operation, not the immunosuppression.",
+     "ref": "Types of solid organ pancreas transplant, p. 1622",
+     "beyond": "The exception is **autologous** islets after total pancreatectomy for chronic pancreatitis: they are the patient's own cells and need no immunosuppression."
+    },
+    {
+     "id": "90-2-13",
+     "stem": "A 58-year-old woman with type 1 diabetes for 40 years has frequent hypoglycaemic coma without warning. GFR is 85 mL/min. She has severe chronic lung disease, and the anaesthetist considers major abdominal surgery too dangerous. She accepts the risks of immunosuppression.",
+     "ask": "Which treatment is most suitable?",
+     "options": [
+      "Kidney transplant followed by a pancreas",
+      "Pancreas transplant alone",
+      "Simultaneous pancreas and kidney transplant",
+      "Islet cell transplant",
+      "Living donor segmental pancreas transplant"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "Without renal failure, life-threatening unawareness can be treated by **PTA or islets**. Islets are infused by a percutaneous route, so they suit someone who cannot tolerate major surgery. The trade-off is less chance of staying off insulin."
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         "Pancreas alone",
+         "Islets"
+        ],
+        "rows": [
+         [
+          "Procedure",
+          "Laparotomy, vascular and bowel anastomoses",
+          "Percutaneous infusion through the liver"
+         ],
+         [
+          "Insulin independence",
+          "More likely",
+          "Less likely, improving"
+         ],
+         [
+          "Main early risks",
+          "Thrombosis, pancreatitis, bleeding, leak",
+          "Bleeding from the liver, portal vein thrombosis"
+         ],
+         [
+          "Immunosuppression",
+          "Yes",
+          "Yes"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "She does not need a kidney.",
+      "Right indication, wrong patient: it needs a laparotomy with vascular and bowel anastomoses.",
+      "Her kidneys work, and this is an even larger operation.",
+      "Correct.",
+      "Still a laparotomy for her, plus serious risk to the donor."
+     ],
+     "objective": "Unawareness + good kidneys: fit → pancreas alone or islets; unfit for laparotomy → islets.",
+     "ref": "Types of solid organ pancreas transplant, p. 1622; Indications, p. 1622"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Indications",
+   "pages": "1622",
+   "pdf": "2-2",
+   "starts": "Indications",
+   "questions": [
+    {
+     "id": "90-3-1",
+     "stem": "",
+     "ask": "Below which glomerular filtration rate (mL/min) is a patient with type 1 diabetes usually eligible for a simultaneous pancreas–kidney transplant before starting dialysis?",
+     "options": [
+      "10",
+      "15",
+      "20",
+      "30",
+      "60"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "UK criteria for SPK are **type 1 diabetes with end-stage renal failure on dialysis, or dialysis predicted within 6 months**, which corresponds to a **GFR < 20 mL/min**. Transplanting before dialysis starts avoids its high mortality."
+      }
+     ],
+     "why": [
+      "Dialysis is usually already needed near this level. Waiting this long loses the chance of a pre-emptive transplant.",
+      "This marks stage 5 chronic kidney disease (kidney failure), but listing starts earlier.",
+      "Correct.",
+      "The upper limit of stage 4 disease: time to refer and discuss options, not yet to list.",
+      "The level below which chronic kidney disease stage 3 is diagnosed."
+     ],
+     "objective": "SPK listing: on dialysis or GFR < 20 mL/min.",
+     "ref": "Indications, p. 1622",
+     "fixedOrder": true
+    },
+    {
+     "id": "90-3-2",
+     "stem": "",
+     "ask": "A predialysis patient with type 1 diabetes qualifies for a combined pancreas–kidney transplant if dialysis is expected within what period?",
+     "options": [
+      "1 month",
+      "3 months",
+      "6 months",
+      "12 months",
+      "24 months"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "The rule is dialysis now, or **predicted within 6 months**. Decline in diabetic nephropathy is steady enough to plan ahead, so assessment (heart, eyes, vessels) should be finished before this point."
+      }
+     ],
+     "why": [
+      "Too short: the waiting time alone would see the patient on dialysis first.",
+      "This is the minimum duration of abnormality used to **define** chronic kidney disease.",
+      "Correct.",
+      "At this distance the patient should be referred and assessed, but formal criteria are not yet met.",
+      "Transplanting this early would expose useful native kidney function to surgery and nephrotoxic drugs."
+     ],
+     "objective": "Dialysis expected within 6 months = ready for SPK listing.",
+     "ref": "Indications, p. 1622",
+     "fixedOrder": true
+    },
+    {
+     "id": "90-3-3",
+     "stem": "A 34-year-old woman with type 1 diabetes has end-stage renal failure caused by adult polycystic kidney disease. She has no retinopathy and no proteinuria before the decline.",
+     "ask": "How does the cause of her renal failure affect her suitability for a simultaneous pancreas–kidney transplant?",
+     "options": [
+      "She is unsuitable because the nephropathy is non-diabetic",
+      "She is suitable for a kidney now and islets if retinopathy appears",
+      "She is suitable only after removal of both native kidneys",
+      "She is unsuitable until diabetic complications develop",
+      "She is suitable because she has type 1 diabetes and renal failure"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "SPK is most often done for type 1 diabetes with **diabetic nephropathy**. A small group has type 1 diabetes with renal failure from **primary renal or other non-diabetic disease**, and they qualify too: they need a kidney, immunosuppression and insulin all the same."
+      }
+     ],
+     "why": [
+      "Diabetic nephropathy is the usual cause, but it is not required.",
+      "Retinopathy is not the trigger for islets; severe hypoglycaemia is.",
+      "Native nephrectomy is kept for problems such as bleeding, infection, pain or lack of space.",
+      "Waiting for damage would defeat one of the aims of the operation.",
+      "Correct."
+     ],
+     "objective": "SPK needs type 1 diabetes + renal failure; the renal failure need not be diabetic.",
+     "ref": "Indications, p. 1622"
+    },
+    {
+     "id": "90-3-4",
+     "stem": "",
+     "ask": "Why has living donor pancreas transplantation not been widely accepted?",
+     "options": [
+      "A segment contains too few islets to control glucose",
+      "The operation carries significant risk to the donor",
+      "A segmental graft has no usable vessels",
+      "Preservation solutions fail in segmental grafts",
+      "The recipient mounts a stronger rejection response"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Distal pancreatectomy in a healthy person risks bleeding, pancreatic fistula, loss of the spleen and, above all, **new diabetes in the donor**. With deceased donor organs available and insulin as an alternative, that risk is hard to justify. Rare examples exist."
+      }
+     ],
+     "why": [
+      "The tail is rich in islets, and segmental grafts have made recipients insulin-free.",
+      "Correct.",
+      "The splenic artery and vein supply the body and tail and can be joined to the recipient.",
+      "Cold time is very short with a living donor, so preservation is not the obstacle.",
+      "Related donors are often better matched, so rejection tends to be less."
+     ],
+     "objective": "Living pancreas donation: possible, but the donor's risk is too high.",
+     "ref": "Indications, p. 1622",
+     "beyond": "The specific donor risks listed here (fistula, splenectomy, later diabetes) go beyond the chapter, which says only \"significant risk\"."
+    },
+    {
+     "id": "90-3-5",
+     "stem": "A 38-year-old man with type 1 diabetes has been on haemodialysis for 2 years. His brother is a healthy, compatible kidney donor. The expected wait for a combined deceased donor pancreas and kidney is a further 2 years.",
+     "ask": "Which plan is preferable?",
+     "options": [
+      "Continue dialysis until a combined graft is offered",
+      "His brother's kidney now, then a deceased donor pancreas",
+      "Pancreas transplant alone, then his brother's kidney",
+      "His brother's kidney now, then a segment of his pancreas",
+      "Islet infusion now, then his brother's kidney"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Dialysis in diabetes carries about **30% mortality at 5 years**. When a patient has already spent time on dialysis and has a living kidney donor, taking the kidney at once and adding a **pancreas after kidney (PAK)** later is somewhat more desirable. The decision depends on many factors, above all the **expected waiting time for SPK**."
+      }
+     ],
+     "why": [
+      "Reasonable where the wait is short. Here it adds years of dialysis, which itself kills.",
+      "Correct.",
+      "Leaves him on dialysis longer and exposes the pancreas to a uraemic, volume-shifting patient.",
+      "A living donor pancreas adds serious risk for the brother.",
+      "Hypoglycaemia is not his problem; dialysis is."
+     ],
+     "objective": "Living kidney available + long wait or already on dialysis → kidney first, pancreas later.",
+     "ref": "Indications, p. 1622"
+    },
+    {
+     "id": "90-3-6",
+     "stem": "",
+     "ask": "How has pancreas graft survival after a separate, later pancreas transplant (PAK) compared with that after a combined transplant (SPK)?",
+     "options": [
+      "Historically worse, now similar",
+      "Historically better, now similar",
+      "Historically similar, now worse",
+      "Historically worse, now better",
+      "Historically similar, now better"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "SPK used to have clearly better pancreas survival. In SPK both organs share a donor, so the kidney's creatinine warns of rejection. Better immunosuppression has narrowed the gap, and outcomes are now regarded as **similar**, which makes living kidney then PAK a fair alternative."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "The old difference went the other way: SPK was superior.",
+      "PAK results have improved over the years, not declined.",
+      "PAK has caught up but has not overtaken SPK.",
+      "PAK started from behind, partly because rejection was harder to detect."
+     ],
+     "objective": "PAK has nearly caught up with SPK, so a living kidney need not be refused.",
+     "ref": "Indications, p. 1622; Outcomes, p. 1627",
+     "beyond": "The chapter's own US figures still show a small gap at 5 years (pancreas graft survival 73% after SPK, 65% after PAK)."
+    },
+    {
+     "id": "90-3-7",
+     "stem": "",
+     "ask": "What is the approximate annual mortality of patients with insulin-induced hypoglycaemic unawareness?",
+     "options": [
+      "0.1–0.2%",
+      "0.5–1%",
+      "3–6%",
+      "15–20%",
+      "30%"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "A yearly death rate of **3–6%** in typically young people is a major risk. It builds up over a decade to far more than the operative risk, which is why pancreas alone or islets are justified even when the kidneys work."
+      }
+     ],
+     "why": [
+      "Close to the risk for a healthy young adult, which would never justify transplantation.",
+      "Underestimates the danger; young patients do die in bed from undetected lows.",
+      "Correct.",
+      "Closer to the first-year mortality of older patients starting dialysis.",
+      "This is the **5-year** mortality on dialysis quoted for these patients, not a yearly rate for hypoglycaemia."
+     ],
+     "objective": "Hypoglycaemic unawareness kills 3–6% a year: enough to justify PTA or islets.",
+     "ref": "Indications, p. 1622",
+     "fixedOrder": true
+    },
+    {
+     "id": "90-3-8",
+     "stem": "A 33-year-old man with type 1 diabetes and hypoglycaemic unawareness is being assessed for a pancreas transplant alone. GFR is 48 mL/min with albuminuria.",
+     "ask": "Which consequence of the transplant is the main concern in view of these results?",
+     "options": [
+      "Faster progression to renal failure from repeated kidney injury",
+      "Failure of the graft to lower his glucose",
+      "Persistent hypoglycaemia from slow insulin clearance",
+      "Loss of immunosuppressants through the damaged glomeruli",
+      "Early thrombosis of the pancreas from uraemic platelets"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Pancreas transplantation brings **repeated acute kidney injury**: fluid shifts, sepsis, reoperation and nephrotoxic drugs. In early diabetic nephropathy each episode may bring forward end-stage renal failure. This must be weighed before PTA."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "A working graft controls glucose whatever the GFR; reduced clearance even prolongs insulin action.",
+      "Real with injected insulin in renal failure, but graft insulin is switched off by a falling glucose.",
+      "Tacrolimus is cleared by the liver, so its level does not fall with albuminuria.",
+      "Uraemia tends to cause bleeding, and at this GFR platelet function is near normal."
+     ],
+     "objective": "Early nephropathy + PTA = risk of tipping the kidneys into failure.",
+     "ref": "Indications, p. 1622",
+     "beyond": "The main drug at fault is the calcineurin inhibitor (tacrolimus or ciclosporin), which constricts the afferent arteriole."
+    },
+    {
+     "id": "90-3-9",
+     "stem": "",
+     "ask": "Which baseline GFR (mL/min/1.73 m2) suggests that a patient is unlikely to need a kidney transplant after a pancreas transplant alone?",
+     "options": [
+      "15–20",
+      "30–40",
+      "45–60",
+      "80–100",
+      "130–150"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "After PTA the native kidneys must survive acute kidney injury and lifelong nephrotoxic drugs. A **GFR of 80–100** leaves enough reserve."
+      },
+      {
+       "table": {
+        "head": [
+         "Baseline GFR",
+         "Meaning for transplant choice"
+        ],
+        "rows": [
+         [
+          "**80–100**",
+          "Pancreas alone is reasonable"
+         ],
+         [
+          "Reduced, but above 20",
+          "Pancreas alone may accelerate renal failure; weigh carefully"
+         ],
+         [
+          "**< 20** or dialysis",
+          "Combined pancreas and kidney"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "At this level the patient already meets criteria for a combined kidney and pancreas graft.",
+      "Too little reserve: calcineurin inhibitors and surgery may lead to dialysis.",
+      "Moderate disease. Pancreas alone is risky for the kidneys here.",
+      "Correct.",
+      "Hyperfiltration, a feature of the earliest stage of diabetic nephropathy rather than a sign of safety."
+     ],
+     "objective": "Want a GFR of 80–100 before giving a pancreas alone.",
+     "ref": "Indications, p. 1622",
+     "fixedOrder": true
+    },
+    {
+     "id": "90-3-10",
+     "stem": "",
+     "ask": "In type 2 diabetes, a combined pancreas–kidney transplant is usually limited to patients whose daily insulin requirement is below which level (units per kg body weight)?",
+     "options": [
+      "0.2",
+      "0.5",
+      "1",
+      "1.5",
+      "2"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "A pancreas graft supplies insulin but does not cure resistance to it. A need of **< 1 unit/kg in 24 hours** in a patient who is **not morbidly obese** suggests that β-cell failure, not resistance, is the main fault, so a normal pancreas can cope."
+      }
+     ],
+     "why": [
+      "This is a typical **starting** dose of basal insulin in type 2 diabetes.",
+      "A common requirement in type 1 diabetes, so the limit is set higher than this.",
+      "Correct.",
+      "Needs above 1 unit/kg already point to insulin resistance.",
+      "The level often used to describe **severe** insulin resistance."
+     ],
+     "objective": "Type 2 diabetes for SPK: not morbidly obese and < 1 unit/kg/day.",
+     "ref": "Indications, p. 1622",
+     "fixedOrder": true
+    },
+    {
+     "id": "90-3-11",
+     "stem": "A 52-year-old man with type 2 diabetes and end-stage renal failure asks about a combined pancreas–kidney transplant. His BMI is 42 kg/m2 and he takes 1.8 units/kg of insulin daily.",
+     "ask": "What is the best treatment for his diabetes?",
+     "options": [
+      "Weight reduction by diet or bariatric surgery",
+      "Pancreas transplant after a kidney transplant",
+      "Simultaneous pancreas and kidney transplant",
+      "Islet infusion with intensive insulin",
+      "Pancreas transplant alone with continued dialysis"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "High insulin need + morbid obesity = **insulin resistance**. Many obese patients with type 2 diabetes are better managed by **diet and/or bariatric surgery**, which treat the resistance itself. Weight loss may also make him fit for a kidney transplant."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Staging the operation does not remove the insulin resistance.",
+      "The graft would face the same insulin resistance, and his weight raises the risk of wound, leak and thrombosis problems.",
+      "Too few islets to overcome resistance that already defeats 1.8 units/kg.",
+      "Wrong in type 2 diabetes with resistance, and it leaves him on dialysis."
+     ],
+     "objective": "Resistance needs weight loss, not more insulin-making tissue.",
+     "ref": "Indications, p. 1622"
+    },
+    {
+     "id": "90-3-12",
+     "stem": "",
+     "ask": "How do the results of combined pancreas–kidney transplantation in carefully selected type 2 diabetes compare with those in type 1 diabetes?",
+     "options": [
+      "Worse, because autoimmunity destroys the graft",
+      "Worse, because insulin resistance exhausts the graft",
+      "Better, because less immunosuppression is needed",
+      "Similar, provided insulin resistance has been excluded",
+      "Better, because the native islets still secrete insulin"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "With the right patients (not morbidly obese, < 1 unit/kg/day) the results are **similar to those in type 1 diabetes**. The type of diabetes matters less than whether the patient lacks insulin or resists it."
+      }
+     ],
+     "why": [
+      "Autoimmune recurrence is a rare problem of **type 1** diabetes, not type 2.",
+      "This is what happens without selection. The insulin and weight limits exist to exclude such patients.",
+      "The drug need depends on the donor–recipient mismatch, not on the type of diabetes.",
+      "Correct.",
+      "Some native secretion remains, but no superior outcome has been shown."
+     ],
+     "objective": "Selected type 2 diabetes does as well as type 1 after SPK.",
+     "ref": "Indications, p. 1622"
+    },
+    {
+     "id": "90-3-13",
+     "stem": "A 31-year-old woman with type 1 diabetes has had three hypoglycaemic comas without warning. GFR has fallen from 35 to 17 mL/min over a year. She is lean, her heart is normal, and she has no living donor.",
+     "ask": "Which transplant is most appropriate?",
+     "options": [
+      "Pancreas alone, because hypoglycaemia is her main risk",
+      "Islets, because her kidneys would tolerate surgery poorly",
+      "Kidney alone, because dialysis is approaching",
+      "Pancreas alone now, with a kidney when dialysis starts",
+      "Pancreas and kidney together, because both organs are failing"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "Two problems, one answer. With a **GFR < 20** she already meets the renal criterion, and SPK also cures the unawareness. The kidneys decide between PTA and SPK; the hypoglycaemia adds urgency."
+      }
+     ],
+     "why": [
+      "Unawareness with **good** kidneys leads to PTA. Her GFR changes the choice.",
+      "Islets need the same nephrotoxic drugs and leave renal failure untreated.",
+      "Solves half of the problem; the comas would continue.",
+      "Calcineurin inhibitors could finish off a GFR of 17 within months.",
+      "Correct."
+     ],
+     "objective": "In unawareness, check the GFR: good → pancreas alone or islets; < 20 → SPK.",
+     "ref": "Indications, p. 1622"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Patient selection and assessment",
+   "pages": "1622–1623",
+   "pdf": "2-3",
+   "starts": "Patient selection",
+   "questions": [
+    {
+     "id": "90-4-1",
+     "stem": "",
+     "ask": "Which investigation looks for inducible myocardial ischaemia in a pancreas transplant candidate?",
+     "options": [
+      "Resting electrocardiogram",
+      "Resting transthoracic echocardiogram",
+      "24-hour ambulatory electrocardiogram",
+      "Stress echocardiogram",
+      "Plain chest radiograph"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "Every candidate has an **anaesthetic review, an echocardiogram and a dynamic test for inducible ischaemia**: a **stress echocardiogram or a myocardial perfusion scan**. \"Dynamic\" is the key word: the heart is stressed by exercise or a drug to unmask a stenosis that is silent at rest."
+      }
+     ],
+     "why": [
+      "Shows old infarction or rhythm problems, but is often normal in severe coronary disease at rest.",
+      "Part of the work-up, but it measures ventricular and valve function at rest, not ischaemia under load.",
+      "Used for palpitations and arrhythmia.",
+      "Correct.",
+      "Shows heart size and lung fields only."
+     ],
+     "objective": "Inducible ischaemia = dynamic imaging: stress echo or perfusion scan.",
+     "ref": "Patient selection, p. 1622"
+    },
+    {
+     "id": "90-4-2",
+     "stem": "A 44-year-old man with type 1 diabetes and renal failure is assessed for a combined pancreas–kidney transplant. He has no chest pain. A myocardial perfusion scan shows a reversible defect in the anterior wall.",
+     "ask": "What is the next step?",
+     "options": [
+      "Add him to the waiting list with a β-blocker",
+      "Repeat the perfusion scan after 6 months",
+      "Arrange coronary angiography before listing",
+      "Refuse transplantation permanently",
+      "Offer a kidney transplant without further tests"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "A **reversible** defect means living muscle that lacks blood under stress. Occult ischaemic heart disease must be mapped by **angiography** and, if suitable, treated by angioplasty or bypass **before wait-listing**."
+      }
+     ],
+     "why": [
+      "A β-blocker may be needed, but listing before defining the disease risks infarction during surgery.",
+      "A reversible defect is already a positive test. Delay only prolongs dialysis.",
+      "Correct.",
+      "Treatable ischaemia is not a permanent bar; many patients are listed after revascularisation.",
+      "A kidney transplant is also a stress on the heart, and the ischaemia still needs treatment."
+     ],
+     "objective": "Positive stress test → angiography → revascularise → then list.",
+     "ref": "Patient selection, p. 1622",
+     "beyond": "Contrast is a smaller worry here because he already has renal failure, but in a predialysis patient the dose must be kept low."
+    },
+    {
+     "id": "90-4-3",
+     "stem": "",
+     "ask": "When should significant coronary stenoses found during assessment for pancreas transplantation be revascularised?",
+     "options": [
+      "During the transplant operation",
+      "After the transplant, once the graft is stable",
+      "Only if angina develops while waiting",
+      "Before the patient is placed on the waiting list",
+      "After listing, while an organ is awaited"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "**Angioplasty or bypass surgery comes before wait-listing.** Once listed, a patient can be called on any night, so the heart must already be safe and any antiplatelet course planned."
+      }
+     ],
+     "why": [
+      "Combining cardiac surgery with a contaminated abdominal operation and heparin would be very dangerous.",
+      "The highest cardiac risk is during and just after the transplant itself.",
+      "Diabetic ischaemia is often painless, so waiting for angina means waiting for infarction.",
+      "Correct.",
+      "An organ could be offered at any time, including while the patient is on dual antiplatelet drugs."
+     ],
+     "objective": "Fix the coronaries first, list second.",
+     "ref": "Patient selection, p. 1622; Summary box 90.1"
+    },
+    {
+     "id": "90-4-4",
+     "stem": "",
+     "ask": "Why is an ischaemia test advised for pancreas transplant candidates who have no angina?",
+     "options": [
+      "Coronary disease in diabetes is often silent",
+      "Cardiac function tests are needed to choose the donor",
+      "Immunosuppressive drugs cause coronary spasm",
+      "Dialysis makes an electrocardiogram unreadable",
+      "Angina is usually hidden by insulin treatment"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Long-standing diabetes and renal failure both speed up coronary disease, and **autonomic neuropathy** removes the pain. The first sign may be infarction on the operating table, so **occult** disease is looked for in everyone."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "The donor is matched by blood group, HLA, size and quality.",
+      "Not a recognised reason. They do worsen lipids and blood pressure over years.",
+      "Potassium shifts alter the trace, but it can still be read.",
+      "Insulin does not mask angina. Nerve damage does."
+     ],
+     "objective": "No chest pain does not mean no coronary disease in diabetes.",
+     "ref": "Patient selection, p. 1622; Summary box 90.1"
+    },
+    {
+     "id": "90-4-5",
+     "stem": "A 39-year-old woman with type 1 diabetes for 28 years is assessed for transplantation. She feels faint on standing: blood pressure is 142/84 mmHg lying and 104/66 mmHg after 2 minutes upright, with no rise in pulse. She is not dehydrated.",
+     "ask": "Which diabetic complication explains this?",
+     "options": [
+      "Sensory neuropathy",
+      "Ischaemic cardiomyopathy",
+      "Peripheral vascular disease",
+      "Diabetic nephropathy",
+      "Autonomic neuropathy"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "Failure of sympathetic vasoconstriction gives **postural hypotension without a compensatory tachycardia**: autonomic neuropathy. It matters after surgery, when bleeding, fluid shifts and epidural or opioid drugs make hypotension worse, and low flow promotes graft thrombosis."
+      },
+      {
+       "list": [
+        "Look in every candidate for: sensory neuropathy",
+        "retinopathy",
+        "gastropathy",
+        "peripheral vascular disease",
+        "foot ulcers",
+        "autonomic neuropathy"
+       ]
+      }
+     ],
+     "why": [
+      "Causes numb feet and ulcers. It does not control vessel tone.",
+      "Can lower blood pressure, but the pulse rises as compensation.",
+      "Causes claudication and rest pain in the legs.",
+      "Tends to raise blood pressure by retaining salt and water.",
+      "Correct."
+     ],
+     "objective": "Postural drop without tachycardia = autonomic neuropathy.",
+     "ref": "Patient selection, p. 1622"
+    },
+    {
+     "id": "90-4-6",
+     "stem": "A 37-year-old man with type 1 diabetes and end-stage renal failure is being counselled about a combined pancreas–kidney transplant. He has severe proliferative retinopathy with useful vision in both eyes.",
+     "ask": "Which postoperative treatment poses the greatest early threat to his sight?",
+     "options": [
+      "Intravenous glucose",
+      "Full anticoagulation",
+      "Tacrolimus",
+      "Broad-spectrum antibiotics",
+      "Oral bicarbonate"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "New vessels in proliferative retinopathy are fragile. The **significant anticoagulation** needed to protect the graft can cause **retinal haemorrhage**, with worse vision or even **blindness**. He must be told, and have his eyes treated, before listing."
+      }
+     ],
+     "why": [
+      "Given if the graft secretes too much insulin; short-term glucose does not cause a bleed.",
+      "Correct.",
+      "Causes tremor, renal damage and diabetes, but not retinal bleeding.",
+      "No effect on fragile retinal vessels.",
+      "Used for acidosis after bladder drainage; no ocular effect."
+     ],
+     "objective": "Severe retinopathy + transplant anticoagulation = risk of retinal haemorrhage and blindness.",
+     "ref": "Patient selection, p. 1622; Table 90.1",
+     "beyond": "Preventive steps are laser photocoagulation or intravitreal anti-VEGF injections before listing. A sudden improvement in glucose can also make retinopathy worse for a time."
+    },
+    {
+     "id": "90-4-7",
+     "stem": "",
+     "ask": "Which additional procedure may be needed at the time of pancreas transplantation in a patient with severe diabetic gastropathy?",
+     "options": [
+      "Feeding jejunostomy",
+      "Loop ileostomy",
+      "Percutaneous gastrostomy",
+      "Pyloroplasty",
+      "Truncal vagotomy"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Gastropathy and bowel dysfunction are **often made worse by surgery**. A **feeding jejunostomy** bypasses the stomach, so nutrition and drugs reach the small bowel while the stomach recovers."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Diverts stool from a distal anastomosis. It does nothing for feeding.",
+      "Delivers feed into the very organ that does not empty.",
+      "Helps mechanical outlet obstruction or vagotomy. The problem here is weak gastric contraction.",
+      "Would make gastric emptying worse."
+     ],
+     "objective": "Severe gastropathy → plan a feeding jejunostomy at the transplant.",
+     "ref": "Patient selection, p. 1622"
+    },
+    {
+     "id": "90-4-8",
+     "stem": "",
+     "ask": "How does severe diabetic gastropathy most directly threaten the pancreas graft itself after transplantation?",
+     "options": [
+      "By raising pressure in the graft duodenum",
+      "By reducing absorption of immunosuppressants",
+      "By increasing the insulin secreted by the graft",
+      "By lowering gastric acid and favouring sepsis",
+      "By causing reflux of bile into the graft"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Vomiting and delayed emptying mean **tablets are lost or absorbed erratically**. Low tacrolimus levels invite rejection. The other result is malnutrition, which slows healing. Drug levels need close watching, and drugs may be given through the jejunostomy."
+      }
+     ],
+     "why": [
+      "The graft duodenum joins the jejunum or bladder, well away from the stomach.",
+      "Correct.",
+      "Slow emptying delays glucose absorption, which would reduce the demand for insulin.",
+      "Reduced acid is not a feature of gastropathy.",
+      "The graft bile duct is ligated, and gastric stasis does not push bile there."
+     ],
+     "objective": "Gastropathy → vomiting → poor drug absorption → rejection, plus malnutrition.",
+     "ref": "Patient selection, p. 1622"
+    },
+    {
+     "id": "90-4-9",
+     "stem": "A candidate for pancreas transplantation has claudication at 50 metres and absent femoral pulses on both sides.",
+     "ask": "Why does this finding matter most for the planned operation?",
+     "options": [
+      "The graft vein is usually joined to the femoral vein",
+      "The portal vein is likely to be diseased as well",
+      "The donor pancreas will be rejected more quickly",
+      "The graft artery is usually joined to an iliac artery",
+      "The bladder cannot be used for exocrine drainage"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "Absent femoral pulses suggest **aortoiliac disease**, and the **common iliac artery** is the usual inflow for the graft. A calcified or blocked artery may be impossible to clamp or sew, may starve the graft, and may lead to **limb ischaemia**. Peripheral vascular disease can change the surgical plan or rule out the transplant."
+      }
+     ],
+     "why": [
+      "The graft vein goes to the inferior vena cava, and arterial disease would not affect it.",
+      "Atherosclerosis affects arteries, not the portal vein.",
+      "Rejection depends on the immune response, not on the recipient's arteries.",
+      "Correct.",
+      "Bladder drainage depends on bladder function, which neuropathy may affect, not on femoral pulses."
+     ],
+     "objective": "Always check the iliac arteries: they feed the graft and the leg.",
+     "ref": "Patient selection, p. 1622; Transplantation procedure, p. 1624",
+     "beyond": "The next test is imaging of the iliac vessels, usually CT (non-contrast CT shows calcium if contrast is a worry)."
+    },
+    {
+     "id": "90-4-10",
+     "stem": "",
+     "ask": "What is the best use of the finding of advanced diabetic complications during transplant assessment?",
+     "options": [
+      "To give the patient priority on the waiting list",
+      "To reduce the dose of immunosuppressive drugs",
+      "To exclude the patient from all types of transplant",
+      "To choose an islet infusion in place of a kidney",
+      "To weigh operative risk against benefit before listing"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "Complications should be **sought and discussed before listing**. They affect whether a transplant is suitable and may change the strategy, for example a jejunostomy for gastropathy, eye treatment for retinopathy, or a different arterial site for iliac disease."
+      }
+     ],
+     "why": [
+      "Priority goes by waiting time, matching and clinical need, not by the number of complications.",
+      "The dose follows rejection risk, drug level and side effects.",
+      "Each complication may alter the plan, but none is an automatic bar.",
+      "Islets do not treat renal failure.",
+      "Correct."
+     ],
+     "objective": "Find the complications first: they decide whether to transplant and how.",
+     "ref": "Patient selection, p. 1622"
+    },
+    {
+     "id": "90-4-11",
+     "stem": "",
+     "ask": "Which body mass index (kg/m2) is a typical upper limit for pancreas transplantation in most centres?",
+     "options": [
+      "20",
+      "25",
+      "32",
+      "40",
+      "50"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "Obesity adds wound infection, leak, thrombosis and insulin resistance to an already risky operation. Most centres set a BMI limit, **for example < 32 kg/m2**."
+      }
+     ],
+     "why": [
+      "Within the normal range; this would exclude most people.",
+      "The upper limit of normal weight, not of transplant eligibility.",
+      "Correct.",
+      "The definition of morbid (class III) obesity. Most centres stop well below this.",
+      "The definition of super-obesity in bariatric surgery."
+     ],
+     "objective": "Pancreas transplant: BMI below about 32.",
+     "ref": "Patient selection, p. 1622",
+     "fixedOrder": true,
+     "beyond": "The limit varies by centre, commonly between 30 and 35 kg/m2."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "Organ retrieval and preservation",
+   "pages": "1623–1624",
+   "pdf": "3-4",
+   "starts": "ORGAN DONATION AND PRESERVATION",
+   "questions": [
+    {
+     "id": "90-5-1",
+     "stem": "",
+     "ask": "Which type of donor supplies most pancreases for transplantation?",
+     "options": [
+      "Donor after circulatory death",
+      "Living related donor",
+      "Living unrelated donor",
+      "Heart-beating donor with pancreatic trauma",
+      "Donor after brain death"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "**Donation after brain death (DBD) supplies 75%** and donation after circulatory death (DCD) 25%. In DBD the heart beats until cold perfusion starts, so there is almost no warm ischaemia, to which the pancreas is extremely sensitive."
+      }
+     ],
+     "why": [
+      "Supplies about 25%. Warm ischaemia before cooling makes these organs more vulnerable.",
+      "Only rare segmental donations, because of the risk to the donor.",
+      "Common in kidney transplantation in some countries, not in pancreas transplantation.",
+      "Injury to the pancreas rules it out for whole organ use.",
+      "Correct."
+     ],
+     "objective": "Pancreas donors: 75% DBD, 25% DCD.",
+     "ref": "Organ retrieval, p. 1623; Summary box 90.2"
+    },
+    {
+     "id": "90-5-2",
+     "stem": "",
+     "ask": "Which abdominal organ is damaged most often during deceased donor retrieval?",
+     "options": [
+      "Pancreas",
+      "Right kidney",
+      "Liver",
+      "Left kidney",
+      "Small bowel"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "The pancreas is soft, friable, tied to the duodenum, spleen and major vessels, and has no strong capsule. It is the **most frequently damaged organ at retrieval**, which is one reason why **only about half** of pancreases retrieved for transplantation are finally used, a much higher discard rate than for other abdominal organs."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "A short renal vein or cut polar artery is the usual problem, and it is less frequent.",
+      "Its capsule can tear and its arteries vary, but it is handled mainly by its attachments.",
+      "Well protected in its fat, with a long vein.",
+      "Rarely retrieved for transplantation, so it adds little to the total."
+     ],
+     "objective": "Pancreas: easiest to injure, most often discarded.",
+     "ref": "Organ retrieval, p. 1623; Summary box 90.2",
+     "beyond": "The half-discarded figure is from the UK. In the USA about a quarter of recovered pancreases were not used in 2024."
+    },
+    {
+     "id": "90-5-3",
+     "stem": "",
+     "ask": "When liver and pancreas are retrieved together and then separated, what length of portal vein (mm) should stay with the pancreas?",
+     "options": [
+      "1",
+      "3",
+      "10",
+      "30",
+      "50"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "The liver and pancreas share the portal vein and the arteries from the coeliac axis. The retrieval surgeon must leave **10 mm of portal vein** and an adequate length of **splenic artery** and **superior mesenteric artery** on the pancreas, while the liver keeps the rest of the portal vein and the coeliac trunk with the hepatic artery. The pancreas may also be retrieved alone."
+      }
+     ],
+     "why": [
+      "A rim this thin cannot be sutured and would tear.",
+      "Still too short for a safe anastomosis to the inferior vena cava.",
+      "Correct.",
+      "This would take most of the donor portal vein and leave the liver too little.",
+      "Longer than the vein available between the two organs."
+     ],
+     "objective": "Pancreas keeps 10 mm of portal vein + stumps of the splenic artery and SMA.",
+     "ref": "Organ retrieval, p. 1623",
+     "fixedOrder": true
+    },
+    {
+     "id": "90-5-4",
+     "stem": "",
+     "ask": "Which donor vessel segment is sent with the pancreas so that its two arteries can be joined into one inflow?",
+     "options": [
+      "Aortic arch with its branches",
+      "Femoral artery with its profunda branch",
+      "Long saphenous vein with its tributaries",
+      "Common iliac artery with its bifurcation",
+      "Renal artery with an aortic patch"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "The donor **iliac bifurcation** is a ready-made \"Y\". Its two legs (internal and external iliac) fit the splenic artery and SMA, and its stem (common iliac) gives **one arterial inflow**."
+      },
+      {
+       "fig": "img/f90-1.png",
+       "cap": "The finished Y-graft on the inferior border of the donor pancreas."
+      }
+     ],
+     "why": [
+      "Large elastic artery from the chest, far too wide for the pancreatic vessels.",
+      "Also bifurcates, but it is not collected during abdominal retrieval.",
+      "A vein used for coronary and leg bypass, with valves.",
+      "Correct.",
+      "Belongs to the donor **kidney**, where the Carrel patch eases the anastomosis."
+     ],
+     "objective": "Always send the donor iliac bifurcation with the pancreas.",
+     "ref": "Organ retrieval, p. 1623; Figure 90.1"
+    },
+    {
+     "id": "90-5-5",
+     "stem": "",
+     "ask": "On inspecting a donor pancreas, which finding is associated with a poorer outcome?",
+     "options": [
+      "Fatty infiltration of the gland",
+      "Ligated common bile duct",
+      "Attached donor spleen",
+      "Attached segment of duodenum",
+      "Separate splenic and mesenteric arteries"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "**Fatty infiltration or fibrosis** is common in donor pancreases and leads to a poorer outcome. Fat tolerates ischaemia badly and causes reperfusion pancreatitis; fibrosis means fewer islets and a stiff gland. These are leading reasons for discarding an organ after retrieval."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "A normal step: the duct is tied at retrieval because the liver goes elsewhere.",
+      "Normal at retrieval. The spleen is a handle and is removed on the back table.",
+      "Essential: it carries the ampulla and will drain the exocrine juice.",
+      "Normal anatomy once the liver has been taken, and the reason for the Y-graft."
+     ],
+     "objective": "Fatty or fibrotic pancreas = poor graft.",
+     "ref": "Organ retrieval, p. 1623"
+    },
+    {
+     "id": "90-5-6",
+     "stem": "",
+     "ask": "Why can even a minor parenchymal injury to the donor pancreas have severe consequences after transplantation?",
+     "options": [
+      "Islets leak insulin and cause lasting hypoglycaemia",
+      "The injury prevents cooling of the gland in storage",
+      "The injured surface forms antibodies to donor tissue",
+      "Bile leaks from the divided duct in the head",
+      "Exocrine secretions leak into the recipient's abdomen"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "A small capsular tear in the liver or kidney seals. In the pancreas it opens tiny ducts, and **enzyme-rich juice** leaks: collections, fistula, digestion of vessels and sepsis follow. Hence the high discard rate for injured glands."
+      }
+     ],
+     "why": [
+      "Insulin release from damaged cells is brief. The dangerous leak is of enzymes.",
+      "Cooling depends on the solution and ice, not on a small tear.",
+      "Antibodies are made by the recipient's plasma cells, not by the graft surface.",
+      "The liver is not attached, so no bile flows through the graft duct.",
+      "Correct."
+     ],
+     "objective": "Small pancreatic tear → enzyme leak → big trouble.",
+     "ref": "Organ retrieval, p. 1623"
+    },
+    {
+     "id": "90-5-7",
+     "stem": "",
+     "ask": "Which donor finding does NOT count against accepting a pancreas for transplantation?",
+     "options": [
+      "Prolonged agonal phase in a DCD donor",
+      "Raised serum transaminases",
+      "Raised serum amylase and lipase",
+      "Complex vascular anatomy",
+      "Donation after brain death"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "Brain-dead donors are the **preferred** source. Centres vary, but they judge donor **age, BMI, alcohol intake and lifestyle**, and are put off by signs of ischaemia and by difficult vessels."
+      },
+      {
+       "list": [
+        "Against acceptance: prolonged agonal phase in DCD",
+        "raised transaminases",
+        "raised amylase or lipase",
+        "complex vascular anatomy",
+        "older or obese donor, heavy alcohol use"
+       ]
+      }
+     ],
+     "why": [
+      "Counts against: low pressure and low oxygen before death mean warm ischaemic injury.",
+      "Counts against: evidence of ischaemic injury to the liver and so to its neighbours.",
+      "Counts against: evidence of injury to the pancreas itself.",
+      "Counts against: difficult reconstruction raises the risk of thrombosis.",
+      "Correct."
+     ],
+     "objective": "Ischaemic enzymes, a long agonal phase and odd vessels make surgeons decline a pancreas.",
+     "ref": "Organ retrieval, p. 1623"
+    },
+    {
+     "id": "90-5-8",
+     "stem": "",
+     "ask": "What is the standard method of preserving a donor pancreas for transport?",
+     "options": [
+      "Hypothermic machine perfusion",
+      "Normothermic machine perfusion",
+      "Normothermic regional perfusion",
+      "Static cold storage",
+      "Cryopreservation in liquid nitrogen"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "**Static cold storage** has been the gold standard since 1966 because it is **simple, reasonably effective and cheap**. The pancreas is inspected for damage and good perfusion, placed in preservation solution in an organ bag, and carried in an icebox."
+      },
+      {
+       "table": {
+        "head": [
+         "Technique",
+         "Where the organ is",
+         "Temperature",
+         "State of evidence for the pancreas"
+        ],
+        "rows": [
+         [
+          "**Static cold storage**",
+          "Bag of solution in an icebox",
+          "Cold",
+          "Gold standard"
+         ],
+         [
+          "Hypothermic machine perfusion",
+          "On a pump, outside the body",
+          "Cold",
+          "Experimental, promising"
+         ],
+         [
+          "Normothermic machine perfusion",
+          "On a pump, outside the body",
+          "Body temperature",
+          "Organ injury, probably from its own enzymes"
+         ],
+         [
+          "Normothermic regional perfusion",
+          "Still inside the DCD donor",
+          "Body temperature, with the donor's oxygenated blood",
+          "Helps the liver; unproven for the pancreas"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Cooled solution is pumped continuously through the organ. Results are promising, but it is still experimental for the pancreas.",
+      "Warm perfusion outside the body has caused organ injury in animal and discarded human pancreases.",
+      "Done inside the DCD donor before retrieval, not during transport.",
+      "Correct.",
+      "Used for cells and sperm. Ice crystals destroy whole solid organs."
+     ],
+     "objective": "Pancreas preservation = static cold storage.",
+     "ref": "Organ preservation, p. 1623; Summary box 90.2"
+    },
+    {
+     "id": "90-5-9",
+     "stem": "",
+     "ask": "How does cooling protect a donor organ during storage?",
+     "options": [
+      "It lowers the ATP need but raises oxygen delivery",
+      "It lowers the metabolic rate and the need for ATP",
+      "It raises the ATP stores and the metabolic rate",
+      "It lowers donor antigen expression on the cells",
+      "It raises the activity of the sodium–potassium pump"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Every fall of 10°C roughly halves enzyme activity, so **metabolism slows and less ATP is needed** while there is no blood supply. Protection is partial: the pancreas is **extremely sensitive to both warm and cold ischaemia**, so storage time is kept as short as possible."
+      }
+     ],
+     "why": [
+      "There is no blood flow in static storage, so oxygen delivery is nil.",
+      "Correct.",
+      "ATP still falls in the cold, only more slowly.",
+      "HLA antigens remain. Cooling does not reduce rejection.",
+      "The pump slows in the cold, which is why cells swell and why the solution must counter swelling."
+     ],
+     "objective": "Cold = less metabolism = less ATP needed; it buys time but does not stop injury.",
+     "ref": "Organ preservation, p. 1623",
+     "beyond": "Many centres aim for less than about 12 hours of cold ischaemia for the pancreas, a shorter limit than for the kidney."
+    },
+    {
+     "id": "90-5-10",
+     "stem": "",
+     "ask": "Which step used for other organs is deliberately omitted for the pancreas after it has been removed from the donor?",
+     "options": [
+      "Inspection for injury",
+      "Immersion in preservation solution",
+      "Packing in an icebox",
+      "Further flushing through the arteries",
+      "Removal together with the spleen"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "The pancreas has a low-flow, delicate circulation. A second flush after retrieval can **damage the endothelium** and make the gland swell. Avoiding it is thought to lower the risk of **early graft pancreatitis and thrombosis**."
+      }
+     ],
+     "why": [
+      "Always done, and especially important in this easily damaged gland.",
+      "Always done; the gland is stored in the solution within a bag.",
+      "Always done; storage is cold.",
+      "Correct.",
+      "The spleen is taken with the pancreas and removed later on the back table."
+     ],
+     "objective": "Do not flush the pancreas after retrieval: protect the endothelium.",
+     "ref": "Organ preservation, p. 1623",
+     "beyond": "The organ is still perfused once with cold solution **inside** the donor, as part of the aortic flush at retrieval."
+    },
+    {
+     "id": "90-5-11",
+     "stem": "",
+     "ask": "Which two graft complications fell sharply after University of Wisconsin solution was introduced?",
+     "options": [
+      "Rejection and cytomegalovirus infection",
+      "Thrombosis and pancreatitis",
+      "Acidosis and dehydration",
+      "Pseudoaneurysm and fungal infection",
+      "Bleeding and duodenal leak"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Early grafts had a **thrombosis rate of up to 25%**. Belzer and Southard developed **UW solution** in 1986, first proving it in experimental pancreas transplantation. Better protection of endothelium and cells gave a **marked fall in graft pancreatitis and thrombosis**."
+      }
+     ],
+     "why": [
+      "These depend on immunosuppression.",
+      "Correct.",
+      "These follow bladder drainage, from loss of bicarbonate in urine.",
+      "Late, linked problems, reduced by culturing the preservation fluid.",
+      "These depend mainly on back-table preparation and suturing."
+     ],
+     "objective": "UW solution (Belzer and Southard, 1986) → less thrombosis, less pancreatitis.",
+     "ref": "Organ preservation, p. 1623"
+    },
+    {
+     "id": "90-5-12",
+     "stem": "",
+     "ask": "Which component of University of Wisconsin solution acts as the colloid?",
+     "options": [
+      "Lactobionate",
+      "Raffinose",
+      "Hydroxyethyl starch",
+      "Allopurinol",
+      "Adenosine"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "**Hydroxyethyl starch (HES)** holds water in the vessels and stops the interstitium swelling. It proved especially important in the pancreas, in **suboptimal organs and those with long cold ischaemia**."
+      },
+      {
+       "table": {
+        "head": [
+         "Component",
+         "Job"
+        ],
+        "rows": [
+         [
+          "**Hydroxyethyl starch**",
+          "Colloid: limits interstitial oedema"
+         ],
+         [
+          "Lactobionate, raffinose",
+          "Impermeants: limit cell swelling"
+         ],
+         [
+          "Glutathione, allopurinol",
+          "Limit free radical injury"
+         ],
+         [
+          "Adenosine",
+          "Rebuilds ATP"
+         ],
+         [
+          "High potassium, low sodium",
+          "Mimics the inside of the cell"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "A large anion that cannot enter cells and prevents swelling: an **impermeant**, not a colloid.",
+      "A sugar that also stays outside cells: another impermeant.",
+      "Correct.",
+      "Blocks xanthine oxidase, so it limits free radicals on reperfusion.",
+      "A building block for ATP after reperfusion."
+     ],
+     "objective": "UW colloid = hydroxyethyl starch.",
+     "ref": "Organ preservation, p. 1623",
+     "beyond": "The roles of the other components are not in this chapter. HES makes the solution thick, and newer solutions with little or none (HTK, IGL-1) are also in use."
+    },
+    {
+     "id": "90-5-13",
+     "stem": "",
+     "ask": "What is the probable reason that warm machine perfusion outside the body has injured donor pancreases?",
+     "options": [
+      "Clotting of the donor's own blood in the circuit",
+      "High concentrations of the gland's own enzymes",
+      "Failure to deliver oxygen to the islets at 37°C",
+      "Toxicity of the hydroxyethyl starch in the solution",
+      "Low temperature causing the cell membranes to stiffen"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Warming restores metabolism, and the acinar cells begin to release **amylase and lipase** again. With nowhere to drain, the enzymes **digest the gland**. The liver and kidney have no such problem, so warm perfusion has moved ahead in those organs."
+      },
+      {
+       "table": {
+        "head": [
+         "Technique",
+         "Where the organ is",
+         "Temperature",
+         "State of evidence for the pancreas"
+        ],
+        "rows": [
+         [
+          "**Static cold storage**",
+          "Bag of solution in an icebox",
+          "Cold",
+          "Gold standard"
+         ],
+         [
+          "Hypothermic machine perfusion",
+          "On a pump, outside the body",
+          "Cold",
+          "Experimental, promising"
+         ],
+         [
+          "Normothermic machine perfusion",
+          "On a pump, outside the body",
+          "Body temperature",
+          "Organ injury, probably from its own enzymes"
+         ],
+         [
+          "Normothermic regional perfusion",
+          "Still inside the DCD donor",
+          "Body temperature, with the donor's oxygenated blood",
+          "Helps the liver; unproven for the pancreas"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "The circuit is anticoagulated, and clotting is not the explanation proposed.",
+      "Correct.",
+      "Oxygen delivery is the main point of warm perfusion.",
+      "HES is a protective part of cold storage solution.",
+      "This is cold injury. The perfusion here is at body temperature."
+     ],
+     "objective": "Warm a pancreas on a pump and it may digest itself.",
+     "ref": "Organ preservation, pp. 1623–1624"
+    },
+    {
+     "id": "90-5-14",
+     "stem": "",
+     "ask": "What is normothermic regional perfusion?",
+     "options": [
+      "Warm oxygenated donor blood pumped to the abdominal organs after circulatory death",
+      "Cooled solution pumped through the abdominal organs before death is confirmed",
+      "Cooled solution pumped continuously through the organ during its transport",
+      "Warm oxygenated blood pumped through a pancreas in a box outside the body",
+      "Warm oxygenated blood pumped to the organs of a brain-dead donor before retrieval"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "In a **DCD** donor, after the circulation has stopped, the donor's own blood is **warmed, oxygenated and pumped back around the abdominal organs** while they are still in place. It restores energy stores and lets the team judge organ function before cold storage."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Nothing may be perfused before death is confirmed. Cooling is the opposite principle.",
+      "This is hypothermic machine perfusion.",
+      "This is normothermic **machine** perfusion, done after the organ has been removed.",
+      "A brain-dead donor still has a beating heart, so an artificial circulation is not needed."
+     ],
+     "objective": "Regional perfusion = in the DCD donor; machine perfusion = in a box.",
+     "ref": "Organ preservation, p. 1624",
+     "beyond": "The brain and heart are excluded from this circulation (for example by clamping the aorta), a point of ethical debate."
+    },
+    {
+     "id": "90-5-15",
+     "stem": "",
+     "ask": "What does current evidence show about normothermic regional perfusion?",
+     "options": [
+      "Clear benefit for both the liver and the pancreas",
+      "Benefit for the pancreas, no convincing data for the liver",
+      "Benefit for the liver, no convincing data for the pancreas",
+      "Harm to the liver, clear benefit for the pancreas",
+      "Harm to both the liver and the pancreas"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "It appears **beneficial for the liver**, but pancreas numbers are **small** and the technique is in its infancy. Pancreas preservation therefore still means static cold storage."
+      }
+     ],
+     "why": [
+      "Too few pancreas recipients have been studied to say this.",
+      "The reverse is true. Liver transplantation has led this field.",
+      "Correct.",
+      "The liver gains most, because warm ischaemia damages bile ducts.",
+      "Enzyme injury was seen with warm **machine** perfusion of the pancreas, not with regional perfusion."
+     ],
+     "objective": "Regional perfusion: proven promise in liver, not yet in pancreas.",
+     "ref": "Organ preservation, p. 1624"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "Surgical techniques",
+   "pages": "1624–1626",
+   "pdf": "4-6",
+   "starts": "SURGICAL TECHNIQUES",
+   "questions": [
+    {
+     "id": "90-6-1",
+     "stem": "",
+     "ask": "This specimen has just been unpacked at the recipient's hospital. What must be done with the dark organ on the right before implantation?",
+     "options": [
+      "Implant it with the graft to preserve the portal inflow",
+      "Remove it after reperfusion once bleeding has stopped",
+      "Tie its vessels at the pancreatic tail and remove it",
+      "Divide it so that a small part guards against infection",
+      "Leave it attached to drain the tail into the bladder"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "The dark organ is the **donor spleen**, attached to the pancreatic tail at the splenic hilum. The pancreas is retrieved with the spleen because it is a safe handle, so the surgeon need not touch the gland. On the back table the **splenic vessels are ligated and the spleen is removed**."
+      },
+      {
+       "fig": "img/f90-2.png",
+       "cap": "A healthy donor pancreas: head within the duodenum, tail at the splenic hilum."
+      }
+     ],
+     "why": [
+      "The spleen drains into the splenic vein, but the graft vein stays open without it.",
+      "Reperfusing a graft with the spleen attached would cause heavy bleeding from its vessels.",
+      "Correct.",
+      "Partial spleen saving is used in trauma or haematological disease. Donor spleen here would add lymphocytes that can attack the host.",
+      "The exocrine juice leaves through the duct and duodenum in the head, not the tail."
+     ],
+     "objective": "Pancreas comes with its spleen; the spleen comes off on the back table.",
+     "ref": "Preparation for transplant, p. 1624; Figure 90.2",
+     "img": "img/f90-2q.png",
+     "imgAlt": "Photograph of a donor organ specimen on a drape before implantation"
+    },
+    {
+     "id": "90-6-2",
+     "stem": "",
+     "ask": "Why is a segment of donor duodenum kept with the pancreas graft?",
+     "options": [
+      "It secretes hormones that the new islets need",
+      "It replaces the recipient's diseased duodenum",
+      "It carries the exocrine juice to the recipient's viscus",
+      "It supplies arterial blood to the tail of the graft",
+      "It drains bile from the donor liver after implantation"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "The pancreatic duct opens at the ampulla in the duodenum. Joining a **duodenal cuff** to jejunum or bladder is much safer than sewing the duct itself. On the back table the duodenum is **shortened and stapled, and the staple lines are buried** with a suture to prevent leaks and bleeding."
+      }
+     ],
+     "why": [
+      "Islets respond to glucose directly. Gut hormones still come from the recipient's own bowel.",
+      "The recipient's duodenum is normal and stays where it is.",
+      "Correct.",
+      "The tail is fed by the splenic artery.",
+      "The donor liver goes to another patient, and the bile duct is tied."
+     ],
+     "objective": "Donor duodenum = conduit for exocrine juice.",
+     "ref": "Preparation for transplant, p. 1624"
+    },
+    {
+     "id": "90-6-3",
+     "stem": "",
+     "ask": "During preparation of a donor pancreas, the cut end of which vessel is simply ligated rather than used for anastomosis?",
+     "options": [
+      "Superior mesenteric artery",
+      "Inferior mesenteric vein",
+      "Portal vein",
+      "Donor common iliac artery",
+      "Splenic artery"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "The **inferior mesenteric vein** drained the donor's left colon and joins the splenic vein behind the pancreas. It has no use in the graft, and if left open it would **bleed on reperfusion**. Excess fat and omentum are removed for the same reason: careful back-table work prevents bleeding."
+      }
+     ],
+     "why": [
+      "Joined to the external iliac limb of the Y-graft: it feeds the head.",
+      "Correct.",
+      "Joined to the recipient's vena cava: it is the graft's outflow.",
+      "The stem of the Y-graft, joined to the recipient's artery.",
+      "Its proximal end is joined to the internal iliac limb of the Y-graft: it feeds the body and tail."
+     ],
+     "objective": "Tie off the IMV; keep SMA, splenic artery and portal vein.",
+     "ref": "Preparation for transplant, p. 1624"
+    },
+    {
+     "id": "90-6-4",
+     "stem": "",
+     "ask": "The surgeon has completed the arterial reconstruction on this donor pancreas. The forceps hold the end that will be joined to the recipient's artery. Which donor vessel is it?",
+     "options": [
+      "Internal iliac artery",
+      "External iliac artery",
+      "Common iliac artery",
+      "Splenic artery",
+      "Superior mesenteric artery"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "The Y-graft is the donor's iliac bifurcation turned to serve the pancreas. Its **stem, the common iliac artery**, is left free for a **single** anastomosis to the recipient."
+      },
+      {
+       "fig": "img/f90-1.png",
+       "cap": "Completed Y-graft. The forceps hold the donor common iliac artery."
+      }
+     ],
+     "why": [
+      "This limb has already been joined to the splenic artery.",
+      "This limb has already been joined to the superior mesenteric artery.",
+      "Correct.",
+      "Part of the graft itself, now fed by the internal iliac limb.",
+      "Part of the graft itself, now fed by the external iliac limb."
+     ],
+     "objective": "Y-graft stem = donor common iliac → recipient common iliac.",
+     "ref": "Preparation for transplant, p. 1624; Figure 90.1",
+     "img": "img/f90-1q.png",
+     "imgAlt": "Operative photograph of a prepared donor pancreas with metal forceps holding a vessel"
+    },
+    {
+     "id": "90-6-5",
+     "stem": "",
+     "ask": "In the usual arterial Y-graft, how are the donor vessels joined?",
+     "options": [
+      "External iliac to superior mesenteric artery, internal iliac to splenic artery",
+      "External iliac to splenic artery, internal iliac to superior mesenteric artery",
+      "Common iliac to superior mesenteric artery, external iliac to splenic artery",
+      "Internal iliac to hepatic artery, external iliac to splenic artery",
+      "External iliac to portal vein, internal iliac to superior mesenteric artery"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Two arteries feed the graft. The **SMA** supplies the head and duodenum through the inferior pancreaticoduodenal arteries, and the **splenic artery** supplies the body and tail. The gastroduodenal supply to the head is lost because the hepatic artery goes with the liver. The Y-graft feeds both: **E**xternal → SMA, **I**nternal → splenic."
+      },
+      {
+       "table": {
+        "head": [
+         "Limb of Y-graft",
+         "Joined to",
+         "Feeds"
+        ],
+        "rows": [
+         [
+          "External iliac",
+          "Superior mesenteric artery",
+          "Head and duodenum"
+         ],
+         [
+          "Internal iliac",
+          "Splenic artery",
+          "Body and tail"
+         ],
+         [
+          "Common iliac (stem)",
+          "Recipient's common iliac artery",
+          "Whole graft"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Correct.",
+      "The two limbs are reversed. The larger external iliac matches the larger superior mesenteric artery.",
+      "The common iliac is the stem and is kept for the recipient.",
+      "The hepatic artery goes with the liver to another recipient.",
+      "An artery is not joined to the portal vein here; the vein goes to the vena cava."
+     ],
+     "objective": "External iliac–SMA, internal iliac–splenic, common iliac–recipient.",
+     "ref": "Preparation for transplant, p. 1624; Figure 90.1"
+    },
+    {
+     "id": "90-6-6",
+     "stem": "",
+     "ask": "Why do most surgeons place the pancreas graft inside the peritoneal cavity rather than outside it?",
+     "options": [
+      "The graft can then be biopsied easily through the skin",
+      "The graft vein can then reach the portal circulation",
+      "Peritoneal macrophages lower the chance of rejection",
+      "Peritoneum absorbs the fluid from reperfusion pancreatitis",
+      "Bowel loops then keep the graft vessels from kinking"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "After reperfusion the gland weeps enzyme-rich fluid. The peritoneum has an **excellent capacity to contain and reabsorb** it. In an extraperitoneal pocket the same fluid collects, becomes infected and breaks down the wound. Both approaches are possible."
+      }
+     ],
+     "why": [
+      "An extraperitoneal organ, such as a kidney graft, is easier to biopsy.",
+      "In the usual technique the vein goes to the vena cava, reachable by either approach.",
+      "The peritoneum has no protective effect against rejection.",
+      "Correct.",
+      "Bowel does not support the graft, and mobile loops may even cause obstruction."
+     ],
+     "objective": "Pancreas goes intraperitoneal: the peritoneum mops up the pancreatitis fluid. (A kidney graft goes extraperitoneal.)",
+     "ref": "Transplantation procedure, p. 1624; Summary box 90.3"
+    },
+    {
+     "id": "90-6-7",
+     "stem": "",
+     "ask": "How does the orientation of the pancreas graft depend on its exocrine drainage?",
+     "options": [
+      "Enteric: head towards the pelvis; bladder: head towards the liver",
+      "Enteric: head towards the liver; bladder: head towards the pelvis",
+      "Enteric: head towards the liver; bladder: head towards the liver",
+      "Enteric: head towards the pelvis; bladder: head towards the pelvis",
+      "Enteric: head towards the spleen; bladder: head towards the liver"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Follow the **duodenum**. For enteric drainage it must reach the upper jejunum, so the **head points up** to the liver and the tail to the pelvis. For bladder drainage it must reach the bladder, so the **head points down** and the tail up."
+      },
+      {
+       "fig": "img/f90-3.png",
+       "cap": "(a) Bladder drainage, head down. (b) Enteric drainage, head up. (c) Roux-en-Y drainage."
+      }
+     ],
+     "why": [
+      "The two are reversed. The duodenum lies with the head, so the head must face the viscus to be joined.",
+      "Correct.",
+      "With the head up, the donor duodenum could not reach the bladder.",
+      "Correct for bladder drainage, but the upper jejunum is best reached with the head up.",
+      "The graft lies vertically in the right side of the abdomen, not transversely as a native gland does."
+     ],
+     "objective": "Head up for bowel, head down for bladder.",
+     "ref": "Transplantation procedure, p. 1624; Figure 90.3"
+    },
+    {
+     "id": "90-6-8",
+     "stem": "",
+     "ask": "To which recipient vessel is the graft portal vein usually anastomosed?",
+     "options": [
+      "Splenic vein",
+      "Recipient portal vein",
+      "Superior mesenteric vein",
+      "Left renal vein",
+      "Inferior vena cava"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "Through a **midline laparotomy** the retroperitoneum is opened and the **IVC and common iliac artery** are controlled. A **side-biting clamp partly occludes the IVC** (so venous return continues), and the graft portal vein is joined **end to side**."
+      }
+     ],
+     "why": [
+      "Lies behind the native pancreas, which is left undisturbed.",
+      "Would restore normal first pass through the liver, but it is not the usual site.",
+      "The site used for portal drainage in some centres; technically harder.",
+      "Used in some shunt operations, not here.",
+      "Correct."
+     ],
+     "objective": "Graft portal vein → IVC, end to side, under a side-biting clamp.",
+     "ref": "Transplantation procedure, p. 1624; Summary box 90.3",
+     "beyond": "Some centres join the graft vein to the superior mesenteric vein (\"portal drainage\"), which avoids high systemic insulin. Outcomes have been similar. In the bladder-drained drawing the vessels are shown on the external iliac artery and vein, another recognised site."
+    },
+    {
+     "id": "90-6-9",
+     "stem": "",
+     "ask": "Which recipient artery is most often used for inflow to the pancreas graft?",
+     "options": [
+      "Right common iliac artery",
+      "Infrarenal aorta",
+      "Right internal iliac artery",
+      "Left common iliac artery",
+      "Native splenic artery"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Whether one anastomosis is made with the Y-graft or two separate ones (SMA and splenic artery), the **right common iliac artery** is the usual site. On the right the IVC lies next to it, so both anastomoses are close together and the vein is not stretched."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Can be used when the iliacs are diseased, but clamping it affects both legs.",
+      "Used in some kidney transplants, end to end; smaller and deeper.",
+      "Usually left for the kidney graft side in a combined transplant.",
+      "Stays with the native pancreas and spleen, which are not touched."
+     ],
+     "objective": "Pancreas on the right: IVC and right common iliac artery. Kidney usually on the left.",
+     "ref": "Transplantation procedure, p. 1624",
+     "beyond": "The reason for choosing the right side (vena cava close by) is standard surgical teaching, not stated in the chapter."
+    },
+    {
+     "id": "90-6-10",
+     "stem": "",
+     "ask": "Which drug is given just before the recipient's iliac artery is clamped for a pancreas transplant?",
+     "options": [
+      "Protamine",
+      "Tranexamic acid",
+      "Adrenaline",
+      "Alteplase",
+      "Heparin"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "Stagnant blood below and above the clamp clots within minutes. **Heparin before clamping** protects the leg and the graft, whose slow circulation makes it prone to thrombosis."
+      }
+     ],
+     "why": [
+      "Reverses heparin, so it would do the opposite of what is needed.",
+      "Blocks clot breakdown, and thrombosis is the main threat to this graft.",
+      "A vasoconstrictor that would reduce flow to the graft.",
+      "Dissolves clot; it would cause bleeding from every suture line.",
+      "Correct."
+     ],
+     "objective": "Heparin first, then clamp the artery.",
+     "ref": "Transplantation procedure, p. 1624"
+    },
+    {
+     "id": "90-6-11",
+     "stem": "",
+     "ask": "Why is the duodenal anastomosis performed after the graft has been reperfused and bleeding controlled?",
+     "options": [
+      "Exocrine juice has to be seen flowing from the duct",
+      "The bowel stays closed until the abdomen is washed",
+      "The bowel heals only after glucose control returns",
+      "Once it is done, heparin is no longer safe to give",
+      "Once it is done, the graft is fixed and harder to reach"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "Bleeding on reperfusion can come from any surface, including the back of the gland. While the graft is held only by its vessels it can be **turned and inspected**. Fixing it to bowel or bladder makes that difficult. The order is: **vein → artery → reperfusion → haemostasis → duodenum**."
+      }
+     ],
+     "why": [
+      "Juice appears soon after reperfusion but is not what sets the order.",
+      "Limiting contamination is a benefit, but the stated reason is access to bleeding points.",
+      "Glucose control is the job of the islets and has no bearing on bowel healing.",
+      "Anticoagulation goes on after the operation, with the anastomosis in place.",
+      "Correct."
+     ],
+     "objective": "Vessels, reperfuse, stop the bleeding, and only then join the duodenum.",
+     "ref": "Transplantation procedure, p. 1624"
+    },
+    {
+     "id": "90-6-12",
+     "stem": "",
+     "ask": "In enteric drainage, how is the donor duodenum joined to the recipient's bowel?",
+     "options": [
+      "End to end to the terminal ileum in one layer",
+      "End to side to the native duodenum in one layer",
+      "Side to side to the sigmoid colon in two layers",
+      "End to side to the stomach in two layers",
+      "Side to side to the proximal jejunum in two layers"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "The **jejunum as close as convenient to the duodenojejunal flexure** is joined **side to side, in two layers**. The graft duodenum can reach it in three ways: through a **window in the colonic mesentery**, using a **Roux-en-Y** loop, or with the two pieces of bowel lying side by side **underneath the colon**."
+      }
+     ],
+     "why": [
+      "An end-to-end join would interrupt the recipient's bowel, and the ileum is not the site described.",
+      "A newer variation at some centres; a leak there is hard to control.",
+      "Joining the graft to colon would contaminate it with colonic bacteria.",
+      "Seldom done; gastric acid and gastropathy make it unattractive.",
+      "Correct."
+     ],
+     "objective": "Enteric drainage = donor duodenum to proximal jejunum, side to side, two layers.",
+     "ref": "Transplantation procedure, p. 1624; Figure 90.3"
+    },
+    {
+     "id": "90-6-13",
+     "stem": "",
+     "ask": "The donor duodenum has been joined to the segment of bowel marked 1. What is the main advantage of this arrangement if the graft later has to be removed?",
+     "options": [
+      "The graft vein can be left open for a second graft",
+      "The bowel can be separated without needing a stoma",
+      "The kidney graft can be taken out through the same incision",
+      "The bladder can be used for drainage without another operation",
+      "The exocrine juice can drain through the stomach"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "1 is a **Roux limb**: a blind-ending loop **outside the main flow of enteric contents**. If severe complications force graft pancreatectomy, the loop is simply stapled off. The recipient's bowel remains in continuity, so a **defunctioning stoma is avoided**."
+      },
+      {
+       "fig": "img/f90-3.png",
+       "cap": "(c) The donor duodenum joined to the Roux limb."
+      }
+     ],
+     "why": [
+      "The vein is closed at graft removal; the bowel arrangement does not affect it.",
+      "Correct.",
+      "The kidney is separate and is left in place if it works.",
+      "Changing the drainage always needs surgery.",
+      "The loop joins the jejunum downstream of the stomach."
+     ],
+     "objective": "Roux loop = easy escape: remove the graft, staple the limb, no stoma.",
+     "ref": "Transplantation procedure, p. 1624; Figure 90.3",
+     "img": "img/f90-3cq.png",
+     "imgAlt": "Drawing of a transplanted pancreas and kidney with a loop of recipient bowel marked 1"
+    },
+    {
+     "id": "90-6-14",
+     "stem": "",
+     "ask": "After a bladder-drained pancreas transplant, for how long (days) is the urinary catheter usually kept?",
+     "options": [
+      "1–2",
+      "3–5",
+      "7–10",
+      "21–28",
+      "42–56"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "The duodenum is joined to the bladder in **two layers**. The catheter keeps the bladder empty and at low pressure for **7–10 days**, which lowers the chance of an **anastomotic leak**. Neuropathic bladders in diabetes empty poorly, which makes this more important."
+      }
+     ],
+     "why": [
+      "Usual after routine abdominal surgery, when no bladder suture line needs protecting.",
+      "Closer to the time used after an uncomplicated kidney transplant.",
+      "Correct.",
+      "Longer than healing of a two-layer bladder closure requires; it adds infection risk.",
+      "The time scale used for a urethral injury or long bladder outlet obstruction."
+     ],
+     "objective": "Bladder drainage: catheter for 7–10 days.",
+     "ref": "Transplantation procedure, p. 1624",
+     "fixedOrder": true
+    },
+    {
+     "id": "90-6-15",
+     "stem": "",
+     "ask": "When is planned conversion from bladder to enteric drainage usually carried out?",
+     "options": [
+      "At about 1 year after the transplant",
+      "At about 6 weeks after the transplant",
+      "At about 5 years after the transplant",
+      "During the same admission as the transplant",
+      "Only at the time of a repeat transplant"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Conversion is done to **remove the complications of bladder drainage** (acidosis, dehydration, cystitis, infections). It is usually **delayed until 1 year**, when rejection risk has fallen, urinary amylase is no longer needed as a monitor and the tissues have settled. It can be done **sooner if indicated**."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Adhesions and pancreatitis are at their height. Early conversion is only for pressing complications.",
+      "Few patients tolerate acidosis and cystitis for so long.",
+      "The tissues are inflamed and the patient heavily immunosuppressed: the worst time for new bowel surgery.",
+      "The purpose is to relieve symptoms while keeping a **working** graft."
+     ],
+     "objective": "Enteric conversion: usually at 1 year, earlier if complications force it.",
+     "ref": "Enteric conversion, p. 1624",
+     "beyond": "The reasons for waiting (rejection risk and loss of urinary amylase monitoring) are standard teaching beyond the chapter."
+    },
+    {
+     "id": "90-6-16",
+     "stem": "",
+     "ask": "What does enteric conversion of a bladder-drained pancreas involve?",
+     "options": [
+      "Moving the graft duct from the bladder to a pancreatic stent",
+      "Moving the graft portal vein from the vena cava to the portal vein",
+      "Moving the graft duodenum from small bowel to the bladder",
+      "Moving the graft duodenum from the bladder to small bowel",
+      "Moving the graft arteries from the iliac vessels to the aorta"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "Steps: **lower midline laparotomy → fill the bladder** to show the graft duodenum → **detach it and close the bladder in two layers** → open an adjacent loop of small bowel **longitudinally on its antimesenteric border** → join it to the duodenum in **two layers** → leave drains and a catheter. The blood supply is not disturbed."
+      }
+     ],
+     "why": [
+      "The duct stays with its duodenum; the whole cuff is moved.",
+      "This changes venous drainage, not exocrine drainage.",
+      "This is the reverse operation and is not done.",
+      "Correct.",
+      "The vessels are left alone, which keeps the operation relatively safe."
+     ],
+     "objective": "Enteric conversion moves the plumbing (duodenum), not the vessels.",
+     "ref": "Enteric conversion, p. 1624"
+    },
+    {
+     "id": "90-6-17",
+     "stem": "",
+     "ask": "After enteric conversion, for how long (days) is the urinary catheter usually kept?",
+     "options": [
+      "2",
+      "5",
+      "7",
+      "14",
+      "28"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "The defect in the bladder is large and its wall is inflamed, so the catheter stays for **14 days**, longer than the 7–10 days after the first operation. Drains are placed next to both suture lines."
+      }
+     ],
+     "why": [
+      "Far too short for a sutured hole in the bladder.",
+      "Too short for a bladder closed after a year of exposure to enzymes.",
+      "The lower end of the time used after the **original** bladder-drained transplant.",
+      "Correct.",
+      "Unnecessarily long, with a high infection risk in an immunosuppressed patient."
+     ],
+     "objective": "Catheter: 7–10 days after bladder drainage, 14 days after conversion.",
+     "ref": "Enteric conversion, p. 1624",
+     "fixedOrder": true
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "Early postoperative care and anticoagulation",
+   "pages": "1626",
+   "pdf": "6-6",
+   "starts": "POSTOPERATIVE MANAGEMENT",
+   "questions": [
+    {
+     "id": "90-7-1",
+     "stem": "",
+     "ask": "Why do all pancreas transplant recipients receive anticoagulation in the early postoperative period?",
+     "options": [
+      "To prevent thrombosis of the graft vessels",
+      "To prevent clot forming on the bowel suture lines",
+      "To prevent small vessel damage caused by tacrolimus",
+      "To prevent coronary events in diabetic patients",
+      "To prevent retinal vein occlusion after sudden normoglycaemia"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "The pancreas is a **low-flow organ**: once the spleen is gone, far less blood runs through the splenic vessels, and reperfusion swelling slows it more. **Graft thrombosis** is the main early threat, so **every** patient is anticoagulated. The exact protocol matters less than the balance: too little → thrombosis, too much → **bleeding and return to theatre**."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Clot at a suture line is part of healing. Anticoagulants raise the risk of bleeding from it.",
+      "This is a drug effect treated by lowering or changing the drug.",
+      "Coronary disease is treated before listing. Aspirin and statins are used for long-term protection.",
+      "The eyes are endangered by anticoagulation, which can cause retinal haemorrhage."
+     ],
+     "objective": "Low flow + swollen graft = clot; anticoagulate everyone.",
+     "ref": "Anticoagulation, p. 1626"
+    },
+    {
+     "id": "90-7-2",
+     "stem": "",
+     "ask": "Besides unfractionated heparin and dextran, which intravenous agent is used to prevent early pancreas graft thrombosis?",
+     "options": [
+      "Vitamin K",
+      "Tranexamic acid",
+      "Protamine sulphate",
+      "Desmopressin",
+      "Epoprostenol"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "**Epoprostenol** is prostacyclin: it **inhibits platelets and dilates vessels**. Options in use are **unfractionated heparin, dextran or epoprostenol**. Short-acting intravenous drugs are preferred because they can be stopped quickly if the patient bleeds."
+      }
+     ],
+     "why": [
+      "Needed to make factors II, VII, IX and X; it reverses warfarin.",
+      "Stops clot breakdown and would favour thrombosis.",
+      "Neutralises heparin when bleeding occurs.",
+      "Releases von Willebrand factor and improves platelet function in uraemia, which favours clotting.",
+      "Correct."
+     ],
+     "objective": "Early graft protection: heparin, dextran or epoprostenol by infusion.",
+     "ref": "Anticoagulation, p. 1626"
+    },
+    {
+     "id": "90-7-3",
+     "stem": "",
+     "ask": "What is the main advantage of thromboelastography over the prothrombin time after pancreas transplantation?",
+     "options": [
+      "Immediate bedside result covering clotting factors and platelets",
+      "Immediate bedside result limited to the extrinsic pathway",
+      "Laboratory result measuring the exact heparin concentration",
+      "Laboratory result measuring fibrin breakdown products alone",
+      "Immediate bedside result limited to platelet number"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "**TEG** is a **real-time bedside test** of whole blood. It follows a clot as it starts, strengthens and dissolves, so it **includes the entire clotting cascade and platelet function**. It gives a numerical value for overall coagulation, so the heparin rate can be changed at once."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "The extrinsic pathway is what the **prothrombin time** tests.",
+      "That is the anti-factor Xa assay.",
+      "That is the D-dimer. It is raised after any major operation.",
+      "A blood count gives the number. Thromboelastography shows platelet **function** within a whole clot."
+     ],
+     "objective": "TEG = whole clot, at the bedside, now.",
+     "ref": "Anticoagulation, p. 1626",
+     "beyond": "The chapter pairs heparin monitoring with the **prothrombin time (PT)**. Standard practice monitors unfractionated heparin with the **APTT or anti-Xa level**; PT/INR is for warfarin. In any other exam question, heparin = APTT."
+    },
+    {
+     "id": "90-7-4",
+     "stem": "",
+     "ask": "What is the metabolic effect of joining the vessel marked 1 to the recipient's vein as shown?",
+     "options": [
+      "Low insulin levels in the systemic circulation",
+      "High insulin levels in the hepatic portal circulation",
+      "High glucagon levels with fasting ketosis",
+      "Low insulin levels in both circulations",
+      "High insulin levels in the systemic circulation"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "1 is the **donor portal vein**, draining into the **inferior vena cava**. In normal physiology insulin travels in the portal vein to the liver, which removes about half on **first pass**. Here insulin goes **straight into the systemic circulation**, so peripheral levels are high."
+      },
+      {
+       "fig": "img/f90-3.png",
+       "cap": "(b) Donor portal vein joined to the inferior vena cava."
+      }
+     ],
+     "why": [
+      "The opposite: insulin reaches the systemic circulation before the liver can remove any.",
+      "This is normal physiology, or the result of joining the graft vein to the superior mesenteric vein.",
+      "Graft islets release glucagon normally; ketosis needs lack of insulin.",
+      "Total insulin output is not reduced by the site of drainage.",
+      "Correct."
+     ],
+     "objective": "Graft vein to IVC → no first pass → systemic hyperinsulinaemia.",
+     "ref": "Anticoagulation, p. 1626; Figure 90.3",
+     "img": "img/f90-3bq.png",
+     "imgAlt": "Drawing of a transplanted pancreas and kidney with one graft vessel marked 1"
+    },
+    {
+     "id": "90-7-5",
+     "stem": "Ten hours after a combined pancreas–kidney transplant, a 35-year-old woman in the high-dependency unit has a blood glucose of 3.4 mmol/L. No insulin has been given since surgery. She is stable and passing urine well.",
+     "ask": "What is the most appropriate management?",
+     "options": [
+      "Arterial phase CT of the abdomen",
+      "High-dose methylprednisolone",
+      "Subcutaneous octreotide",
+      "Intravenous glucose infusion",
+      "Emergency exploration of the graft"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "The graft is working and pours insulin into the systemic circulation without hepatic first pass, so glucose falls. **Intravenous glucose** maintains the level. Patients stay in **high-dependency or intensive care for 24–48 hours** with close glucose monitoring for exactly this reason."
+      }
+     ],
+     "why": [
+      "Used when glucose **rises**, which suggests graft thrombosis.",
+      "Treats acute rejection. Rejection does not cause low glucose.",
+      "Lowers insulin release, but it also reduces splanchnic flow. A short, expected phase needs only glucose.",
+      "Correct.",
+      "A graft that lowers glucose is working. Exploration is for bleeding, leak or thrombosis."
+     ],
+     "objective": "Low glucose early after pancreas transplant = working graft → give intravenous glucose.",
+     "ref": "Anticoagulation, p. 1626"
+    },
+    {
+     "id": "90-7-6",
+     "stem": "",
+     "ask": "Within what time does the early hyperinsulinaemia after pancreas transplantation usually settle?",
+     "options": [
+      "6 hours",
+      "48 hours",
+      "2 weeks",
+      "3 months",
+      "1 year"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "The graft and the recipient adjust **within 48 hours**, matching the 24–48 hours of high-dependency care. Need for glucose beyond this should prompt a look for another cause."
+      }
+     ],
+     "why": [
+      "The patient is hardly out of theatre; adaptation takes longer.",
+      "Correct.",
+      "By then the patient is usually out of high-dependency care and eating normally.",
+      "The time scale of falling rejection risk, not of glucose adaptation.",
+      "The usual time for elective enteric conversion."
+     ],
+     "objective": "Early glucose support is needed for up to 48 hours.",
+     "ref": "Anticoagulation, p. 1626",
+     "fixedOrder": true,
+     "beyond": "Fasting insulin stays somewhat above normal for life with systemic drainage, but glucose is normal."
+    },
+    {
+     "id": "90-7-7",
+     "stem": "",
+     "ask": "After pancreas transplantation, blood glucose above which level (mmol/L) usually prompts urgent imaging of the graft?",
+     "options": [
+      "4",
+      "5.5",
+      "8",
+      "11.1",
+      "15"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "A working graft keeps glucose normal without insulin. A rise **above 8 mmol/L** in the early days means thrombosis until shown otherwise, because the graft may still be saved only if clot is found while partial."
+      }
+     ],
+     "why": [
+      "The lower limit of normal. Values below it are treated with glucose.",
+      "Normal fasting glucose.",
+      "Correct.",
+      "The random level used to **diagnose** diabetes. Waiting for it loses hours.",
+      "Seen when most of the graft is already dead."
+     ],
+     "objective": "Glucose > 8 mmol/L after pancreas transplant → image the vessels.",
+     "ref": "Anticoagulation, p. 1626",
+     "fixedOrder": true
+    },
+    {
+     "id": "90-7-8",
+     "stem": "On the second day after a pancreas transplant, a 40-year-old man's blood glucose climbs from 5.6 to 10.2 mmol/L over 4 hours. He has mild pain over the graft. Blood pressure and urine output are normal.",
+     "ask": "What is the most appropriate next investigation?",
+     "options": [
+      "Oral glucose tolerance test",
+      "Kidney graft biopsy",
+      "CT with arterial phase contrast",
+      "Abdominal radiograph",
+      "Glycated haemoglobin level"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "A sudden rise in glucose in the first days suggests **graft thrombosis**. **Cross-sectional imaging with arterial phase contrast** shows whether the arteries fill and the gland enhances; venous clot is seen as well. Delay costs the graft."
+      }
+     ],
+     "why": [
+      "Tests long-term graft function in stable patients.",
+      "Looks for rejection when creatinine rises. Rejection is unlikely on day 2.",
+      "Correct.",
+      "Shows gas patterns, not blood flow.",
+      "Reflects the past 2–3 months, so it cannot show a change over hours."
+     ],
+     "objective": "Early rise in glucose → arterial phase CT for thrombosis.",
+     "ref": "Anticoagulation, p. 1626",
+     "beyond": "Some centres start with a bedside duplex ultrasound because it is quick, but bowel gas often hides the pancreas graft."
+    },
+    {
+     "id": "90-7-9",
+     "stem": "CT on the third day after a pancreas transplant shows a small thrombus confined to the distal ligated end of the graft superior mesenteric artery. The rest of the vessels fill well, and glucose is 5.8 mmol/L.",
+     "ask": "How should this be interpreted?",
+     "options": [
+      "Early thrombosis needing thrombectomy",
+      "An expected stump clot needing no change in treatment",
+      "Early thrombosis needing full anticoagulation",
+      "A sign of acute rejection needing steroids",
+      "A pseudoaneurysm needing a stent"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "The donor SMA continues beyond its pancreatic branches to a **ligated blind end**. Blood stagnates there and clots, so a **small volume of thrombus in the stump is normal**. The routine anticoagulation continues."
+      }
+     ],
+     "why": [
+      "Surgery is limited to **complete** thrombosis of the arterial inflow or portal vein.",
+      "Correct.",
+      "This is right once clot **propagates** out of the stump into the working artery.",
+      "Rejection shows as swelling and inflammation around the graft, not clot in a tied stump.",
+      "A pseudoaneurysm fills with contrast outside the vessel wall; a thrombus does not fill."
+     ],
+     "objective": "Clot in the tied SMA stump = normal; clot that spreads = treat.",
+     "ref": "Anticoagulation, p. 1626"
+    },
+    {
+     "id": "90-7-10",
+     "stem": "CT 4 days after a pancreas transplant shows a non-occlusive thrombus in the splenic vessels extending towards the graft portal vein, which is still patent. The whole gland enhances. Glucose is 8.6 mmol/L.",
+     "ask": "What is the most appropriate treatment?",
+     "options": [
+      "Continued observation with repeat CT in a week",
+      "Full therapeutic anticoagulation",
+      "Graft pancreatectomy",
+      "Surgical thrombectomy",
+      "Systemic thrombolysis"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Thrombus **propagating into the SMA, or any splenic artery or portal vein thrombus**, needs **full anticoagulation** as long as flow remains. The aim is to stop extension while the gland is alive."
+      },
+      {
+       "table": {
+        "head": [
+         "Finding",
+         "Action"
+        ],
+        "rows": [
+         [
+          "Small clot in the ligated SMA stump",
+          "None: normal"
+         ],
+         [
+          "Clot spreading into SMA, or in splenic artery or portal vein, partial",
+          "**Full anticoagulation**"
+         ],
+         [
+          "**Complete** occlusion of arterial inflow or portal vein",
+          "Surgery; usually ends in graft pancreatectomy"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Observation suits only a small clot in the ligated SMA stump.",
+      "Correct.",
+      "The gland is still perfused and can be saved.",
+      "Kept for complete occlusion, and even then it usually fails.",
+      "Four days after major surgery this would cause dangerous bleeding."
+     ],
+     "objective": "Partial thrombosis → full anticoagulation, not surgery.",
+     "ref": "Anticoagulation, p. 1626"
+    },
+    {
+     "id": "90-7-11",
+     "stem": "",
+     "ask": "Which finding is an indication for surgery in pancreas graft thrombosis?",
+     "options": [
+      "Thrombus limited to the ligated mesenteric artery stump",
+      "Partial thrombus in the graft splenic artery",
+      "Partial thrombus in the graft portal vein",
+      "Complete occlusion of the graft portal vein",
+      "Blood glucose above 8 mmol/L with patent vessels"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "Surgery is limited to **complete thrombosis of the arterial inflow or the portal vein**. A gland with no inflow or outflow is infarcting; left in place it causes sepsis and bleeding."
+      }
+     ],
+     "why": [
+      "Normal after this operation.",
+      "Full anticoagulation is given while flow persists.",
+      "Same: anticoagulate and watch closely.",
+      "Correct.",
+      "Glucose prompts imaging. If vessels are patent, look for pancreatitis or other causes."
+     ],
+     "objective": "Operate only when the inflow or outflow is completely blocked.",
+     "ref": "Anticoagulation, p. 1626"
+    },
+    {
+     "id": "90-7-12",
+     "stem": "",
+     "ask": "What is the usual result of surgical thrombectomy for complete thrombosis of a pancreas graft?",
+     "options": [
+      "Failure, with removal of the graft",
+      "Recovery of endocrine but not exocrine function",
+      "Recovery of exocrine but not endocrine function",
+      "Full recovery once anticoagulation is resumed",
+      "Failure, with loss of the kidney graft as well"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "By the time occlusion is complete, the small vessels are clotted as well and the pancreas, highly sensitive to ischaemia, has infarcted. **Thrombectomy usually fails, and graft pancreatectomy follows**. The patient returns to insulin."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Both cell types share one circulation and die together.",
+      "Islets take a large share of blood flow and do not outlast the acini.",
+      "The reason to detect partial clot early is that late salvage rarely works.",
+      "The kidney is on the other side with its own vessels and is usually unaffected."
+     ],
+     "objective": "Complete graft thrombosis usually means graft pancreatectomy.",
+     "ref": "Anticoagulation, p. 1626"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "title": "Complications",
+   "pages": "1626–1627",
+   "pdf": "6-7",
+   "starts": "Complications",
+   "questions": [
+    {
+     "id": "90-8-1",
+     "stem": "",
+     "ask": "About what proportion of pancreas transplant recipients need further surgery in the early postoperative period?",
+     "options": [
+      "1 in 100",
+      "1 in 20",
+      "1 in 3",
+      "2 in 3",
+      "9 in 10"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "**Up to one in three** return to theatre. These patients have long-standing diabetes with poor vessels and healing, are anticoagulated and immunosuppressed, and carry a gland that leaks enzymes. Bleeding at reperfusion may already need **transfusion and inotropes** during the operation. Every candidate must hear this figure before consenting."
+      }
+     ],
+     "why": [
+      "Lower than the rate after most simple abdominal operations in fit people.",
+      "Closer to reoperation after a kidney transplant alone.",
+      "Correct.",
+      "Too high: most recipients recover without returning to theatre.",
+      "At this rate the operation would not be offered."
+     ],
+     "objective": "One in three pancreas recipients goes back to theatre.",
+     "ref": "Complications, p. 1626",
+     "fixedOrder": true
+    },
+    {
+     "id": "90-8-2",
+     "stem": "",
+     "ask": "Which two problems most often take a pancreas transplant recipient back to theatre early on?",
+     "options": [
+      "Acute rejection and cytomegalovirus infection",
+      "Paralytic ileus and gastric stasis",
+      "Bladder stones and urethral stricture",
+      "Wound hernia and adhesive obstruction",
+      "Bleeding and reperfusion pancreatitis"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "**Bleeding** follows from anticoagulation and a raw, vascular gland. **Reperfusion pancreatitis** produces enzyme-rich fluid and necrosis that need drainage or washout."
+      }
+     ],
+     "why": [
+      "Both are treated with drugs and usually appear after the first weeks.",
+      "Common, but managed with nasogastric drainage and nutrition.",
+      "Late problems of bladder drainage.",
+      "General late results of laparotomy, months to years later.",
+      "Correct."
+     ],
+     "objective": "Early return to theatre: think bleeding or graft pancreatitis.",
+     "ref": "Complications, p. 1626"
+    },
+    {
+     "id": "90-8-3",
+     "stem": "",
+     "ask": "What is the underlying cause of early graft pancreatitis after pancreas transplantation?",
+     "options": [
+      "Reaction to calcineurin inhibitors in the first hours",
+      "Obstruction of the graft duct by a gallstone",
+      "Ischaemia followed by the return of oxygenated blood",
+      "Attack by recipient T cells on the acinar tissue",
+      "Infection carried from the donor duodenum"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "It is a form of **ischaemia–reperfusion injury**. Cold and warm ischaemia deplete ATP; when oxygen returns, free radicals and neutrophils injure the endothelium and acinar cells, which release enzymes. The result is an **amylase-rich transudate** around the graft and in the abdomen."
+      }
+     ],
+     "why": [
+      "These drugs damage kidneys and nerves; drug-induced pancreatitis is not the usual cause here.",
+      "No gallbladder or bile flow is connected to the graft.",
+      "Correct.",
+      "This is cellular rejection, which takes days to weeks.",
+      "May infect a collection later, but does not start the pancreatitis."
+     ],
+     "objective": "Reperfusion pancreatitis = ischaemia–reperfusion injury with amylase-rich fluid.",
+     "ref": "Complications, p. 1626"
+    },
+    {
+     "id": "90-8-4",
+     "stem": "Six days after a pancreas transplant, a 42-year-old man has persistent fever, tachycardia and a rising C-reactive protein. CT shows patent graft vessels, an enhancing gland, and fluid with necrotic tissue around it. Drain fluid is rich in amylase.",
+     "ask": "What is the most appropriate management?",
+     "options": [
+      "Prolonged antibiotics with a further CT in 2 weeks",
+      "High-dose steroids for acute rejection",
+      "Full anticoagulation for graft thrombosis",
+      "Immediate removal of the pancreas graft",
+      "Return to theatre for washout and debridement"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "Reperfusion pancreatitis with an **ongoing inflammatory state** calls for a **low threshold to return to theatre** for **washout and debridement of peripancreatic necrosis**. Simple collections may settle with drainage. Immunosuppression hides signs, so waiting is dangerous."
+      }
+     ],
+     "why": [
+      "Antibiotics alone do not clear dead tissue and enzymes in an immunosuppressed patient.",
+      "Would worsen sepsis and healing. The picture is of graft pancreatitis.",
+      "The vessels are patent.",
+      "The gland is perfused and can be saved. Removal is for complete thrombosis, uncontrolled sepsis or leak.",
+      "Correct."
+     ],
+     "objective": "Graft pancreatitis + persisting inflammation → wash out early.",
+     "ref": "Complications, p. 1626",
+     "beyond": "This is the reverse of native necrotising pancreatitis, where intervention is delayed for about 4 weeks if possible and starts with a drain (step-up approach)."
+    },
+    {
+     "id": "90-8-5",
+     "stem": "",
+     "ask": "Which early complication is most likely to cause sudden loss of an otherwise well-functioning pancreas graft?",
+     "options": [
+      "Paralytic ileus",
+      "Vascular thrombosis",
+      "Bladder stones",
+      "Chemical cystitis",
+      "Bicarbonate loss"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "**Thrombosis affects up to 8%** of recipients. It causes **early graft loss or β-cell dysfunction** (a graft that survives but works poorly). Glucose rises within hours. Before modern preservation solution the rate was up to 25%."
+      }
+     ],
+     "why": [
+      "Common and self-limiting; it does not harm the graft.",
+      "Correct.",
+      "Appear late, in proportion to the time since transplantation.",
+      "Troublesome, but the graft itself keeps working.",
+      "Causes acidosis and dehydration, and the kidneys suffer more than the pancreas."
+     ],
+     "objective": "Sudden early graft loss = thrombosis until proven otherwise.",
+     "ref": "Complications, p. 1626"
+    },
+    {
+     "id": "90-8-6",
+     "stem": "",
+     "ask": "Which anastomosis is the usual source of an anastomotic leak after pancreas transplantation?",
+     "options": [
+      "Portal vein to inferior vena cava",
+      "Donor duodenum to recipient bowel or bladder",
+      "Iliac Y-graft to common iliac artery",
+      "Transplant ureter to recipient bladder",
+      "Splenic artery to internal iliac artery"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "The donor duodenum has been through ischaemia, carries activated enzymes and is sewn into an immunosuppressed diabetic patient. **Leaks from the duodenum are rare but difficult to manage.** An enteric leak soils the peritoneum with bowel content; a bladder leak releases urine and enzymes."
+      }
+     ],
+     "why": [
+      "Failure here causes bleeding or thrombosis, not a leak of enteric contents.",
+      "Correct.",
+      "Failure here causes haemorrhage or, later, a pseudoaneurysm.",
+      "Belongs to the kidney graft; it causes a urine leak.",
+      "A back-table vascular join; it bleeds rather than leaks."
+     ],
+     "objective": "Leak after pancreas transplant → look at the donor duodenum.",
+     "ref": "Complications, p. 1626"
+    },
+    {
+     "id": "90-8-7",
+     "stem": "",
+     "ask": "How may a leak from the donor duodenum be controlled while trying to preserve the graft?",
+     "options": [
+      "Stent in the graft splenic artery",
+      "Higher doses of immunosuppression",
+      "Foley catheter placed inside the bowel",
+      "Long-term bicarbonate by mouth",
+      "T-tube placed in the recipient's bile duct"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "The leak can be turned into a controlled fistula by **direct drainage, for example a Foley catheter within the duodenum**. If this fails, **surgical revision** or, in extreme cases, **graft pancreatectomy** is needed."
+      }
+     ],
+     "why": [
+      "Treats a pseudoaneurysm, not a hole in bowel.",
+      "Impairs healing and worsens sepsis. Doses are often reduced.",
+      "Correct.",
+      "Replaces losses after bladder drainage and does nothing for a leak.",
+      "The recipient's biliary system is not connected to the graft."
+     ],
+     "objective": "Duodenal leak: drain it (Foley) → revise → remove the graft as the last resort.",
+     "ref": "Complications, p. 1626"
+    },
+    {
+     "id": "90-8-8",
+     "stem": "",
+     "ask": "Which metabolic disturbance is most likely with the arrangement shown?",
+     "options": [
+      "Metabolic alkalosis with dehydration",
+      "Metabolic acidosis with fluid overload",
+      "Respiratory acidosis with dehydration",
+      "Metabolic acidosis with dehydration",
+      "Metabolic alkalosis with fluid overload"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "The donor duodenum opens into the **bladder**, so alkaline pancreatic juice is passed in the urine. Loss of **sodium bicarbonate and water** gives **acidosis, electrolyte disturbance and extracellular volume depletion**. Patients need high-dose oral bicarbonate and fluids."
+      },
+      {
+       "fig": "img/f90-3.png",
+       "cap": "(a) Bladder drainage of the pancreas graft."
+      }
+     ],
+     "why": [
+      "This follows loss of gastric **acid**, as in vomiting or pyloric stenosis.",
+      "The pancreas graft makes the patient **lose** fluid.",
+      "This follows underventilation, as in opioid excess.",
+      "Correct.",
+      "Seen with mineralocorticoid excess."
+     ],
+     "objective": "Pancreatic juice in the urine = bicarbonate and water lost = acidosis + dehydration.",
+     "ref": "Complications, p. 1626; Table 90.1; Figure 90.3",
+     "img": "img/f90-3aq.png",
+     "imgAlt": "Drawing of a transplanted pancreas and kidney with their vessels and drainage",
+     "beyond": "It is a **normal anion gap** (hyperchloraemic) acidosis, the same type as in diarrhoea or a pancreatic fistula."
+    },
+    {
+     "id": "90-8-9",
+     "stem": "Three months after a bladder-drained pancreas transplant, a 38-year-old woman has burning on passing urine, frequency and pink urine. Two urine cultures are sterile. Temperature, creatinine and glucose are normal.",
+     "ask": "What is the most likely cause?",
+     "options": [
+      "Pancreatic enzymes in the bladder",
+      "Acute rejection of the pancreas",
+      "Cytomegalovirus infection of the bladder",
+      "Bacterial infection of the lower urinary tract",
+      "Bicarbonate crystals forming in the bladder"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Enzymes released into the bladder digest the urothelium: **chemical cystitis**, sometimes with bleeding, or urethritis. Together with **recurrent urinary infection** and the burden of bicarbonate tablets, it is one reason patients ask for enteric conversion."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Would lower urinary amylase and may cause graft pain, not cystitis.",
+      "Usually causes fever, low white cells and gut disease.",
+      "Common in these patients, but two sterile cultures make it unlikely.",
+      "Alkaline urine favours stones in the long term, but the enzymes cause this early sterile inflammation."
+     ],
+     "objective": "Sterile cystitis in a bladder-drained graft = enzyme injury.",
+     "ref": "Complications, p. 1626; Table 90.1"
+    },
+    {
+     "id": "90-8-10",
+     "stem": "Eight months after a bladder-drained pancreas and kidney transplant, a 45-year-old man is admitted for the fourth time with acidosis and dehydration despite high-dose oral bicarbonate. Creatinine rises with each episode and then recovers. The pancreas works well.",
+     "ask": "What is the best definitive treatment?",
+     "options": [
+      "Move the graft duodenum to small bowel",
+      "Double the dose of oral bicarbonate",
+      "Remove the pancreas graft",
+      "Leave a long-term urinary catheter",
+      "Change tacrolimus to ciclosporin"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "**Enteric conversion** sends the juice back to the bowel, where bicarbonate and water are absorbed again. **Up to 50%** of bladder-drained patients need it **within the first year**, usually after repeated admissions for acidosis, and it lowers the risk of **acute kidney injury**. Patients may also choose it for cystitis, infections or the tablet burden."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "He is already failing high-dose treatment; tablets do not replace the lost water.",
+      "The graft works well. Only its drainage is at fault.",
+      "Helps reflux pancreatitis and leaks. The bicarbonate would still be lost.",
+      "Both are calcineurin inhibitors, and neither causes this acidosis."
+     ],
+     "objective": "Repeated acidosis after bladder drainage → enteric conversion to protect the kidney.",
+     "ref": "Complications, p. 1626; Enteric conversion, p. 1624"
+    },
+    {
+     "id": "90-8-11",
+     "stem": "",
+     "ask": "Which infection is linked to late pseudoaneurysm of the vessels of a pancreas graft?",
+     "options": [
+      "Cytomegalovirus",
+      "Fungal infection",
+      "BK polyomavirus",
+      "Epstein–Barr virus",
+      "Pneumocystis infection"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "A **pseudoaneurysm** may arise from **fungal infection** (usually Candida from the donor duodenum) eroding the arterial wall, or from the **vascular anastomosis** itself. It may rupture with massive bleeding into the gut or abdomen."
+      }
+     ],
+     "why": [
+      "Causes fever, colitis, pneumonitis and hepatitis in transplant recipients.",
+      "Correct.",
+      "Causes nephropathy in kidney grafts.",
+      "Linked to post-transplant lymphoproliferative disease.",
+      "Causes pneumonia, prevented with co-trimoxazole."
+     ],
+     "objective": "Late pseudoaneurysm after pancreas transplant: think fungus or a failing suture line.",
+     "ref": "Complications, p. 1626",
+     "beyond": "A small \"herald\" gastrointestinal bleed in an enteric-drained graft needs urgent CT angiography. Treatment is a covered stent or surgery."
+    },
+    {
+     "id": "90-8-12",
+     "stem": "",
+     "ask": "Which precaution at the time of pancreas transplantation helps to prevent a later mycotic pseudoaneurysm?",
+     "options": [
+      "Culturing the preservation fluid",
+      "Giving the preservation fluid through the graft artery",
+      "Testing the recipient's urine for fungi",
+      "Placing the graft outside the peritoneum",
+      "Measuring amylase in the preservation fluid"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "The graft travels with its duodenum in a bag of fluid that easily becomes contaminated. **Culture the preservation fluid at transplantation and treat any organism grown**, before it can invade the arterial suture line."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "A further flush is avoided because it damages the endothelium.",
+      "The organism comes mainly from the donor duodenum and the fluid round the graft.",
+      "Would trap infected fluid round the vessels.",
+      "Reflects injury to the gland, not infection."
+     ],
+     "objective": "Culture the bag fluid; treat what grows.",
+     "ref": "Complications, p. 1626"
+    },
+    {
+     "id": "90-8-13",
+     "stem": "Three months after a pancreas–kidney transplant, a 36-year-old woman has fever, malaise, watery diarrhoea and a white cell count of 2.4 × 10⁹/L. Her donor was seropositive for a common herpesvirus, and she was seronegative. She recently stopped her antiviral prophylaxis.",
+     "ask": "Which organism is most likely?",
+     "options": [
+      "Candida albicans",
+      "Pneumocystis jirovecii",
+      "Clostridioides difficile",
+      "Cytomegalovirus",
+      "Epstein–Barr virus"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "**CMV** and **candida** are the typical infections after pancreas transplantation. Fever, **leucopenia** and diarrhoea in a seronegative recipient of a seropositive organ, soon after stopping prophylaxis, is CMV disease."
+      }
+     ],
+     "why": [
+      "Causes oral thrush, urinary infection and infected collections, usually early after surgery.",
+      "Causes dry cough and breathlessness with low oxygen.",
+      "Causes diarrhoea after antibiotics, with a **high** white cell count.",
+      "Correct.",
+      "Also a herpesvirus, but it presents with lymph node masses and lymphoproliferative disease."
+     ],
+     "objective": "Transplant + fever + low white cells + diarrhoea = CMV.",
+     "ref": "Table 90.1, p. 1627",
+     "beyond": "Diagnose by CMV PCR. Prevent with valganciclovir (usually 3–6 months for a high-risk mismatch) and treat with intravenous ganciclovir or oral valganciclovir. T-cell-depleting induction raises the risk."
+    },
+    {
+     "id": "90-8-14",
+     "stem": "Four hours after a pancreas transplant, a 50-year-old man with long-standing diabetes has a cold, pale and painful right leg with no palpable pulses. The left leg is warm. Blood glucose is normal.",
+     "ask": "What is the most likely cause?",
+     "options": [
+      "Diabetic sensory neuropathy",
+      "Deep vein thrombosis of the right leg",
+      "Compression of the right femoral nerve",
+      "Impaired flow at the right common iliac artery",
+      "Low cardiac output after major surgery"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "The graft artery is sewn to the **right common iliac artery**, which has been clamped and opened in a patient who often has arterial disease. Dissection, clot or narrowing gives **acute limb ischaemia**, a recognised complication. It needs urgent vascular exploration."
+      }
+     ],
+     "why": [
+      "Causes chronic numbness in both feet, with warm skin.",
+      "Causes a swollen, warm leg with pulses present.",
+      "Causes weak knee extension and numbness, not loss of pulses.",
+      "Correct.",
+      "Would affect both legs and the urine output."
+     ],
+     "objective": "Cold leg on the side of the graft = iliac artery problem at the anastomosis.",
+     "ref": "Table 90.1, p. 1627; Transplantation procedure, p. 1624"
+    },
+    {
+     "id": "90-8-15",
+     "stem": "",
+     "ask": "Which complication is characteristically linked to enteric rather than bladder drainage of a pancreas graft?",
+     "options": [
+      "Recurrent urinary tract infection",
+      "Loss of sodium bicarbonate and acidosis",
+      "Urethral stricture and epididymitis",
+      "Reflux pancreatitis with a full bladder",
+      "Worse gastropathy and malnutrition"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "Enteric drainage adds a bowel anastomosis, so its special risks are **anastomotic leak, stoma formation, and worse gastropathy and malnutrition**. Bladder drainage has a longer list, mostly urinary and metabolic."
+      },
+      {
+       "table": {
+        "head": [
+         "Any pancreas transplant",
+         "Enteric drainage",
+         "Bladder drainage"
+        ],
+        "rows": [
+         [
+          "Bleeding, thrombosis, reperfusion pancreatitis",
+          "Anastomotic leak",
+          "Bicarbonate loss, acidosis, volume depletion"
+         ],
+         [
+          "Paralytic ileus, rejection",
+          "Stoma formation",
+          "Chemical cystitis, urethritis, recurrent UTI"
+         ],
+         [
+          "Infection (CMV, candida)",
+          "Worse gastropathy and malnutrition",
+          "Bladder leak, reflux pancreatitis, bladder stones"
+         ],
+         [
+          "Retinal haemorrhage, limb ischaemia",
+          "",
+          "Very rare: urethral stricture, epididymitis, prostatitis or prostatic abscess"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Bladder drainage: a foreign bowel segment and urothelial damage favour bacteria.",
+      "Bladder drainage: the juice is lost in the urine instead of being reabsorbed.",
+      "Bladder drainage: enzymes and infection travel down the urinary tract. Both are very rare.",
+      "Bladder drainage: back-pressure from urine into the graft duct.",
+      "Correct."
+     ],
+     "objective": "Enteric = bowel problems; bladder = urinary and bicarbonate problems.",
+     "ref": "Table 90.1, p. 1627"
+    },
+    {
+     "id": "90-8-16",
+     "stem": "One year after a bladder-drained pancreas transplant, a man with diabetic neuropathy has sudden pain over the graft after being unable to pass urine for 10 hours. Serum amylase is high, glucose is normal, and the bladder is distended.",
+     "ask": "What is the best immediate treatment?",
+     "options": [
+      "Urinary catheter",
+      "Pulsed intravenous methylprednisolone",
+      "Urgent enteric conversion",
+      "Graft thrombectomy",
+      "Endoscopic sphincterotomy"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "The full bladder forces **urine back into the graft duct**: **reflux pancreatitis**. Bladder neuropathy makes it more likely. **Draining the bladder** removes the cause, and symptoms usually settle fast."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Treats rejection, which also causes pain and high amylase, but it does not start with urinary retention.",
+      "May be needed if attacks recur; the first step is to relieve the pressure.",
+      "Normal glucose makes complete thrombosis very unlikely.",
+      "Acts on the recipient's own ampulla, which has no link with the graft."
+     ],
+     "objective": "Bladder-drained graft + retention + high amylase = reflux pancreatitis → catheter.",
+     "ref": "Table 90.1, p. 1627",
+     "beyond": "The chapter lists reflux pancreatitis but not its treatment. Repeated episodes are an indication for enteric conversion."
+    },
+    {
+     "id": "90-8-17",
+     "stem": "",
+     "ask": "Which complication of bladder drainage becomes more likely the longer the graft has been in place?",
+     "options": [
+      "Bladder leak",
+      "Bladder stones",
+      "Prostatic abscess",
+      "Urethral stricture",
+      "Chemical cystitis"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Constant alkaline juice, infection and exposed staples or sutures act as a nidus, so **stones form slowly** and are **linked to the duration of the transplant**."
+      }
+     ],
+     "why": [
+      "An early problem of healing, usually prevented by keeping the catheter for 7–10 days.",
+      "Correct.",
+      "Documented but very rare.",
+      "Documented but very rare, and not described as time-related.",
+      "Can begin as soon as enzymes reach the bladder."
+     ],
+     "objective": "Bladder-drained graft for years → look for bladder stones.",
+     "ref": "Table 90.1, p. 1627"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "title": "Long-term monitoring, rejection and outcomes",
+   "pages": "1626–1627",
+   "pdf": "6-7",
+   "starts": "IMMUNOSUPPRESSION AND FOLLOW-UP",
+   "questions": [
+    {
+     "id": "90-9-1",
+     "stem": "",
+     "ask": "Why is blood glucose a poor monitor for rejection of a pancreas graft?",
+     "options": [
+      "It rises before any histological change is present",
+      "It falls in rejection because insulin leaks from cells",
+      "It is altered too much by the function of the kidney graft",
+      "It rises only when most of the graft has been destroyed",
+      "It varies too much with systemic venous drainage"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "The pancreas has a large reserve of β-cells, and rejection usually hits the **exocrine tissue first**. By the time glucose rises, so many islets are lost that it is **usually too late to reverse**. Daily readings reassure the patient but do not protect the graft. There is **no biomarker** specific for cellular rejection."
+      }
+     ],
+     "why": [
+      "If so, it would be an excellent early warning.",
+      "Rejection destroys islets, so glucose finally rises.",
+      "Renal function has a small effect, but it is not the reason.",
+      "Correct.",
+      "Systemic drainage raises insulin, but glucose stays normal and steady."
+     ],
+     "objective": "Glucose up = late rejection, usually irreversible.",
+     "ref": "Long-term monitoring, p. 1626; Summary box 90.4"
+    },
+    {
+     "id": "90-9-2",
+     "stem": "",
+     "ask": "Which blood test is an independent predictor of long-term pancreas graft function?",
+     "options": [
+      "Serum lipase",
+      "Random blood glucose",
+      "C-reactive protein",
+      "Serum creatinine",
+      "Haemoglobin A1c"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "**HbA1c** reflects mean glucose over about 2–3 months, so a slow upward drift shows declining graft function. An **oral glucose tolerance test** can add information by stressing the β-cells and helps to guide management."
+      }
+     ],
+     "why": [
+      "Released from injured acinar tissue; useful for acute problems, not for long-term prediction.",
+      "A single moment in time, and abnormal only late.",
+      "A marker of inflammation or infection from any source.",
+      "Reflects the **kidney** graft.",
+      "Correct."
+     ],
+     "objective": "Long-term graft function: follow HbA1c, add a glucose tolerance test if in doubt.",
+     "ref": "Long-term monitoring, p. 1626"
+    },
+    {
+     "id": "90-9-3",
+     "stem": "Two years after a pancreas transplant alone, a woman with type 1 diabetes has been given insulin injections at another hospital for a high glucose reading. The transplant team wants to know whether the graft is still secreting insulin.",
+     "ask": "Which test answers this best?",
+     "options": [
+      "Fasting serum insulin",
+      "Islet cell autoantibodies",
+      "Serum amylase",
+      "Fasting serum C-peptide",
+      "Fasting plasma glucagon"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "Proinsulin is split into equal amounts of insulin and **C-peptide**. Injected insulin contains no C-peptide, so a measurable level must come from β-cells. Her own islets were destroyed years ago, so it comes from the **graft**. Fasting C-peptide and insulin both give an idea of graft function."
+      }
+     ],
+     "why": [
+      "Also measures injected insulin, so it is unreliable once treatment has started.",
+      "Suggest recurrence of autoimmune disease, but do not measure secretion.",
+      "A marker of acinar injury, not of islets.",
+      "Correct.",
+      "Comes from α-cells and does not show insulin output."
+     ],
+     "objective": "C-peptide = insulin made by the graft, even in a patient on injections.",
+     "ref": "Long-term monitoring, p. 1626",
+     "beyond": "The reason for preferring C-peptide in a patient on insulin goes beyond the chapter."
+    },
+    {
+     "id": "90-9-4",
+     "stem": "",
+     "ask": "After simultaneous pancreas–kidney transplantation, which blood test is used as an early surrogate for rejection of the pancreas?",
+     "options": [
+      "Haemoglobin A1c",
+      "Serum creatinine",
+      "Fasting C-peptide",
+      "Serum bilirubin",
+      "Blood lymphocyte count"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Both organs come from the **same donor** and carry the same HLA antigens, so they are often rejected together. The kidney shows it early through a **rising creatinine**, and a **kidney biopsy** is safer and easier to read than a pancreas biopsy. This is one reason SPK grafts last longer than pancreas alone."
+      }
+     ],
+     "why": [
+      "Changes over months, long after rejection has started.",
+      "Correct.",
+      "Falls only when islets have been lost.",
+      "Used after **liver** transplantation.",
+      "Reflects the drugs, especially T-cell depletion, not graft rejection."
+     ],
+     "objective": "In SPK, the kidney is the pancreas's alarm: watch the creatinine.",
+     "ref": "Long-term monitoring, pp. 1626–1627"
+    },
+    {
+     "id": "90-9-5",
+     "stem": "Five weeks after a simultaneous pancreas–kidney transplant, creatinine rises from 105 to 170 µmol/L. Glucose is normal. Tacrolimus level is in range, the patient is well hydrated, and ultrasound shows normal flow and no hydronephrosis.",
+     "ask": "What is the best next step?",
+     "options": [
+      "Wait until glucose rises before acting",
+      "Cystoscopy with duodenal biopsy",
+      "Surgical biopsy of the pancreas graft",
+      "Biopsy of the kidney graft",
+      "Reduction of the tacrolimus dose"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "Obstruction, poor flow, dehydration and drug toxicity have been made unlikely, so **rejection** is the concern. A **renal biopsy** confirms it, and treatment then protects **both** grafts."
+      }
+     ],
+     "why": [
+      "Glucose rises too late; the chance to save the pancreas would be missed.",
+      "Possible only with bladder drainage, and the histology is hard to interpret.",
+      "Risks bleeding and enzyme leak, and the kidney gives the answer more safely.",
+      "Correct.",
+      "Right for toxic levels. Here the level is in range, and less drug could worsen rejection."
+     ],
+     "objective": "SPK + unexplained creatinine rise → kidney biopsy.",
+     "ref": "Long-term monitoring, pp. 1626–1627"
+    },
+    {
+     "id": "90-9-6",
+     "stem": "Four months after a simultaneous pancreas–kidney transplant, a 33-year-old man has pain over the pancreas graft and a rising serum lipase. Creatinine is stable at 98 µmol/L. Glucose is normal.",
+     "ask": "What does the stable creatinine tell the team?",
+     "options": [
+      "The pancreas may still be undergoing rejection",
+      "Both organs are free from rejection",
+      "The kidney is being rejected without functional change",
+      "The pancreas graft has probably thrombosed",
+      "The lipase probably comes from the native pancreas"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "**Discordant rejection**, of one organ without the other, is **well recognised**. If the pancreas alone is rejecting, diagnosis is difficult: it relies on **cross-sectional imaging** (to exclude vascular complications) and a **high level of clinical suspicion**."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "The kidney is a helpful guide but not a perfect one.",
+      "Subclinical rejection exists, but it does not explain pain over the pancreas.",
+      "Thrombosis usually occurs in the first days and raises glucose quickly.",
+      "Possible in rare cases, but pain over the graft points to the graft."
+     ],
+     "objective": "Normal creatinine does not exclude pancreas rejection.",
+     "ref": "Long-term monitoring, p. 1627",
+     "beyond": "Many centres would now take a percutaneous pancreas biopsy under ultrasound or CT guidance, which is regarded as the best test."
+    },
+    {
+     "id": "90-9-7",
+     "stem": "",
+     "ask": "After pancreas transplant alone with bladder drainage, which change in urine suggests rejection?",
+     "options": [
+      "Rise in amylase",
+      "Rise in bicarbonate",
+      "Fall in amylase",
+      "Rise in glucose",
+      "Fall in pH"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "With no kidney graft there is no creatinine to follow. The bladder collects the graft's juice, so **urinary amylase can be measured serially**. Rejection hits acinar cells early, so **amylase output falls** before glucose rises. This is the main modern advantage of bladder drainage in PTA."
+      },
+      {
+       "table": {
+        "head": [
+         "Marker",
+         "In rejection",
+         "Timing"
+        ],
+        "rows": [
+         [
+          "Urinary amylase (bladder drainage)",
+          "**Falls**",
+          "Early"
+         ],
+         [
+          "Serum creatinine (SPK)",
+          "Rises",
+          "Early, if both are rejected"
+         ],
+         [
+          "Blood glucose",
+          "Rises",
+          "**Late**"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Good output of amylase means the acinar tissue is healthy.",
+      "A constant feature of bladder drainage, reflecting working ductal cells.",
+      "Correct.",
+      "Would follow only after islet failure, which is late.",
+      "May follow loss of bicarbonate secretion, but it is not the marker used."
+     ],
+     "objective": "Bladder-drained graft: falling urinary amylase = suspect rejection.",
+     "ref": "Long-term monitoring, p. 1627"
+    },
+    {
+     "id": "90-9-8",
+     "stem": "",
+     "ask": "What limits the value of cystoscopic duodenal biopsy in diagnosing pancreas graft rejection?",
+     "options": [
+      "The duodenum comes from a different donor",
+      "The bladder must be opened for access",
+      "The duodenum has no lymphoid tissue to be examined",
+      "The biopsy regularly causes graft thrombosis",
+      "The lymphocytes seen may not mean rejection"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "In bladder-drained grafts the donor duodenum can be reached and biopsied through a cystoscope. The **histology is often difficult to interpret**, because gut mucosa contains **lymphocytes** normally, and they do not necessarily indicate rejection."
+      }
+     ],
+     "why": [
+      "Duodenum and pancreas come together, from one donor.",
+      "It is done through a cystoscope without an incision.",
+      "The reverse: it normally has many lymphocytes, which confuses the picture.",
+      "Bleeding is the main risk; thrombosis is not a usual result.",
+      "Correct."
+     ],
+     "objective": "Lymphocytes in graft duodenum ≠ proof of rejection.",
+     "ref": "Long-term monitoring, p. 1627"
+    },
+    {
+     "id": "90-9-9",
+     "stem": "Six months after a pancreas transplant alone, a patient has graft pain and a falling urinary amylase. CT angiography shows patent vessels and inflammation around the graft, with no collection.",
+     "ask": "What should be done?",
+     "options": [
+      "Start full anticoagulation for thrombosis",
+      "Start rescue immunosuppression for rejection",
+      "Return to theatre for washout and debridement",
+      "Convert the graft to enteric drainage",
+      "Observe until blood glucose begins to rise"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "**Peripancreatic inflammation on CT angiography is consistent with rejection** and, with this picture, is an **indication for rescue therapy**. The scan also excludes thrombosis."
+      }
+     ],
+     "why": [
+      "The graft vessels are patent.",
+      "Correct.",
+      "This is for early reperfusion pancreatitis with necrosis and collections, not at 6 months without fluid.",
+      "Treats acidosis and cystitis. It would also remove the urinary marker.",
+      "By then the islets are lost."
+     ],
+     "objective": "Falling urinary amylase + inflamed graft + patent vessels = treat as rejection.",
+     "ref": "Long-term monitoring, p. 1627",
+     "beyond": "Rescue therapy usually means pulsed intravenous methylprednisolone, with antithymocyte globulin for severe or resistant rejection."
+    },
+    {
+     "id": "90-9-10",
+     "stem": "",
+     "ask": "What is the main limitation of studies showing better survival after SPK than after deceased donor kidney transplantation alone?",
+     "options": [
+      "SPK patients are followed up for a shorter time",
+      "Kidney-alone patients receive less immunosuppression",
+      "SPK patients are fitter before the operation",
+      "Kidney-alone patients receive organs from living donors",
+      "SPK patients have milder diabetes before the operation"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "There are **no randomised controlled trials**; evidence comes from **registries and single centres**. Patients chosen for SPK must be **fit enough for major abdominal surgery**, and those given a kidney alone may not be. This **selection bias** exaggerates the benefit, although registry analyses still show a clear survival advantage."
+      }
+     ],
+     "why": [
+      "Registry comparisons extend to 10 years for each group.",
+      "Regimens are broadly similar and do not explain the bias.",
+      "Correct.",
+      "The comparison here is with **deceased** donor kidneys.",
+      "They usually have type 1 diabetes with advanced complications."
+     ],
+     "objective": "SPK versus kidney alone: beware selection bias, no RCTs.",
+     "ref": "Outcomes, p. 1627"
+    },
+    {
+     "id": "90-9-11",
+     "stem": "",
+     "ask": "How does 10-year patient survival compare between simultaneous pancreas–kidney (SPK), living donor kidney (LDK) and deceased donor kidney (DDK) recipients with diabetes?",
+     "options": [
+      "SPK similar to LDK, and both clearly better than DDK",
+      "SPK clearly better than LDK, and LDK similar to DDK",
+      "LDK clearly better than SPK, and SPK similar to DDK",
+      "SPK similar to DDK, and both clearly worse than LDK",
+      "DDK clearly better than SPK, and SPK similar to LDK"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Adjusted 10-year survival: **SPK 67%, living donor kidney 65%, deceased donor kidney 46%**. So a patient with a willing living donor should not refuse the kidney just to wait for SPK."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "A living donor kidney gives much better survival than a deceased donor kidney.",
+      "SPK recipients do as well as living donor kidney recipients.",
+      "This underrates SPK by some 20 percentage points.",
+      "The deceased donor kidney group has the worst survival."
+     ],
+     "objective": "SPK ≈ living donor kidney > deceased donor kidney.",
+     "ref": "Outcomes, p. 1627; Summary box 90.4"
+    },
+    {
+     "id": "90-9-12",
+     "stem": "",
+     "ask": "What is the order of 5-year pancreas graft survival, from best to worst?",
+     "options": [
+      "Pancreas alone, combined pancreas–kidney, pancreas after kidney",
+      "Pancreas after kidney, combined pancreas–kidney, pancreas alone",
+      "Combined pancreas–kidney, pancreas after kidney, pancreas alone",
+      "Combined pancreas–kidney, pancreas alone, pancreas after kidney",
+      "Pancreas after kidney, pancreas alone, combined pancreas–kidney"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "US 5-year pancreas graft survival is SPK 73%, PAK 65%, PTA 53%."
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         "SPK",
+         "PAK",
+         "PTA"
+        ],
+        "rows": [
+         [
+          "US 5-year pancreas graft survival",
+          "**73%**",
+          "65%",
+          "53%"
+         ],
+         [
+          "US 5-year patient survival",
+          "**93%**",
+          "91%",
+          "78%"
+         ],
+         [
+          "UK 1- and 5-year pancreas graft survival",
+          "90%, 81%",
+          "–",
+          "82%, 54%"
+         ],
+         [
+          "UK 1- and 5-year patient survival",
+          "98%, 89%",
+          "–",
+          "–"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Pancreas alone has the **worst** graft survival.",
+      "The first two are reversed.",
+      "Correct.",
+      "The last two are reversed.",
+      "The combined operation comes first, not last."
+     ],
+     "objective": "Graft survival: SPK > PAK > PTA.",
+     "ref": "Outcomes, p. 1627",
+     "beyond": "The chapter's low patient survival after PTA (78% at 5 years) does not fit recent US registry data. The 2024 report gives 10-year patient mortality of 13% after PTA, 21% after SPK and 28% after PAK, so PTA patients live longest although their **grafts** fail soonest. For a B&L-based exam give B&L's figures."
+    },
+    {
+     "id": "90-9-13",
+     "stem": "",
+     "ask": "Why is long-term graft survival poorest after pancreas transplant alone?",
+     "options": [
+      "Higher rates of late pseudoaneurysm and bladder leak",
+      "Higher rates of early thrombosis and cellular rejection",
+      "Higher rates of insulin resistance and obesity",
+      "Higher rates of donor organ injury and discard",
+      "Higher rates of uraemia and dialysis complications"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "PTA has more **early thrombosis** and **cellular rejection**. Non-uraemic blood clots more readily, the immune system is stronger, and there is **no kidney to warn** of rejection. Even so, a working graft provides natural insulin and removes the danger of hypoglycaemic coma."
+      }
+     ],
+     "why": [
+      "These are uncommon and not special to this group.",
+      "Correct.",
+      "They are mostly lean people with type 1 diabetes.",
+      "The donor organs are the same as for the other procedures.",
+      "These patients have good renal function; uraemia belongs to SPK candidates."
+     ],
+     "objective": "PTA fails more: clots early, rejects silently.",
+     "ref": "Outcomes, p. 1627",
+     "beyond": "The chapter says PTA provides \"exogenous\" insulin; it is **endogenous** (made in the body by the graft). The explanations about uraemia and the immune response are standard teaching beyond the chapter."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "title": "Immunosuppression and future work",
+   "pages": "1627–1628",
+   "pdf": "7-8",
+   "starts": "Immunosuppression",
+   "questions": [
+    {
+     "id": "90-10-1",
+     "stem": "",
+     "ask": "What distinguishes induction from maintenance immunosuppression in pancreas transplantation?",
+     "options": [
+      "Induction is given to the donor; maintenance to the recipient",
+      "Induction treats rejection; maintenance prevents it",
+      "Induction uses oral drugs; maintenance uses intravenous antibodies",
+      "Induction is given around surgery; maintenance is given long term",
+      "Induction suppresses B cells; maintenance suppresses T cells"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "**Induction** is a short, powerful course **immediately after transplantation**, when the risk of rejection is greatest, usually an antibody against T cells. **Maintenance** is lower-intensity oral treatment **for as long as the graft works**."
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         "Induction",
+         "Maintenance"
+        ],
+        "rows": [
+         [
+          "When",
+          "Immediately post transplant",
+          "Long term"
+         ],
+         [
+          "Non-depleting",
+          "Basiliximab",
+          "–"
+         ],
+         [
+          "T-cell-depleting",
+          "ATG (polyclonal), alemtuzumab (monoclonal)",
+          "–"
+         ],
+         [
+          "Oral drugs",
+          "–",
+          "Tacrolimus + mycophenolate mofetil, with or without steroid"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Both are given to the recipient.",
+      "Treatment of established rejection is **rescue** therapy. Induction prevents rejection.",
+      "The usual pattern is the reverse.",
+      "Correct.",
+      "Both act mainly on T cells."
+     ],
+     "objective": "Induction = short antibody course at the start; maintenance = daily tablets for life.",
+     "ref": "Immunosuppression, p. 1627"
+    },
+    {
+     "id": "90-10-2",
+     "stem": "",
+     "ask": "How does basiliximab prevent early rejection?",
+     "options": [
+      "It binds CD52 and destroys circulating lymphocytes",
+      "It inhibits calcineurin and stops interleukin-2 production",
+      "It blocks the interleukin-2 receptor on T cells",
+      "It blocks purine synthesis in dividing lymphocytes",
+      "It binds many T-cell antigens and destroys the cells"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "An activated T cell makes interleukin-2 and needs its receptor to multiply. **Basiliximab blocks the interleukin-2 receptor**, so T cells are **inactivated and cannot expand**, but they are **not destroyed**: it is a **non-depleting** antibody."
+      }
+     ],
+     "why": [
+      "This is **alemtuzumab**, a depleting antibody.",
+      "This is **tacrolimus** or **ciclosporin**.",
+      "Correct.",
+      "This is **mycophenolate mofetil** (or azathioprine).",
+      "This is polyclonal **antithymocyte globulin**."
+     ],
+     "objective": "Basiliximab = anti-IL-2 receptor = non-depleting.",
+     "ref": "Immunosuppression, p. 1627",
+     "beyond": "The receptor subunit is CD25. The mechanisms of the other drugs are taught in the kidney transplantation chapter."
+    },
+    {
+     "id": "90-10-3",
+     "stem": "",
+     "ask": "Which agent is a monoclonal antibody that depletes T cells?",
+     "options": [
+      "Basiliximab",
+      "Antithymocyte globulin",
+      "Mycophenolate mofetil",
+      "Alemtuzumab",
+      "Tacrolimus"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "**Alemtuzumab** is the monoclonal depleting antibody; **ATG** is the polyclonal one. T-cell-depleting antibodies have **largely replaced** non-depleting ones for the pancreas, because this organ is strongly rejected and depletion suppresses lymphocytes more effectively."
+      }
+     ],
+     "why": [
+      "Monoclonal, but **non-depleting**.",
+      "Depleting, but **polyclonal**: raised in rabbits or horses against many antigens.",
+      "Not an antibody: an antimetabolite taken by mouth.",
+      "Correct.",
+      "Not an antibody: a calcineurin inhibitor."
+     ],
+     "objective": "Depleting: ATG (polyclonal), alemtuzumab (monoclonal). Non-depleting: basiliximab.",
+     "ref": "Immunosuppression, p. 1627",
+     "beyond": "Alemtuzumab binds CD52, found on T and B lymphocytes and monocytes."
+    },
+    {
+     "id": "90-10-4",
+     "stem": "",
+     "ask": "What has T-cell-depleting induction achieved in pancreas transplantation?",
+     "options": [
+      "Unchanged rejection, with worse graft and patient survival",
+      "Less rejection, with better graft and patient survival",
+      "Less rejection, with better graft but worse patient survival",
+      "Unchanged rejection, with better graft and patient survival",
+      "Less rejection, with unchanged graft and patient survival"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "ATG and alemtuzumab **reduce rejection without a corresponding effect on graft or patient survival**. Grafts are also lost to thrombosis, and patients to infection and heart disease, which induction does not improve."
+      }
+     ],
+     "why": [
+      "If so, it would not have replaced basiliximab.",
+      "The expected result, and the usual wrong answer: less rejection has not translated into longer survival.",
+      "Infection is a risk, but patient survival has not fallen.",
+      "The proven effect is on rejection.",
+      "Correct."
+     ],
+     "objective": "Depletion: rejection down, survival the same.",
+     "ref": "Immunosuppression, p. 1627; Summary box 90.4"
+    },
+    {
+     "id": "90-10-5",
+     "stem": "",
+     "ask": "Why do some transplant units prefer alemtuzumab to antithymocyte globulin for induction?",
+     "options": [
+      "It is easier to give and spares B cells",
+      "It has fewer viral infections and better patient survival",
+      "It is easier to give and causes fewer viral infections",
+      "It is easier to give and removes the need for tacrolimus",
+      "It has better graft survival and causes fewer viral infections"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "Alemtuzumab needs only one or two doses, whereas ATG is infused over several days, often through a central line, with fever and rigors. It is **easier to administer and associated with lower rates of viral infection**."
+      }
+     ],
+     "why": [
+      "It also depletes B cells, so this half is false.",
+      "The first half is true, but no survival advantage has been shown.",
+      "Correct.",
+      "Maintenance treatment is still required.",
+      "The second half is true, but graft survival is not improved."
+     ],
+     "objective": "Alemtuzumab over ATG: simpler, fewer viral infections.",
+     "ref": "Immunosuppression, p. 1627",
+     "beyond": "The dosing details are beyond the chapter."
+    },
+    {
+     "id": "90-10-6",
+     "stem": "",
+     "ask": "Which combination is current standard maintenance immunosuppression after pancreas transplantation?",
+     "options": [
+      "Ciclosporin with low-dose azathioprine",
+      "Tacrolimus and mycophenolate mofetil",
+      "Basiliximab with oral prednisolone",
+      "Alemtuzumab with oral tacrolimus",
+      "Sirolimus with azathioprine"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "**Tacrolimus** (calcineurin inhibitor) blocks interleukin-2 production, and **mycophenolate mofetil** blocks lymphocyte proliferation. They act at different steps, so together they give strong protection. Steroid may be added or left out."
+      }
+     ],
+     "why": [
+      "Part of the **older** triple regimen, with steroid.",
+      "Correct.",
+      "Basiliximab is an induction agent.",
+      "Alemtuzumab is an induction agent.",
+      "Sirolimus is a second-line agent, for example when calcineurin inhibitors harm the kidney."
+     ],
+     "objective": "Pancreas maintenance = tacrolimus + mycophenolate mofetil ± steroid.",
+     "ref": "Immunosuppression, p. 1627",
+     "beyond": "Learn the side effects: tacrolimus → kidney damage, tremor, **diabetes** (so a high glucose may be a drug effect, not rejection); mycophenolate → diarrhoea, low white cells, and birth defects."
+    },
+    {
+     "id": "90-10-7",
+     "stem": "",
+     "ask": "Which three drugs formed the older maintenance regimen for pancreas transplantation?",
+     "options": [
+      "Ciclosporin, mycophenolate mofetil and steroid",
+      "Tacrolimus, sirolimus and azathioprine",
+      "Tacrolimus, azathioprine and steroid",
+      "Tacrolimus, mycophenolate mofetil and steroid",
+      "Ciclosporin, azathioprine and steroid"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "Each part has since changed: **ciclosporin → tacrolimus**, **azathioprine → mycophenolate mofetil**, and **steroid → reduced or omitted**."
+      }
+     ],
+     "why": [
+      "Mycophenolate replaced azathioprine later.",
+      "Not the historical combination.",
+      "Tacrolimus replaced ciclosporin in the 1990s.",
+      "This is the modern three-drug version.",
+      "Correct."
+     ],
+     "objective": "Old: ciclosporin + azathioprine + steroid. New: tacrolimus + mycophenolate.",
+     "ref": "Immunosuppression, p. 1627"
+    },
+    {
+     "id": "90-10-8",
+     "stem": "",
+     "ask": "Why do some centres use steroid-free immunosuppression after pancreas transplantation?",
+     "options": [
+      "To reduce insulin resistance and wound infection",
+      "To reduce insulin resistance and kidney damage",
+      "To reduce tremor and wound infection",
+      "To reduce diarrhoea and low white cell counts",
+      "To reduce graft thrombosis and viral infection"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Steroids raise hepatic glucose output and make tissues **resistant to insulin**, which works against the purpose of this transplant. They also impair healing and promote **wound infection** in patients who already heal poorly."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "The first half is true; kidney damage comes from calcineurin inhibitors.",
+      "The second half is true; tremor comes from tacrolimus.",
+      "These come from mycophenolate mofetil.",
+      "Thrombosis is prevented by anticoagulation; viral infection depends more on T-cell depletion."
+     ],
+     "objective": "Steroid-free = kinder to glucose and wounds.",
+     "ref": "Immunosuppression, p. 1627"
+    },
+    {
+     "id": "90-10-9",
+     "stem": "",
+     "ask": "In the EUROSPK 001 trial, what did tacrolimus achieve compared with ciclosporin when both were given with mycophenolate, steroid and antithymocyte globulin?",
+     "options": [
+      "Less severe rejection and less pancreas graft loss at 3 years",
+      "Less severe rejection but more pancreas graft loss at 3 years",
+      "More severe rejection but less pancreas graft loss at 3 years",
+      "Similar rejection and similar pancreas graft loss at 3 years",
+      "More severe rejection and more pancreas graft loss at 3 years"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "With all else equal, the tacrolimus group had **less severe rejection** and **lower rates of pancreas graft loss at 3 years**. The trial supports tacrolimus as the calcineurin inhibitor of choice."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "The fear was that tacrolimus, which is toxic to β-cells, would cost grafts. It did not.",
+      "Tacrolimus is the stronger agent, so rejection fell.",
+      "The two drugs were not equivalent.",
+      "This was the result in the **ciclosporin** group."
+     ],
+     "objective": "EUROSPK 001: tacrolimus beats ciclosporin in SPK.",
+     "ref": "Immunosuppression, p. 1627"
+    },
+    {
+     "id": "90-10-10",
+     "stem": "",
+     "ask": "What chiefly explains why pancreas transplantation has greater morbidity than kidney transplantation alone?",
+     "options": [
+      "Late chronic rejection",
+      "Immediate reperfusion pancreatitis",
+      "Bladder stones after exocrine drainage",
+      "Stronger maintenance immunosuppression",
+      "Recurrent autoimmune diabetes"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "**Greater morbidity than a kidney transplant alone** is the major limiting factor for the whole field, and it is **largely due to reperfusion pancreatitis**: enzyme-rich fluid, collections, infection and reoperation. A reperfused kidney does not digest its surroundings."
+      }
+     ],
+     "why": [
+      "Affects both organs and unfolds over years.",
+      "Correct.",
+      "A late nuisance in some bladder-drained grafts.",
+      "The drugs are much the same as for a kidney.",
+      "Rare; it causes graft failure rather than operative morbidity."
+     ],
+     "objective": "Reperfusion pancreatitis is what holds pancreas transplantation back.",
+     "ref": "Future work, p. 1627"
+    },
+    {
+     "id": "90-10-11",
+     "stem": "",
+     "ask": "Why is a better method of assessing donor pancreases during preservation increasingly needed?",
+     "options": [
+      "Donors are becoming younger and recipients older",
+      "Organs now travel for longer because fewer centres exist",
+      "Donors are becoming fewer because consent has fallen",
+      "Donors are becoming older and more organs are declined",
+      "Organs are now shared between two or more recipients"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "The **risk profile of donors is rising, largely because of age**, and utilisation is already poor: in the UK only **about 25% of pancreases offered are transplanted**. Surgeons decline when they cannot judge quality. A test during storage would give the **confidence** to use more organs."
+      }
+     ],
+     "why": [
+      "Donors are becoming **older**.",
+      "Cold time matters, but this is not the reason given.",
+      "The stated problem is poor use of organs that are offered.",
+      "Correct.",
+      "Livers and lungs can be split; the pancreas is not usually divided."
+     ],
+     "objective": "Older donors + many declined organs = need for objective assessment.",
+     "ref": "Future work, pp. 1627–1628",
+     "beyond": "Two figures appear in this chapter and measure different things: about 50% of pancreases **retrieved** are transplanted, but only 25% of those **offered**."
+    },
+    {
+     "id": "90-10-12",
+     "stem": "",
+     "ask": "Why has machine perfusion advanced less in pancreas transplantation than in other organs?",
+     "options": [
+      "The pancreas tolerates cold storage better than other organs",
+      "Static cold storage has removed the risk of thrombosis",
+      "The pancreas has no artery suitable for a cannula",
+      "Machine perfusion increases rejection of the pancreas",
+      "Relatively few patients undergo the operation"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "The slow progress is **largely a function of small numbers**: trials are hard to fill and industry has less interest. Hence the call for **international collaboration and multicentre trials**, and for **new methods of graft surveillance** to detect rejection much earlier."
+      }
+     ],
+     "why": [
+      "It is **extremely sensitive** to cold ischaemia, so better preservation is badly needed.",
+      "Thrombosis still affects up to 8% of grafts.",
+      "The Y-graft provides a single inlet.",
+      "No such effect is described.",
+      "Correct."
+     ],
+     "objective": "Small numbers slow progress → multicentre trials are needed.",
+     "ref": "Future work, p. 1628"
+    },
+    {
+     "id": "90-10-13",
+     "stem": "",
+     "ask": "If the morbidity of pancreas transplantation fell to that of kidney transplantation, how would its use probably change?",
+     "options": [
+      "It would replace insulin as first treatment for type 1 diabetes",
+      "It would be offered before end-stage renal failure develops",
+      "It would become standard treatment for obese type 2 diabetes",
+      "It would be offered mainly from living related donors",
+      "It would be limited to patients who are already on dialysis"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "At present the risk is accepted mostly by patients who need a kidney anyway. With lower morbidity and better graft survival, **indications would expand**, and patients could benefit **before nephropathy ends in kidney failure**."
+      }
+     ],
+     "why": [
+      "Lifelong immunosuppression would still be a barrier for uncomplicated patients.",
+      "Correct.",
+      "Insulin resistance would still defeat the graft.",
+      "The donor's risk would be unchanged.",
+      "This narrows the indication; lower risk widens it."
+     ],
+     "objective": "Safer surgery would allow transplantation before the kidneys fail.",
+     "ref": "Future work, p. 1628"
+    }
+   ]
+  }
+ ]
+}

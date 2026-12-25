@@ -31,9 +31,9 @@ own Suspense, so pages stay prerendered (one empty `BAILOUT_TO_CLIENT_SIDE_RENDE
 page is that component, not a regression). Hobby allows 50k events/month; over that, collection
 pauses and nothing is billed.
 
-Scale: ~59.3k past-paper questions across 364 JSON files (5 years), ~6.5k Bailey & Love questions in
-21 chapter files (302 section quizzes), ~4.9k System Review questions across 17 JSX files (~20 MB),
-90 books. A full build prerenders ~797 pages.
+Scale: ~59.3k past-paper questions across 364 JSON files (5 years), ~22.5k Bailey & Love questions in
+92 chapter files (1,093 section quizzes; the whole book), ~4.9k System Review questions across 17 JSX files (~20 MB),
+90 books. A full build prerenders ~1,659 pages.
 
 ### Route Structure
 
@@ -151,7 +151,7 @@ claude.ai artifact ("Spleen MCQs", …) holding a `data.json` and an `img/` fold
   `sectionRefs(slug)` (`baileyLove.ts`) lists each live section's path and question count.
 - **Section URLs are slugified titles** (`sectionSlug`). Renaming a section in its artifact changes the
   path and orphans saved progress for it; the import reports renamed/removed slugs.
-- **`fixedOrder`** (682 questions, e.g. "8th…12th rib"): `displayOptions(q)` (`quizLogic.ts`) returns
+- **`fixedOrder`** (1,228 questions, e.g. "8th…12th rib"): `displayOptions(q)` (`quizLogic.ts`) returns
   them unsorted. Every place options are shown, scored, persisted or copied goes through it — never
   call `sortOptions(q.answers)` directly.
 - **Explanation:** `BLExplanation` renders `explain` (paragraphs, lists, tables, figures, a "why"

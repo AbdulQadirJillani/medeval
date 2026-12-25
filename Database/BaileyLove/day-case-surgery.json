@@ -1,0 +1,3606 @@
+{
+ "chapter": {
+  "num": 22,
+  "title": "Day case surgery",
+  "book": "Bailey & Love",
+  "exam": "Final-year MBBS"
+ },
+ "overview": [
+  {
+   "h": "What counts as day surgery",
+   "items": [
+    "**Selected** patient, **planned** operation, home the **same day**",
+    "**True day surgery** = needs a full operating theatre and/or general anaesthetic; excludes outpatient procedures and endoscopy",
+    "A **23-hour stay** (any overnight stay) is **not** day surgery",
+    "Gains: recovery at home, less hospital-acquired infection, more inpatient beds"
+   ]
+  },
+  {
+   "h": "Is the operation suitable?",
+   "items": [
+    "Low risk of serious early complications (**bleeding, airway compromise**)",
+    "Can **eat and drink**, **mobilise** (aid allowed) and be comfortable on **oral painkillers** ± local block",
+    "Length is not a bar: operations of **3–4 hours** are now done as day cases"
+   ]
+  },
+  {
+   "h": "Is the patient suitable?",
+   "items": [
+    "No cut-offs for age, weight or ASA grade alone: judge **comorbidity and functional status**",
+    "Excluded: **unstable ASA 3, ASA 4 or 5**, any poorly controlled comorbidity",
+    "Diabetes: day case if **HbA1c < 69 mmol/mol**; otherwise optimise first",
+    "Well-controlled epilepsy is fine; **never miss the usual drugs**"
+   ]
+  },
+  {
+   "h": "Obesity and sleep apnoea",
+   "items": [
+    "Morbid obesity alone is not an exclusion",
+    "**STOP-BANG** screens for undiagnosed sleep apnoea; **≥ 5** is a red flag",
+    "Other red flags: **SpO2 < 94% on air**, bicarbonate > 27, OS-MRS > 3, previous DVT/PE, poor functional capacity",
+    "Short-acting anaesthetic, avoid long-acting opiates"
+   ]
+  },
+  {
+   "h": "Home circumstances",
+   "items": [
+    "Heating, inside toilet, phone; within **1 hour's drive of a hospital** (any that can treat them)",
+    "Responsible adult for **24 hours** after general or regional anaesthesia",
+    "Home-alone pathway: not after **laparoscopic or airway** surgery; an **escort home** is always needed"
+   ]
+  },
+  {
+   "h": "On the day",
+   "items": [
+    "Ideal: dedicated unit; minimum: dedicated day surgery **ward**",
+    "Long-recovery cases (tonsillectomy, joint replacement, very elderly, high BMI) go **early**; balance with insulin-treated diabetes and learning difficulties",
+    "Usual operation done well, avoid drains, multimodal analgesia, antiemetics, **no long-acting opioids**"
+   ]
+  },
+  {
+   "h": "Going home and emergencies",
+   "items": [
+    "**Nurse-led**, criteria-based discharge; no fixed time except e.g. **6 hours after tonsillectomy**",
+    "Vital signs stable **≥ 1 hour**, oral analgesia, oral fluids, walking, escort, written and verbal advice, phone call **next day**",
+    "Emergency day cases: abscess, retained products, hand tendon repair; **not** with sepsis, unstable diabetes or need for parenteral analgesia"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "title": "Definition, benefits, pathway and surgical selection",
+   "pages": "299–300",
+   "pdf": "1-2",
+   "starts": "DAY SURGERY",
+   "questions": [
+    {
+     "id": "22-1-1",
+     "stem": "",
+     "ask": "Which description matches the UK definition of day surgery?",
+     "options": [
+      "Any patient, planned or urgent, discharged within 24 hours of the operation",
+      "Selected patients having an operation in under one hour, going home the same day",
+      "Selected patients admitted for a planned operation, going home next morning",
+      "Any patient having a minor operation under local anaesthesia, without admission",
+      "Selected patients admitted for a planned operation, going home the same day"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "Three words carry the definition: the patient is **selected**, the operation is **planned**, and the return home is on the **same day**. Neither the size of the operation nor the type of anaesthetic is part of it."
+      }
+     ],
+     "why": [
+      "Mixes in urgent cases and lets a night in hospital count. The time limit is the same **day**, not 24 hours.",
+      "The one-hour limit is a traditional rule for choosing cases, never part of the definition.",
+      "The first half is right, but going home next morning is a short (23-hour) stay.",
+      "This describes an outpatient procedure; day surgery patients are admitted, and the operation need not be minor.",
+      "Correct."
+     ],
+     "objective": "Day surgery = selected patient + planned operation + home the same day.",
+     "ref": "Day surgery, p. 299",
+     "beyond": "In the USA, \"ambulatory\" or \"outpatient\" surgery often includes stays of up to 23 hours, so American and UK figures are not directly comparable."
+    },
+    {
+     "id": "22-1-2",
+     "stem": "",
+     "ask": "Which patient is having \"true day surgery\"?",
+     "options": [
+      "Woman of 50: colonoscopy with sedation, home that afternoon",
+      "Man of 60: skin lesion removed in the clinic under local anaesthesia",
+      "Man of 30: knee arthroscopy under general anaesthesia, home that evening",
+      "Woman of 45: laparoscopic cholecystectomy, home at 8 a.m. next day",
+      "Boy of 12: open appendicectomy at midnight, home after two days"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "\"True day surgery\" patients are day cases that need **full operating theatre facilities and/or a general anaesthetic**. Outpatient procedures and endoscopy are left out, because counting them would make a hospital's day surgery figures look better than they are."
+      }
+     ],
+     "why": [
+      "Endoscopy patients are counted separately, even though they go home the same day.",
+      "This is an outpatient procedure: no full theatre and no general anaesthetic.",
+      "Correct.",
+      "The operation is a good day case, but she stayed overnight, so it counts as a short stay.",
+      "An unplanned operation with a two-day stay is ordinary inpatient emergency surgery."
+     ],
+     "objective": "True day surgery needs a proper theatre and/or a general anaesthetic; clinic procedures and endoscopy do not count.",
+     "ref": "Day surgery, p. 299"
+    },
+    {
+     "id": "22-1-3",
+     "stem": "A 48-year-old woman has a planned laparoscopic cholecystectomy at 11 a.m. She is comfortable but goes home at 9 a.m. the next day, 22 hours after the operation.",
+     "ask": "How should this episode be classified in the UK?",
+     "options": [
+      "Day surgery, as she left within 24 hours of the operation",
+      "Day surgery, as the operation was both planned and suitable",
+      "Outpatient surgery, as she was never formally an inpatient",
+      "Emergency surgery, as she needed unplanned care overnight",
+      "Short stay, as she spent the night in hospital"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "A stay of up to **23 hours that includes a night in hospital is not day surgery**. This patient used an inpatient bed overnight, so the main gain for the hospital (a free bed) was lost."
+      }
+     ],
+     "why": [
+      "The 24-hour window is the common mistake. What matters is whether the patient sleeps in hospital.",
+      "Planned and suitable are two of the conditions; the third, home the same day, was not met.",
+      "Outpatient procedures are done without admission; she was admitted and stayed overnight.",
+      "The operation was elective, and a longer stay does not turn it into an emergency.",
+      "Correct."
+     ],
+     "objective": "One night in hospital, even if under 24 hours, is not day surgery.",
+     "ref": "Day surgery, p. 299"
+    },
+    {
+     "id": "22-1-4",
+     "stem": "",
+     "ask": "Which risk to the patient is reduced by going home on the day of surgery?",
+     "options": [
+      "Reactionary haemorrhage",
+      "Anastomotic leakage",
+      "Persistent postoperative pain",
+      "Postoperative nausea and vomiting",
+      "Hospital-acquired infection"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "Less time on a ward means less contact with hospital organisms. Patients also often **prefer to recover at home**, and there is less **disruption to family life**."
+      }
+     ],
+     "why": [
+      "Bleeding in the first 24 hours depends on the operation. At home it is simply noticed later, so cases with this risk are not selected.",
+      "A leak depends on blood supply, tension and technique, and appears days later wherever the patient is.",
+      "Pain depends on the operation and the analgesia; day surgery needs good pain control but does not itself reduce pain.",
+      "This depends on the patient, the drugs and the operation. It is a barrier to discharge, not something discharge prevents.",
+      "Correct."
+     ],
+     "objective": "Day surgery lowers the risk of hospital-acquired infection and disturbs home life less.",
+     "ref": "Day surgery, p. 299"
+    },
+    {
+     "id": "22-1-5",
+     "stem": "",
+     "ask": "What does a hospital chiefly gain when suitable operations are moved to day surgery?",
+     "options": [
+      "Shorter operating times in theatre",
+      "More free inpatient beds",
+      "Fewer preoperative assessments",
+      "Fewer trained staff on the pathway",
+      "Less need for follow-up contact"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Each day case leaves an inpatient bed for someone who truly needs hospital care. The other gain named for the hospital is **greater patient satisfaction**."
+      }
+     ],
+     "why": [
+      "The operation is the same one; its length does not change with the time of discharge.",
+      "Correct.",
+      "Preparation matters even more, as problems must be found before the day of surgery.",
+      "The opposite: the pathway needs experienced members of the multidisciplinary team.",
+      "Day surgery adds contact: every patient should be telephoned the next day."
+     ],
+     "objective": "Day surgery frees inpatient beds and raises patient satisfaction.",
+     "ref": "Day surgery, p. 299"
+    },
+    {
+     "id": "22-1-6",
+     "stem": "",
+     "ask": "A trust wants to raise its day case rate. What does success depend on first of all?",
+     "options": [
+      "Operations being kept under one hour in theatre",
+      "Patients being restricted to ASA grades 1 and 2",
+      "Day surgery being treated as a priority service",
+      "General anaesthesia being replaced by local block",
+      "Discharge being set at a fixed time after surgery"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "The service must be a **priority for the hospital**, with people in every part of the pathway who can put it into practice, refine it and develop it. Experienced staff, equipment and resources follow from that. The result should be a well-prepared patient, high-quality anaesthesia and surgery, and a safe discharge."
+      }
+     ],
+     "why": [
+      "This is the old rule. Operations of 3–4 hours are now done as day cases.",
+      "This would shrink the service. ASA grade alone is not a cut-off, and stable grade 3 patients can be day cases.",
+      "Correct.",
+      "Short-acting general anaesthesia is entirely acceptable; no single technique is required.",
+      "Discharge follows criteria, not the clock, except after a few operations such as tonsillectomy."
+     ],
+     "objective": "Good day surgery starts with a hospital that makes it a priority along the whole pathway.",
+     "ref": "Day surgery, p. 299"
+    },
+    {
+     "id": "22-1-7",
+     "stem": "",
+     "ask": "The diagram shows the day surgery pathway. Which step belongs at X?",
+     "options": [
+      "Surgical consent",
+      "Anaesthetic induction",
+      "Social services review",
+      "Preoperative assessment",
+      "Next-day telephone call"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "Patients enter by **GP referral, emergency referral or a screening programme**. The order is then: surgical assessment → patient selection → booking → **preoperative assessment** → admission → surgery → discharge → day surgery follow-up. Problems must be found and corrected before admission, so assessment comes straight after booking."
+      },
+      {
+       "fig": "img/f22-1.png",
+       "cap": "The day surgery pathway"
+      }
+     ],
+     "why": [
+      "Consent is part of the surgical assessment and is confirmed on the day; it is not a separate box between booking and admission.",
+      "Anaesthesia is given after admission, as part of the surgery step.",
+      "Home circumstances are checked within patient selection and preoperative assessment, not as a step of their own.",
+      "Correct.",
+      "The call belongs to day surgery follow-up, after discharge."
+     ],
+     "objective": "Selection → booking → preoperative assessment → admission → surgery → discharge → follow-up.",
+     "ref": "Day surgery, p. 299; Figure 22.1, p. 300",
+     "img": "img/f22-1q.png",
+     "imgAlt": "Flow chart of the day surgery pathway with one box replaced by the letter X"
+    },
+    {
+     "id": "22-1-8",
+     "stem": "",
+     "ask": "Who should ideally run the steps from booking to postoperative follow-up?",
+     "options": [
+      "The cancer multidisciplinary team",
+      "The referring general practitioner",
+      "The inpatient ward team",
+      "The day surgery team",
+      "The on-call surgical team"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "Booking, preoperative assessment, admission, surgery, discharge and day surgery follow-up are ideally all done by the **day surgery team**, with support from the surgical MDT where appropriate. Surgical or cancer MDT follow-up is added only **if required**."
+      }
+     ],
+     "why": [
+      "This team follows up only when needed, for example to discuss histology, after day surgery follow-up.",
+      "The GP starts the referral and gives the first message about day surgery but does not run the hospital steps.",
+      "Inpatient staff are pulled towards sicker patients, which is why separate day surgery staff do better.",
+      "Correct.",
+      "The on-call team brings in emergencies; planned day cases need a dedicated team."
+     ],
+     "objective": "One dedicated day surgery team should look after the patient from booking to follow-up.",
+     "ref": "Figure 22.1, p. 300"
+    },
+    {
+     "id": "22-1-9",
+     "stem": "",
+     "ask": "Why can many larger operations now be done as day cases?",
+     "options": [
+      "Patients selected for them are now younger and fitter",
+      "Hospitals now accept a higher risk of early complications",
+      "Community nurses now give injected opioids at home",
+      "Operations are now completed within a single hour",
+      "Modern techniques now cause less physiological stress"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "Modern surgery disturbs the body less, so there are **fewer postoperative complications** and a **faster recovery**. What has changed is the injury caused by the operation, not the standard of safety."
+      }
+     ],
+     "why": [
+      "Selection has widened, not narrowed: older and obese patients are now included.",
+      "The accepted risk has not risen; a low risk of serious early complications is still a condition.",
+      "Pain must be manageable with oral drugs; injected analgesia is a reason to stay in.",
+      "Many take longer: 3–4 hours can still be a day case.",
+      "Correct."
+     ],
+     "objective": "Less surgical stress → fewer complications → faster recovery → more day cases.",
+     "ref": "Selection criteria: surgical, p. 299",
+     "beyond": "Laparoscopic access is the clearest example. The same idea underlies enhanced recovery after surgery (ERAS) for inpatients."
+    },
+    {
+     "id": "22-1-10",
+     "stem": "",
+     "ask": "What does the British Association of Day Surgery's Directory of Procedures provide?",
+     "options": [
+      "Recommended day case rates for suitable operations",
+      "Fitness scores for patients before day surgery",
+      "Fixed discharge times for common operations",
+      "Step-by-step guides to common operations",
+      "Licences for hospitals to run day surgery units"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "The directory lists **over 200 procedures** suitable as day cases and gives a recommended day case rate for each, so units can compare themselves with a target."
+      },
+      {
+       "table": {
+        "head": [
+         "Specialty",
+         "Procedure",
+         "Recommended day case rate"
+        ],
+        "rows": [
+         [
+          "Orthopaedics",
+          "Arthroscopy of knee or shoulder",
+          "**99%**"
+         ],
+         [
+          "Ear, nose and throat",
+          "Tonsillectomy",
+          "90%"
+         ],
+         [
+          "Vascular",
+          "Transluminal operations on iliac and femoral arteries",
+          "85%"
+         ],
+         [
+          "Breast",
+          "Simple mastectomy",
+          "75%"
+         ],
+         [
+          "General surgery",
+          "Laparoscopic cholecystectomy",
+          "75%"
+         ],
+         [
+          "Urology",
+          "Ureteroscopic extraction of a ureteric stone",
+          "70%"
+         ],
+         [
+          "Gynaecology",
+          "Vaginal hysterectomy",
+          "**60%**"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Fitness is judged from comorbidity and functional status; the directory lists operations, not patients.",
+      "Discharge is criteria-based; few operations have a fixed observation time.",
+      "Surgical technique is unchanged in day surgery and is not what the directory covers.",
+      "It is a professional reference list with no licensing role."
+     ],
+     "objective": "The directory answers two questions: can it be a day case, and in what share of patients?",
+     "ref": "Selection criteria: surgical, p. 299; Table 22.1"
+    },
+    {
+     "id": "22-1-11",
+     "stem": "",
+     "ask": "A planned operation is expected to take 3½ hours. How does this affect its suitability for day surgery?",
+     "options": [
+      "Unsuitable: the limit is one hour of operating time",
+      "Unsuitable: the limit is two hours of anaesthetic time",
+      "Suitable, provided the usual selection criteria are met",
+      "Suitable, provided it is done under regional anaesthesia",
+      "Suitable, provided a bed is booked for the night"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "Operations of **3–4 hours** are now routinely done as day cases. The questions are how much the operation upsets the patient and whether recovery criteria can be met by evening. In practice, long cases are placed early on the list."
+      }
+     ],
+     "why": [
+      "One hour was the **traditional** limit and has been dropped.",
+      "No anaesthetic time limit is set; recovery profile matters more than minutes.",
+      "Correct.",
+      "Regional block is one option, but short-acting general anaesthesia is equally acceptable.",
+      "Planning an overnight bed makes it a short stay, not day surgery."
+     ],
+     "objective": "Operating time alone does not exclude day surgery; 3–4 hour operations are routine day cases.",
+     "ref": "Selection criteria: surgical, p. 299"
+    },
+    {
+     "id": "22-1-12",
+     "stem": "",
+     "ask": "Which pair of early complications must be unlikely before an operation is accepted as a day case?",
+     "options": [
+      "Wound infection and seroma",
+      "Catastrophic bleeding and airway compromise",
+      "Paralytic ileus and urinary retention",
+      "Incisional hernia and keloid scar",
+      "Deep vein thrombosis and atelectasis"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Once at home, the patient is far from a theatre and an anaesthetist. The complications that matter are therefore those that are **immediate and rapidly fatal**: heavy bleeding and loss of the airway."
+      },
+      {
+       "table": {
+        "head": [
+         "Surgical criterion",
+         "What it means"
+        ],
+        "rows": [
+         [
+          "Safe early course",
+          "Low risk of serious **immediate** complications, e.g. catastrophic bleeding or airway compromise"
+         ],
+         [
+          "Eating and drinking",
+          "Can eat and drink, or take oral nutrition, after the operation"
+         ],
+         [
+          "Pain",
+          "Controlled by **oral** painkillers, helped if needed by local infiltration or a peripheral nerve block"
+         ],
+         [
+          "Mobility",
+          "Can mobilise, **with or without aid**"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Both appear days later and can be treated without an emergency admission.",
+      "Correct.",
+      "These delay discharge and are detected before the patient leaves; they are not sudden catastrophes at home.",
+      "These are late problems, months after surgery, and have no bearing on same-day discharge.",
+      "Both matter after surgery, but they do not kill within minutes at home and early walking reduces them."
+     ],
+     "objective": "Day surgery needs a low risk of catastrophic bleeding and airway compromise.",
+     "ref": "Selection criteria: surgical, p. 299"
+    },
+    {
+     "id": "22-1-13",
+     "stem": "A surgeon is planning four operations and one is not suitable for same-day discharge.",
+     "ask": "Which patient should be kept in hospital after surgery?",
+     "options": [
+      "Fit woman of 55: excision of a large goitre compressing the trachea",
+      "Fit woman of 40: simple mastectomy for cancer",
+      "Fit man of 35: arthroscopic shoulder surgery with a nerve block",
+      "Fit man of 50: ureteroscopic removal of a ureteric stone",
+      "Fit woman of 45: laparoscopic removal of the gallbladder"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "After removal of a compressing goitre, bleeding into the closed space of the neck or swelling can **block the airway within minutes to hours**. That fails the first criterion, however fit the patient is. The other four operations are all in the recommended list."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Simple mastectomy is a recognised day case; bleeding is visible early and pain is controlled with oral drugs.",
+      "Shoulder arthroscopy has one of the highest day case rates; a block makes oral analgesia enough.",
+      "This is a listed day case with little pain and no wound.",
+      "Laparoscopic cholecystectomy is a standard day case."
+     ],
+     "objective": "If the operation threatens the airway early, the patient stays in, however fit.",
+     "ref": "Selection criteria: surgical, p. 299; Table 22.1",
+     "beyond": "Selected thyroid lobectomies are done as day cases in some specialist centres, with several hours of observation first. A large compressing goitre is not in that group."
+    },
+    {
+     "id": "22-1-14",
+     "stem": "",
+     "ask": "What must a patient be able to manage by the time of discharge from a day surgery unit?",
+     "options": [
+      "A full solid meal and a normal bowel movement",
+      "Intravenous fluids at home for the first day",
+      "Eating and drinking, or taking oral nutrition",
+      "Nasogastric feeding at home until the first visit",
+      "Fasting at home until bowel sounds have returned"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "If the patient cannot take anything by mouth, they cannot keep hydrated or take **oral painkillers** either. Operations that make oral intake impossible, such as those followed by ileus, are therefore unsuitable."
+      }
+     ],
+     "why": [
+      "Neither is demanded; taking oral fluids is the discharge criterion.",
+      "Needing intravenous fluids means the gut is not working, so the patient should not go home.",
+      "Correct.",
+      "The expected route is oral. A new feeding tube would normally need inpatient care.",
+      "This is an old rule for major abdominal surgery; such patients are not day cases."
+     ],
+     "objective": "No oral intake after surgery = no day surgery.",
+     "ref": "Selection criteria: surgical, p. 299"
+    },
+    {
+     "id": "22-1-15",
+     "stem": "",
+     "ask": "Which plan for postoperative pain is acceptable in a patient having day surgery?",
+     "options": [
+      "Epidural infusion, with paracetamol by mouth",
+      "Patient-controlled intravenous morphine for one night",
+      "Intramuscular opioid every six hours, given at home",
+      "Oral painkillers, with local anaesthetic infiltration",
+      "Intravenous paracetamol, with a return visit each evening"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "Pain must be controllable with **oral painkillers**. These may be combined with **local anaesthetic infiltration or a peripheral nerve block**, which covers the first hours when pain is worst."
+      },
+      {
+       "table": {
+        "head": [
+         "Surgical criterion",
+         "What it means"
+        ],
+        "rows": [
+         [
+          "Safe early course",
+          "Low risk of serious **immediate** complications, e.g. catastrophic bleeding or airway compromise"
+         ],
+         [
+          "Eating and drinking",
+          "Can eat and drink, or take oral nutrition, after the operation"
+         ],
+         [
+          "Pain",
+          "Controlled by **oral** painkillers, helped if needed by local infiltration or a peripheral nerve block"
+         ],
+         [
+          "Mobility",
+          "Can mobilise, **with or without aid**"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "An epidural infusion needs trained staff and monitoring, so the patient has to stay in.",
+      "Any parenteral opioid means hospital care, and morphine adds drowsiness and vomiting.",
+      "Injected analgesia cannot be the plan for a patient at home.",
+      "Correct.",
+      "The drug is fine, but the route is not; it should be given by mouth at home."
+     ],
+     "objective": "Oral analgesia ± local infiltration or nerve block; if injections are needed, the patient stays.",
+     "ref": "Selection criteria: surgical, p. 299"
+    },
+    {
+     "id": "22-1-16",
+     "stem": "A 63-year-old man is due to have knee surgery. He will be walking with crutches for two weeks afterwards but is otherwise fit.",
+     "ask": "How does his mobility affect the plan for day surgery?",
+     "options": [
+      "Suitable: walking is not considered for limb surgery",
+      "Suitable: walking with an aid is acceptable",
+      "Unsuitable: he must walk without support",
+      "Unsuitable: he must climb stairs unaided",
+      "Unsuitable until he has had two weeks of rehabilitation"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "The patient should be able to mobilise after surgery **with or without aid**. Crutches or a frame are fine as long as he is safe with them. He should be taught to use them before the operation."
+      }
+     ],
+     "why": [
+      "Mobility is one of the four surgical criteria for every operation.",
+      "Correct.",
+      "Independent walking is not demanded; an aid is allowed.",
+      "Climbing stairs is used to judge fitness before surgery, not to decide discharge.",
+      "This would mean a long admission for no benefit; early walking is safer."
+     ],
+     "objective": "Must mobilise, but a stick, frame or crutches is allowed.",
+     "ref": "Selection criteria: surgical, p. 299"
+    },
+    {
+     "id": "22-1-17",
+     "stem": "",
+     "ask": "Once the surgical criteria are met, who should place the patient on the day surgery pathway?",
+     "options": [
+      "The ward nurse on admission",
+      "The surgeon booking the operation",
+      "The anaesthetist in the anaesthetic room",
+      "The general practitioner at referral",
+      "The patient at preoperative assessment"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "The decision is made **at booking by the surgeon**, so that day surgery is the expected plan from the start and preparation can follow."
+      }
+     ],
+     "why": [
+      "By then the chance to prepare the patient has passed; the nurse's key role is criteria-led discharge.",
+      "Correct.",
+      "The anaesthetist reviews notes earlier where needed; deciding on the day is too late.",
+      "The GP can introduce the idea, but suitability depends on the operation chosen by the surgeon.",
+      "The patient must agree and be informed, but does not decide surgical suitability."
+     ],
+     "objective": "Meets the criteria → the booking surgeon puts the patient on the day surgery pathway.",
+     "ref": "Selection criteria: surgical, p. 299",
+     "beyond": "Many UK units now treat day surgery as the **default** for listed operations: the surgeon must give a reason for an inpatient bed."
+    },
+    {
+     "id": "22-1-18",
+     "stem": "",
+     "ask": "Which of these operations has the highest recommended day case rate?",
+     "options": [
+      "Knee arthroscopy",
+      "Tonsillectomy",
+      "Laparoscopic cholecystectomy",
+      "Simple mastectomy",
+      "Vaginal hysterectomy"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Arthroscopy of the knee or shoulder is a small-access joint operation with little bleeding, no effect on eating and pain that oral drugs and local anaesthetic control. Almost every patient can go home (**99%**)."
+      },
+      {
+       "table": {
+        "head": [
+         "Specialty",
+         "Procedure",
+         "Recommended day case rate"
+        ],
+        "rows": [
+         [
+          "Orthopaedics",
+          "Arthroscopy of knee or shoulder",
+          "**99%**"
+         ],
+         [
+          "Ear, nose and throat",
+          "Tonsillectomy",
+          "90%"
+         ],
+         [
+          "Vascular",
+          "Transluminal operations on iliac and femoral arteries",
+          "85%"
+         ],
+         [
+          "Breast",
+          "Simple mastectomy",
+          "75%"
+         ],
+         [
+          "General surgery",
+          "Laparoscopic cholecystectomy",
+          "75%"
+         ],
+         [
+          "Urology",
+          "Ureteroscopic extraction of a ureteric stone",
+          "70%"
+         ],
+         [
+          "Gynaecology",
+          "Vaginal hysterectomy",
+          "**60%**"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Rate 90%. High, but bleeding requires hours of observation and keeps some patients in.",
+      "Rate 75%. Pain, nausea and complex gallbladders keep about a quarter in hospital.",
+      "Rate 75%. Suitable for most, but not all, patients.",
+      "Rate 60%, the lowest of this group, as pain, bleeding and voiding problems are commoner."
+     ],
+     "objective": "Arthroscopy is the model day case: almost everyone goes home.",
+     "ref": "Table 22.1, p. 299"
+    },
+    {
+     "id": "22-1-19",
+     "stem": "",
+     "ask": "Which of these operations is expected to keep the largest share of patients in hospital overnight?",
+     "options": [
+      "Vaginal hysterectomy",
+      "Tonsillectomy",
+      "Ureteroscopic stone extraction",
+      "Arthroscopy of the shoulder",
+      "Transluminal angioplasty of the femoral artery"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Vaginal hysterectomy is a true day case for many women, but its recommended rate is the lowest in this group (**60%**). Even so, more than half should go home the same day, which surprises many students."
+      },
+      {
+       "table": {
+        "head": [
+         "Specialty",
+         "Procedure",
+         "Recommended day case rate"
+        ],
+        "rows": [
+         [
+          "Orthopaedics",
+          "Arthroscopy of knee or shoulder",
+          "**99%**"
+         ],
+         [
+          "Ear, nose and throat",
+          "Tonsillectomy",
+          "90%"
+         ],
+         [
+          "Vascular",
+          "Transluminal operations on iliac and femoral arteries",
+          "85%"
+         ],
+         [
+          "Breast",
+          "Simple mastectomy",
+          "75%"
+         ],
+         [
+          "General surgery",
+          "Laparoscopic cholecystectomy",
+          "75%"
+         ],
+         [
+          "Urology",
+          "Ureteroscopic extraction of a ureteric stone",
+          "70%"
+         ],
+         [
+          "Gynaecology",
+          "Vaginal hysterectomy",
+          "**60%**"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Recommended rate 90%, provided the patient is observed for bleeding first.",
+      "Recommended rate 70%, a little higher than the answer.",
+      "Recommended rate 99%, the highest of the group.",
+      "Recommended day case rate 85%; a small puncture with short observation."
+     ],
+     "objective": "Even vaginal hysterectomy should be a day case in more than half of patients.",
+     "ref": "Table 22.1, p. 299"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Medical selection: exclusions, diabetes and epilepsy",
+   "pages": "300",
+   "pdf": "2-2",
+   "starts": "Medical",
+   "questions": [
+    {
+     "id": "22-2-1",
+     "stem": "",
+     "ask": "What should decide whether a patient is medically suitable for day surgery?",
+     "options": [
+      "Age and body weight",
+      "Comorbidity and functional status",
+      "Age and ASA grade",
+      "Body mass index and smoking history",
+      "Type of anaesthesia and length of operation"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "There should be **no arbitrary cut-offs** for age, weight or ASA grade. What counts is which diseases the patient has, how well they are controlled and what the patient can do in daily life. Every effort should be made to improve a patient's health so that they **can** be treated as a day case."
+      }
+     ],
+     "why": [
+      "Neither has a cut-off. A fit 85-year-old or a well-assessed obese patient can be a day case.",
+      "Correct.",
+      "Age has no limit, and grade alone is not enough: stable grade 3 patients are accepted.",
+      "A high BMI leads to more careful assessment, not exclusion; smoking is one risk to reduce.",
+      "These describe the procedure, not the patient, and neither has a fixed limit."
+     ],
+     "objective": "Judge the comorbidity and the function, not the birthday or the scales.",
+     "ref": "Selection criteria: medical, p. 300",
+     "beyond": "Function is usually judged in metabolic equivalents (METs). Climbing a flight or two of stairs without stopping is about 4 METs."
+    },
+    {
+     "id": "22-2-2",
+     "stem": "Five patients are referred for repair of a small, painless hernia.",
+     "ask": "Which one is medically excluded from day surgery?",
+     "options": [
+      "Man of 81 with treated hypertension, who gardens daily",
+      "Woman of 38 with a BMI of 41 and no other illness",
+      "Man of 55 with stable angina, unchanged for three years",
+      "Man of 66 with heart failure, breathless when at rest",
+      "Woman of 62 with asthma, well controlled on inhalers"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "Breathlessness at rest from heart failure is a constant threat to life: **ASA 4**. Grades 4 and 5 are excluded, and so is any poorly controlled disease. A small painless hernia can safely wait."
+      },
+      {
+       "table": {
+        "head": [
+         "ASA grade",
+         "Meaning",
+         "Day surgery"
+        ],
+        "rows": [
+         [
+          "1",
+          "Healthy",
+          "Yes"
+         ],
+         [
+          "2",
+          "Mild systemic disease",
+          "Yes"
+         ],
+         [
+          "3",
+          "Severe systemic disease that limits activity",
+          "Yes if **stable**; no if unstable"
+         ],
+         [
+          "4",
+          "Severe disease that is a constant threat to life",
+          "**No**"
+         ],
+         [
+          "5",
+          "Moribund, not expected to survive without the operation",
+          "**No**"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Mild, controlled disease with good function: ASA 2. Age is not a bar.",
+      "Obesity alone is not an exclusion. She needs assessment for sleep apnoea.",
+      "Severe but **stable** disease (ASA 3) can be accepted.",
+      "Correct.",
+      "Controlled asthma is mild systemic disease; she brings her inhalers and goes home."
+     ],
+     "objective": "ASA 4 or 5 = not a day case.",
+     "ref": "Table 22.2, p. 300"
+    },
+    {
+     "id": "22-2-3",
+     "stem": "",
+     "ask": "Which ASA grade needs a judgement about stability before day surgery is accepted?",
+     "options": [
+      "Grade 1",
+      "Grade 2",
+      "Grade 3",
+      "Grade 4",
+      "Grade 5"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "ASA 3 means severe systemic disease. **Stable** ASA 3 can be a day case; **unstable** ASA 3 is excluded. This is why the ASA number alone is a poor cut-off."
+      },
+      {
+       "table": {
+        "head": [
+         "ASA grade",
+         "Meaning",
+         "Day surgery"
+        ],
+        "rows": [
+         [
+          "1",
+          "Healthy",
+          "Yes"
+         ],
+         [
+          "2",
+          "Mild systemic disease",
+          "Yes"
+         ],
+         [
+          "3",
+          "Severe systemic disease that limits activity",
+          "Yes if **stable**; no if unstable"
+         ],
+         [
+          "4",
+          "Severe disease that is a constant threat to life",
+          "**No**"
+         ],
+         [
+          "5",
+          "Moribund, not expected to survive without the operation",
+          "**No**"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "A healthy patient; there is no systemic disease to be unstable.",
+      "Mild systemic disease is accepted for day surgery.",
+      "Correct.",
+      "Always excluded: the disease already threatens life.",
+      "Always excluded: the patient is moribund."
+     ],
+     "objective": "ASA 3: stable = possible, unstable = excluded.",
+     "ref": "Table 22.2, p. 300",
+     "beyond": "Examples of grade 3 are stable angina, dialysis for renal failure and poorly controlled diabetes. Myocardial infarction or stroke within 3 months counts as grade 4."
+    },
+    {
+     "id": "22-2-4",
+     "stem": "",
+     "ask": "Which of these does NOT, on its own, exclude a patient from day surgery?",
+     "options": [
+      "Unstable angina",
+      "Blood pressure that is poorly controlled",
+      "Severe lung disease that is getting worse",
+      "Seizures every week despite treatment",
+      "An age of 88 years"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "The three medical exclusions are **unstable ASA 3**, **ASA 4 or 5** and **any poorly controlled abnormality or comorbidity**. Age is not among them."
+      }
+     ],
+     "why": [
+      "This does exclude: unstable, life-threatening disease (ASA 4).",
+      "This does exclude for now: any poorly controlled comorbidity must be corrected first.",
+      "This does exclude: it is unstable ASA 3 disease.",
+      "This does exclude for now: epilepsy must be optimised before any elective operation.",
+      "Correct."
+     ],
+     "objective": "Poor control excludes; old age does not.",
+     "ref": "Table 22.2, p. 300"
+    },
+    {
+     "id": "22-2-5",
+     "stem": "A fit 84-year-old man needs an inguinal hernia repair. He takes one tablet for blood pressure, which is 134/78 mmHg, walks 3 km a day and lives with his daughter.",
+     "ask": "What is the best plan?",
+     "options": [
+      "Offer a truss, as elective surgery is unsafe at his age",
+      "Book an inpatient bed for one night because of his age",
+      "Book a high-dependency bed because of his blood pressure",
+      "Refer him to a cardiologist before any booking",
+      "Book him as a day case"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "He has mild, well-controlled disease (ASA 2), **good function** and an adult at home. There is no upper age limit. Older people often do better in their own surroundings."
+      }
+     ],
+     "why": [
+      "He is fit; a truss is for patients who truly cannot have an operation.",
+      "Age alone is not a reason. A hospital night exposes him to infection and disorientation.",
+      "His pressure is controlled; high-dependency care is for unstable or high-risk disease.",
+      "He has no cardiac symptoms and good exercise capacity, so referral only causes delay.",
+      "Correct."
+     ],
+     "objective": "Fit and old = day case.",
+     "ref": "Selection criteria: medical, p. 300",
+     "beyond": "Older patients are more prone to postoperative delirium, and an unfamiliar ward makes it worse. This is one more reason to aim for home."
+    },
+    {
+     "id": "22-2-6",
+     "stem": "",
+     "ask": "Which anaesthetic approach suits very old patients and those with a high body mass index in day surgery?",
+     "options": [
+      "Deep general anaesthesia with long-acting relaxants",
+      "Awake surgery, or short-acting agents",
+      "Heavy premedication followed by intravenous morphine",
+      "Epidural catheter, or continuous opioid infusion",
+      "Inhalational anaesthesia with prolonged recovery stay"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Both groups clear drugs less predictably and suffer more from drowsiness and poor breathing. **Awake surgery** (local or regional block) avoids the problem; otherwise use **short-acting agents with a good recovery profile**."
+      }
+     ],
+     "why": [
+      "Residual weakness is dangerous for the airway and breathing, especially in obesity.",
+      "Correct.",
+      "Sedatives and long-acting opioids delay waking, depress breathing and cause nausea.",
+      "Both need monitoring in hospital and keep the patient in bed.",
+      "Slow recovery is what one is trying to avoid in these patients."
+     ],
+     "objective": "Old or obese: keep them awake, or use drugs that wear off quickly.",
+     "ref": "Selection criteria: medical, p. 300"
+    },
+    {
+     "id": "22-2-7",
+     "stem": "",
+     "ask": "Below what HbA1c is diabetes considered controlled enough for day surgery?",
+     "options": [
+      "42 mmol/mol",
+      "48 mmol/mol",
+      "58 mmol/mol",
+      "69 mmol/mol",
+      "86 mmol/mol"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "Patients with an HbA1c **< 69 mmol/mol** can safely be managed as day cases. Above this, elective surgery is delayed while control is improved."
+      }
+     ],
+     "why": [
+      "This is the upper limit of **normal**. Values from 42 to 47 are called prediabetes.",
+      "This is the level used to **diagnose** diabetes, not to postpone surgery.",
+      "A common point for stepping up treatment in type 2 diabetes, but not the surgical limit.",
+      "Correct.",
+      "This is clearly poor control; elective surgery should wait."
+     ],
+     "objective": "HbA1c < 69 mmol/mol = safe to go ahead as a day case.",
+     "ref": "Selection criteria: diabetes, p. 300",
+     "fixedOrder": true,
+     "beyond": "69 mmol/mol equals **8.5%** in the older units still used by most laboratories in Pakistan. (48 = 6.5%, 58 = 7.5%.)"
+    },
+    {
+     "id": "22-2-8",
+     "stem": "A man with well-controlled type 1 diabetes has adjusted his own insulin for 15 years. He is having a day case operation.",
+     "ask": "Who should lead his diabetes care around the operation?",
+     "options": [
+      "The patient himself, with written guidance",
+      "The ward nurse, using a fixed insulin scale",
+      "The anaesthetist, stopping his insulin for one day",
+      "The general practitioner, changing him to tablets",
+      "The ward doctor, using a variable-rate insulin infusion"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Patients are **often better at managing their own diabetes than health professionals**. Day surgery suits them because it disturbs meals, insulin and routine as little as possible."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "A standard scale ignores what he knows about his own needs.",
+      "Stopping all insulin in type 1 diabetes can cause ketoacidosis.",
+      "Tablets cannot replace insulin in type 1 diabetes.",
+      "An infusion is for long fasting or poor control. It ties him to a drip and usually prevents discharge."
+     ],
+     "objective": "Let the well-controlled patient run his own diabetes.",
+     "ref": "Selection criteria: diabetes, p. 300",
+     "beyond": "Usual advice in type 1 diabetes is to continue long-acting insulin at about 80% of the dose, and to omit the rapid-acting dose for the missed meal. He should be early on the list."
+    },
+    {
+     "id": "22-2-9",
+     "stem": "",
+     "ask": "Which two postoperative risks are raised by poorly controlled diabetes?",
+     "options": [
+      "Cardiovascular events and poor wound healing",
+      "Malignant hyperthermia and nerve injury",
+      "Reactionary bleeding and keloid scarring",
+      "Pulmonary embolism and adrenal failure",
+      "Thyroid storm and paralytic ileus"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "High glucose damages vessels and weakens white cell function and collagen formation. The result is more **cardiovascular complications** and **poor wound healing**, which is why control is improved first."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Malignant hyperthermia is an inherited reaction to anaesthetic drugs, not related to glucose.",
+      "Bleeding relates to technique and clotting, and keloid to skin type and site.",
+      "Adrenal failure follows sudden steroid withdrawal; embolism has other main risk factors.",
+      "Thyroid storm follows surgery in untreated thyrotoxicosis."
+     ],
+     "objective": "Poor diabetic control → heart and vessel events + wounds that fail to heal.",
+     "ref": "Selection criteria: diabetes, p. 300"
+    },
+    {
+     "id": "22-2-10",
+     "stem": "A 52-year-old woman is listed for elective varicose vein surgery. She has type 2 diabetes with an HbA1c of 94 mmol/mol. She has no infection or skin ulcer.",
+     "ask": "What is the best plan?",
+     "options": [
+      "Operate as a day case with an insulin infusion in theatre",
+      "Operate as an inpatient with a high-dependency bed",
+      "Delay the operation until control has improved",
+      "Operate under local anaesthesia without further changes",
+      "Cancel the operation and discharge her from the clinic"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "Her HbA1c is well above 69 mmol/mol and the operation is not urgent. The right step is to **delay, improve control and then plan a day case**."
+      }
+     ],
+     "why": [
+      "An infusion corrects glucose for a few hours; it does not remove the risks of months of poor control.",
+      "More monitoring does not make an unnecessary risk worthwhile when the operation can wait.",
+      "Correct.",
+      "The type of anaesthetic does not alter wound healing or cardiovascular risk.",
+      "Poor control is correctable, so surgery is postponed, not refused."
+     ],
+     "objective": "Elective surgery + poor diabetic control = wait and optimise.",
+     "ref": "Selection criteria: diabetes, p. 300"
+    },
+    {
+     "id": "22-2-11",
+     "stem": "A man with previously well-controlled diabetes develops a dental abscess. His glucose is now 17 mmol/L, he has no ketones, and the tooth needs removal.",
+     "ask": "What is the best approach to his surgery?",
+     "options": [
+      "Treat with antibiotics alone, until his glucose is normal",
+      "Postpone surgery for three months, until his HbA1c has fallen",
+      "Improve glucose as far as possible, then operate without a long delay",
+      "Operate at once, and leave the glucose for his own doctor",
+      "Refuse surgery, and refer him for insulin pump treatment"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "Infection causes insulin resistance, so the **surgical disease is driving the high glucose**. Waiting for good control would be waiting for something that cannot happen until the tooth is out. The same applies when surgery is too urgent to wait: optimise as much as possible beforehand."
+      }
+     ],
+     "why": [
+      "Without removing the source, neither the infection nor the glucose will settle.",
+      "This rule is for elective surgery. Here the infection itself keeps the glucose high.",
+      "Correct.",
+      "Control should still be improved as much as time allows.",
+      "A pump is a long-term choice in type 1 diabetes and does not treat an abscess."
+     ],
+     "objective": "If the disease is upsetting the diabetes, treat the disease; optimise quickly, do not wait.",
+     "ref": "Selection criteria: diabetes, p. 300",
+     "beyond": "Always check ketones in a sick diabetic patient. Ketoacidosis must be treated before anaesthesia."
+    },
+    {
+     "id": "22-2-12",
+     "stem": "A 29-year-old man with epilepsy has been free of seizures for four years on lamotrigine. He needs a knee arthroscopy.",
+     "ask": "How does his epilepsy affect the plan?",
+     "options": [
+      "He needs an electroencephalogram before booking",
+      "He can have day surgery in the usual way",
+      "He needs a change to intravenous phenytoin",
+      "He needs local anaesthesia instead of general",
+      "He needs an inpatient stay of 24 hours"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "**Well-controlled epilepsy should not exclude a patient** from day surgery. The essential point is that he takes his usual medicine."
+      }
+     ],
+     "why": [
+      "The test does not measure control; four seizure-free years do.",
+      "Correct.",
+      "Changing a drug that works risks losing control.",
+      "General anaesthesia is safe in controlled epilepsy, and most agents suppress seizures.",
+      "This would be sensible after a seizure, not as a routine."
+     ],
+     "objective": "Controlled epilepsy = normal day case.",
+     "ref": "Selection criteria: epilepsy, p. 300"
+    },
+    {
+     "id": "22-2-13",
+     "stem": "",
+     "ask": "What should a patient with controlled epilepsy be told about medication on the day of surgery?",
+     "options": [
+      "Take the usual dose at the usual time",
+      "Omit the morning dose, and take a double dose at night",
+      "Omit the morning dose, as the stomach must be empty",
+      "Take twice the usual dose in the morning",
+      "Take diazepam in place of the usual dose"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Fasting, anxiety, tiredness and vomiting all lower the seizure threshold, so it is essential that **normal medicines are not missed**."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "This gives a low level around the operation and a toxic one afterwards.",
+      "A tablet with a sip of water does not raise the risk of aspiration; a missed dose raises the risk of a seizure.",
+      "Extra drug causes drowsiness and unsteadiness without more protection.",
+      "Diazepam stops a seizure in progress. As a substitute it sedates and delays discharge."
+     ],
+     "objective": "Antiepileptic drugs are never missed for surgery; take them with a sip of water.",
+     "ref": "Selection criteria: epilepsy, p. 300",
+     "beyond": "If the patient cannot swallow afterwards, ask early about an intravenous or rectal alternative (levetiracetam and valproate have intravenous forms)."
+    },
+    {
+     "id": "22-2-14",
+     "stem": "A 34-year-old woman has two or three generalised seizures a month and often forgets her tablets. She is on the waiting list for excision of a painless lipoma.",
+     "ask": "What is the best plan?",
+     "options": [
+      "Go ahead as a day case, with diazepam at induction",
+      "Go ahead under general anaesthesia, to prevent seizures",
+      "Go ahead as an inpatient, with one night on the ward",
+      "Improve seizure control before any elective surgery",
+      "Remove her from the list, as epilepsy rules out surgery"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "Poorly controlled epilepsy should be **optimised before any elective surgery**, day case or inpatient. Regular tablets may be all she needs, and then she can return as a day case."
+      }
+     ],
+     "why": [
+      "One dose gives brief cover; she would go home with uncontrolled epilepsy.",
+      "Agents wear off, and the risk returns at recovery and at home.",
+      "An inpatient bed does not justify a non-urgent operation at a time of avoidable risk.",
+      "Correct.",
+      "Epilepsy does not rule out surgery; poor control postpones it."
+     ],
+     "objective": "Uncontrolled epilepsy: fix the control first, then operate.",
+     "ref": "Selection criteria: epilepsy, p. 300"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Obesity, sleep apnoea and social criteria",
+   "pages": "300–302",
+   "pdf": "2-4",
+   "starts": "Obesity",
+   "questions": [
+    {
+     "id": "22-3-1",
+     "stem": "A 44-year-old woman with a BMI of 43 needs a laparoscopic cholecystectomy. She is active, has normal oxygen saturation and has no features of sleep apnoea.",
+     "ask": "Which plan is most appropriate?",
+     "options": [
+      "Weight loss to a BMI below 40 before booking",
+      "Inpatient surgery with one night in hospital",
+      "High-dependency bed booked for the first night",
+      "Open operation in place of the laparoscopic one",
+      "Day surgery in a unit with the right experience"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "UK guidance states that even **morbidly obese patients can be managed safely** by experts with the right resources. She has no red flag, so she may be suitable for day case surgery."
+      },
+      {
+       "fig": "img/f22-2.png",
+       "cap": "Red flags in the obese patient and what to consider"
+      }
+     ],
+     "why": [
+      "No weight limit is set. Gallstone symptoms may worsen during rapid weight loss.",
+      "A bed is planned for red flags, not for a BMI figure.",
+      "This is considered when red flags are present; she has none.",
+      "Open surgery has more wound and chest problems in obesity.",
+      "Correct."
+     ],
+     "objective": "Obesity alone is not an exclusion; look for red flags.",
+     "ref": "Selection criteria: obesity, p. 300; Figure 22.2, p. 301"
+    },
+    {
+     "id": "22-3-2",
+     "stem": "",
+     "ask": "What is the purpose of the STOP-BANG questionnaire before surgery?",
+     "options": [
+      "Finding undiagnosed obstructive sleep apnoea",
+      "Predicting nausea and vomiting after surgery",
+      "Estimating the chance of deep vein thrombosis",
+      "Predicting a difficult tracheal intubation",
+      "Measuring exercise capacity in daily life"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Many obese patients have sleep apnoea **without knowing it**. After sedatives or opioids the airway closes more easily and the brain is slower to respond, so breathing can stop during sleep on the first night at home. STOP-BANG is therefore a routine part of assessment."
+      },
+      {
+       "table": {
+        "head": [
+         "Letter",
+         "Item",
+         "Scores 1 if"
+        ],
+        "rows": [
+         [
+          "S",
+          "Snoring",
+          "Loud"
+         ],
+         [
+          "T",
+          "Tiredness",
+          "Sleepy in the daytime"
+         ],
+         [
+          "O",
+          "Observed apnoeas",
+          "Someone has seen breathing stop"
+         ],
+         [
+          "P",
+          "Pressure",
+          "Hypertension, treated or not"
+         ],
+         [
+          "B",
+          "Body mass index",
+          "> 35 kg/m²"
+         ],
+         [
+          "A",
+          "Age",
+          "> 50 years"
+         ],
+         [
+          "N",
+          "Neck circumference",
+          "Large (> 40 cm in the original)"
+         ],
+         [
+          "G",
+          "Gender",
+          "Male"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Correct.",
+      "The Apfel score does this (female sex, non-smoker, previous sickness, opioids).",
+      "The Wells and Caprini scores deal with thrombosis.",
+      "Mallampati class, mouth opening and thyromental distance are used, although a thick neck matters to both.",
+      "METs or a shuttle walk test measure this."
+     ],
+     "objective": "STOP-BANG = screening for hidden sleep apnoea.",
+     "ref": "Selection criteria: obesity, p. 300"
+    },
+    {
+     "id": "22-3-3",
+     "stem": "",
+     "ask": "Which of these is NOT an item in STOP-BANG?",
+     "options": [
+      "Tiredness",
+      "Neck circumference",
+      "Smoking",
+      "Male gender",
+      "Hypertension"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "The eight items are **S**noring, **T**iredness, **O**bserved apnoeas, **P**ressure, **B**ody mass index, **A**ge, **N**eck circumference and **G**ender. The S stands for snoring; smoking is a common wrong answer."
+      }
+     ],
+     "why": [
+      "This is the T: daytime sleepiness from broken sleep.",
+      "This is the N: fat around the neck narrows the airway.",
+      "Correct.",
+      "This is the G: men are affected more often.",
+      "This is the P, for pressure: repeated apnoea raises blood pressure."
+     ],
+     "objective": "The S in STOP is snoring, not smoking.",
+     "ref": "Selection criteria: obesity, p. 300"
+    },
+    {
+     "id": "22-3-4",
+     "stem": "A 41-year-old man has a BMI of 42 and a neck circumference of 46 cm. He snores loudly and falls asleep at his desk. His blood pressure is 124/76 mmHg on no treatment. His wife has never seen him stop breathing.",
+     "ask": "What is his STOP-BANG score?",
+     "options": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "He scores for **snoring, tiredness, BMI, neck and gender = 5**. He gets nothing for observed apnoeas, pressure or age. A score of **≥ 5** is a red flag, so he needs further assessment before a day case is considered."
+      },
+      {
+       "table": {
+        "head": [
+         "Letter",
+         "Item",
+         "Scores 1 if"
+        ],
+        "rows": [
+         [
+          "S",
+          "Snoring",
+          "Loud"
+         ],
+         [
+          "T",
+          "Tiredness",
+          "Sleepy in the daytime"
+         ],
+         [
+          "O",
+          "Observed apnoeas",
+          "Someone has seen breathing stop"
+         ],
+         [
+          "P",
+          "Pressure",
+          "Hypertension, treated or not"
+         ],
+         [
+          "B",
+          "Body mass index",
+          "> 35 kg/m²"
+         ],
+         [
+          "A",
+          "Age",
+          "> 50 years"
+         ],
+         [
+          "N",
+          "Neck circumference",
+          "Large (> 40 cm in the original)"
+         ],
+         [
+          "G",
+          "Gender",
+          "Male"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "This misses items that need no symptom, such as male gender and neck size.",
+      "One item is missed, most often male gender.",
+      "Correct.",
+      "This adds a point for age; he is 41 and the item needs more than 50 years.",
+      "This adds points for age and blood pressure (or witnessed apnoea), which are absent."
+     ],
+     "objective": "STOP-BANG ≥ 5 = high risk of sleep apnoea = red flag.",
+     "ref": "Selection criteria: obesity, p. 300; Figure 22.2, p. 301",
+     "fixedOrder": true,
+     "beyond": "Bands: 0–2 low risk, 3–4 intermediate, 5–8 high. The item cut-offs are not printed in the chapter."
+    },
+    {
+     "id": "22-3-5",
+     "stem": "",
+     "ask": "Five obese patients are assessed for day surgery. Which finding is a red flag?",
+     "options": [
+      "STOP-BANG score of 3",
+      "Serum bicarbonate of 25 mmol/L",
+      "Blood pressure of 132/80 mmHg on treatment",
+      "Obesity surgery mortality risk score of 2",
+      "Oxygen saturation of 92% on air"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "A saturation **below 94% on air** suggests that the lungs or breathing control already fail at rest. Drugs and lying flat will make it worse."
+      },
+      {
+       "list": [
+        "Poor functional capacity",
+        "Abnormal ECG",
+        "Uncontrolled blood pressure, heart failure or ischaemic heart disease",
+        "**SpO2 < 94% on air**",
+        "**Bicarbonate > 27** (obesity hypoventilation likely)",
+        "Previous DVT or pulmonary embolism",
+        "**STOP-BANG ≥ 5**",
+        "OS-MRS > 3",
+        "Metabolic syndrome",
+        "High calculated surgical risk (ACS NSQIP)"
+       ]
+      }
+     ],
+     "why": [
+      "Intermediate risk; the red flag starts at 5.",
+      "Normal. Concern starts above 27.",
+      "Controlled hypertension is not a flag; uncontrolled pressure is.",
+      "Low to intermediate; the red flag is a score above 3.",
+      "Correct."
+     ],
+     "objective": "Obese and SpO2 < 94% on air: stop and investigate.",
+     "ref": "Selection criteria: obesity, p. 300; Figure 22.2, p. 301"
+    },
+    {
+     "id": "22-3-6",
+     "stem": "A man with a BMI of 52 is assessed before surgery. His venous bicarbonate is 32 mmol/L. He takes no diuretics and has had no vomiting.",
+     "ask": "What does this result most likely indicate?",
+     "options": [
+      "Undiagnosed diabetic ketoacidosis",
+      "Early chronic kidney disease",
+      "Chronic hyperventilation from anxiety",
+      "Obesity hypoventilation syndrome",
+      "Primary adrenal insufficiency"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "In severe obesity the chest wall is heavy and the breathing drive is blunted, so **carbon dioxide is retained** all day. The kidneys compensate by holding bicarbonate. A value **> 27** makes obesity hypoventilation syndrome (OHS) likely."
+      }
+     ],
+     "why": [
+      "Ketoacidosis lowers bicarbonate.",
+      "Failing kidneys cannot excrete acid, so bicarbonate falls.",
+      "Blowing off carbon dioxide lowers bicarbonate over time.",
+      "Correct.",
+      "This gives a mild acidosis with high potassium. Excess aldosterone would raise bicarbonate."
+     ],
+     "objective": "Obesity + bicarbonate > 27 = think of chronic CO2 retention.",
+     "ref": "Figure 22.2, p. 301",
+     "beyond": "Definition: BMI > 30 with an awake PaCO2 > 6 kPa (45 mmHg) and no other cause. Blood gases confirm it."
+    },
+    {
+     "id": "22-3-7",
+     "stem": "",
+     "ask": "Which past event is a red flag when day surgery is planned for an obese patient?",
+     "options": [
+      "Pulmonary embolism",
+      "Renal colic",
+      "Migraine",
+      "Appendicectomy",
+      "Gestational diabetes"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Obesity raises the risk of thrombosis, and a **previous DVT or pulmonary embolism** raises it again. Prevention must be planned, and it may have to go on at home."
+      },
+      {
+       "list": [
+        "Poor functional capacity",
+        "Abnormal ECG",
+        "Uncontrolled blood pressure, heart failure or ischaemic heart disease",
+        "**SpO2 < 94% on air**",
+        "**Bicarbonate > 27** (obesity hypoventilation likely)",
+        "Previous DVT or pulmonary embolism",
+        "**STOP-BANG ≥ 5**",
+        "OS-MRS > 3",
+        "Metabolic syndrome",
+        "High calculated surgical risk (ACS NSQIP)"
+       ]
+      }
+     ],
+     "why": [
+      "Correct.",
+      "This does not change breathing, heart or clotting risk.",
+      "A nuisance after anaesthesia, but not a serious risk.",
+      "Adhesions may affect a laparoscopy but not fitness for discharge.",
+      "A warning of later type 2 diabetes; only current metabolic disease matters here."
+     ],
+     "objective": "Previous DVT or PE in an obese patient = red flag.",
+     "ref": "Figure 22.2, p. 301"
+    },
+    {
+     "id": "22-3-8",
+     "stem": "",
+     "ask": "Which score estimates the risk of death after surgery specifically in obese patients?",
+     "options": [
+      "STOP-BANG",
+      "Apfel score",
+      "Mallampati class",
+      "OS-MRS",
+      "Wells score"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "OS-MRS is the **obesity surgery mortality risk score**. A result **> 3** is a red flag. A general calculator (ACS NSQIP) can be used as well, and a high calculated risk is another flag."
+      }
+     ],
+     "why": [
+      "This screens for sleep apnoea; it does not predict death.",
+      "This predicts postoperative nausea and vomiting.",
+      "This grades the view of the throat to predict difficult intubation.",
+      "Correct.",
+      "This estimates the chance that a clot is already present."
+     ],
+     "objective": "OS-MRS > 3 = high mortality risk = red flag.",
+     "ref": "Figure 22.2, p. 301",
+     "beyond": "It gives one point each for BMI ≥ 50, male sex, hypertension, age ≥ 45 and risk factors for pulmonary embolism (0–5). It was developed for gastric bypass."
+    },
+    {
+     "id": "22-3-9",
+     "stem": "A 50-year-old man with a BMI of 47 is listed for an elective hernia repair. His saturation is 91% on air, bicarbonate is 31 mmol/L and STOP-BANG is 7.",
+     "ask": "What is the most appropriate next step?",
+     "options": [
+      "Day surgery with spinal anaesthesia",
+      "Blood gases and sleep studies",
+      "Bronchoscopy and sputum culture",
+      "Home oxygen for two weeks, then surgery",
+      "Day surgery with an overnight carer"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "He has three red flags that point to **sleep apnoea with hypoventilation**. The hernia can wait. Blood gases show carbon dioxide retention and sleep studies measure apnoea; an echocardiogram and cardiorespiratory referral are also considered."
+      },
+      {
+       "fig": "img/f22-2.png",
+       "cap": "Red flags in the obese patient and what to consider"
+      }
+     ],
+     "why": [
+      "Avoiding general anaesthesia helps, but the cause of his low oxygen is still unknown.",
+      "Correct.",
+      "Nothing suggests infection or an airway lesion.",
+      "Oxygen without assessment can worsen carbon dioxide retention.",
+      "A carer cannot treat apnoea or respiratory failure."
+     ],
+     "objective": "Red flag → investigate and optimise first, then decide where to operate.",
+     "ref": "Figure 22.2, p. 301"
+    },
+    {
+     "id": "22-3-10",
+     "stem": "Sleep studies confirm severe obstructive sleep apnoea in an obese woman who needs elective surgery under general anaesthesia.",
+     "ask": "Which preparation is most appropriate?",
+     "options": [
+      "Night sedation at home, and a day unit bed",
+      "CPAP before surgery, and a high-dependency bed",
+      "Oral steroids for one week, and a general ward bed",
+      "Modafinil before surgery, and a day unit bed",
+      "Tracheostomy before surgery, and an intensive care bed"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Continuous positive airway pressure (**CPAP**) splints the throat open during sleep. Starting it before surgery improves oxygenation and blood pressure. An **experienced anaesthetist** and a **high-dependency bed** are the other steps to consider."
+      }
+     ],
+     "why": [
+      "Sedatives relax the throat and worsen apnoea.",
+      "Correct.",
+      "Steroids do not treat apnoea and increase weight and glucose.",
+      "It reduces sleepiness but leaves the airway just as unsafe.",
+      "Tracheostomy is a last resort, not routine preparation."
+     ],
+     "objective": "Severe sleep apnoea: CPAP before, high-dependency care after.",
+     "ref": "Figure 22.2, p. 301",
+     "beyond": "Patients who already use CPAP well can sometimes be day cases if pain is controlled without opioids. They bring their own machine."
+    },
+    {
+     "id": "22-3-11",
+     "stem": "",
+     "ask": "Which drugs should be avoided in an obese patient having day surgery?",
+     "options": [
+      "Short-acting anaesthetic agents",
+      "Local anaesthetic infiltration",
+      "Long-acting opiates",
+      "Paracetamol and other simple analgesics",
+      "Antiemetic drugs"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "Long-acting opiates depress breathing for hours, and in obesity the airway is already prone to close in sleep. The danger would come **at home at night**. A short-acting anaesthetic is used instead."
+      }
+     ],
+     "why": [
+      "These are recommended, because they wear off quickly.",
+      "This is helpful, as it reduces the need for opiates.",
+      "Correct.",
+      "These are the base of oral pain relief and do not depress breathing.",
+      "These are encouraged, as vomiting delays discharge."
+     ],
+     "objective": "Obese day case: short-acting anaesthetic, no long-acting opiates.",
+     "ref": "Selection criteria: obesity, p. 300"
+    },
+    {
+     "id": "22-3-12",
+     "stem": "",
+     "ask": "What should be allowed for when an obese patient is placed on a day surgery list?",
+     "options": [
+      "Extra time in theatre and recovery",
+      "A fixed two-day hospital stay",
+      "A second operation to close the wound",
+      "A longer fast before the operation",
+      "Routine ventilation after the operation"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Everything takes longer: positioning, lines, airway, access and recovery. **Extra time for anaesthesia, surgery and recovery** must be planned, and an early place on the list helps."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "This cancels the aim of day surgery.",
+      "Wounds are closed at the same operation.",
+      "Obese patients follow the same fasting rules as others.",
+      "Early waking and extubation, sitting up, are preferred."
+     ],
+     "objective": "Obese patient: plan more time at every stage.",
+     "ref": "Selection criteria: obesity, p. 300"
+    },
+    {
+     "id": "22-3-13",
+     "stem": "",
+     "ask": "Which set of home conditions is needed before day surgery?",
+     "options": [
+      "Heating, an inside toilet and a phone",
+      "Spare room, air conditioning and a lift",
+      "Hospital bed, running water and a nurse",
+      "Refrigerator, cooker and a car",
+      "Ground floor, private transport and internet"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Housing must be **adequate**: warm, with an **inside toilet** for someone who moves with difficulty, and with a **phone** to call for help."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "These are comforts, not safety needs.",
+      "Ordinary furniture is enough, and an adult companion need not be a nurse.",
+      "Useful in daily life, but not required for safety.",
+      "Stairs and transport may matter in single cases, but they are not general criteria."
+     ],
+     "objective": "Home check: heating, inside toilet, phone.",
+     "ref": "Selection criteria: social, p. 300",
+     "beyond": "In Pakistan ask instead about electricity, clean water, a usable toilet (a squat toilet is hard after knee or perineal surgery) and a reliable mobile signal."
+    },
+    {
+     "id": "22-3-14",
+     "stem": "A man will have hernia surgery in a hospital two hours' drive from his village. A district hospital with an on-call surgical team is 20 minutes from his home.",
+     "ask": "Is he suitable for day surgery as regards distance?",
+     "options": [
+      "No, as he lives over an hour from the operating hospital",
+      "No, as he must stay in a hotel near the unit for a night",
+      "Yes, as distance is not considered for minor surgery",
+      "Yes, as he lives within an hour of a suitable hospital",
+      "Yes, if an ambulance is booked to wait near his home"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "The patient should live within a **1-hour drive of a hospital that can treat a complication**. It need not be the hospital where the operation was done, so most patients meet this criterion."
+      }
+     ],
+     "why": [
+      "The usual mistake: the rule is about reaching **a** hospital, not the same one.",
+      "This is sometimes arranged for very remote patients, but he has a hospital nearby.",
+      "Distance is one of the social criteria for every day case.",
+      "Correct.",
+      "No service offers this, and a car to the district hospital is enough."
+     ],
+     "objective": "One hour from **a** hospital, not from **the** hospital.",
+     "ref": "Selection criteria: social, pp. 300–301"
+    },
+    {
+     "id": "22-3-15",
+     "stem": "",
+     "ask": "For how long should a responsible adult stay with the patient after general or regional anaesthesia?",
+     "options": [
+      "6 hours",
+      "12 hours",
+      "24 hours",
+      "48 hours",
+      "72 hours"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "For **24 hours** judgement, balance and alertness may be impaired after a general anaesthetic, and a limb may be numb after a regional one. An adult can help, and can call for help if something goes wrong."
+      }
+     ],
+     "why": [
+      "This is the time a patient is kept in hospital after tonsillectomy.",
+      "This may leave the patient alone overnight, when problems are easily missed.",
+      "Correct.",
+      "Longer than needed; effects of modern drugs have worn off.",
+      "No standard day case needs this much supervision."
+     ],
+     "objective": "Responsible adult at home for 24 hours after general or regional anaesthesia.",
+     "ref": "Selection criteria: social, p. 301",
+     "fixedOrder": true,
+     "beyond": "For the same 24 hours the patient should not drive, drink alcohol, use machinery or sign important papers."
+    },
+    {
+     "id": "22-3-16",
+     "stem": "",
+     "ask": "What did the Torbay and South Devon scheme do for patients with no adult at home?",
+     "options": [
+      "Kept them in hospital until the next morning",
+      "Sent carers to stay in the patient's home",
+      "Let them go home alone after chosen operations",
+      "Moved them to a hotel beside the hospital",
+      "Restricted them to local anaesthetic operations"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Two UK solutions were described. **Torbay** provides **carers in the patient's home**. **Norfolk and Norwich** lets **some patients go home without a carer** after certain procedures. Both have run for years with excellent satisfaction and no adverse outcomes."
+      }
+     ],
+     "why": [
+      "This is the usual fallback, which the scheme set out to avoid.",
+      "Correct.",
+      "This is the Norfolk and Norwich model.",
+      "Hospital hotels exist in some countries but were not this scheme.",
+      "This would limit their treatment, not solve the social problem."
+     ],
+     "objective": "Torbay = carer comes to the home; Norwich = home alone after chosen operations.",
+     "ref": "Selection criteria: social, p. 301"
+    },
+    {
+     "id": "22-3-17",
+     "stem": "The flow chart is used for patients who live alone.",
+     "ask": "What belongs in the box marked X?",
+     "options": [
+      "Home by taxi, with written advice",
+      "Intensive care, or high-dependency bed",
+      "Operation cancelled for social reasons",
+      "Carer at home, or inpatient stay",
+      "Discharge as per standard protocol"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "After **laparoscopic or airway surgery**, an unnoticed bleed or airway swelling could be fatal in someone alone. These patients need a **carer at home, or they stay in hospital**."
+      },
+      {
+       "fig": "img/f22-3.png",
+       "cap": "The Norfolk and Norwich home-alone flow chart"
+      }
+     ],
+     "why": [
+      "No patient travels home without a responsible adult, whichever branch is followed.",
+      "Intensive care is for organ support, not for social reasons.",
+      "Social problems should be solved; the operation can still go ahead with an inpatient bed.",
+      "Correct.",
+      "This box is on the other side: it applies to patients who do **not** live alone."
+     ],
+     "objective": "Lives alone + laparoscopic or airway surgery = carer or a hospital bed.",
+     "ref": "Figure 22.3, p. 302",
+     "img": "img/f22-3q.png",
+     "imgAlt": "Flow chart for discharge of patients who live alone, with one box replaced by the letter X"
+    },
+    {
+     "id": "22-3-18",
+     "stem": "A fit 58-year-old woman who lives alone has had a carpal tunnel release under regional block. She would rather have no one at home, meets all the criteria, and her brother will take her home.",
+     "ask": "Under the home-alone pathway, what is the right plan?",
+     "options": [
+      "Admit her for one night, as she lives alone",
+      "Discharge her only if a nurse visits that evening",
+      "Discharge her only if her brother stays overnight",
+      "Admit her until the regional block has worn off",
+      "Discharge her home without a carer"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "Follow the steps: lives alone → not laparoscopic or airway surgery → does not want someone at home → **meets the criteria and has a confirmed escort** → home. Discuss with an anaesthetist if a patient has several comorbidities or there is any concern."
+      },
+      {
+       "fig": "img/f22-3.png",
+       "cap": "The Norfolk and Norwich home-alone flow chart"
+      }
+     ],
+     "why": [
+      "Living alone is not an automatic bar after low-risk surgery.",
+      "No nurse visit is part of the pathway; the unit telephones the next day.",
+      "Needed after laparoscopic or airway surgery, or if she wants company; neither applies.",
+      "A numb arm in a sling is safe at home with clear advice.",
+      "Correct."
+     ],
+     "objective": "Low-risk operation + criteria met + escort home = may go home alone.",
+     "ref": "Figure 22.3, p. 302",
+     "beyond": "UK national guidance (2019) also accepts that a full 24 hours of company may be unnecessary after some minor procedures."
+    },
+    {
+     "id": "22-3-19",
+     "stem": "",
+     "ask": "A patient who lives alone has no carer. After which operation must he stay in hospital?",
+     "options": [
+      "Knee arthroscopy",
+      "Excision of a hand ganglion",
+      "Varicose vein ablation",
+      "Open inguinal hernia repair",
+      "Nasal septal surgery"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "\"Airway surgery\" is a wide term here. It includes **nasal and neck procedures** and any operation that may cause bleeding or swelling around the airway. A patient alone and drowsy could choke on a nose bleed."
+      },
+      {
+       "fig": "img/f22-3.png",
+       "cap": "The Norfolk and Norwich home-alone flow chart"
+      }
+     ],
+     "why": [
+      "Not laparoscopic or airway surgery, so he can go home if he meets the criteria.",
+      "A minor limb operation with minimal risk of hidden bleeding.",
+      "Bleeding would be visible and stops with pressure and elevation.",
+      "An open groin operation is not in the restricted group; swelling is visible to the patient.",
+      "Correct."
+     ],
+     "objective": "Nose and neck operations count as airway surgery: do not send the patient home alone.",
+     "ref": "Figure 22.3, p. 302"
+    },
+    {
+     "id": "22-3-20",
+     "stem": "A man meets every criterion for going home without a carer after day surgery under general anaesthesia. He plans to go home by bus on his own.",
+     "ask": "What should the nurse do?",
+     "options": [
+      "Agree, as he does not need a carer",
+      "Refuse until he has a responsible adult escort",
+      "Agree, if he signs a disclaimer form",
+      "Agree, if he waits a further two hours",
+      "Refuse and admit him to a high-dependency bed"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "The rule for the **journey** is separate from the rule for the **night**. Some patients may be alone at home, but **all patients must have a responsible adult escort for the journey home**."
+      }
+     ],
+     "why": [
+      "Being allowed to stay alone at home does not mean he may travel alone.",
+      "Correct.",
+      "A signature does not make the journey safe.",
+      "Waiting does not replace an adult; judgement may be impaired for a day.",
+      "He is well; the problem is transport, and an escort solves it."
+     ],
+     "objective": "Carer at home: sometimes optional. Escort home: always needed.",
+     "ref": "Figure 22.3, p. 302"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Facilities, preoperative assessment and list planning",
+   "pages": "301–302",
+   "pdf": "3-4",
+   "starts": "DELIVERY OF DAY SURGERY",
+   "questions": [
+    {
+     "id": "22-4-1",
+     "stem": "",
+     "ask": "What is the ideal setting for day surgery?",
+     "options": [
+      "Side rooms on a general surgical ward, with shared theatres",
+      "An outpatient clinic, with a minor operations room",
+      "A main theatre suite, with recovery on the intensive care unit",
+      "An emergency department, with its own theatre and short-stay ward",
+      "A separate unit, with its own admission area, theatres and ward"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "The recommended ideal is a **dedicated unit with its own admission area, operating theatres and discharge ward**. The building is not enough by itself: proper **equipment, drugs and expertise** are essential too."
+      }
+     ],
+     "why": [
+      "Day patients compete with inpatients for nurses, beds and theatre time.",
+      "This suits small local anaesthetic procedures, not operations needing full theatre facilities.",
+      "This uses critical care beds for patients who do not need them.",
+      "Emergency work is unpredictable and would cause delays and cancellations.",
+      "Correct."
+     ],
+     "objective": "Ideal = self-contained day surgery unit.",
+     "ref": "Facilities, p. 301"
+    },
+    {
+     "id": "22-4-2",
+     "stem": "",
+     "ask": "A small hospital cannot build a separate day surgery unit. What is the minimum it should provide?",
+     "options": [
+      "A dedicated anaesthetic room",
+      "A dedicated day surgery ward",
+      "A dedicated operating theatre",
+      "A dedicated high-dependency bay",
+      "A dedicated follow-up clinic"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Even when theatres are shared, the patients should be admitted to and discharged from **a ward used only for day surgery**. There, staff and patients all expect to be finished by evening."
+      }
+     ],
+     "why": [
+      "Useful, but recovery and discharge are where day surgery fails.",
+      "Correct.",
+      "Preferable, but main theatres can be shared if the patients go back to their own ward.",
+      "Patients who need this level of care are not day cases.",
+      "Follow-up is mostly by telephone, and ordinary clinics serve the rest."
+     ],
+     "objective": "Minimum = a dedicated day surgery ward.",
+     "ref": "Facilities, p. 301"
+    },
+    {
+     "id": "22-4-3",
+     "stem": "In winter all inpatient beds are full of medical patients. One hospital keeps doing its day surgery lists; another cancels them.",
+     "ask": "Which feature of the first hospital best explains the difference?",
+     "options": [
+      "A longer list of approved operations",
+      "A higher number of trained surgeons",
+      "A larger intensive care unit",
+      "A shorter operation for each patient",
+      "A separate day surgery facility"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "Separate beds are not taken over by emergencies, so work **continues when inpatient beds are under pressure** and **fewer operations are cancelled**. For the same reason such a unit can be kept free of infection, as was done during COVID-19."
+      }
+     ],
+     "why": [
+      "A longer list gives no protection when beds run out.",
+      "Surgeons are available in both; beds are the problem.",
+      "Day cases do not use intensive care.",
+      "Speed does not create a place for patients to recover.",
+      "Correct."
+     ],
+     "objective": "Separate unit → protected beds → fewer cancellations.",
+     "ref": "Table 22.3, p. 301"
+    },
+    {
+     "id": "22-4-4",
+     "stem": "",
+     "ask": "How does a dedicated unit improve nursing care for day surgery patients?",
+     "options": [
+      "Nurses care for fewer patients, and stay with them overnight",
+      "Nurses have day surgery skills, and no inpatient duties",
+      "Nurses rotate from all wards, and learn a wide range of skills",
+      "Nurses take over the operation, and free the surgeon for others",
+      "Nurses give injected analgesia, and keep the patients in bed"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "On a mixed ward, sicker inpatients take the nurses' time and the day patient waits. In a dedicated unit the **whole team concentrates on day surgery** and builds up experience."
+      }
+     ],
+     "why": [
+      "No one stays overnight; numbers are not the main gain.",
+      "Correct.",
+      "The advantage comes from a stable, specialised team, not rotation.",
+      "Their extended role is in preassessment and discharge.",
+      "Day surgery aims for oral analgesia and early walking."
+     ],
+     "objective": "Dedicated unit = expert, undistracted nurses.",
+     "ref": "Table 22.3, p. 301"
+    },
+    {
+     "id": "22-4-5",
+     "stem": "",
+     "ask": "Why does keeping day patients apart from inpatients help them go home on time?",
+     "options": [
+      "They receive weaker anaesthetics than inpatients",
+      "They are given a shorter set of discharge criteria",
+      "They see going home the same day as normal",
+      "They are moved out before the effects have worn off",
+      "They are not told about possible complications"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "Patients take their cue from those around them. Where everyone gets up, dresses and leaves, they are **motivated to do the same**. The results are more successful same-day discharges, higher satisfaction and better outcomes."
+      }
+     ],
+     "why": [
+      "The anaesthetic is chosen for the patient and operation, not for the ward.",
+      "The criteria are not relaxed in a separate unit.",
+      "Correct.",
+      "Discharge depends on criteria being met, not on early removal.",
+      "They must be fully informed, with written and verbal advice."
+     ],
+     "objective": "Expectation matters: where going home is the norm, patients go home.",
+     "ref": "Table 22.3, p. 301"
+    },
+    {
+     "id": "22-4-6",
+     "stem": "",
+     "ask": "When should a patient first hear that the operation will be a day case?",
+     "options": [
+      "At the preoperative assessment visit",
+      "On arrival at the unit on the day of surgery",
+      "At referral by the primary care doctor",
+      "After the operation, once recovery is certain",
+      "At signing of the consent form in theatre"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "A **well-informed, well-prepared patient** is a key to success. The message starts **at referral** and is repeated by every member of staff the patient meets."
+      }
+     ],
+     "why": [
+      "This visit repeats and details the message; it should not be the first time.",
+      "Too late: transport, a companion and time off work need planning.",
+      "Correct.",
+      "The patient would have prepared for a hospital stay, and discharge would often fail.",
+      "Consent should not be left this late, nor should this information."
+     ],
+     "objective": "The day surgery message starts with the GP.",
+     "ref": "Preoperative assessment, p. 301",
+     "beyond": "In Pakistan many patients come directly to the surgical clinic, so the first message often has to come from the surgeon, with the family present."
+    },
+    {
+     "id": "22-4-7",
+     "stem": "",
+     "ask": "Who should lead routine preoperative assessment for day surgery?",
+     "options": [
+      "A trained nurse",
+      "The consultant surgeon",
+      "The consultant anaesthetist",
+      "The general practitioner",
+      "A theatre technician"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Assessment follows the **same principles as for any other patient** and should be **nurse led**, with the anaesthetist reviewing the notes where appropriate."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "The surgeon decides on the operation and books it.",
+      "The anaesthetist is needed for chosen patients, not to lead every assessment.",
+      "The GP refers and helps to improve chronic disease beforehand.",
+      "Technicians prepare equipment; they do not assess patients."
+     ],
+     "objective": "Preassessment is nurse led; the anaesthetist supports.",
+     "ref": "Preoperative assessment, p. 301"
+    },
+    {
+     "id": "22-4-8",
+     "stem": "A preassessment nurse is unsure whether a patient with stable heart disease can be a day case.",
+     "ask": "What should happen next?",
+     "options": [
+      "The nurse books an inpatient bed, as the safest choice",
+      "The nurse accepts the patient, and the surgeon decides on the day",
+      "The nurse refers the patient back to the family doctor",
+      "The anaesthetist and the day surgery lead review the case",
+      "The ward sister reviews the notes, and the family is consulted"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "The anaesthetist should review the notes where appropriate, and the patient's suitability should be **discussed with the day surgery lead**. The aim is to keep the day case rate as high as is safe."
+      }
+     ],
+     "why": [
+      "This needlessly loses a day case. Doubt should lead to a discussion.",
+      "A late decision risks cancellation or an unsafe operation.",
+      "The disease is stable; sending him away only delays care.",
+      "Correct.",
+      "The family's help matters for home care, but fitness needs a medical opinion."
+     ],
+     "objective": "In doubt: anaesthetist + day surgery lead, not an automatic inpatient bed.",
+     "ref": "Preoperative assessment, p. 301"
+    },
+    {
+     "id": "22-4-9",
+     "stem": "A 57-year-old man is assessed for elective repair of a small umbilical hernia. His blood pressure is 196/118 mmHg on three readings. He has stopped his tablets.",
+     "ask": "What is the best plan?",
+     "options": [
+      "Go ahead today, with intravenous labetalol during surgery",
+      "Postpone surgery, start treatment, then book a day case",
+      "Go ahead today, as an inpatient on a monitored ward",
+      "Cancel surgery, and tell him that he is not fit for it",
+      "Postpone surgery, then book an inpatient bed for one week"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "The key question at preassessment is: **can surgery be delayed until the condition is optimised, and then planned as a day case?** Here the hernia is small and elective, and the disease is easily treated."
+      }
+     ],
+     "why": [
+      "Fast correction for a non-urgent operation risks low flow to the brain and heart.",
+      "Correct.",
+      "A monitored bed does not remove a correctable risk.",
+      "He is not fit **now**; the problem can be treated.",
+      "Once controlled, he has no reason to stay in hospital."
+     ],
+     "objective": "Correctable disease + non-urgent surgery = optimise, then day case.",
+     "ref": "Preoperative assessment, p. 301"
+    },
+    {
+     "id": "22-4-10",
+     "stem": "A fit woman of 70 needs a day case operation. She lives alone, and her niece lives in the next street.",
+     "ask": "What should the preassessment nurse do first?",
+     "options": [
+      "Book an inpatient bed for social reasons",
+      "Cancel the operation until she moves house",
+      "Ask whether the niece can stay for the first night",
+      "Ask her neighbours to look in after three days",
+      "Ask the anaesthetist to use local anaesthesia"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "The second key question is: **can social factors be addressed** so that the patient becomes suitable? Most social barriers (company, transport, phone) can be solved if they are found early."
+      }
+     ],
+     "why": [
+      "This is the fallback if no solution can be found.",
+      "A simple arrangement solves the problem.",
+      "Correct.",
+      "Company is needed in the first 24 hours, not later.",
+      "This may reduce the risk, but the choice should follow clinical need."
+     ],
+     "objective": "Social barrier found? Try to solve it before booking a bed.",
+     "ref": "Preoperative assessment, p. 301"
+    },
+    {
+     "id": "22-4-11",
+     "stem": "",
+     "ask": "How should fasting instructions for day surgery compare with those for inpatient elective surgery?",
+     "options": [
+      "The same, as one rule covers both groups",
+      "Stricter, as day patients are given general anaesthesia",
+      "Stricter, as day patients cannot be observed at night",
+      "Looser, as day patients have short operations",
+      "Looser, as day patients eat soon afterwards"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Day surgery patients follow **the same starvation guidance as any other elective patient**. Long fasting makes them thirsty and nauseated, and that delays discharge."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Inpatients have general anaesthesia as well; the risk is the same.",
+      "Aspiration is a risk at the time of anaesthesia, not at night.",
+      "Aspiration can happen in any anaesthetic, however short.",
+      "Early eating after surgery does not empty the stomach before it."
+     ],
+     "objective": "Same fasting rules for day case and inpatient.",
+     "ref": "Admission and list planning, p. 301",
+     "beyond": "Usual adult rule: solids up to 6 hours and clear fluids up to 2 hours before anaesthesia. Many units now allow sips of water until the patient is called."
+    },
+    {
+     "id": "22-4-12",
+     "stem": "",
+     "ask": "How should a fit day surgery patient normally go to theatre?",
+     "options": [
+      "On foot, with a member of staff",
+      "In a wheelchair, with a porter",
+      "On a bed, with a drip running",
+      "On a trolley, after sedation",
+      "In a chair, after an anxiolytic"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "All patients, but **especially day surgery patients**, should be encouraged to **walk to theatre**. It keeps them independent and speeds up the list."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Appropriate for those who cannot walk far, not as a rule.",
+      "This treats a well person as ill and slows the list.",
+      "Sedation is not routine, and it slows recovery.",
+      "The drug outlasts a short operation and delays discharge."
+     ],
+     "objective": "Day patients walk to theatre.",
+     "ref": "Admission and list planning, p. 301"
+    },
+    {
+     "id": "22-4-13",
+     "stem": "",
+     "ask": "Why are operations with a long recovery placed early on a day surgery list?",
+     "options": [
+      "The surgeon is less tired in the morning",
+      "The instruments are cleaner at the start",
+      "The fasting time is shorter in the morning",
+      "The patient has more time to recover by evening",
+      "The anaesthetist can use longer-acting drugs safely"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "The unit closes in the evening. A patient who needs six hours of recovery must be out of theatre **by early afternoon**, or will need an unplanned night in hospital."
+      },
+      {
+       "table": {
+        "head": [
+         "Reason to go early",
+         "Examples"
+        ],
+        "rows": [
+         [
+          "Operation with a longer recovery",
+          "Tonsillectomy, knee replacement, hip replacement, complex laparoscopic cholecystectomy"
+         ],
+         [
+          "Patient who recovers slowly",
+          "Very elderly, high BMI"
+         ],
+         [
+          "Patient who should not wait",
+          "Insulin-treated diabetes, learning difficulties"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "This may be true, but it is not the reason for the rule.",
+      "Every set is sterile, whatever the time.",
+      "This argument applies to diabetes, not to long recovery.",
+      "Correct.",
+      "Long-acting drugs are avoided at any time of day."
+     ],
+     "objective": "Slow to recover = first on the list.",
+     "ref": "Admission and list planning, pp. 301–302; Table 22.4"
+    },
+    {
+     "id": "22-4-14",
+     "stem": "Five fit adults are on one all-day list, all planned as day cases.",
+     "ask": "Who can most safely be placed last?",
+     "options": [
+      "The patient having a tonsillectomy",
+      "The patient having a knee replacement",
+      "The patient having a hip replacement",
+      "The patient having a knee arthroscopy",
+      "The patient having a complex laparoscopic cholecystectomy"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "The other four are the listed operations with **potentially longer recovery**. Arthroscopy is short, causes little pain and allows walking within an hour or two."
+      },
+      {
+       "table": {
+        "head": [
+         "Reason to go early",
+         "Examples"
+        ],
+        "rows": [
+         [
+          "Operation with a longer recovery",
+          "Tonsillectomy, knee replacement, hip replacement, complex laparoscopic cholecystectomy"
+         ],
+         [
+          "Patient who recovers slowly",
+          "Very elderly, high BMI"
+         ],
+         [
+          "Patient who should not wait",
+          "Insulin-treated diabetes, learning difficulties"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "She needs hours of observation for bleeding, so she goes early.",
+      "The same applies: walking safely takes time.",
+      "Pain control and walking with a physiotherapist take most of the day.",
+      "Correct.",
+      "Pain, nausea and concern about bleeding or bile leak make recovery longer."
+     ],
+     "objective": "Early: tonsils, hip, knee and difficult gallbladders. Late: arthroscopy and other quick recoveries.",
+     "ref": "Table 22.4, p. 302"
+    },
+    {
+     "id": "22-4-15",
+     "stem": "Four patients are listed for the same minor operation on one afternoon list. None has diabetes.",
+     "ask": "Who is likely to need the longest recovery and should go first?",
+     "options": [
+      "Man of 24 with mild asthma",
+      "Woman of 37 with migraine",
+      "Man of 45 with a treated ulcer",
+      "Woman of 89 with good general health",
+      "Woman of 52 with hypothyroidism on treatment"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "The **very elderly** and patients with a **high BMI** recover more slowly, even when fit. She is still a day case; she simply needs more hours before the unit closes."
+      },
+      {
+       "table": {
+        "head": [
+         "Reason to go early",
+         "Examples"
+        ],
+        "rows": [
+         [
+          "Operation with a longer recovery",
+          "Tonsillectomy, knee replacement, hip replacement, complex laparoscopic cholecystectomy"
+         ],
+         [
+          "Patient who recovers slowly",
+          "Very elderly, high BMI"
+         ],
+         [
+          "Patient who should not wait",
+          "Insulin-treated diabetes, learning difficulties"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Young with controlled disease; recovery is quick.",
+      "She may need an antiemetic, but recovery is usually normal.",
+      "This has no effect on recovery time.",
+      "Correct.",
+      "Once replaced, thyroid function is normal and so is drug handling."
+     ],
+     "objective": "Very old or very heavy: first on the list, not off the list.",
+     "ref": "Table 22.4, p. 302"
+    },
+    {
+     "id": "22-4-16",
+     "stem": "",
+     "ask": "Why should a patient with insulin-treated diabetes be placed first on the list?",
+     "options": [
+      "Insulin works best early in the day",
+      "Recovery takes longer after insulin",
+      "The wound needs longer observation",
+      "Theatre must be cleaned afterwards",
+      "The time without food is kept short"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "An early operation means **one missed meal at most** and a quick return to normal food and insulin. This need has to be balanced against patients and operations with long recovery."
+      },
+      {
+       "table": {
+        "head": [
+         "Reason to go early",
+         "Examples"
+        ],
+        "rows": [
+         [
+          "Operation with a longer recovery",
+          "Tonsillectomy, knee replacement, hip replacement, complex laparoscopic cholecystectomy"
+         ],
+         [
+          "Patient who recovers slowly",
+          "Very elderly, high BMI"
+         ],
+         [
+          "Patient who should not wait",
+          "Insulin-treated diabetes, learning difficulties"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Insulin acts at any hour; the dose is matched to food.",
+      "Insulin does not slow waking; long recovery is the reason for other patients.",
+      "Wound problems in diabetes appear after days.",
+      "This is the reason for putting infected cases **last**.",
+      "Correct."
+     ],
+     "objective": "Insulin-treated diabetes: first, to keep the fast short.",
+     "ref": "Admission and list planning, p. 302"
+    },
+    {
+     "id": "22-4-17",
+     "stem": "An all-day list has: a fit man for varicose veins, a woman for arthroscopy, a man with learning difficulties for hernia repair, a woman for a breast lump and a man for a hand operation.",
+     "ask": "Who should be first?",
+     "options": [
+      "The man having a hand operation",
+      "The man with varicose veins",
+      "The woman having arthroscopy",
+      "The woman with a breast lump",
+      "The man with learning difficulties"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "Patients with **learning difficulties may struggle to wait** for a long time in a strange, noisy place while hungry. Going first prevents distress, and often prevents cancellation."
+      },
+      {
+       "table": {
+        "head": [
+         "Reason to go early",
+         "Examples"
+        ],
+        "rows": [
+         [
+          "Operation with a longer recovery",
+          "Tonsillectomy, knee replacement, hip replacement, complex laparoscopic cholecystectomy"
+         ],
+         [
+          "Patient who recovers slowly",
+          "Very elderly, high BMI"
+         ],
+         [
+          "Patient who should not wait",
+          "Insulin-treated diabetes, learning difficulties"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "He walks at once and needs little recovery time.",
+      "He recovers quickly and can wait without harm.",
+      "Her recovery is short, so she suits a later place.",
+      "This is a brief operation with quick recovery; anxiety is met with support and explanation.",
+      "Correct."
+     ],
+     "objective": "Cannot wait calmly = first on the list.",
+     "ref": "Admission and list planning, p. 302",
+     "beyond": "Good practice also includes a visit before the day, a quiet room and a parent or carer present in the anaesthetic room and in recovery."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "Anaesthesia, surgery and discharge",
+   "pages": "302–303",
+   "pdf": "4-5",
+   "starts": "Anaesthesia and surgery",
+   "questions": [
+    {
+     "id": "22-5-1",
+     "stem": "",
+     "ask": "How should a surgeon's technique change when an operation is done as a day case?",
+     "options": [
+      "The usual operation should be performed well",
+      "A smaller incision than usual should be used",
+      "A shorter and simpler operation should be chosen",
+      "A laparoscopic approach should replace open surgery",
+      "A tourniquet or drain should be added for safety"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "No difference in technique is expected. Surgeons perform their **usual operation**, which should allow rapid recovery and **be done well**: gentle handling and careful haemostasis are what get the patient home."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Exposure must remain safe. A cramped view causes injury and bleeding.",
+      "The patient should have the right operation for the disease, not a lesser one.",
+      "Keyhole surgery often helps recovery, but open operations such as hernia repair are also day cases.",
+      "A tourniquet is only for limbs, and drains are generally avoided."
+     ],
+     "objective": "Day surgery changes the pathway, not the operation.",
+     "ref": "Anaesthesia and surgery, p. 302"
+    },
+    {
+     "id": "22-5-2",
+     "stem": "After a planned day case mastectomy, the surgeon feels that a suction drain is needed.",
+     "ask": "What is the best plan?",
+     "options": [
+      "Admit her until the drain can be removed",
+      "Remove the drain before she leaves that evening",
+      "Leave the decision about the drain to her family doctor",
+      "Send her home with a written plan for its removal",
+      "Clamp the drain and review her in two weeks"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "Drains should **generally be avoided**. If one is used, the plan must state clearly **when it should be removed and by whom**. She also needs to know how to look after it and when to call."
+      }
+     ],
+     "why": [
+      "A drain is not in itself a reason to stay in hospital.",
+      "This removes it before it has done its work.",
+      "The surgical team must make the plan; uncertainty leads to drains left too long.",
+      "Correct.",
+      "A clamped drain lets blood and serum collect and invites infection."
+     ],
+     "objective": "Avoid drains; if used, state when it comes out and who removes it.",
+     "ref": "Anaesthesia and surgery, p. 302"
+    },
+    {
+     "id": "22-5-3",
+     "stem": "",
+     "ask": "When should specific postoperative and discharge instructions be written?",
+     "options": [
+      "In the clinic, at the time of booking",
+      "On the ward, when the patient is ready to leave",
+      "In theatre, at the end of the operation",
+      "In the evening, after the list has ended",
+      "On the next day, before the telephone call"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "The surgeon knows best what was done and what to watch for **while still in theatre**. Recording it there means that nurses can discharge the patient without looking for a doctor."
+      }
+     ],
+     "why": [
+      "General advice can be given then, but findings and changes are not yet known.",
+      "The surgeon is probably operating again by then, so the patient waits.",
+      "Correct.",
+      "Early patients would wait all day for a document.",
+      "The patient has already spent the first night without guidance."
+     ],
+     "objective": "Write the discharge plan before leaving theatre.",
+     "ref": "Anaesthesia and surgery, p. 302"
+    },
+    {
+     "id": "22-5-4",
+     "stem": "",
+     "ask": "Which two problems must the anaesthetist control above all, to allow same-day discharge?",
+     "options": [
+      "Shivering and sore throat",
+      "Anxiety and dry mouth",
+      "Pain and vomiting",
+      "Low mood and poor sleep",
+      "Headache and muscle ache"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "Day surgery anaesthesia needs meticulous attention to **good pain relief** and to **avoiding postoperative nausea and vomiting**. A patient who hurts or vomits cannot drink, take tablets or walk, and so fails several discharge criteria at once."
+      }
+     ],
+     "why": [
+      "Both are unpleasant but brief, and rarely stop discharge.",
+      "These occur before surgery and do not keep the patient in hospital.",
+      "Correct.",
+      "These matter after major surgery, not on the same day.",
+      "Headache may follow spinal anaesthesia, usually a day or more later."
+     ],
+     "objective": "Pain and PONV are the two enemies of same-day discharge.",
+     "ref": "Anaesthesia and surgery, p. 302",
+     "beyond": "Risk of PONV (Apfel): **female, non-smoker, previous PONV or motion sickness, opioids after surgery**. Each adds about 20% to the risk; more points mean more preventive drugs."
+    },
+    {
+     "id": "22-5-5",
+     "stem": "A 35-year-old woman is about to have a day case laparoscopic operation.",
+     "ask": "Which plan for pain relief is best?",
+     "options": [
+      "Oral paracetamol and an NSAID before surgery, plus local infiltration",
+      "Local anaesthetic to the wounds, with no other drug",
+      "Intravenous morphine at induction, repeated in recovery",
+      "Oral paracetamol once she complains of pain in recovery",
+      "Intramuscular pethidine before surgery, plus an antiemetic"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "The recommended approach includes **premedication** and is **multimodal**: drugs that act at different sites are combined, so less opioid is needed. An antiemetic is added."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Helpful for the skin, but it does not cover deep and shoulder tip pain.",
+      "A long-acting opioid makes her sleepy and sick.",
+      "Waiting for pain means that it is harder to control.",
+      "Pethidine sedates and causes vomiting, and injections are unnecessary."
+     ],
+     "objective": "Start before the incision, combine drugs, spare opioids.",
+     "ref": "Anaesthesia and surgery, p. 302",
+     "beyond": "Check for contraindications to NSAIDs: peptic ulcer, renal impairment, sensitive asthma, dehydration."
+    },
+    {
+     "id": "22-5-6",
+     "stem": "",
+     "ask": "Which anaesthetic technique is suitable for day surgery on the lower limb?",
+     "options": [
+      "Epidural catheter, kept for two days",
+      "Spinal anaesthesia, with added long-acting morphine",
+      "General anaesthesia, with deep sedation afterwards",
+      "General anaesthesia, with overnight ventilation",
+      "Spinal anaesthesia, with a short-acting drug"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "Three techniques allow rapid recovery: **short-acting general anaesthesia, day case spinal and regional block**. A day case spinal wears off within a few hours, so the patient can walk and pass urine before going home."
+      }
+     ],
+     "why": [
+      "The infusion needs monitoring in hospital.",
+      "Spinal morphine can depress breathing many hours later, so monitoring is needed.",
+      "Sedation after surgery prevents walking and drinking.",
+      "This belongs to intensive care after major surgery.",
+      "Correct."
+     ],
+     "objective": "Day case anaesthesia: short GA, short spinal or regional block.",
+     "ref": "Anaesthesia and surgery, p. 302",
+     "beyond": "Short-acting spinal drugs include **2% hyperbaric prilocaine** and **1% chloroprocaine**. Standard-dose bupivacaine lasts longer and delays walking and voiding."
+    },
+    {
+     "id": "22-5-7",
+     "stem": "",
+     "ask": "Why is intravenous morphine discouraged in day surgery?",
+     "options": [
+      "It raises blood pressure and causes wound bleeding",
+      "It causes addiction after a single dose in theatre",
+      "It wears off quickly and leaves severe pain at home",
+      "It interacts with local anaesthetics and causes seizures",
+      "It delays recovery by causing sleepiness and nausea"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "Long-acting opioids act on the brain and on the vomiting centre well after the operation. **Sleepiness and nausea** then delay drinking, walking and discharge."
+      }
+     ],
+     "why": [
+      "Morphine tends to lower blood pressure through histamine release and vasodilatation.",
+      "One dose during surgery does not cause addiction.",
+      "The reverse: it acts for hours, which is the problem.",
+      "No such interaction; seizures follow an overdose of the local anaesthetic itself.",
+      "Correct."
+     ],
+     "objective": "Long-acting opioids turn a day case into an overnight stay.",
+     "ref": "Anaesthesia and surgery, p. 302",
+     "beyond": "Short-acting opioids such as fentanyl are often used in small doses during surgery. Naloxone reverses serious opioid overdose."
+    },
+    {
+     "id": "22-5-8",
+     "stem": "",
+     "ask": "Who should discharge a day surgery patient after an uncomplicated operation?",
+     "options": [
+      "The operating surgeon, after a personal review",
+      "The anaesthetist, after checking the airway",
+      "The junior doctor, after a ward round",
+      "The family doctor, after a home visit",
+      "A trained nurse, using agreed criteria"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "Everyone, patient included, should expect to go home the same day. Discharge is therefore **routinely nurse led**, with **pre-agreed criteria**."
+      }
+     ],
+     "why": [
+      "Not needed if all went well; waiting for the surgeon delays patients.",
+      "Needed only after an anaesthetic problem.",
+      "Ward rounds follow a timetable, not the patient's recovery.",
+      "The GP is informed but plays no part in the discharge decision.",
+      "Correct."
+     ],
+     "objective": "Uncomplicated day case = nurse-led, criteria-based discharge.",
+     "ref": "Discharge, p. 302"
+    },
+    {
+     "id": "22-5-9",
+     "stem": "Four of five day patients can leave by routine nurse-led discharge. One needs a medical review first, although all feel well.",
+     "ask": "Which patient needs the review?",
+     "options": [
+      "Woman after hernia repair who has mild wound pain",
+      "Man after cholecystectomy who lost 900 mL of blood in theatre",
+      "Woman after breast biopsy who has no follow-up date",
+      "Man after arthroscopy who walks with one crutch",
+      "Man after vein surgery who has a dry bandage"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Nurse-led discharge is routine **unless there has been an unexpected anaesthetic or surgical issue**. Major bleeding during a laparoscopic cholecystectomy is unexpected and may recur, so the surgeon must decide."
+      }
+     ],
+     "why": [
+      "Pain controlled by tablets meets the criteria.",
+      "Correct.",
+      "The nurse can arrange this from the surgeon's written plan.",
+      "Walking with an aid is allowed.",
+      "No bleeding: the criterion is met."
+     ],
+     "objective": "Unexpected event in theatre = doctor reviews before discharge.",
+     "ref": "Discharge, p. 302"
+    },
+    {
+     "id": "22-5-10",
+     "stem": "",
+     "ask": "On what basis is a day surgery patient discharged after most operations?",
+     "options": [
+      "The number of hours since the anaesthetic",
+      "The number of patients waiting for a bed",
+      "General and operation-specific criteria",
+      "A pain score of zero without any drugs",
+      "A normal blood count taken in recovery"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "The patient must meet the **general criteria** for all day patients and any **surgery-specific criteria**, for example normal circulation and feeling in the limb after a tight plaster or bandage. In general there is **no time restriction**."
+      },
+      {
+       "list": [
+        "Vital signs stable for **at least 1 hour**",
+        "Orientated as before",
+        "Pain controlled, with **oral analgesia supplied and understood**",
+        "Can dress and walk, where appropriate",
+        "Minimal nausea, vomiting or dizziness",
+        "Has taken **oral fluids**",
+        "Minimal bleeding or wound drainage",
+        "Has passed urine, **if appropriate**",
+        "**Responsible adult** to take them home",
+        "Written and verbal instructions",
+        "Knows the follow-up plan, if any",
+        "Emergency contact number"
+       ]
+      }
+     ],
+     "why": [
+      "Few operations have a fixed time; people recover at different speeds.",
+      "Pressure on beds must never replace safety criteria.",
+      "Correct.",
+      "Some pain is expected; it must be controllable with oral drugs.",
+      "Routine blood tests are not part of discharge."
+     ],
+     "objective": "Criteria, not the clock.",
+     "ref": "Discharge, p. 302; Table 22.5, p. 303"
+    },
+    {
+     "id": "22-5-11",
+     "stem": "",
+     "ask": "For how long should a patient stay in hospital after a day case tonsillectomy?",
+     "options": [
+      "1 hour",
+      "2 hours",
+      "4 hours",
+      "6 hours",
+      "24 hours"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "Tonsillectomy is the main **exception** to discharge without a time limit. The raw tonsil bed may bleed early, and blood in the throat threatens the airway. Six hours of observation catches most early bleeds."
+      }
+     ],
+     "why": [
+      "This is the minimum time of stable vital signs for any day patient, too short for tonsils.",
+      "Too early: much of the early bleeding would happen at home.",
+      "Used in some units, but shorter than the standard taught here.",
+      "Correct.",
+      "This would mean a night in hospital and so not a day case."
+     ],
+     "objective": "Tonsillectomy: stay 6 hours.",
+     "ref": "Discharge, p. 302",
+     "fixedOrder": true,
+     "beyond": "Secondary bleeding, usually from infection at about 5–10 days, happens at home. Tell the patient to come straight back with any bleeding from the throat."
+    },
+    {
+     "id": "22-5-12",
+     "stem": "",
+     "ask": "For how long should vital signs be stable before a day surgery patient goes home?",
+     "options": [
+      "15 minutes",
+      "1 hour",
+      "3 hours",
+      "6 hours",
+      "12 hours"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Pulse, blood pressure, breathing and saturation should be **stable for at least 1 hour**. A rising pulse can be the first sign of bleeding."
+      },
+      {
+       "list": [
+        "Vital signs stable for **at least 1 hour**",
+        "Orientated as before",
+        "Pain controlled, with **oral analgesia supplied and understood**",
+        "Can dress and walk, where appropriate",
+        "Minimal nausea, vomiting or dizziness",
+        "Has taken **oral fluids**",
+        "Minimal bleeding or wound drainage",
+        "Has passed urine, **if appropriate**",
+        "**Responsible adult** to take them home",
+        "Written and verbal instructions",
+        "Knows the follow-up plan, if any",
+        "Emergency contact number"
+       ]
+      }
+     ],
+     "why": [
+      "This is a usual interval between observations early in recovery.",
+      "Correct.",
+      "Longer than required; it would hold back most patients without benefit.",
+      "This is the observation time after tonsillectomy.",
+      "This would extend beyond the opening hours of most day units."
+     ],
+     "objective": "Vital signs stable for ≥ 1 hour.",
+     "ref": "Table 22.5, p. 303",
+     "fixedOrder": true
+    },
+    {
+     "id": "22-5-13",
+     "stem": "Five patients are ready to leave a day unit. All have had stable vital signs for two hours and have an adult with them.",
+     "ask": "Who should NOT go home yet?",
+     "options": [
+      "A man who needed one antiemetic tablet and now drinks tea",
+      "A woman whose dressing has a coin-sized dry stain",
+      "A man who walks slowly with a stick, as before surgery",
+      "A woman with mild pain after paracetamol and ibuprofen",
+      "A woman who feels dizzy and vomits each time she sits up"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "She fails three criteria: more than **minimal nausea or dizziness**, no **oral fluids** kept down, and no safe **walking**. She also cannot take oral painkillers. Treat with an antiemetic and fluids, look for a cause such as bleeding, and reassess."
+      },
+      {
+       "list": [
+        "Vital signs stable for **at least 1 hour**",
+        "Orientated as before",
+        "Pain controlled, with **oral analgesia supplied and understood**",
+        "Can dress and walk, where appropriate",
+        "Minimal nausea, vomiting or dizziness",
+        "Has taken **oral fluids**",
+        "Minimal bleeding or wound drainage",
+        "Has passed urine, **if appropriate**",
+        "**Responsible adult** to take them home",
+        "Written and verbal instructions",
+        "Knows the follow-up plan, if any",
+        "Emergency contact number"
+       ]
+      }
+     ],
+     "why": [
+      "Nausea is minimal and he has taken fluids: ready.",
+      "Minimal bleeding is accepted: ready.",
+      "He is at his usual level: ready.",
+      "Oral drugs control the pain: ready.",
+      "Correct."
+     ],
+     "objective": "Vomiting and dizzy on sitting up = not ready, and think of bleeding.",
+     "ref": "Table 22.5, p. 303"
+    },
+    {
+     "id": "22-5-14",
+     "stem": "A 71-year-old man has had an inguinal hernia repair under spinal anaesthesia. Six hours later he meets the other criteria, but has not passed urine and has a tender swelling above the pubis.",
+     "ask": "What is the best next step?",
+     "options": [
+      "Keep him and give a large fluid bolus",
+      "Discharge him, as passing urine is optional",
+      "Discharge him, and telephone him the next day",
+      "Keep him and treat urinary retention",
+      "Keep him and re-explore the hernia wound"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "Passing urine is needed **if appropriate**. It matters in men with prostate enlargement and after spinal anaesthesia, groin, anal and pelvic surgery. He has a **palpable bladder**, so confirm with a bladder scan and drain it."
+      },
+      {
+       "list": [
+        "Vital signs stable for **at least 1 hour**",
+        "Orientated as before",
+        "Pain controlled, with **oral analgesia supplied and understood**",
+        "Can dress and walk, where appropriate",
+        "Minimal nausea, vomiting or dizziness",
+        "Has taken **oral fluids**",
+        "Minimal bleeding or wound drainage",
+        "Has passed urine, **if appropriate**",
+        "**Responsible adult** to take them home",
+        "Written and verbal instructions",
+        "Knows the follow-up plan, if any",
+        "Emergency contact number"
+       ]
+      }
+     ],
+     "why": [
+      "More fluid fills a bladder that he cannot empty.",
+      "It is optional only \"if appropriate\". He has risk factors and signs of a full bladder.",
+      "By then the overstretched bladder may be damaged.",
+      "Correct.",
+      "The swelling is suprapubic and he has not voided; bladder first."
+     ],
+     "objective": "Spinal or groin surgery in an older man: he passes urine before he goes home.",
+     "ref": "Table 22.5, p. 303",
+     "beyond": "Low-risk patients who have not passed urine may leave with advice to return if they cannot within some hours."
+    },
+    {
+     "id": "22-5-15",
+     "stem": "",
+     "ask": "What must be true of pain relief before a day surgery patient goes home?",
+     "options": [
+      "Pain has gone completely, and no drugs are needed",
+      "Pain is controlled, and oral drugs are supplied and understood",
+      "Pain is controlled, and drugs will be bought later if it returns",
+      "Pain is controlled, and an injection is booked for the night",
+      "Pain is present, and the family doctor will prescribe drugs"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Two criteria go together: **adequate control with a supply of oral analgesia**, and **understanding how to use it**. After a nerve block, the first tablet should be taken **before** the numbness fades."
+      }
+     ],
+     "why": [
+      "This is not realistic on the day of surgery.",
+      "Correct.",
+      "Pain often peaks as the block wears off, at night. The supply must be in hand.",
+      "If injections are needed, the patient should stay.",
+      "Pain should be controlled before leaving, with drugs supplied by the unit."
+     ],
+     "objective": "Pain controlled + tablets in hand + knows how to take them.",
+     "ref": "Table 22.5, p. 303"
+    },
+    {
+     "id": "22-5-16",
+     "stem": "",
+     "ask": "How should postoperative instructions be given to a day surgery patient?",
+     "options": [
+      "Verbally, to the patient alone",
+      "In writing, by post after discharge",
+      "In writing and verbally, before discharge",
+      "Verbally, to the companion alone",
+      "In writing, to the family doctor alone"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "The patient should have **both written and verbal** instructions. Spoken advice allows questions; written advice is still there at 2 a.m."
+      }
+     ],
+     "why": [
+      "Drugs given for anaesthesia impair memory, so much is forgotten.",
+      "Too late for the first night, when problems are most likely.",
+      "Correct.",
+      "The companion should hear them as well, but not in place of the patient.",
+      "The GP needs a letter, but the patient needs advice today."
+     ],
+     "objective": "Say it and write it.",
+     "ref": "Discharge, p. 303; Table 22.5",
+     "beyond": "Where the patient or family cannot read, use pictures or a recorded message in their own language, and have them repeat the advice back."
+    },
+    {
+     "id": "22-5-17",
+     "stem": "",
+     "ask": "What out-of-hours contact should a day surgery patient be given?",
+     "options": [
+      "The number of an answerphone checked each morning",
+      "The number of a phone with a suitable adviser",
+      "The number of the outpatient appointment desk",
+      "The address of a website about the operation",
+      "The personal number of the operating surgeon"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "The number must reach **a suitable person who can give advice**, at any hour, and **not an answerphone**. This makes up for the lack of a nurse at the bedside."
+      }
+     ],
+     "why": [
+      "Clearly rejected: a bleeding patient cannot wait for morning.",
+      "Correct.",
+      "The desk is closed at night and its staff cannot give clinical advice.",
+      "General information cannot assess this patient's problem.",
+      "Not reliable, as the surgeon may be off duty or in theatre."
+     ],
+     "objective": "A person answers the phone, not a machine.",
+     "ref": "Discharge, p. 303"
+    },
+    {
+     "id": "22-5-18",
+     "stem": "",
+     "ask": "When are take-home medicines best prescribed for a day surgery patient?",
+     "options": [
+      "While the patient is in theatre",
+      "When the patient asks to leave",
+      "At the telephone call next day",
+      "When pain begins on the ward",
+      "At the first clinic visit"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Prescribing **in theatre** and using **pre-packs of common analgesics** means the drugs are ready when the patient is. They should give adequate pain relief and **may include an antiemetic**."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "The patient then waits for a prescriber and for the pharmacy.",
+      "The first and most painful night would pass without them.",
+      "This is late, both for comfort and for the paperwork.",
+      "Too early: needs depend on the operation and on current drugs."
+     ],
+     "objective": "Prescribe in theatre, supply from pre-packs, avoid delays.",
+     "ref": "Discharge, p. 303"
+    },
+    {
+     "id": "22-5-19",
+     "stem": "",
+     "ask": "What should every day surgery patient receive on the day after the operation?",
+     "options": [
+      "A blood test at the local clinic",
+      "A home visit by a nurse",
+      "A clinic visit with the surgeon",
+      "A telephone call from the unit",
+      "A letter with the audit results"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "**All** patients should be telephoned the next day to give support and check for problems. The answers also provide **audit data**, for example on pain, vomiting and unplanned return, which are used to improve the pathway."
+      }
+     ],
+     "why": [
+      "No routine test is needed after day surgery.",
+      "Not routine; needed only for special care such as drains or dressings.",
+      "Follow-up visits are arranged only if appropriate.",
+      "Correct.",
+      "Audit data are collected from patients, not sent to them."
+     ],
+     "objective": "Next-day call: support for the patient, audit for the unit.",
+     "ref": "Discharge, p. 303"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "Emergency day surgery",
+   "pages": "303",
+   "pdf": "5-5",
+   "starts": "EMERGENCY DAY SURGERY",
+   "questions": [
+    {
+     "id": "22-6-1",
+     "stem": "",
+     "ask": "What usually happens to patients with minor emergencies when there is no emergency day surgery pathway?",
+     "options": [
+      "They have surgery at night, by the most junior surgeon",
+      "They are sent home, without any plan for surgery",
+      "They fast repeatedly, and occupy a bed while they wait",
+      "They are treated first, as their operations are short",
+      "They are moved to another hospital, for elective surgery"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "Many emergency operations are minor and not life-threatening, so they get **low priority**. Patients can wait hours or days, **starved again and again**, in an inpatient bed that they do not really need."
+      }
+     ],
+     "why": [
+      "Minor cases are usually not done at night at all; serious ones fill the list.",
+      "They are admitted and wait. A planned return would be the better system.",
+      "Correct.",
+      "The opposite: order depends on urgency, so minor cases come last.",
+      "Transfer is uncommon and does not solve the problem."
+     ],
+     "objective": "Minor emergency + no pathway = long fasting and a wasted bed.",
+     "ref": "Emergency day surgery, p. 303"
+    },
+    {
+     "id": "22-6-2",
+     "stem": "",
+     "ask": "In which pair of conditions is emergency day surgery already commonplace?",
+     "options": [
+      "Hip fracture and ruptured ectopic pregnancy",
+      "Femoral shaft fracture and pelvic abscess",
+      "Perforated ulcer and ovarian torsion",
+      "Upper limb injury and retained products of conception",
+      "Bowel obstruction and heavy postpartum bleeding"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "In orthopaedics, many **upper limb injuries** are treated this way, because the patient can still walk. In gynaecology, **evacuation of retained products of conception** is short and recovery is quick. Other specialties are now following."
+      }
+     ],
+     "why": [
+      "Hip fracture patients cannot walk; a ruptured ectopic pregnancy is life-threatening.",
+      "Both need inpatient care, with traction or fixation and intravenous antibiotics.",
+      "Perforation causes sepsis; torsion is urgent within hours and usually needs a short stay.",
+      "Correct.",
+      "Both need resuscitation and close monitoring."
+     ],
+     "objective": "Arm injuries and evacuation of retained products led the way.",
+     "ref": "Emergency day surgery, p. 303"
+    },
+    {
+     "id": "22-6-3",
+     "stem": "",
+     "ask": "Which emergency operation has the highest expected day case rate?",
+     "options": [
+      "Appendicectomy",
+      "Ankle fracture fixation",
+      "Wrist fracture fixation",
+      "Perianal abscess drainage",
+      "Zygomatic fracture reduction"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "Drainage of a perianal abscess is brief, relieves pain at once and allows eating and walking. The expected rate is **95%**, the same as for hand tendon repair and evacuation of retained products."
+      },
+      {
+       "table": {
+        "head": [
+         "Emergency procedure",
+         "Suggested day case rate"
+        ],
+        "rows": [
+         [
+          "Evacuation of retained products of conception",
+          "**95%**"
+         ],
+         [
+          "Incision and drainage of a perianal abscess",
+          "**95%**"
+         ],
+         [
+          "Repair of a hand or wrist tendon",
+          "**95%**"
+         ],
+         [
+          "Reduction of a zygomatic complex fracture",
+          "60%"
+         ],
+         [
+          "Open fixation of a wrist fracture",
+          "60%"
+         ],
+         [
+          "Open fixation of an ankle fracture",
+          "25%"
+         ],
+         [
+          "Appendicectomy",
+          "**15%**"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "15%, the lowest of the group: infection, pain and out-of-hours surgery keep patients in.",
+      "25%: swelling, pain and difficulty walking.",
+      "60%: the patient can walk, but pain is considerable.",
+      "Correct.",
+      "60%: the eye must be watched for bleeding behind it."
+     ],
+     "objective": "Perianal abscess, hand tendon and retained products: nearly all go home the same day.",
+     "ref": "Table 22.6, p. 303"
+    },
+    {
+     "id": "22-6-4",
+     "stem": "",
+     "ask": "Which emergency operation is least often completed as a day case?",
+     "options": [
+      "Repair of a cut extensor tendon in the hand",
+      "Evacuation of retained products of conception",
+      "Appendicectomy for acute appendicitis",
+      "Open fixation of a displaced ankle fracture",
+      "Open fixation of a displaced wrist fracture"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "The suggested rate for appendicectomy is only **15%**. Many patients have sepsis, vomiting, perforation or need intravenous antibiotics, and surgery often takes place in the evening."
+      },
+      {
+       "table": {
+        "head": [
+         "Emergency procedure",
+         "Suggested day case rate"
+        ],
+        "rows": [
+         [
+          "Evacuation of retained products of conception",
+          "**95%**"
+         ],
+         [
+          "Incision and drainage of a perianal abscess",
+          "**95%**"
+         ],
+         [
+          "Repair of a hand or wrist tendon",
+          "**95%**"
+         ],
+         [
+          "Reduction of a zygomatic complex fracture",
+          "60%"
+         ],
+         [
+          "Open fixation of a wrist fracture",
+          "60%"
+         ],
+         [
+          "Open fixation of an ankle fracture",
+          "25%"
+         ],
+         [
+          "Appendicectomy",
+          "**15%**"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "95%: done under regional block in a patient who can walk.",
+      "95%: a short operation with quick recovery.",
+      "Correct.",
+      "25%: low, but higher than the answer.",
+      "60%: more than twice the rate for the ankle."
+     ],
+     "objective": "Among listed emergencies, appendicectomy is the least likely day case.",
+     "ref": "Table 22.6, p. 303",
+     "beyond": "Units that do laparoscopic appendicectomy by day for **uncomplicated** appendicitis report much higher same-day discharge, so expect this figure to rise."
+    },
+    {
+     "id": "22-6-5",
+     "stem": "",
+     "ask": "Why is same-day discharge more often possible after fixation of a wrist fracture than after fixation of an ankle fracture?",
+     "options": [
+      "The wrist operation needs no anaesthetic",
+      "The wrist wound is less likely to be infected",
+      "The patient can walk safely afterwards",
+      "The wrist fracture can be left for many weeks",
+      "The ankle operation always causes sepsis"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "**Safe mobility** is a condition for discharge. After ankle fixation the patient must keep weight off a painful, swollen leg and use crutches, which many cannot do on the first day. The rates are **60% (wrist)** and **25% (ankle)**."
+      },
+      {
+       "table": {
+        "head": [
+         "Emergency procedure",
+         "Suggested day case rate"
+        ],
+        "rows": [
+         [
+          "Evacuation of retained products of conception",
+          "**95%**"
+         ],
+         [
+          "Incision and drainage of a perianal abscess",
+          "**95%**"
+         ],
+         [
+          "Repair of a hand or wrist tendon",
+          "**95%**"
+         ],
+         [
+          "Reduction of a zygomatic complex fracture",
+          "60%"
+         ],
+         [
+          "Open fixation of a wrist fracture",
+          "60%"
+         ],
+         [
+          "Open fixation of an ankle fracture",
+          "25%"
+         ],
+         [
+          "Appendicectomy",
+          "**15%**"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Both need regional or general anaesthesia.",
+      "Ankle wounds do have more problems, but infection shows after days.",
+      "Correct.",
+      "Neither can be left long; delay makes reduction harder.",
+      "A closed fracture is not infected."
+     ],
+     "objective": "Arm operations keep the patient walking, so more go home.",
+     "ref": "Table 22.6 and text, p. 303"
+    },
+    {
+     "id": "22-6-6",
+     "stem": "A fit 30-year-old man has a closed, displaced wrist fracture. It is comfortable in a splint, and surgery is advised within the next few days.",
+     "ask": "What is the best way to arrange the operation?",
+     "options": [
+      "Send him home and book a planned day case list",
+      "Operate tonight on the emergency list",
+      "Refer him to the outpatient waiting list",
+      "Keep him in hospital with the arm elevated for a week",
+      "Admit him and starve him daily until a space appears"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Procedures that can wait **more than 24 hours** may follow an **elective pathway**. The patient goes home, is properly prepared and comes back for a planned list. During COVID-19 this included a swab and isolation before a protected (\"green\") list."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Nothing makes it urgent: the fracture is closed and circulation is normal.",
+      "An ordinary waiting time is far too long for a displaced fracture.",
+      "He can elevate the arm at home.",
+      "This is the old practice that the new pathway replaces."
+     ],
+     "objective": "Can wait > 24 hours → home, then a planned day case list.",
+     "ref": "Emergency day surgery, p. 303",
+     "beyond": "Routine swabs and isolation before surgery have since been dropped in most hospitals. The principle of a planned return remains."
+    },
+    {
+     "id": "22-6-7",
+     "stem": "A well 26-year-old woman presents at 9 p.m. with a small perianal abscess. She has no fever, takes oral painkillers and lives 10 minutes away with her husband.",
+     "ask": "What is the best plan under an emergency day surgery pathway?",
+     "options": [
+      "Send her home, to return first on tomorrow's list",
+      "Give oral antibiotics and review her in one week",
+      "Admit her tonight and place her last on the list",
+      "Drain it tonight in the ward without anaesthesia",
+      "Send her home, to return if the abscess bursts"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "She is well enough to go home and **return to the acute surgical admission area** the next morning. She then goes **first on the emergency list (priority slot)** and leaves the same day. Clear fasting instructions and a warning to return at once if she develops fever are essential."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Pus needs drainage. Antibiotics alone let the abscess spread and form a fistula.",
+      "She would fast and wait for no benefit.",
+      "This is painful and drainage is usually incomplete.",
+      "This abandons treatment; a planned time for surgery is needed."
+     ],
+     "objective": "Well patient, minor emergency: sleep at home, first slot in the morning.",
+     "ref": "Emergency day surgery, p. 303"
+    },
+    {
+     "id": "22-6-8",
+     "stem": "A 58-year-old man with diabetes has a perianal abscess. His temperature is 38.9°C, pulse 118/min, blood pressure 94/60 mmHg and glucose 24 mmol/L.",
+     "ask": "What is the correct plan?",
+     "options": [
+      "Same-day discharge after drainage, with oral antibiotics",
+      "Planned drainage once his HbA1c is below 69 mmol/mol",
+      "Return tomorrow for the first place on the list",
+      "Admission for insulin, with drainage in three days",
+      "Admission, resuscitation and urgent drainage"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "He has two contraindications to a day pathway: **systemic sepsis** and **unstable diabetes**. He needs fluids, cultures, intravenous antibiotics, control of glucose and drainage without delay."
+      },
+      {
+       "list": [
+        "Systemic **sepsis**",
+        "**Unstable diabetes**",
+        "Major comorbidities",
+        "Need for **parenteral** pain relief",
+        "**Unsafe to mobilise**"
+       ]
+      }
+     ],
+     "why": [
+      "Drainage is needed, but he is too ill to be at home afterwards.",
+      "That limit is for elective operations.",
+      "Suitable only for a well patient. Sepsis can kill him overnight.",
+      "The source of infection must be controlled urgently.",
+      "Correct."
+     ],
+     "objective": "Abscess + sepsis = admit and drain now.",
+     "ref": "Emergency day surgery, p. 303",
+     "beyond": "In a man with diabetes look for **Fournier's gangrene**: pain out of proportion, dusky skin or crepitus."
+    },
+    {
+     "id": "22-6-9",
+     "stem": "",
+     "ask": "Which of these is NOT a reason to refuse same-day discharge after an emergency operation?",
+     "options": [
+      "Need for intramuscular analgesia",
+      "Unplanned admission",
+      "Systemic sepsis",
+      "Unsafe walking on crutches",
+      "Major heart or lung disease"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "That the operation was **unplanned** is not a bar; the whole idea of this pathway is to treat suitable emergencies as day cases. The bars are the patient's condition and needs."
+      },
+      {
+       "list": [
+        "Systemic **sepsis**",
+        "**Unstable diabetes**",
+        "Major comorbidities",
+        "Need for **parenteral** pain relief",
+        "**Unsafe to mobilise**"
+       ]
+      }
+     ],
+     "why": [
+      "A true reason to stay: pain relief at home must be oral.",
+      "Correct.",
+      "A true reason to stay: monitoring and intravenous treatment are needed.",
+      "A true reason to stay: the patient may fall and cannot reach help.",
+      "A true reason to stay: such comorbidity needs observation."
+     ],
+     "objective": "\"Emergency\" does not mean \"must stay in\".",
+     "ref": "Emergency day surgery, p. 303"
+    },
+    {
+     "id": "22-6-10",
+     "stem": "A 40-year-old man had an ankle fracture fixed this morning. He is alert, drinks and has stable vital signs. He still needs intravenous opioid every two hours for pain.",
+     "ask": "What should be done?",
+     "options": [
+      "Discharge him with a strong oral opioid and a carer",
+      "Keep him in, find the cause and improve pain relief",
+      "Discharge him with a cannula for injections at home",
+      "Keep him in and loosen nothing, as pain is expected",
+      "Discharge him after one last intravenous dose"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "The need for **parenteral pain relief** is a contraindication to discharge. Severe pain after a limb injury must also be explained: check for a tight cast and for **compartment syndrome**."
+      },
+      {
+       "list": [
+        "Systemic **sepsis**",
+        "**Unstable diabetes**",
+        "Major comorbidities",
+        "Need for **parenteral** pain relief",
+        "**Unsafe to mobilise**"
+       ]
+      }
+     ],
+     "why": [
+      "Oral control has not been shown to work yet.",
+      "Correct.",
+      "This is unsafe and not a routine service.",
+      "Pain out of proportion under a cast must prompt a search for compartment syndrome.",
+      "The effect will be gone soon after he gets home."
+     ],
+     "objective": "Still needs injections = stays in, and ask why.",
+     "ref": "Emergency day surgery, p. 303"
+    },
+    {
+     "id": "22-6-11",
+     "stem": "A 78-year-old woman has a wrist fracture that needs fixation. She normally walks with a frame, which she can no longer grip, and she nearly fell twice today.",
+     "ask": "What is the main barrier to same-day discharge?",
+     "options": [
+      "Her age",
+      "Her need for a regional block",
+      "Her use of a walking aid",
+      "Her type of fracture",
+      "Her unsafe mobility"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "Patients who are **unsafe to mobilise** should not be discharged. She depends on both hands for her frame. Early physiotherapy, a different aid (for example a forearm support frame) and family help may solve it."
+      },
+      {
+       "list": [
+        "Systemic **sepsis**",
+        "**Unstable diabetes**",
+        "Major comorbidities",
+        "Need for **parenteral** pain relief",
+        "**Unsafe to mobilise**"
+       ]
+      }
+     ],
+     "why": [
+      "Age alone is never the barrier.",
+      "A block is a good technique for day surgery.",
+      "Aids are allowed. The problem is that she can no longer use hers.",
+      "Wrist fixation is often done as a day case.",
+      "Correct."
+     ],
+     "objective": "Check the walking, not only the wound.",
+     "ref": "Emergency day surgery, p. 303",
+     "beyond": "A fall with a low-energy fracture at this age calls for assessment of falls and bone health."
+    }
+   ]
+  }
+ ]
+}

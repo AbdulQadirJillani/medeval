@@ -1,0 +1,3412 @@
+{
+ "chapter": {
+  "num": 16,
+  "title": "Global health and surgery",
+  "book": "Bailey & Love",
+  "exam": "Final-year MBBS"
+ },
+ "overview": [
+  {
+   "h": "What global surgery is",
+   "items": [
+    "Surgery **plus an understanding of public health**; the aim is **equitable, improved** surgical care worldwide",
+    "A practising surgeon is the \"retailer\" for one patient; a global surgeon is the \"**wholesaler**\" for a population",
+    "The global surgeon is mainly the **local surgeon in a non-tertiary hospital**, not the visiting surgeon from a rich country"
+   ]
+  },
+  {
+   "h": "Why surgery is public health",
+   "items": [
+    "About **one-third** of the disease burden is surgical, mostly **injury and cancer**",
+    "**2015**: World Health Assembly makes surgery part of public health; Lancet Commission reports",
+    "Cost-effectiveness is comparable to **BCG** and better than **antiretroviral therapy**; best when given as a **group of operations on one platform** (district hospital)"
+   ]
+  },
+  {
+   "h": "Access: four dimensions",
+   "items": [
+    "**Timely → Capacity → Safe → Affordable**: all four are needed (joint probability)",
+    "Timely = reaching a surgical facility within **2 hours** (time to death from major bleeding)",
+    "**5 of 7 billion** people lack access; **143 million** more operations needed each year"
+   ]
+  },
+  {
+   "h": "Targets for 2030",
+   "items": [
+    "**20 SAO** (surgeons, anaesthetists, obstetricians) per 100 000",
+    "**5000 operations** per 100 000 per year",
+    "Benefits **plateau** above both numbers"
+   ]
+  },
+  {
+   "h": "Money",
+   "items": [
+    "Catastrophic expenditure: **> 40% of annual household income** in this chapter (check the 10% rule in Section 4)",
+    "**33 million** people a year are harmed financially by paying for surgery and anaesthesia",
+    "Risk is greatest for **time-critical** conditions such as peritonitis"
+   ]
+  },
+  {
+   "h": "Core indicators",
+   "items": [
+    "**Preparedness**: 2-hour access, SAO density",
+    "**Service delivery**: operative volume, death before discharge",
+    "**Affordability**: households protected from impoverishment and catastrophic expenditure"
+   ]
+  },
+  {
+   "h": "Delivery",
+   "items": [
+    "**Bellwether procedures**: caesarean section, laparotomy, treatment of open fracture",
+    "Triage: **must-do** (< 24 h), **should-do** (within a week), **can-do** (more than a week)",
+    "Emergency packages (trauma, obstetric, general) and planned packages (general, gynaecological, specialist, palliative)"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "title": "Global surgery and why it is cost-effective",
+   "pages": "250",
+   "pdf": "1-1",
+   "starts": "INTRODUCTION AND DEFINITION",
+   "questions": [
+    {
+     "id": "16-1-1",
+     "stem": "",
+     "ask": "What is global surgery?",
+     "options": [
+      "Surgery limited to tropical and communicable diseases",
+      "Surgery provided by visiting teams from richer countries",
+      "Surgery practised with an understanding of public health",
+      "Surgery offered to patients who travel between countries",
+      "Surgery in which one operator covers all organ systems"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "**Global health** is the health of populations in the global context. **Global surgery** joins surgery to public health: the surgeon knows what one patient needs, and public health shows which operations the whole population needs. Its aim is **equitable and improved surgical care across the world**."
+      }
+     ],
+     "why": [
+      "Infection is only part of the work. Most of the surgical burden is now injury and cancer.",
+      "This is the common **misconception**. Missions are a small part of the field; most of the work is done by local surgeons.",
+      "Correct.",
+      "This describes **medical tourism**, which serves people who can pay, not populations in need.",
+      "This is broad **general surgery**. Global surgeons do work across systems, but the defining feature is planning for a population's needs."
+     ],
+     "objective": "Global surgery = surgery + public health, aiming for equity.",
+     "ref": "Introduction and definition, p. 250"
+    },
+    {
+     "id": "16-1-2",
+     "stem": "",
+     "ask": "Surgeons already understand the needs of the patient in front of them. What does public health add to this?",
+     "options": [
+      "Knowledge of the drugs a hospital pharmacy needs",
+      "Knowledge of the operative risk each patient carries",
+      "Knowledge of the technique each operation demands",
+      "Knowledge of the outcome each surgeon achieves",
+      "Knowledge of the operations a population needs"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "The clinical view starts from **one patient**; the public health view starts from **everyone in the district**, including people who never reach hospital. Together they tell a health service which operations to provide, how many, and where."
+      }
+     ],
+     "why": [
+      "Drug supply is a part of **hospital management**. It supports surgery but is not the population view of surgical need.",
+      "Individual risk (for example ASA grade) belongs to ordinary **preoperative assessment**, which surgeons and anaesthetists already do.",
+      "Technique is learned in **surgical training**; public health does not teach it.",
+      "Surgeon-level results come from **clinical audit**, not from the public health view of a population.",
+      "Correct."
+     ],
+     "objective": "Surgeon sees the patient; public health sees the population's need for operations.",
+     "ref": "Introduction and definition, p. 250"
+    },
+    {
+     "id": "16-1-3",
+     "stem": "A surgeon in a district hospital studies which surgical diseases are commonest in her area and organises her theatre, staff and lists around them.",
+     "ask": "In the comparison of surgeons with traders, which role is she filling?",
+     "options": [
+      "Retailer, selling care to those who can pay",
+      "Wholesaler, supplying equipment to other hospitals",
+      "Retailer, meeting the needs of a population",
+      "Retailer, meeting the needs of one patient",
+      "Wholesaler, meeting the needs of a population"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "The comparison separates two scales of work. A practising surgeon is the **retailer** for the individual patient; a global surgeon is typically the **wholesaler** of the surgical needs of the population. One person can do both: she still operates on individuals, but her service is planned from the district's burden of disease."
+      }
+     ],
+     "why": [
+      "\"Retailer\" here only means one-to-one care. It says nothing about private fees.",
+      "The word is right but the meaning is wrong. The \"goods\" are **surgical care for a population**, not instruments or supplies.",
+      "Population need is the right half, but it belongs to the **wholesaler**.",
+      "This is the ordinary **practising surgeon** dealing with the patient in the clinic. She is planning for the whole district.",
+      "Correct."
+     ],
+     "objective": "Retailer = one patient; wholesaler = the population.",
+     "ref": "Introduction and definition, p. 250"
+    },
+    {
+     "id": "16-1-4",
+     "stem": "",
+     "ask": "Which of these doctors best fits the description of a global surgeon?",
+     "options": [
+      "A plastic surgeon from London who joins a two-week cleft palate mission each year",
+      "A surgeon doing laparotomies and caesarean sections in a rural district hospital",
+      "A cardiac surgeon in a large city teaching hospital who runs a national course",
+      "A paediatric surgeon in Norway who operates on the children of migrant families",
+      "A health economist in Geneva who calculates the cost of operations in Africa"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Global surgeons are **not system-specific**. They are \"specialised\" in the surgical needs of their communities. All surgeons in **non-tertiary hospitals** who perform **life-saving and essential operations**, guided by the local burden of surgical disease, are global surgeons. By this definition, much of the surgical work in a Pakistani tehsil or district headquarters hospital is global surgery."
+      }
+     ],
+     "why": [
+      "This is the popular image of a global surgeon and the **classic misconception**. Such visits meet only a very small part of the need.",
+      "Correct.",
+      "A **tertiary, system-specific** specialist. Valuable, but not the generalist who provides essential surgery for a community.",
+      "Treating patients from other countries does not make the work global surgery. This is **specialist practice in a rich country**.",
+      "Economists contribute to global surgery research, but the **surgeon** in this sense is the one delivering essential operations."
+     ],
+     "objective": "The typical global surgeon is the local generalist in a non-tertiary hospital.",
+     "ref": "Introduction and definition, p. 250"
+    },
+    {
+     "id": "16-1-5",
+     "stem": "",
+     "ask": "Why can visiting surgeons from high-income countries not solve the shortage of surgery in poorer countries?",
+     "options": [
+      "They mostly treat diseases that are rare in rich countries",
+      "They mostly lack the technical skill to operate safely",
+      "They can meet only a very small part of the unmet need",
+      "They are refused permission to operate by local hospitals",
+      "They cost each patient more than local surgeons would"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "The need in low- and middle-income countries (LMICs) is **vast** and continuous: emergencies happen every day. Surgeons who visit periodically, and subspecialists with a narrow range, can reduce only a tiny part of it. Lasting improvement has to come from surgeons who live and work there."
+      }
+     ],
+     "why": [
+      "Missions often treat conditions such as **cleft lip and palate**, which occur everywhere. This is not why they fall short.",
+      "Visiting specialists are usually highly skilled. The limit is **scale**, not ability.",
+      "Correct.",
+      "Licensing varies, but refusal is not the reason. Missions do operate; they simply cannot reach enough people.",
+      "Mission surgery is often **free to the patient**. The concerns are small scale, poor follow-up and resources drawn from local services."
+     ],
+     "objective": "Missions help individuals; they cannot meet a population's need.",
+     "ref": "Introduction and definition, p. 250"
+    },
+    {
+     "id": "16-1-6",
+     "stem": "",
+     "ask": "In regions where many people need operations and few receive them, what is the main focus of global surgery?",
+     "options": [
+      "Training local surgeons in single-organ subspecialties",
+      "Increasing the number of specialist missions from abroad",
+      "Sending patients abroad for operations not done locally",
+      "Building one advanced referral centre in the capital city",
+      "Strengthening surgical systems through local surgeons"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "Global surgery tries to improve **surgical health systems** where the burden is high, and the work is done by **the local surgeons in those communities**. High-income partners support this; they do not replace it."
+      }
+     ],
+     "why": [
+      "The need is for surgeons who can handle a **broad range** of common, life-saving operations.",
+      "Missions ease a very small part of the need and stop when the team flies home.",
+      "This helps a few patients who can travel. It leaves the **local system** as weak as before and is no use in emergencies.",
+      "Most people live too far away. Essential surgery has to be available at **district** level.",
+      "Correct."
+     ],
+     "objective": "Build the local system; do not import the surgery.",
+     "ref": "Introduction and definition, p. 250"
+    },
+    {
+     "id": "16-1-7",
+     "stem": "",
+     "ask": "About how much of the world's total disease burden is now due to surgical disease?",
+     "options": [
+      "One-twentieth",
+      "One-tenth",
+      "One-fifth",
+      "One-third",
+      "Two-thirds"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "As communicable diseases have declined, about **one-third** of the total disease burden is now surgical. About **one-third of all deaths** worldwide also result from conditions needing surgical care, so the same fraction is worth remembering for both."
+      }
+     ],
+     "why": [
+      "Far too small. This is roughly the share of the world's operations done in its **poorest countries** (6%), a different figure.",
+      "A common underestimate, because surgery used to be thought a minor part of public health.",
+      "Still an underestimate; published estimates are close to 30%.",
+      "Correct.",
+      "An overestimate. Two-thirds is the share of migrant surgical specialists from LMICs who come from **countries short of staff**."
+     ],
+     "objective": "One-third of the disease burden, and one-third of deaths, are surgical.",
+     "ref": "Surgery as an essential and cost-effective intervention, p. 250; Global surgical metrics and research, p. 252",
+     "fixedOrder": true
+    },
+    {
+     "id": "16-1-8",
+     "stem": "",
+     "ask": "Which conditions make up most of the global burden of surgical disease?",
+     "options": [
+      "Hernias and appendicitis",
+      "Injuries and cancers",
+      "Cataracts and cleft lips",
+      "Burns and bone infections",
+      "Obstructed labour and fistulas"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Surgical disease now forms about a third of the total burden, and **the majority of it is injury and cancer**. Both rise as countries develop: more road traffic, and longer lives."
+      }
+     ],
+     "why": [
+      "Both are common and easily treated, and both kill when surgery is not available, but they are a **smaller share** of the total burden.",
+      "Correct.",
+      "These cause disability that surgery corrects very cheaply. They are examples of **cost-effectiveness**, not the largest part of the burden.",
+      "Burns are only one part of **injury**, and bone infection is a small contributor.",
+      "Important in sub-Saharan Africa and South Asia, but maternal conditions are a smaller share than injury and cancer."
+     ],
+     "objective": "Most surgical burden = trauma + cancer.",
+     "ref": "Surgery as an essential and cost-effective intervention, p. 250",
+     "beyond": "For Pakistan this means road traffic injury (often young motorcyclists) and late-presenting breast and oral cancers are core surgical public health problems."
+    },
+    {
+     "id": "16-1-9",
+     "stem": "",
+     "ask": "Which change in disease patterns has made surgical disease a larger share of the world's disease burden?",
+     "options": [
+      "A decline in road traffic injuries",
+      "A decline in communicable diseases",
+      "A decline in average life expectancy",
+      "A rise in vaccine-preventable diseases",
+      "A rise in the maternal mortality ratio"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "This shift from infection to non-communicable disease and injury is the **epidemiological transition**. As deaths from infection fall, conditions needing surgery take up a larger share. The change led the World Health Organization (WHO) to bring surgery into public health in 2015."
+      }
+     ],
+     "why": [
+      "The reverse is true in many LMICs. **Injury** is one of the two largest parts of the surgical burden.",
+      "Correct.",
+      "Life expectancy has generally **risen**, which increases cancer and other surgical diseases of older age.",
+      "These have generally fallen with immunisation. A rise would make the surgical share **smaller**.",
+      "This ratio has fallen over recent decades. A high value signals **weak surgical care**; it does not explain the shift."
+     ],
+     "objective": "Less infection, relatively more injury and cancer: the epidemiological transition.",
+     "ref": "Surgery as an essential and cost-effective intervention, p. 250"
+    },
+    {
+     "id": "16-1-10",
+     "stem": "",
+     "ask": "At which meeting was surgery declared a part of public health in 2015?",
+     "options": [
+      "The launch of the Lancet Commission report",
+      "The annual meeting of the World Bank",
+      "The General Assembly of the United Nations",
+      "The World Health Assembly of the WHO",
+      "The congress of the International Red Cross"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "The **World Health Assembly** is the meeting of all health ministers and the decision-making body of the WHO. Its 2015 declaration mattered because it came from **governments**, which then had a reason to include surgery in national health plans."
+      },
+      {
+       "table": {
+        "head": [
+         "2015 event",
+         "Contribution"
+        ],
+        "rows": [
+         [
+          "World Health Assembly (WHO)",
+          "Surgery declared part of public health"
+         ],
+         [
+          "Lancet Commission on Global Surgery",
+          "Size of the problem, targets, indicators"
+         ],
+         [
+          "Disease Control Priorities (World Bank)",
+          "Which operations are essential and cost-effective"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "The Commission also reported in **2015** and supplied the evidence and targets, but it is an academic group, not a meeting of governments.",
+      "The **World Bank** published the Disease Control Priorities work on essential surgery the same year, but did not make this declaration.",
+      "In 2015 this body adopted the **Sustainable Development Goals**, not the declaration on surgery.",
+      "Correct.",
+      "The Red Cross provides surgical care in **conflict zones**. It does not set national health policy."
+     ],
+     "objective": "2015: World Health Assembly, Lancet Commission and World Bank all put surgery on the public health map.",
+     "ref": "Surgery as an essential and cost-effective intervention, p. 250",
+     "beyond": "The formal document is resolution **WHA68.15**, on strengthening emergency and essential surgical care and anaesthesia as a component of universal health coverage. Pakistan's National Vision for Surgical Care was developed in response to it."
+    },
+    {
+     "id": "16-1-11",
+     "stem": "",
+     "ask": "Why was surgical care left out of public health priorities in poor countries for so long?",
+     "options": [
+      "It was seen as a need only of rich populations",
+      "It was seen as too dangerous and too often fatal",
+      "It was seen as too expensive and too complex",
+      "It was seen as less effective than drug treatment",
+      "It was seen as the duty of foreign mission teams"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "Surgical and anaesthesia care were thought **too expensive and too complex** to be a public health priority in resource-poor settings. Evidence has overturned this: common operations at district level cost little for the health they gain."
+      }
+     ],
+     "why": [
+      "The burden in poor countries was underestimated, but the stated objection was that surgery could **not be afforded or organised** there.",
+      "Safety is a real concern, but the barrier for planners was **cost and complexity**.",
+      "Correct.",
+      "Few doubted that surgery works. They doubted that it was **value for money** in poor settings.",
+      "Missions filled some gaps, but this was a **result** of neglect rather than the reason for it."
+     ],
+     "objective": "The old myth: surgery is too costly and too complex for poor countries.",
+     "ref": "Surgery as an essential and cost-effective intervention, p. 250"
+    },
+    {
+     "id": "16-1-12",
+     "stem": "",
+     "ask": "Which argument persuaded health planners to place surgery among the essential services of a national health strategy?",
+     "options": [
+      "Early surgery removes the need for primary care",
+      "Early surgery saves lives and boosts the economy",
+      "Early surgery earns hospitals income from fees",
+      "Early surgery reduces the spread of infections",
+      "Early surgery lowers the number of staff needed"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Timely surgery prevents death **and** returns people to work, so it is an investment as well as a cost. Once this was accepted, surgery entered the essential group of services, and the drive to scale up surgical and anaesthesia care became the movement called **global surgery**."
+      }
+     ],
+     "why": [
+      "Surgery **complements** primary care, which finds and refers patients early. It does not replace it.",
+      "Correct.",
+      "Fees paid by patients are part of the **problem**: they cause catastrophic expenditure and keep the poor away.",
+      "This is the argument for **vaccination and sanitation**. Surgical disease is mostly injury and cancer.",
+      "Scaling up surgery needs **more** surgeons, anaesthetists and obstetricians, not fewer."
+     ],
+     "objective": "Early surgery saves lives and pays back to the economy.",
+     "ref": "Surgery as an essential and cost-effective intervention, p. 250; Summary box 16.2, p. 253"
+    },
+    {
+     "id": "16-1-13",
+     "stem": "",
+     "ask": "Which organisation's Disease Control Priorities group identified the surgical procedures that address the substantial needs of populations?",
+     "options": [
+      "World Bank",
+      "World Health Organization",
+      "UNICEF",
+      "The Lancet",
+      "United Nations Development Programme"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "The **Disease Control Priorities (DCP)** group of the **World Bank** compares health interventions by cost and benefit. It is an economic body, so its finding that surgery is good value carried weight with ministries of finance as well as health."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "The WHO, through the **World Health Assembly**, declared surgery part of public health. The priorities group belongs elsewhere.",
+      "UNICEF leads on **child health**, such as immunisation and nutrition.",
+      "The journal set up the **Lancet Commission on Global Surgery**, which measured access, unmet need and financial risk.",
+      "This agency works on **poverty and development** in general, not on ranking operations."
+     ],
+     "objective": "Disease Control Priorities = World Bank; access and targets = Lancet Commission.",
+     "ref": "Surgery as an essential and cost-effective intervention, p. 250",
+     "beyond": "Its third edition (DCP3, 2015) devoted volume 1 to Essential Surgery, listing 44 essential procedures and estimating that making them available to all would avert about **1.5 million deaths a year**."
+    },
+    {
+     "id": "16-1-14",
+     "stem": "",
+     "ask": "What happens to common, easily treatable conditions such as appendicitis and obstructed labour when a country does not invest in surgical care?",
+     "options": [
+      "High case fatality and high lifetime costs",
+      "High case fatality but low lifetime costs",
+      "Low case fatality but high lifetime costs",
+      "Low case fatality and low lifetime costs",
+      "Rising incidence but unchanged case fatality"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "These conditions are cheap to treat early and costly to neglect. Without surgical services, both the **case-fatality rate** and the **lifetime cost to the individual and society** are high. The same applies to **hernia, fractures, congenital anomalies, and breast and cervical cancer**."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Fatality is right, but survivors are often **disabled**, and lost earnings raise costs for the family and society.",
+      "Costs do rise, but these conditions also **kill** when untreated: perforation, sepsis, uterine rupture.",
+      "This is what happens when **timely surgery is available**.",
+      "Lack of surgery does not cause more appendicitis or obstructed labour. It makes each case **more dangerous**."
+     ],
+     "objective": "No investment in surgery = more deaths and higher costs from easily treated disease.",
+     "ref": "Surgery as an essential and cost-effective intervention, p. 250"
+    },
+    {
+     "id": "16-1-15",
+     "stem": "",
+     "ask": "The cost-effectiveness of cataract, cleft lip and general surgery is comparable to that of which public health measure?",
+     "options": [
+      "BCG vaccination",
+      "Antiretroviral therapy",
+      "Long-term haemodialysis",
+      "Mammographic screening",
+      "Drugs for ischaemic heart disease"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Surgery for **cataracts, hydrocephalus, limb deformity, general surgical conditions and cleft lip or palate** gives as much health for the money as the **BCG vaccine**, one of the most widely used public health measures, and much more than **antiretroviral therapy**. The reason is that a single operation, often in a young person, can remove disability for life."
+      },
+      {
+       "table": {
+        "head": [
+         "Compared with",
+         "Basic surgery is"
+        ],
+        "rows": [
+         [
+          "BCG vaccination",
+          "Comparable in cost-effectiveness"
+         ],
+         [
+          "Antiretroviral therapy",
+          "Much more cost-effective"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Correct.",
+      "This is the trap. Surgery is **much more** cost-effective than antiretroviral therapy, not equal to it.",
+      "Dialysis is costly, lifelong and gives relatively little health for the money. It is far **less** cost-effective.",
+      "Needs repeated imaging of many healthy women to help a few. It is a poor buy in low-income settings.",
+      "Lifelong drug treatment costs **more** for each healthy year gained than basic surgery does."
+     ],
+     "objective": "Basic surgery ≈ BCG, and better value than antiretroviral therapy.",
+     "ref": "Surgery as an essential and cost-effective intervention, p. 250"
+    },
+    {
+     "id": "16-1-16",
+     "stem": "A health ministry has a fixed budget for surgery in a poor rural province.",
+     "ask": "Which way of providing operations gives the best value for money?",
+     "options": [
+      "A full range of advanced operations at one provincial teaching hospital",
+      "A separate yearly camp for each single operation, run by visiting teams",
+      "A single type of operation assigned to each hospital in the province",
+      "A group of common operations offered together at district hospitals",
+      "A mobile theatre that travels round villages offering hernia repairs only"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "Surgery becomes more cost-effective when it is delivered not as isolated interventions but as **a group of interventions within a platform of clinical care**, such as a district hospital. The same theatre, anaesthetist, blood bank and nurses then serve caesarean sections, laparotomies, fractures and hernias."
+      }
+     ],
+     "why": [
+      "Costly per patient and out of reach for most rural people. Advanced care is needed but gives **less health per rupee**.",
+      "An **isolated intervention**. Each camp pays its set-up costs again, and there is no cover for emergencies in between.",
+      "Patients with emergencies would have to travel to the \"right\" hospital, and staff and theatres would be **underused**.",
+      "Correct.",
+      "Again a **single, isolated** service, without the staff, blood and wards that a hospital shares between many operations."
+     ],
+     "objective": "Many operations on one platform (the district hospital) = best value.",
+     "ref": "Surgery as an essential and cost-effective intervention, p. 250"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Access to surgical care",
+   "pages": "250–251",
+   "pdf": "1-2",
+   "starts": "ACCESS TO SURGICAL CARE",
+   "questions": [
+    {
+     "id": "16-2-1",
+     "stem": "",
+     "ask": "In 2015, how many of the world's 7 billion people were estimated to have no access to safe, affordable surgery?",
+     "options": [
+      "1 billion",
+      "2 billion",
+      "3 billion",
+      "5 billion",
+      "6 billion"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "The **Lancet Commission on Global Surgery (2015)** estimated that **5 of 7 billion** people lack access. In LMICs the figure is **nine out of ten** people."
+      },
+      {
+       "table": {
+        "head": [
+         "Key figure (Lancet Commission, 2015)",
+         "Value"
+        ],
+        "rows": [
+         [
+          "People without access to safe, affordable surgery",
+          "**5 billion** of 7 billion"
+         ],
+         [
+          "Operations done each year",
+          "**313 million**"
+         ],
+         [
+          "Extra operations needed each year (unmet need)",
+          "**143 million**"
+         ],
+         [
+          "People harmed financially each year by paying for surgery",
+          "**33 million**"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "A large underestimate. It would mean that most of the world is well served, which is not so.",
+      "This is the number who **did** have access (7 − 5). It is the commonest slip with this figure.",
+      "Still too low. Counting only distance and leaving out **safety and affordability** gives such underestimates.",
+      "Correct.",
+      "Too high. Lack of access reaches nine in ten people in **LMICs**, not in the whole world."
+     ],
+     "objective": "5 of 7 billion people cannot get safe, affordable surgery.",
+     "ref": "Access to surgical care, p. 250; Summary box 16.2, p. 253",
+     "fixedOrder": true,
+     "beyond": "The world population is now above 8 billion, and a 2025 review in The Lancet found progress towards the 2030 targets too slow. For exams, quote 5 billion of 7 billion."
+    },
+    {
+     "id": "16-2-2",
+     "stem": "",
+     "ask": "Which statement about access to surgery in high-income countries is correct?",
+     "options": [
+      "Public funding has removed all barriers to it",
+      "Disadvantaged groups still face barriers to it",
+      "Barriers to it are greater than in poorer countries",
+      "Barriers to it affect elective operations only",
+      "Emergency patients there are those most often denied it"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Poor access is mainly a problem of LMICs, but **disadvantaged and vulnerable populations exist in high-income countries too**. Global surgery is therefore about equity everywhere, not only about poor countries."
+      }
+     ],
+     "why": [
+      "Funding helps with **affordability**, but timeliness and capacity can still fail for some groups.",
+      "Correct.",
+      "Barriers are more pronounced in **LMICs**, where nine out of ten people lack access.",
+      "Vulnerable people can be delayed for **emergencies** as well as for planned surgery.",
+      "Emergency departments usually treat first. The gap follows **social disadvantage**, not urgency."
+     ],
+     "objective": "Access is worst in LMICs, but vulnerable groups in rich countries also miss out.",
+     "ref": "Access to surgical care, p. 250"
+    },
+    {
+     "id": "16-2-3",
+     "stem": "",
+     "ask": "What are the four dimensions of access to surgical care?",
+     "options": [
+      "Availability, accessibility, acceptability and quality",
+      "Timeliness, capacity, equity and acceptability",
+      "Distance, consent, safety and affordability",
+      "Timeliness, capacity, safety and affordability",
+      "Infrastructure, workforce, financing and information"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "Access is looked at through four lenses, in the order the patient meets them:"
+      },
+      {
+       "table": {
+        "head": [
+         "Dimension",
+         "Question it asks"
+        ],
+        "rows": [
+         [
+          "**Timely**",
+          "Can the patient reach a facility in time (2 hours)?"
+         ],
+         [
+          "**Capacity**",
+          "Does it have the infrastructure and workforce?"
+         ],
+         [
+          "**Safety**",
+          "Can the operation be done safely?"
+         ],
+         [
+          "**Affordable**",
+          "Can the patient pay without ruin?"
+         ]
+        ]
+       }
+      },
+      {
+       "fig": "img/f16-1.png",
+       "cap": "Access needs a \"yes\" at every step"
+      }
+     ],
+     "why": [
+      "This is the **right-to-health** framework used for health services in general, not the surgical access model.",
+      "Two are right. **Equity** is the overall aim, not a dimension; acceptability is not one of the four.",
+      "Distance is covered by **timeliness**. Consent is an ethical requirement for each patient, and **capacity** is missing.",
+      "Correct.",
+      "These are building blocks of a **national surgical plan**. Infrastructure and workforce together make up capacity."
+     ],
+     "objective": "TCSA: Timely, Capacity, Safe, Affordable.",
+     "ref": "Access to surgical care, p. 251; Figure 16.1"
+    },
+    {
+     "id": "16-2-4",
+     "stem": "",
+     "ask": "The diagram shows the four steps a patient must pass to obtain surgery. What does step 4, the final barrier, represent?",
+     "options": [
+      "Capacity",
+      "Timeliness",
+      "Affordability",
+      "Safety",
+      "Consent"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "The order follows the patient's journey: **timely → capacity → safety → affordable → access**. A \"no\" at any step means no access. A patient may reach a well-equipped, safe hospital and still be stopped by the bill."
+      },
+      {
+       "fig": "img/f16-1.png",
+       "cap": "The same diagram with its labels"
+      }
+     ],
+     "why": [
+      "This is **step 2**: the facility must have the staff and infrastructure to operate.",
+      "This is **step 1**: the patient must first reach a facility in time.",
+      "Correct.",
+      "This is **step 3**: the operation has to be done safely.",
+      "Consent is needed for every operation, but it is **not one of the steps** in this model."
+     ],
+     "objective": "Cost is the last barrier, after time, capacity and safety.",
+     "ref": "Access to surgical care, p. 251; Figure 16.1",
+     "img": "img/f16-1q.png",
+     "imgAlt": "Flow diagram from patient to access with four numbered steps"
+    },
+    {
+     "id": "16-2-5",
+     "stem": "In a province, most people live close to a hospital that is well staffed and safe, but most cannot pay its charges.",
+     "ask": "How should access to surgery in this province be judged?",
+     "options": [
+      "Unknown, because cost is not a dimension of access",
+      "Fair, because the average of the dimensions counts",
+      "Good, because three of the four dimensions are met",
+      "Good, because distance is the dimension that matters most",
+      "Poor, because every dimension must be met"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "The probability of access is the **joint probability** of timely care, surgical capacity, safe surgery and affordability: p(access) = p(T∩C∩S∩A). All four must be true **for the same patient**, so overall access can be no better than the weakest dimension."
+      },
+      {
+       "fig": "img/f16-1.png",
+       "cap": "One \"no\" at any step means no access"
+      }
+     ],
+     "why": [
+      "**Affordability** is one of the four dimensions, and the final barrier.",
+      "Good scores do not make up for a bad one. The dimensions are **multiplied together**, not averaged.",
+      "Three out of four is not a pass mark. One \"no\" ends the journey.",
+      "Distance is only the **first** barrier. None of the four outweighs the others.",
+      "Correct."
+     ],
+     "objective": "Access is only as good as its weakest dimension.",
+     "ref": "Access to surgical care, p. 251; Figure 16.1"
+    },
+    {
+     "id": "16-2-6",
+     "stem": "",
+     "ask": "Within what time should a patient be able to reach a surgical facility for geographical access to be considered adequate?",
+     "options": [
+      "30 minutes",
+      "1 hour",
+      "2 hours",
+      "6 hours",
+      "24 hours"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "Geographical access means reaching a surgical facility within **2 hours**. The same figure is used in the core indicator of timely essential surgery: the proportion of the population within 2 hours of a facility that can do the bellwether procedures."
+      }
+     ],
+     "why": [
+      "Too strict to be a population target. It resembles the target for starting the most urgent (**category 1**) caesarean section once in hospital.",
+      "This recalls the **\"golden hour\"** of trauma care, a teaching idea rather than the standard for access.",
+      "Correct.",
+      "This is the traditional window for **limb ischaemia** and testicular torsion. A bleeding patient would be dead by then.",
+      "This is the limit for a **\"must-do\" procedure** once triaged, not for reaching the hospital."
+     ],
+     "objective": "Two hours to a surgical facility.",
+     "ref": "Access to surgical care, p. 251; Table 16.1, p. 252",
+     "fixedOrder": true,
+     "beyond": "The Lancet Commission's target is **80% of the population** within 2 hours of such a facility by 2030. Travel time matters more than distance: a 40 km mountain road in Gilgit-Baltistan may take longer than 150 km of motorway."
+    },
+    {
+     "id": "16-2-7",
+     "stem": "",
+     "ask": "Which emergency determines the travel time used to define geographical access to surgery?",
+     "options": [
+      "Strangulated hernia",
+      "Contaminated open fracture",
+      "Acute limb ischaemia",
+      "Perforated appendicitis",
+      "Life-threatening haemorrhage"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "The standard is set by the condition that kills fastest without surgery. **Major bleeding**, such as postpartum haemorrhage or a ruptured spleen, can be fatal within about 2 hours, so this is the crucial time. A system that saves bleeding patients is in time for the others."
+      }
+     ],
+     "why": [
+      "Bowel becomes gangrenous over several **hours**, again longer than a major bleed allows.",
+      "Open fractures need early antibiotics and timely debridement, but they allow **more time** than major bleeding.",
+      "Muscle survives for about **6 hours**, so it would give a longer limit.",
+      "Sepsis develops over **hours to days**. It is urgent but slower to kill than bleeding.",
+      "Correct."
+     ],
+     "objective": "The 2-hour rule comes from haemorrhage.",
+     "ref": "Access to surgical care, p. 251"
+    },
+    {
+     "id": "16-2-8",
+     "stem": "A woman with obstructed labour reaches the tehsil hospital in 30 minutes. Care is free, but the hospital has no anaesthetist and its theatre has no oxygen, so no operation can be done.",
+     "ask": "Which dimension of access has failed?",
+     "options": [
+      "Timeliness",
+      "Capacity",
+      "Safety",
+      "Affordability",
+      "Acceptability"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "**Capacity** means that the facility has the **infrastructure** (theatre, oxygen, blood, equipment) and the **workforce** (surgeon, anaesthetist, obstetrician) required, so that it can perform safe surgery. A building without them does not provide access."
+      }
+     ],
+     "why": [
+      "She arrived in 30 minutes, well **within 2 hours**. She will now lose time, but that is a result of the failed step.",
+      "Correct.",
+      "Safety concerns **how well** surgery is done. Here it cannot be done at all.",
+      "Care is free, so **cost** did not stop her.",
+      "She came willingly, and this is **not one of the four** surgical dimensions."
+     ],
+     "objective": "Capacity = infrastructure + workforce.",
+     "ref": "Access to surgical care, p. 251"
+    },
+    {
+     "id": "16-2-9",
+     "stem": "",
+     "ask": "Which presentation best illustrates the effect of poor access to acute surgical care?",
+     "options": [
+      "A neck contracture months after an untreated burn",
+      "A small breast cancer found on routine screening",
+      "An unperforated appendix removed on day one of pain",
+      "An open fracture debrided on the evening of injury",
+      "An umbilical hernia repaired on a planned list"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Patients with acute surgical needs in LMICs often **do not reach hospital, or reach it too late**. The typical late pictures are:"
+      },
+      {
+       "list": [
+        "**Advanced-stage cancer**",
+        "**Infected open fractures**",
+        "**Perforated bowel**",
+        "**Burn contractures**"
+       ]
+      }
+     ],
+     "why": [
+      "Correct.",
+      "This is **early** detection. Poor access gives cancers in **advanced** stages.",
+      "This patient had **timely** surgery. With poor access, the bowel has already perforated.",
+      "This is prompt care. With poor access, open fractures arrive **already infected**.",
+      "Planned repair before complications shows that access is **working**."
+     ],
+     "objective": "Late presentation is what poor access looks like on the ward.",
+     "ref": "Access to surgical care, p. 251"
+    },
+    {
+     "id": "16-2-10",
+     "stem": "",
+     "ask": "How many additional operations are needed worldwide each year to save lives and prevent disability?",
+     "options": [
+      "5 million",
+      "33 million",
+      "81 million",
+      "143 million",
+      "313 million"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "The **unmet need** is **143 million** more operations every year, on top of the **313 million** already performed."
+      },
+      {
+       "table": {
+        "head": [
+         "Key figure (Lancet Commission, 2015)",
+         "Value"
+        ],
+        "rows": [
+         [
+          "People without access to safe, affordable surgery",
+          "**5 billion** of 7 billion"
+         ],
+         [
+          "Operations done each year",
+          "**313 million**"
+         ],
+         [
+          "Extra operations needed each year (unmet need)",
+          "**143 million**"
+         ],
+         [
+          "People harmed financially each year by paying for surgery",
+          "**33 million**"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "This confuses the figure with the **5 billion** people who lack access.",
+      "This is the number of **people harmed financially** each year by paying for surgery.",
+      "This counts **people**, not operations: about 81 million a year face financial catastrophe once travel, food and lodging are added to the cost of surgery.",
+      "Correct.",
+      "This is the number of operations **already done** each year, the classic swap with the unmet need."
+     ],
+     "objective": "313 million done, 143 million missing.",
+     "ref": "Access to surgical care, p. 251; Summary box 16.2, p. 253",
+     "fixedOrder": true,
+     "beyond": "The gap is growing: a 2025 review in The Lancet put the unmet need at **at least 160 million** operations a year. For a B&L-based exam, give 143 million."
+    },
+    {
+     "id": "16-2-11",
+     "stem": "",
+     "ask": "Which statement describes the share of the world's operations performed in the poorest countries?",
+     "options": [
+      "Over a third of the world's people receive about 6% of operations",
+      "Over a third of the world's people receive about 36% of operations",
+      "About a tenth of the world's people receive about 6% of operations",
+      "About half of the world's people receive about 25% of operations",
+      "About a tenth of the world's people receive about 1% of operations"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Of the **313 million** procedures done each year, only **6%** take place in the poorest countries, where **over one-third** of the world's population lives. The problem is not only too few operations worldwide but where they are done."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "This would be a **fair** share. The real figure is about six times smaller.",
+      "The share of operations is right, but the poorest countries hold **over a third** of the population.",
+      "Both halves are wrong, and it hides how extreme the inequality is.",
+      "Both figures are too small."
+     ],
+     "objective": "A third of the people, 6% of the operations.",
+     "ref": "Access to surgical care, p. 251"
+    },
+    {
+     "id": "16-2-12",
+     "stem": "",
+     "ask": "In which regions is the unmet need for surgery greatest?",
+     "options": [
+      "Eastern Europe and Central Asia",
+      "Latin America and the Caribbean",
+      "Sub-Saharan Africa and South Asia",
+      "North Africa and the Middle East",
+      "South-East Asia and the Pacific"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "Unmet need is greatest in **eastern, western and central sub-Saharan Africa and South Asia**, regions where young mothers still die in pregnancy for want of an operation."
+      }
+     ],
+     "why": [
+      "Operative volumes are generally high here. **Hungary**, for example, does 23 000 operations per 100 000 people.",
+      "These regions have shortages, mainly in rural areas, but mostly do **more operations** per person.",
+      "Correct.",
+      "Need exists, especially in conflict, but the shortfall is **much smaller** than in the regions south and east of it.",
+      "The need is considerable, but lower than in **South** Asia. The similar name is the trap."
+     ],
+     "objective": "Biggest gaps: sub-Saharan Africa and South Asia.",
+     "ref": "Access to surgical care, p. 251",
+     "beyond": "South Asia includes **Pakistan**. South Asia's large population means it has the largest absolute number of missing operations, about 58 million a year in the Commission's estimate."
+    },
+    {
+     "id": "16-2-13",
+     "stem": "",
+     "ask": "Lack of which operation causes young mothers to die of pregnancy, a physiological condition, in regions with the greatest unmet need?",
+     "options": [
+      "Cervical cerclage",
+      "Hysterectomy",
+      "Fistula repair",
+      "Caesarean section",
+      "Tubal ligation"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "Pregnancy is physiological, and a mother in obstructed labour can be saved by a timely **caesarean section**. This is why caesarean section is a **bellwether procedure**, and why national caesarean section rates are used to judge surgical systems."
+      }
+     ],
+     "why": [
+      "Used to prevent **pregnancy loss** from cervical weakness; it does not save mothers in labour.",
+      "May save life in uncontrolled uterine bleeding, but it is mostly a **planned gynaecological** operation.",
+      "An obstetric fistula is a disabling **result** of obstructed labour. Repair restores dignity but does not prevent the death.",
+      "Correct.",
+      "A method of **contraception**. It is not life-saving in labour."
+     ],
+     "objective": "No caesarean section, dead mothers: the clearest sign of failed surgical access.",
+     "ref": "Access to surgical care, p. 251"
+    },
+    {
+     "id": "16-2-14",
+     "stem": "",
+     "ask": "What yearly number of operations per 100 000 population is the global target for 2030?",
+     "options": [
+      "150",
+      "1500",
+      "5000",
+      "10 000",
+      "23 000"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "The global surgical community aims for an optimum operative volume of **5000 procedures per 100 000 population per year by 2030**."
+      },
+      {
+       "table": {
+        "head": [
+         "Setting",
+         "Operations per 100 000 per year"
+        ],
+        "rows": [
+         [
+          "Ethiopia",
+          "150"
+         ],
+         [
+          "**2030 target**",
+          "**5000**"
+         ],
+         [
+          "Hungary",
+          "23 000"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "This is about what **Ethiopia** performs, an example of very low volume.",
+      "Ten times Ethiopia's figure, but still well **below** the target.",
+      "Correct.",
+      "Twice the target. Above 5000 there is little further gain for the population.",
+      "This is **Hungary's** figure, an example of very high volume without matching benefit."
+     ],
+     "objective": "Target volume: 5000 per 100 000 per year.",
+     "ref": "Access to surgical care, p. 251",
+     "fixedOrder": true
+    },
+    {
+     "id": "16-2-15",
+     "stem": "A country raises its operative volume from 9000 to 15 000 operations per 100 000 population, with a matching rise in spending.",
+     "ask": "What effect on the health of its population should be expected?",
+     "options": [
+      "Steady improvement in step with volume",
+      "Little further improvement",
+      "Marked fall in deaths from injury",
+      "Marked fall in maternal mortality",
+      "Marked rise in case-fatality rates"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "More than **5000** operations per 100 000, and the extra spending that goes with them, **do not bring commensurate health benefits**. The first operations a country adds are the life-saving ones; later ones are increasingly for less serious conditions. Money is better used where volume is low."
+      }
+     ],
+     "why": [
+      "This is true at **low** volumes. Beyond the optimum the curve flattens.",
+      "Correct.",
+      "Falls like this are seen when volume rises from a **very low** level, not from one already above the target.",
+      "Maternal deaths fall as a country approaches the target. By 9000 most of that gain has **already been made**.",
+      "High case fatality goes with **low** operative volume, not high."
+     ],
+     "objective": "Above 5000 per 100 000, benefit levels off.",
+     "ref": "Access to surgical care, p. 251"
+    },
+    {
+     "id": "16-2-16",
+     "stem": "",
+     "ask": "What is a low national operative volume associated with?",
+     "options": [
+      "High case fatality from common treatable conditions",
+      "Low case fatality because only fit patients are operated on",
+      "High case fatality from rare untreatable conditions",
+      "High numbers of unnecessary elective operations",
+      "Low numbers of patients presenting with late disease"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Where few operations are done, people die of things surgery easily treats: **injuries, early cancer and burns**. Operative volume is therefore used as a core indicator of a surgical system."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Case fatality counts **everyone with the disease**, including those who never reach theatre. It rises when surgery is scarce.",
+      "Untreatable diseases kill whether or not surgery is available. The excess deaths are from **treatable** ones.",
+      "This is a problem of **very high-volume** systems, not low-volume ones.",
+      "The reverse: late presentation is **common** where few operations are done."
+     ],
+     "objective": "Few operations = many deaths from treatable disease.",
+     "ref": "Access to surgical care, p. 251"
+    },
+    {
+     "id": "16-2-17",
+     "stem": "",
+     "ask": "How should surgical and anaesthesia care fit into a national health system?",
+     "options": [
+      "As a private service, left to market demand",
+      "As a later addition, once primary care is complete",
+      "As a separate programme, funded by foreign donors",
+      "As a tertiary service, based in teaching hospitals",
+      "As an integral part, at every level of development"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "A key message of the Lancet Commission is that surgery is an **indivisible, indispensable part of health care**. Surgical and anaesthesia care should be an integral component of the national health system **in countries at all levels of development**. Investing in it is **affordable, saves lives and promotes economic growth**."
+      },
+      {
+       "fig": "img/b16-2.png",
+       "cap": "Key messages of the Lancet Commission on Global Surgery"
+      }
+     ],
+     "why": [
+      "Private providers can contribute, but reliance on payment leaves out **the poorest**.",
+      "This is the old view. Surgery and primary care should grow **together**; waiting costs lives.",
+      "Single-disease donor programmes stand apart from the system and end with the funding. Surgery should be **built in**.",
+      "Most essential surgery can be done at a **district hospital**.",
+      "Correct."
+     ],
+     "objective": "Surgery is an indivisible, indispensable part of health care everywhere.",
+     "ref": "Summary box 16.2, p. 253"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "The global surgical workforce",
+   "pages": "251–252",
+   "pdf": "2-3",
+   "starts": "THE GLOBAL SURGICAL WORKFORCE",
+   "questions": [
+    {
+     "id": "16-3-1",
+     "stem": "",
+     "ask": "Which three providers are considered essential staffing for a district hospital that offers surgery?",
+     "options": [
+      "Surgeon, anaesthetist and obstetrician",
+      "Surgeon, anaesthetist and orthopaedic surgeon",
+      "Surgeon, theatre nurse and obstetrician",
+      "Physician, paediatrician and obstetrician",
+      "Surgeon, radiologist and pathologist"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "The three are abbreviated **SAO** (surgeon, anaesthetist, obstetrician). SAO density per 100 000 population is the standard measure of a country's surgical workforce."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Two are right. Fractures at this level are handled by the **general surgeon**; without an obstetrician, mothers lose the commonest life-saving operation.",
+      "Theatre nurses are vital team members, but no major operation is possible without an **anaesthetist**.",
+      "These cover medical and maternity care. There is nobody to **operate** on trauma or an acute abdomen, or to give an anaesthetic.",
+      "Diagnostic support matters but can often be provided remotely. **Anaesthesia and obstetrics** cannot."
+     ],
+     "objective": "SAO = surgeon + anaesthetist + obstetrician.",
+     "ref": "The global surgical workforce, p. 251"
+    },
+    {
+     "id": "16-3-2",
+     "stem": "",
+     "ask": "By 2030, low- and middle-income countries have committed to reaching at least what number of surgeons, anaesthetists and obstetricians per 100 000 population?",
+     "options": [
+      "1",
+      "5",
+      "12",
+      "20",
+      "50"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "The commitment is **at least 20 SAO providers per 100 000 population by 2030**. Many LMICs now have fewer than **5**. For all countries to reach 20, **1.27 million** more providers must be trained."
+      },
+      {
+       "table": {
+        "head": [
+         "2030 target",
+         "Number per 100 000"
+        ],
+        "rows": [
+         [
+          "Workforce (SAO)",
+          "**20**"
+         ],
+         [
+          "Operations each year",
+          "**5000**"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Far below any useful level; no country aims for this.",
+      "This is the **present** position: many LMICs have fewer than 5 per 100 000.",
+      "This is the **percentage** of these specialists in high-income countries who graduated in LMICs.",
+      "Correct.",
+      "Above the level at which benefits plateau, so it would not be an efficient target."
+     ],
+     "objective": "20 SAOs and 5000 operations per 100 000 by 2030.",
+     "ref": "The global surgical workforce, p. 251",
+     "fixedOrder": true,
+     "beyond": "Pakistan's National Vision for Surgical Care put the country's density at about **6 per 100 000**. Do not mix this up with general doctor density, which is a different measure."
+    },
+    {
+     "id": "16-3-3",
+     "stem": "",
+     "ask": "Which health indicator improves dramatically as the density of surgeons, anaesthetists and obstetricians rises?",
+     "options": [
+      "Childhood vaccination coverage",
+      "Tuberculosis incidence",
+      "Total fertility rate",
+      "Maternal mortality ratio",
+      "Prevalence of hypertension"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "Most maternal deaths come from bleeding, obstructed labour and sepsis, and many are preventable by timely **caesarean section, anaesthesia and obstetric care**. The **maternal mortality ratio** is therefore the indicator that shows the effect of a stronger surgical workforce most clearly."
+      }
+     ],
+     "why": [
+      "Depends on **primary care and outreach** programmes.",
+      "Depends on **case-finding, drug treatment and living conditions**, not on the surgical workforce.",
+      "Falls with **education and contraception**. It is not a measure of surgical care.",
+      "Correct.",
+      "Reflects **diet, age and lifestyle** in the population."
+     ],
+     "objective": "More SAOs, fewer maternal deaths.",
+     "ref": "The global surgical workforce, p. 251"
+    },
+    {
+     "id": "16-3-4",
+     "stem": "",
+     "ask": "What happens to the health gains as a country's density of surgeons, anaesthetists and obstetricians rises from 2 to 40 per 100 000?",
+     "options": [
+      "They rise at the same steady rate up to 40",
+      "They rise steeply, then level off beyond 20",
+      "They stay flat to 20, then rise steeply",
+      "They rise steeply to 5, then level off",
+      "They rise steeply to 20, then turn to losses"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Key indicators improve dramatically as numbers rise, but the benefits **plateau beyond 20 per 100 000**. This is why 20 was chosen as the target, just as 5000 operations was chosen for volume."
+      }
+     ],
+     "why": [
+      "The relationship is **not a straight line**. Early posts bring far more benefit than later ones.",
+      "Correct.",
+      "This reverses the curve. The **largest** gains come at the low end.",
+      "Five is the level many LMICs are **stuck below**. Gains continue well past it.",
+      "The benefits **plateau**; there is waste beyond 20, but population health does not become worse."
+     ],
+     "objective": "Workforce benefit plateaus at 20 per 100 000.",
+     "ref": "The global surgical workforce, p. 251"
+    },
+    {
+     "id": "16-3-5",
+     "stem": "A province has no specialist anaesthetists outside its main city. Selected health workers with less specialised training are taught to give safe anaesthesia for emergency operations in rural hospitals.",
+     "ask": "What is this arrangement called?",
+     "options": [
+      "Skill redundancy",
+      "Brain drain",
+      "Telemedicine",
+      "Hub-and-spoke care",
+      "Task-shifting"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "**Task-shifting** moves appropriate tasks to **less specialised** health workers. It is common where a workforce shortage meets a high surgical burden. It is safe only with proper training, supervision and a defined list of tasks."
+      }
+     ],
+     "why": [
+      "This means having **more** trained people than there is work for, the situation in some rich countries.",
+      "This is the **loss** of trained workers to other countries or other professions.",
+      "This gives advice **at a distance**. Here the local workers do the task themselves.",
+      "A model linking a **central academic hospital** with outreach sites. It describes places, not who does the task.",
+      "Correct."
+     ],
+     "objective": "Task-shifting = suitable tasks moved to less specialised, trained workers.",
+     "ref": "The global surgical workforce, p. 251",
+     "beyond": "Many authors now prefer **task-sharing**, in which the specialist keeps responsibility and works with the trained provider as a team."
+    },
+    {
+     "id": "16-3-6",
+     "stem": "",
+     "ask": "For whom is the short course in essential life-saving anaesthesia designed?",
+     "options": [
+      "Medical graduates working in rural areas",
+      "Specialist surgeons working in rural areas",
+      "Medical students in their final year",
+      "Specialist anaesthetists returning to practice",
+      "Community health workers in remote villages"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "The course trains **medical graduates** to give safe anaesthesia for emergencies, to make up for the shortage of **specialist anaesthetists in rural areas**. It is a standard example of task-shifting."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "The surgeon is needed to **operate** and cannot safely do both jobs at once.",
+      "They are not yet **qualified** to give anaesthesia independently.",
+      "The course exists because specialists are **lacking**; they would not need basic training.",
+      "Their role is to **recognise illness early and help referral**, not to give anaesthetics."
+     ],
+     "objective": "Essential life-saving anaesthesia: a short course for doctors, for rural shortages.",
+     "ref": "The global surgical workforce, p. 251"
+    },
+    {
+     "id": "16-3-7",
+     "stem": "",
+     "ask": "Where even medical graduates are too few, who takes on surgery and anaesthesia through task-shifting?",
+     "options": [
+      "Visiting specialists from high-income countries",
+      "Trained community health workers in each village",
+      "Trained non-medically qualified clinicians or midwives",
+      "Retired consultants recalled to rural hospitals",
+      "Unsupervised students from local medical schools"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "Task-shifting has levels. Where doctors exist, tasks go from specialists to **medical graduates**. Where doctors are too few, they go to **appropriately trained non-medically qualified clinicians or midwives**."
+      },
+      {
+       "table": {
+        "head": [
+         "Shortage of",
+         "Tasks shifted to"
+        ],
+        "rows": [
+         [
+          "Specialists",
+          "Medical graduates"
+         ],
+         [
+          "Medical graduates too",
+          "Trained non-medically qualified clinicians, midwives"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "This is **mission surgery**, not task-shifting, and it gives no continuous cover.",
+      "Their part is in **reducing delay and guiding referral**; operating needs longer clinical training.",
+      "Correct.",
+      "They are fully specialised, so nothing is being **shifted**; the numbers are also too small.",
+      "Unsafe. Task-shifting depends on **appropriate training**, not on using unqualified people without support."
+     ],
+     "objective": "Too few doctors: train clinicians and midwives.",
+     "ref": "The global surgical workforce, p. 251",
+     "beyond": "Clinical officers in several African countries perform many of the caesarean sections in district hospitals."
+    },
+    {
+     "id": "16-3-8",
+     "stem": "",
+     "ask": "How does the world distribution of paediatric surgeons relate to where children are born?",
+     "options": [
+      "Most work in countries with high infant mortality",
+      "Most work in countries with the most births",
+      "They are spread evenly in proportion to births",
+      "Most work in countries with the fewest births",
+      "Most work in countries with many birth defects"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "The countries where the **fewest children are born have the greatest number of paediatric surgeons**. Many high-income countries have **redundant** staff and **low volumes** of surgery, while in poorer, larger countries one surgeon may serve millions."
+      }
+     ],
+     "why": [
+      "Those countries have the **fewest** paediatric surgeons, which is one reason mortality stays high.",
+      "This is what need would dictate, but the real pattern is the **opposite**.",
+      "No surgical specialty is spread evenly; specialists gather where there is **money and training**.",
+      "Correct.",
+      "The burden of untreated congenital anomalies is greatest in **LMICs**, where paediatric surgeons are scarce."
+     ],
+     "objective": "Specialists gather where the money is, not where the patients are.",
+     "ref": "The global surgical workforce, p. 251"
+    },
+    {
+     "id": "16-3-9",
+     "stem": "A surgeon is the only one serving a region of three million people and has been on call every night for two years.",
+     "ask": "What is the main occupational risk in this situation?",
+     "options": [
+      "Task duplication",
+      "Loss of skill from low volume",
+      "Redundancy of the post",
+      "Overspecialisation",
+      "Burnout"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "In countries with large populations and a large surgical burden, a single surgeon often cares for **many millions**. These \"global surgical champions\" have **high burnout rates**, and losing one can end surgery in a whole region. Support and colleagues matter as much as pay."
+      }
+     ],
+     "why": [
+      "There is no **second** person to duplicate the work.",
+      "This is a risk where there are **too many surgeons** for the work, as in some high-income countries. This surgeon has too much work.",
+      "Redundancy is an **excess** of staff. Here the post is badly needed.",
+      "Such a surgeon has to stay a broad **generalist**, treating everything.",
+      "Correct."
+     ],
+     "objective": "The lone surgeon's risk is burnout.",
+     "ref": "The global surgical workforce, p. 251"
+    },
+    {
+     "id": "16-3-10",
+     "stem": "",
+     "ask": "Which of these is an example of the \"brain drain\"?",
+     "options": [
+      "A theatre nurse retires early because of long hours and poor support",
+      "A surgeon moves from a district hospital to a teaching hospital in the capital",
+      "A nurse from a poor country moves abroad and works outside health care",
+      "A midwife is trained to perform caesarean sections in a rural hospital",
+      "A professor in a rich country teaches rural surgeons by video link"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "**Brain drain** is the migration of health workers from LMICs to other countries. It includes doctors **and nurses**, and it counts whether they **stay in health care or take up another profession**. The poorer country pays for the training and loses the worker."
+      }
+     ],
+     "why": [
+      "This is loss of staff through **burnout**, not migration.",
+      "This is **in-country maldistribution**. The country keeps the surgeon, but the district loses out.",
+      "Correct.",
+      "This is **task-shifting**, a response to shortage.",
+      "This is **remote specialist support**, one of the answers to the problem."
+     ],
+     "objective": "Brain drain = trained workers leaving the country, in or out of health care.",
+     "ref": "The global surgical workforce, p. 251"
+    },
+    {
+     "id": "16-3-11",
+     "stem": "A country trains enough surgeons for its population and few emigrate. Yet most work in its two largest cities, and many districts have none.",
+     "ask": "What is the main workforce problem?",
+     "options": [
+      "In-country maldistribution",
+      "International brain drain",
+      "Low national SAO density",
+      "Excessive task-shifting",
+      "Low training capacity"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Training more surgeons does not correct **maldistribution**: new graduates also settle where facilities, income and schools are better. A national density figure must therefore be checked by **district**."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "The stem says **few emigrate**. The surgeons are in the country but in the wrong places.",
+      "Overall numbers are **sufficient**. A national average can hide empty districts.",
+      "Nothing suggests tasks were moved to other workers. Task-shifting might in fact **help** these districts.",
+      "The country already **trains enough** surgeons."
+     ],
+     "objective": "A good national average can hide districts with no surgeon.",
+     "ref": "The global surgical workforce, p. 251",
+     "beyond": "Pakistan shows both problems: overall density is low, and specialists are concentrated in large cities."
+    },
+    {
+     "id": "16-3-12",
+     "stem": "",
+     "ask": "Where do most of the surgical specialists who leave poorer countries for high-income countries come from?",
+     "options": [
+      "Countries that are already below the target density",
+      "Countries that have already passed the target density",
+      "Countries that train doctors mainly for export",
+      "Countries that have the highest operative volumes",
+      "Countries that have more posts than surgeons abroad"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "**Twelve per cent** of surgeons, anaesthetists and obstetricians in high-income countries graduated in LMICs, and **two-thirds** of these come from countries with **fewer than 20 per 100 000**. Migration therefore takes staff from the places that can least spare them."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "This would do little harm, but only **about a third** come from such countries.",
+      "A few countries do this by policy, but it does not describe **most** migrants.",
+      "High-volume countries such as Hungary are not the main source. The loss falls on **low-volume** systems.",
+      "Vacant posts at home do not hold staff if **support and conditions** are poor, but this is not the pattern described."
+     ],
+     "objective": "Brain drain takes most from the countries already short.",
+     "ref": "The global surgical workforce, p. 251"
+    },
+    {
+     "id": "16-3-13",
+     "stem": "",
+     "ask": "Why will training more surgeons not be enough by itself to correct the shortage in poorer countries?",
+     "options": [
+      "New surgeons would need to train in rich countries",
+      "New surgeons would lack enough patients to treat",
+      "Migration and uneven distribution would continue",
+      "Poorer countries already have enough surgeons",
+      "Surgical disease is falling faster than training"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "More surgeons and anaesthetists **are** needed, but if the causes of leaving are not addressed, new graduates will **emigrate** or stay in big cities. Extra training fills a leaking bucket."
+      }
+     ],
+     "why": [
+      "Good surgeons are trained **locally**; e-learning and remote support widen this further.",
+      "The burden is **huge**. Low volume is a problem of some rich countries.",
+      "Correct.",
+      "They do not. Many have fewer than **5** specialists per 100 000, and more are needed.",
+      "The surgical share of disease is **rising** as infections decline."
+     ],
+     "objective": "Train more, but also fix migration and maldistribution.",
+     "ref": "The global surgical workforce, p. 251"
+    },
+    {
+     "id": "16-3-14",
+     "stem": "",
+     "ask": "Which policy best helps to retain and strengthen isolated surgeons in poorer countries?",
+     "options": [
+      "Larger medical school intakes, with no change in working conditions",
+      "Remote specialist support, online learning, supervision and recognition",
+      "Compulsory rural posts, with no senior support or further training",
+      "Rotating foreign teams, with local surgeons moved to other duties",
+      "Closure of small units, with all surgery moved to the capital city"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "The answer is to support the surgeons who stay. Measures include:"
+      },
+      {
+       "list": [
+        "**Global surgery units** in teaching universities",
+        "**E-grand rounds**, online learning platforms and remote specialist support",
+        "**E-intensive care units** and low-cost robotics",
+        "**Supportive supervision**, recognition, peer support and collegiality"
+       ]
+      }
+     ],
+     "why": [
+      "More graduates alone will not stay. **Migration and maldistribution** continue.",
+      "Correct.",
+      "Forcing people into isolation increases **burnout** and later migration.",
+      "This draws work and trust **away** from local surgeons.",
+      "This lengthens travel beyond **2 hours** and reduces access."
+     ],
+     "objective": "Keep surgeons by connecting, teaching and valuing them.",
+     "ref": "The global surgical workforce, p. 251"
+    },
+    {
+     "id": "16-3-15",
+     "stem": "A district builds a modern operating theatre and appoints a surgeon, an anaesthetist and an obstetrician. A year later few operations are done.",
+     "ask": "What does this show about a surgical system?",
+     "options": [
+      "It also depends on subspecialists being available for each organ system",
+      "It also depends on the many people working before and after theatre",
+      "It also depends on visiting surgeons who can attract patients to it",
+      "It depends more on the quality of the theatre than on its staff",
+      "It depends more on the surgeon's workload than on other services"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "A surgical system goes **beyond a surgeon and a sterile operating theatre**. The team includes physicians, nurses, public health practitioners, health managers, laboratory, radiology and blood bank technicians, supply-chain specialists and biomedical engineers."
+      }
+     ],
+     "why": [
+      "District surgery needs **generalists**. Subspecialists are not the missing part.",
+      "Correct.",
+      "Visiting teams do not build a **continuous** service and may weaken trust in local staff.",
+      "The theatre is **modern** here and still underused.",
+      "One surgeon working harder cannot replace **blood, supplies, nursing and referral**."
+     ],
+     "objective": "Surgery is a system, not a surgeon plus a theatre.",
+     "ref": "The global surgical workforce, p. 251"
+    },
+    {
+     "id": "16-3-16",
+     "stem": "",
+     "ask": "What is the main contribution of community health workers to surgical care in poorer countries?",
+     "options": [
+      "Performing incision and drainage at home",
+      "Maintaining theatre equipment and supplies",
+      "Giving anaesthesia for minor operations",
+      "Coordinating theatre lists and hospital staff",
+      "Reducing delays and easing referral"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "They live in the community and can recognise danger signs, persuade families and guide patients through the **referral pathway**, so they shorten the time before care is reached. They are also expected to provide **follow-up after discharge**."
+      }
+     ],
+     "why": [
+      "Operations belong in a **facility** with sterile conditions and support.",
+      "This is the work of **biomedical engineers** and supply-chain staff.",
+      "Task-shifted anaesthesia goes to **medical graduates** or specially trained clinicians.",
+      "This is the role of **hospital managers**.",
+      "Correct."
+     ],
+     "objective": "Community health workers shorten the delay before hospital.",
+     "ref": "The global surgical workforce, p. 251",
+     "beyond": "In Pakistan, **Lady Health Workers** are the obvious group for this role."
+    },
+    {
+     "id": "16-3-17",
+     "stem": "",
+     "ask": "Who has the critical role of coordinating the many professionals that make up a surgical service?",
+     "options": [
+      "Public health practitioners",
+      "Biomedical engineers",
+      "Supply-chain specialists",
+      "Community health workers",
+      "Hospital managers"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "A surgical service relies on many groups working in step. **Engaged and caring hospital managers** are critical in coordinating them. Clinicians who ignore management often find that surgery stops for want of oxygen or gloves."
+      }
+     ],
+     "why": [
+      "They describe the **population's needs**; they do not run the hospital day to day.",
+      "They keep **equipment** working, one essential part of the service.",
+      "They make sure that **drugs, sutures and oxygen** arrive.",
+      "They work **outside** the hospital, on early recognition and referral.",
+      "Correct."
+     ],
+     "objective": "Good managers hold a surgical service together.",
+     "ref": "The global surgical workforce, p. 251–252"
+    },
+    {
+     "id": "16-3-18",
+     "stem": "",
+     "ask": "Under what conditions can private practitioners contribute most to surgical goals in poorer countries?",
+     "options": [
+      "When left free of regulation to set their own fees",
+      "When suitably incentivised and regulated for quality",
+      "When limited to cosmetic and other elective work",
+      "When replaced gradually by government surgeons",
+      "When restricted to patients able to pay in full"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Private practitioners are a **significant portion of the surgical workforce** in LMICs. They can help greatly in reaching the 2030 goals if they are **appropriately incentivised** and **regulated for quality**."
+      }
+     ],
+     "why": [
+      "Unregulated fees increase **catastrophic expenditure**, and quality may suffer.",
+      "Correct.",
+      "This wastes a **significant part** of the surgical workforce.",
+      "The public sector alone has too few surgeons to meet the **2030** goals.",
+      "This helps the well-off. It does nothing for **equity**."
+     ],
+     "objective": "Private surgeons are an asset if incentivised and regulated.",
+     "ref": "The global surgical workforce, p. 252",
+     "beyond": "In Pakistan much surgery is done privately. Public insurance such as the **Sehat Sahulat (Sehat Card)** programme has paid for care in listed public and private hospitals, although cover has varied by province and over time."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Surgery and impoverishment",
+   "pages": "252",
+   "pdf": "3-3",
+   "starts": "SURGERY AND IMPOVERISHMENT",
+   "questions": [
+    {
+     "id": "16-4-1",
+     "stem": "",
+     "ask": "Spending on surgery is called catastrophic when it takes more than what share of a household's annual income?",
+     "options": [
+      "20%",
+      "30%",
+      "40%",
+      "50%",
+      "60%"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "Catastrophic expenditure is taken as **more than 40% of annual household income**. For a family earning Rs 600 000 a year, that is a bill above **Rs 240 000**."
+      },
+      {
+       "table": {
+        "head": [
+         "Term",
+         "Meaning"
+        ],
+        "rows": [
+         [
+          "**Out-of-pocket payment**",
+          "Paid directly by the household at the time of care"
+         ],
+         [
+          "**Catastrophic expenditure**",
+          "A cost so large for the household's income that basic needs suffer (here > 40% of annual income)"
+         ],
+         [
+          "**Impoverishing expenditure**",
+          "A cost that pushes the household below the poverty line, whatever its percentage"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Serious for a poor family, but below the threshold used here.",
+      "Close, but still under the threshold.",
+      "Correct.",
+      "\"Half the income\" is an easy guess, but the line is drawn earlier.",
+      "By this point the family has been in catastrophe for some time."
+     ],
+     "objective": "Catastrophic = > 40% of annual household income (B&L).",
+     "ref": "Surgery and impoverishment, p. 252",
+     "fixedOrder": true,
+     "beyond": "The definition varies. The Lancet Commission used **more than 10% of total annual household expenditure**, or **more than 40% of non-food expenditure** (what is left after buying food), and the World Bank and WHO now mostly use the 10% rule. The 40% here is really the \"after food\" figure. For a B&L-based exam give 40%; if an option says \"10% of total expenditure\", know that it is the current standard."
+    },
+    {
+     "id": "16-4-2",
+     "stem": "",
+     "ask": "About what proportion of the world's population risks financial catastrophe from a single major operation?",
+     "options": [
+      "One in twenty",
+      "One in ten",
+      "One in five",
+      "Nearly one in two",
+      "Nearly four in five"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "**44%** of the world's population is at risk of financial catastrophe from **one major operation**. Being at risk is not the same as suffering it: the number harmed each year is about **33 million**, because only some of those at risk have surgery in a given year."
+      }
+     ],
+     "why": [
+      "Far too low. It suggests that only the very poorest are at risk.",
+      "Too low. Even many **middle-income** families have no savings or insurance for a major operation.",
+      "Still less than half of the true figure.",
+      "Correct.",
+      "Too high. This is closer to the proportion **without access** to surgery (5 of 7 billion)."
+     ],
+     "objective": "Nearly half the world is one operation away from financial ruin.",
+     "ref": "Surgery and impoverishment, p. 252",
+     "fixedOrder": true
+    },
+    {
+     "id": "16-4-3",
+     "stem": "",
+     "ask": "How many people are pushed into poverty each year by paying for surgery and anaesthesia?",
+     "options": [
+      "3 million",
+      "33 million",
+      "143 million",
+      "313 million",
+      "500 million"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "About **33 million people a year**, more than the population of Australia, are pushed into poverty by paying for the surgery and anaesthesia they need."
+      },
+      {
+       "table": {
+        "head": [
+         "Term",
+         "Meaning"
+        ],
+        "rows": [
+         [
+          "**Out-of-pocket payment**",
+          "Paid directly by the household at the time of care"
+         ],
+         [
+          "**Catastrophic expenditure**",
+          "A cost so large for the household's income that basic needs suffer (here > 40% of annual income)"
+         ],
+         [
+          "**Impoverishing expenditure**",
+          "A cost that pushes the household below the poverty line, whatever its percentage"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Too small by about ten times.",
+      "Correct.",
+      "This is the number of **extra operations** needed each year.",
+      "This is the number of **operations performed** each year.",
+      "More than all the operations done in a year, so it cannot be right."
+     ],
+     "objective": "33 million people a year are ruined by surgical bills.",
+     "ref": "Surgery and impoverishment, p. 252; Summary box 16.2, p. 253",
+     "fixedOrder": true,
+     "beyond": "The source study (The Lancet Global Health, 2015) counted 33 million people facing **catastrophic expenditure** from the direct cost of surgery, and **81 million** once travel, food and other non-medical costs were included. Catastrophic and impoverishing are related but not identical."
+    },
+    {
+     "id": "16-4-4",
+     "stem": "",
+     "ask": "What is the usual way in which an operation pushes a family into poverty?",
+     "options": [
+      "A long-term increase in the taxes the family pays",
+      "A gradual rise in the family's insurance premiums",
+      "A single large payment made directly by the household",
+      "A lasting need for drugs after the operation",
+      "A penalty charged for missing an operation date"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "Surgery is usually paid for by a **one-time, out-of-pocket payment**, often at the worst moment. It can push **vulnerable people into financial ruin**, and people already **in poverty into extreme poverty**. Families sell land or animals, borrow, or take children out of school."
+      },
+      {
+       "table": {
+        "head": [
+         "Term",
+         "Meaning"
+        ],
+        "rows": [
+         [
+          "**Out-of-pocket payment**",
+          "Paid directly by the household at the time of care"
+         ],
+         [
+          "**Catastrophic expenditure**",
+          "A cost so large for the household's income that basic needs suffer (here > 40% of annual income)"
+         ],
+         [
+          "**Impoverishing expenditure**",
+          "A cost that pushes the household below the poverty line, whatever its percentage"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Tax funding shares cost across society according to means and **prevents** this harm.",
+      "Insurance **spreads** the cost, which protects families. Most of those harmed have no insurance.",
+      "Correct.",
+      "This is the pattern in **chronic medical disease**. Most operations are a one-time cost.",
+      "Such charges are not a recognised cause of impoverishment."
+     ],
+     "objective": "One large out-of-pocket payment is what ruins families.",
+     "ref": "Surgery and impoverishment, p. 252"
+    },
+    {
+     "id": "16-4-5",
+     "stem": "",
+     "ask": "For which condition is the risk of catastrophic expenditure greatest?",
+     "options": [
+      "Reducible inguinal hernia",
+      "Perforated ulcer with peritonitis",
+      "Mature senile cataract",
+      "Uncomplicated varicose veins",
+      "Unilateral cleft lip in an infant"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Catastrophic expenditure is greatest for **time-critical** conditions such as **peritonitis**. There is no time to save or look for cheaper care, the patient is sicker, and the bill often includes intensive care and a long stay."
+      }
+     ],
+     "why": [
+      "Can be **planned**: the family has time to save, compare hospitals or use charity care.",
+      "Correct.",
+      "An elective operation with a very **low cost** in high-volume centres.",
+      "**Not urgent**, and conservative treatment is possible.",
+      "Repair is planned and is often provided **free** by charities."
+     ],
+     "objective": "The emergency is what bankrupts the family.",
+     "ref": "Surgery and impoverishment, p. 252"
+    },
+    {
+     "id": "16-4-6",
+     "stem": "A labourer puts off repair of his inguinal hernia because of the fee. Two years later it becomes incarcerated and he needs an emergency operation.",
+     "ask": "How does the cost of this delay compare with that of early elective repair?",
+     "options": [
+      "Lower for both the patient and the nation",
+      "Higher for the patient, but lower for the nation",
+      "Higher for the nation, but lower for the patient",
+      "Much the same for both the patient and the nation",
+      "Higher for both the patient and the nation"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "A hernia not operated on in time costs **the nation and the individual more** when it becomes incarcerated. The same rule holds elsewhere: a **delayed caesarean section** puts both mother and child at risk of death."
+      }
+     ],
+     "why": [
+      "This is what **early elective repair** would have achieved.",
+      "The nation also pays: a longer stay, a more complex operation and **lost work**.",
+      "The patient loses more too, through a larger bill, more **time off work** and greater risk.",
+      "Emergency surgery for incarceration may need **bowel resection** and intensive care. It is far more costly.",
+      "Correct."
+     ],
+     "objective": "Delayed surgery costs everyone more.",
+     "ref": "Surgery and impoverishment, p. 252"
+    },
+    {
+     "id": "16-4-7",
+     "stem": "A hospital reports that very few of its admitted patients failed to have surgery because of cost, and concludes that cost is not a problem in its district.",
+     "ask": "What is the main flaw in this conclusion?",
+     "options": [
+      "Those who cannot pay often never reach the hospital",
+      "Those who cannot pay are mostly treated free of charge",
+      "Admitted patients usually hide their true income",
+      "Admitted patients are mostly there for elective surgery",
+      "Cost affects the stay after surgery more than the operation"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "In many instances those who cannot afford to pay **simply do not reach the operating theatre**. Hospital data therefore miss the worst-affected people. Finding them needs **household or population surveys**."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "If true, this would **support** the conclusion. In many places no such cover exists.",
+      "Some may, but this is not the main error. The important people are **missing** from the data.",
+      "The mix of cases does not explain it. The **unadmitted** patients are the issue.",
+      "Later costs matter, but the conclusion fails because of **who was counted**."
+     ],
+     "objective": "The poorest are missing from hospital statistics.",
+     "ref": "Surgery and impoverishment, p. 252"
+    },
+    {
+     "id": "16-4-8",
+     "stem": "",
+     "ask": "Everyone may need surgery, but who commonly has access to it where patients must pay for themselves?",
+     "options": [
+      "The upper wealth quintiles",
+      "The lowest wealth quintile",
+      "The middle wealth quintile only",
+      "All wealth quintiles equally",
+      "Rural households of any wealth"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "A **quintile** is one-fifth of the population ranked by wealth. Surgery is needed by all, but commonly only the **upper wealth quintiles** can obtain it, which is why equity and financial protection are central to global surgery."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "The poorest fifth has the **least** access and the greatest risk of ruin.",
+      "Middle-income families are partly served but still risk **financial catastrophe**.",
+      "This is the **goal** of global surgery, not the present position.",
+      "Rural households have more difficulty with **distance** as well as cost."
+     ],
+     "objective": "Need is universal; access follows wealth.",
+     "ref": "Surgery and impoverishment, p. 252"
+    },
+    {
+     "id": "16-4-9",
+     "stem": "",
+     "ask": "In many low- and middle-income countries, the total that people pay out of pocket for injury care exceeds which sum?",
+     "options": [
+      "The country's total foreign debt",
+      "The country's total education budget",
+      "The country's total defence budget",
+      "The country's total health budget",
+      "The country's total food imports"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "When added together, national out-of-pocket spending on **injury care alone** exceeds the **total health budget** of many LMICs. The country is already paying for surgery, but through its sick and injured families, not through planned public funding."
+      }
+     ],
+     "why": [
+      "Foreign debt is many times larger than any **health** cost.",
+      "Education may also suffer in such families, but this is **not the comparison** that has been made.",
+      "Defence spending is usually far larger than health spending in these countries.",
+      "Correct.",
+      "This is unrelated to health financing."
+     ],
+     "objective": "Families' spending on injuries can exceed the whole health budget.",
+     "ref": "Surgery and impoverishment, p. 252"
+    },
+    {
+     "id": "16-4-10",
+     "stem": "A daily-wage worker with gallstones and repeated biliary colic is advised to have elective cholecystectomy. He looks worried and says he must talk to his family first.",
+     "ask": "What should the surgeon do as part of good care?",
+     "options": [
+      "Refer him to a teaching hospital without further discussion",
+      "Tell him that money should not influence a medical decision",
+      "Tell him to return when his finances allow the operation",
+      "Ask about costs and lost earnings and arrange support",
+      "Record a refusal of surgery and discharge him from the clinic"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "Surgeons have at times been **less engaged with patients' economic and social conditions**, although these influence health. Asking about travel, wages and cover, planning surgery early, and involving social welfare can prevent both ruin and delay."
+      }
+     ],
+     "why": [
+      "Travel adds **more cost**, and the worry has not been explored.",
+      "For this family it **will**. Ignoring it makes him likely to stay away until an emergency.",
+      "This invites a costlier emergency such as **cholecystitis or pancreatitis**.",
+      "Correct.",
+      "He has **not refused**. He has asked for time to consult his family."
+     ],
+     "objective": "Ask about money before the patient disappears because of it.",
+     "ref": "Surgery and impoverishment, p. 252",
+     "beyond": "In Pakistan, options to ask about include public insurance (Sehat Card where active), **Zakat and Bait-ul-Mal** support, and hospital welfare societies."
+    },
+    {
+     "id": "16-4-11",
+     "stem": "",
+     "ask": "What problem arises when the public and policy makers regard surgery as an expensive business?",
+     "options": [
+      "Patients prefer it to drugs, and minor illness is overtreated",
+      "Everyone demands it, and hospitals become overcrowded",
+      "Doctors avoid it as a career, and training posts stay empty",
+      "Governments fund it heavily, and primary care is neglected",
+      "Everyone needs it, but mainly the better-off receive it"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "If surgery is seen as costly, governments do not fund it and patients pay for themselves. Need stays universal, but access is limited to the **upper wealth quintiles**. The belief is also mistaken: basic surgery is **highly cost-effective**."
+      }
+     ],
+     "why": [
+      "Overtreatment is seen in some **high-volume** systems. It does not follow from this belief.",
+      "A reputation for high cost **reduces** use; it does not raise demand.",
+      "Surgeon shortages come mostly from **migration, maldistribution** and limited training.",
+      "The usual result is the opposite: surgery is **left out** of public funding.",
+      "Correct."
+     ],
+     "objective": "Calling surgery a luxury makes it one.",
+     "ref": "Surgery and impoverishment, p. 252"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "Global surgical metrics and research",
+   "pages": "252",
+   "pdf": "3-3",
+   "starts": "GLOBAL SURGICAL METRICS AND RESEARCH",
+   "questions": [
+    {
+     "id": "16-5-1",
+     "stem": "",
+     "ask": "Which measure reflects the surgical health system of a whole country?",
+     "options": [
+      "Ventilator-associated pneumonia rate",
+      "Surgical site infection rate",
+      "Early warning score",
+      "Length of inpatient stay",
+      "Caesarean section rate"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "Surgeons know the first two levels well. Global surgery adds the third, which is **less readily available**:"
+      },
+      {
+       "table": {
+        "head": [
+         "Level",
+         "Examples"
+        ],
+        "rows": [
+         [
+          "Individual patient",
+          "Vital-sign-based scores"
+         ],
+         [
+          "Hospital",
+          "Inpatient stay, surgical site infection, ventilator-associated pneumonia"
+         ],
+         [
+          "**Population**",
+          "**Maternal mortality ratio, caesarean section rate**, household surveys"
+         ]
+        ]
+       }
+      },
+      {
+       "p": "A caesarean section needs a facility, a surgeon, an anaesthetist and a transport system, so its national rate shows whether the whole system works."
+      }
+     ],
+     "why": [
+      "A quality measure for an **intensive care unit**.",
+      "A **hospital** metric. It shows quality in patients who had surgery and says nothing about those who never reached it.",
+      "Based on vital signs, this scores an **individual patient** for deterioration.",
+      "A **hospital** metric of efficiency and complications.",
+      "Correct."
+     ],
+     "objective": "Population metrics: maternal mortality ratio and caesarean section rate.",
+     "ref": "Global surgical metrics and research, p. 252",
+     "beyond": "WHO's view is that population caesarean section rates up to about **10%** are linked with fewer maternal and newborn deaths. Higher rates bring no further fall, so a very high rate signals overuse."
+    },
+    {
+     "id": "16-5-2",
+     "stem": "A researcher wants to know how many people in a rural district live with injuries that were never treated.",
+     "ask": "Which source of data is most suitable?",
+     "options": [
+      "The claims records of a health insurance company",
+      "The operation register of the district hospital",
+      "The emergency records of the district hospital",
+      "The trauma registry of the nearest teaching hospital",
+      "A survey of households in the district"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "Hospital data miss everyone who never arrived. **Household-level surveys** go to the population and can measure **injury burden, vision care and cancer screening**, including unmet need."
+      }
+     ],
+     "why": [
+      "Covers only **insured** people who made a claim, who are usually better off.",
+      "Lists only people who **had surgery**. The untreated are missing by definition.",
+      "Includes only people who **reached** hospital.",
+      "Selects the most severe injuries that were **referred**, so it is even less representative.",
+      "Correct."
+     ],
+     "objective": "To find untreated disease, ask at the door, not at the hospital.",
+     "ref": "Global surgical metrics and research, p. 252",
+     "beyond": "SOSAS (Surgeons OverSeas Assessment of Surgical Need) is a household survey designed for this purpose."
+    },
+    {
+     "id": "16-5-3",
+     "stem": "",
+     "ask": "The Million Death Study was used to assess which surgical problem at national level?",
+     "options": [
+      "Postoperative wound infections",
+      "Acute abdominal disorders",
+      "Congenital limb deformities",
+      "Age-related cataracts",
+      "Anaesthetic complications"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "**Demographic surveillance systems** and large surveys such as the **Million Death Study** record deaths across the population, including those at home. They have been used to estimate deaths from **acute abdominal disorders** nationally."
+      }
+     ],
+     "why": [
+      "These are studied with **hospital** surveillance, not with a survey of deaths in the population.",
+      "Correct.",
+      "These disable but rarely kill, so a study of **deaths** would not show them.",
+      "Vision problems are measured by **household surveys of eye care**, not by mortality.",
+      "These are found by **hospital audit** and incident reports."
+     ],
+     "objective": "Million Death Study = national picture of acute abdomen deaths.",
+     "ref": "Global surgical metrics and research, p. 252",
+     "beyond": "The study was carried out in **India** and used **verbal autopsy**: trained staff ask the family about the symptoms before death, and doctors assign the likely cause. Deaths from an acute abdomen were commoner in areas far from a well-equipped district hospital."
+    },
+    {
+     "id": "16-5-4",
+     "stem": "",
+     "ask": "What does one disability-adjusted life-year (DALY) represent?",
+     "options": [
+      "One year of healthy life lost",
+      "One year of healthy life gained",
+      "One year lived after an operation",
+      "One year of treatment cost for a disability",
+      "One year of work missed through illness"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "A DALY combines **early death and disability** in one number, so conditions that kill can be compared with those that disable. One DALY is one lost year of healthy life. An intervention is good if it **averts** DALYs."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "A gain in healthy life is expressed by the **quality-adjusted life-year (QALY)** or as a DALY **averted**.",
+      "This is simply **postoperative survival**, with no account of health.",
+      "A DALY measures **health**, not money. Cost enters only in \"cost **per** DALY averted\".",
+      "This is **lost productivity**. DALYs count children and the elderly as well."
+     ],
+     "objective": "DALY = a healthy year lost; good treatment averts it.",
+     "ref": "Global surgical metrics and research, p. 252",
+     "beyond": "**DALY = years of life lost to early death (YLL) + years lived with disability (YLD).** B&L describes DALYs averted as calculating \"how much it costs\" to avert a year of suffering. Strictly, that is the **cost per DALY averted**; the DALY itself is not a cost."
+    },
+    {
+     "id": "16-5-5",
+     "stem": "",
+     "ask": "How is the effect of most public health interventions expressed, so that surgery can be compared with programmes such as vaccination?",
+     "options": [
+      "Bed-days saved for each patient",
+      "Number of operations performed",
+      "Number of deaths in hospital",
+      "Disability-adjusted life-years averted",
+      "Five-year survival of patients"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "**DALYs averted** give a common unit for very different interventions. This is how cleft, cataract and general surgery could be shown to give value similar to BCG vaccination."
+      }
+     ],
+     "why": [
+      "A measure of **hospital efficiency**, not of population health.",
+      "This is **surgical volume**, an activity. It does not show health gained and has no meaning for a vaccine.",
+      "Misses **disability** and deaths at home. Cataract surgery would seem worthless.",
+      "Correct.",
+      "Used in **cancer care**. It does not suit injury, cataract or vaccination."
+     ],
+     "objective": "DALYs averted: the common currency of public health.",
+     "ref": "Global surgical metrics and research, p. 252"
+    },
+    {
+     "id": "16-5-6",
+     "stem": "",
+     "ask": "How do deaths from conditions needing surgical care compare with deaths from HIV, malaria and tuberculosis?",
+     "options": [
+      "They equal all three combined",
+      "They exceed all three combined",
+      "They exceed each one but not all three combined",
+      "They exceed malaria and tuberculosis but not HIV",
+      "They are fewer than each one taken separately"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "**One-third of all deaths worldwide** result from conditions needing surgical care. This is more than **HIV, malaria and tuberculosis combined**, although those three have received far more attention and funding."
+      }
+     ],
+     "why": [
+      "An underestimate. Surgical conditions account for about **one-third of all deaths**, well above the three together.",
+      "Correct.",
+      "Also an underestimate. The total of the three is still **lower**.",
+      "HIV deaths have fallen with antiretroviral therapy and are only a **small part** of deaths worldwide.",
+      "This was the traditional **misconception** that kept surgery off the public health agenda."
+     ],
+     "objective": "Surgical conditions kill more people than HIV, malaria and TB together.",
+     "ref": "Global surgical metrics and research, p. 252",
+     "beyond": "Even deaths **after** surgery are numerous: about **3.5 million adults** a year die within 30 days of an operation (The Lancet, 2025), so quality matters as well as access."
+    },
+    {
+     "id": "16-5-7",
+     "stem": "",
+     "ask": "Which core indicator measures a country's preparedness to provide surgery?",
+     "options": [
+      "Proportion of households protected from impoverishment",
+      "Number of operations per 100 000 population per year",
+      "All-cause death rate before discharge after operations",
+      "Number of specialist surgical providers per 100 000 population",
+      "Proportion of households protected from catastrophic cost"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "The core indicators fall into three groups. The workforce indicator is the density of **surgeons, anaesthetists and obstetricians (SAO)**. **Preparedness** asks whether the system is ready (people and places), **service delivery** asks what it does and how safely, and **affordability** asks what it costs families."
+      },
+      {
+       "table": {
+        "head": [
+         "Domain",
+         "Core indicator"
+        ],
+        "rows": [
+         [
+          "**Preparedness**",
+          "Access to timely essential surgery: population within **2 hours** of a facility doing the bellwether procedures"
+         ],
+         [
+          "**Preparedness**",
+          "Density of **surgeons, anaesthetists and obstetricians** per 100 000"
+         ],
+         [
+          "**Service delivery**",
+          "**Operations** in a theatre per 100 000 per year"
+         ],
+         [
+          "**Service delivery**",
+          "**All-cause deaths before discharge** ÷ total procedures"
+         ],
+         [
+          "**Affordability**",
+          "Households **protected** from impoverishment and catastrophic expenditure"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "This belongs to **affordability**.",
+      "This is **service delivery**: what the system actually does.",
+      "Also **service delivery**: how safely it is done.",
+      "Correct.",
+      "Also **affordability**: financial protection."
+     ],
+     "objective": "Preparedness = 2-hour access + SAO density.",
+     "ref": "Table 16.1, p. 252",
+     "beyond": "The original Lancet Commission list has **six** indicators, because it counts protection from impoverishing and from catastrophic expenditure separately."
+    },
+    {
+     "id": "16-5-8",
+     "stem": "",
+     "ask": "How is access to timely essential surgery measured as a core indicator?",
+     "options": [
+      "Population within 6 hours of a facility able to do the bellwether procedures",
+      "Population within 2 hours of a facility able to give any emergency treatment",
+      "Population within 2 hours of a facility able to do the bellwether procedures",
+      "Patients operated on within 2 hours of reaching a facility with a theatre",
+      "Patients operated on within 24 hours of the start of their first symptom"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "The indicator is the **proportion of the population** within **2 hours** of a facility that can perform **caesarean section, laparotomy and treatment of open fracture**. It covers both distance and ability: a nearby hospital that cannot operate does not count."
+      },
+      {
+       "table": {
+        "head": [
+         "Domain",
+         "Core indicator"
+        ],
+        "rows": [
+         [
+          "**Preparedness**",
+          "Access to timely essential surgery: population within **2 hours** of a facility doing the bellwether procedures"
+         ],
+         [
+          "**Preparedness**",
+          "Density of **surgeons, anaesthetists and obstetricians** per 100 000"
+         ],
+         [
+          "**Service delivery**",
+          "**Operations** in a theatre per 100 000 per year"
+         ],
+         [
+          "**Service delivery**",
+          "**All-cause deaths before discharge** ÷ total procedures"
+         ],
+         [
+          "**Affordability**",
+          "Households **protected** from impoverishment and catastrophic expenditure"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "The facility is right, but 6 hours is too long for **life-threatening haemorrhage**.",
+      "The time is right, but first aid is not enough. The facility must be able to **operate**.",
+      "Correct.",
+      "This measures delay **inside the hospital**. The indicator is about reaching the facility.",
+      "This mixes several delays and is hard to measure. The **24-hour** limit belongs to \"must-do\" triage."
+     ],
+     "objective": "2 hours + bellwether capability.",
+     "ref": "Table 16.1, p. 252"
+    },
+    {
+     "id": "16-5-9",
+     "stem": "In one year, 12 000 procedures are done in the operating theatres of a district with 800 000 people.",
+     "ask": "What is its operative volume per 100 000 population, and how does it compare with the 2030 target?",
+     "options": [
+      "12 000: above the target",
+      "150: below the target",
+      "1500: above the target",
+      "1500: below the target",
+      "15 000: above the target"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "800 000 people = **8** groups of 100 000. 12 000 ÷ 8 = **1500 per 100 000 per year**, less than a third of the **5000** target. The indicator counts procedures done **in an operating theatre**, so ward and clinic procedures are left out."
+      },
+      {
+       "table": {
+        "head": [
+         "Domain",
+         "Core indicator"
+        ],
+        "rows": [
+         [
+          "**Preparedness**",
+          "Access to timely essential surgery: population within **2 hours** of a facility doing the bellwether procedures"
+         ],
+         [
+          "**Preparedness**",
+          "Density of **surgeons, anaesthetists and obstetricians** per 100 000"
+         ],
+         [
+          "**Service delivery**",
+          "**Operations** in a theatre per 100 000 per year"
+         ],
+         [
+          "**Service delivery**",
+          "**All-cause deaths before discharge** ÷ total procedures"
+         ],
+         [
+          "**Affordability**",
+          "Households **protected** from impoverishment and catastrophic expenditure"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "This is the **total** number of operations, not the number per 100 000 people.",
+      "A decimal slip (12 000 ÷ 80). This would be the level of **Ethiopia**.",
+      "The calculation is right, but the target is **5000**.",
+      "Correct.",
+      "A decimal slip (12 000 ÷ 0.8). This would be a very high-volume country."
+     ],
+     "objective": "Volume = operations ÷ population × 100 000; aim for 5000.",
+     "ref": "Table 16.1, p. 252; Access to surgical care, p. 251"
+    },
+    {
+     "id": "16-5-10",
+     "stem": "A hospital does 4000 theatre procedures in a year. Before discharge, 40 patients die of surgical complications and 8 of unrelated medical causes. A further 12 die at home within 30 days.",
+     "ask": "What is the death rate by the core indicator of safe surgery?",
+     "options": [
+      "1.0%",
+      "0.2%",
+      "1.2%",
+      "1.3%",
+      "1.5%"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "The indicator is the **all-cause** death rate **before discharge** in patients who had a procedure in an operating theatre, divided by the **total number of procedures**. So (40 + 8) ÷ 4000 = **1.2%**. It uses all causes and stops at discharge because both are easy to record anywhere, without arguing over the cause of death or tracing patients at home."
+      }
+     ],
+     "why": [
+      "Counts only the 40 **surgical** deaths. The indicator uses **all causes**.",
+      "Counts only the 8 **unrelated** deaths.",
+      "Correct.",
+      "Adds the 12 deaths at home to the 40 surgical deaths. Deaths **after discharge** are not counted, and the 8 medical deaths are.",
+      "Counts all 60 deaths **within 30 days**. That is a different definition."
+     ],
+     "objective": "Perioperative mortality: any cause, before discharge, over all procedures.",
+     "ref": "Table 16.1, p. 252",
+     "beyond": "Research studies often report **30-day** mortality instead. It captures late deaths but needs follow-up, so rates based on the two definitions should not be compared directly. The Commission set no fixed target level, only that countries should **track** the rate."
+    },
+    {
+     "id": "16-5-11",
+     "stem": "",
+     "ask": "Which core indicator shows whether surgery is affordable in a country?",
+     "options": [
+      "Proportion of households protected from ruinous out-of-pocket surgical costs",
+      "Average price charged for the bellwether procedures in public hospitals",
+      "Proportion of the national health budget that is spent on surgical care",
+      "Number of free operations provided each year by charities and missions",
+      "Proportion of hospital income that comes from fees paid by patients"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Affordability is measured by its effect on families: the **proportion of households protected against impoverishment and catastrophic expenditure** from direct out-of-pocket payments for surgical care."
+      },
+      {
+       "table": {
+        "head": [
+         "Domain",
+         "Core indicator"
+        ],
+        "rows": [
+         [
+          "**Preparedness**",
+          "Access to timely essential surgery: population within **2 hours** of a facility doing the bellwether procedures"
+         ],
+         [
+          "**Preparedness**",
+          "Density of **surgeons, anaesthetists and obstetricians** per 100 000"
+         ],
+         [
+          "**Service delivery**",
+          "**Operations** in a theatre per 100 000 per year"
+         ],
+         [
+          "**Service delivery**",
+          "**All-cause deaths before discharge** ÷ total procedures"
+         ],
+         [
+          "**Affordability**",
+          "Households **protected** from impoverishment and catastrophic expenditure"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Correct.",
+      "A price alone does not show affordability. It depends on **family income and cover**.",
+      "This shows government **priority**. Families may still pay large bills.",
+      "Charity helps some patients but does not show **protection of the population**.",
+      "This describes **hospital finance**. A high figure suggests poor protection, but it does not count households."
+     ],
+     "objective": "Affordable means the household is not ruined by the bill.",
+     "ref": "Table 16.1, p. 252",
+     "beyond": "The Commission's 2030 target is **100%** protection."
+    },
+    {
+     "id": "16-5-12",
+     "stem": "",
+     "ask": "Which of these is NOT one of the core indicators of universal access to safe, affordable surgical and anaesthesia care?",
+     "options": [
+      "Rate of death before discharge among patients operated on",
+      "Number of theatre procedures per 100 000 people each year",
+      "Rate of surgical site infection after clean operations",
+      "Number of surgical specialists per 100 000 people",
+      "Proportion of people within 2 hours of a capable facility"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "Surgical site infection is an important **hospital quality measure**, but it is not a core indicator. It needs wound follow-up and shared definitions, which many systems cannot provide, and it says nothing about access."
+      },
+      {
+       "table": {
+        "head": [
+         "Domain",
+         "Core indicator"
+        ],
+        "rows": [
+         [
+          "**Preparedness**",
+          "Access to timely essential surgery: population within **2 hours** of a facility doing the bellwether procedures"
+         ],
+         [
+          "**Preparedness**",
+          "Density of **surgeons, anaesthetists and obstetricians** per 100 000"
+         ],
+         [
+          "**Service delivery**",
+          "**Operations** in a theatre per 100 000 per year"
+         ],
+         [
+          "**Service delivery**",
+          "**All-cause deaths before discharge** ÷ total procedures"
+         ],
+         [
+          "**Affordability**",
+          "Households **protected** from impoverishment and catastrophic expenditure"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "A true core indicator: **perioperative mortality**, under service delivery.",
+      "A true core indicator: **operative volume**, under service delivery.",
+      "Correct.",
+      "A true core indicator: **SAO density**, under preparedness.",
+      "A true core indicator: **timely essential surgery**, under preparedness."
+     ],
+     "objective": "Core indicators: 2-hour access, SAO density, volume, mortality, financial protection.",
+     "ref": "Table 16.1, p. 252"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "Essential surgery, delivery platforms and the future",
+   "pages": "252–253",
+   "pdf": "3-4",
+   "starts": "ESSENTIAL SURGERY THROUGH SURGICAL HEALTHCARE DELIVERY PLATFORMS",
+   "questions": [
+    {
+     "id": "16-6-1",
+     "stem": "",
+     "ask": "At which level of care can most of the internationally listed essential operations be provided?",
+     "options": [
+      "Specialist institute",
+      "Teaching hospital",
+      "Primary health centre",
+      "Mobile surgical camp",
+      "District hospital"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "**44 essential operations** are listed as critical to life, and **29** of them can be done at a **district hospital**. This is why the district hospital is the main platform for delivering essential surgery."
+      }
+     ],
+     "why": [
+      "Provides one narrow field, such as cardiac or eye surgery, not a **broad** range.",
+      "Only a minority need this level. If all were done here, most patients would live **too far away**.",
+      "Suitable for **minor** procedures. It lacks the theatre and anaesthesia that most of the list needs.",
+      "Useful for a **single planned operation** such as cataract, but it cannot cover emergencies.",
+      "Correct."
+     ],
+     "objective": "Most essential surgery belongs in the district hospital.",
+     "ref": "Essential surgery through surgical healthcare delivery platforms, p. 252",
+     "beyond": "B&L credits the list to WHO. The 44 procedures are those of the **World Bank's Disease Control Priorities (DCP3)**, whose own summary gives **28** at first-level hospitals. The message is the same: about two-thirds belong at district level."
+    },
+    {
+     "id": "16-6-2",
+     "stem": "",
+     "ask": "Which three operations are the bellwether procedures?",
+     "options": [
+      "Hysterectomy, laparotomy and treatment of open fracture",
+      "Caesarean section, appendicectomy and treatment of closed fracture",
+      "Caesarean section, laparotomy and repair of inguinal hernia",
+      "Caesarean section, laparotomy and treatment of open fracture",
+      "Craniotomy, thoracotomy and laparotomy"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "One bellwether comes from each branch of essential surgery:"
+      },
+      {
+       "table": {
+        "head": [
+         "Bellwether",
+         "Tests the ability to provide"
+        ],
+        "rows": [
+         [
+          "**Caesarean section**",
+          "Obstetric surgery"
+         ],
+         [
+          "**Laparotomy**",
+          "Emergency general surgery"
+         ],
+         [
+          "**Treatment of open fracture**",
+          "Trauma and orthopaedic surgery"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Two are right. Hysterectomy belongs to the planned gynaecological package; the obstetric bellwether is **caesarean section**.",
+      "Only the first is right. **Laparotomy** is the wider skill that includes appendicectomy, and the fracture is an **open** one.",
+      "Two are right. Hernia repair is a **planned** general procedure and does not test emergency care.",
+      "Correct.",
+      "The opening of the three body cavities. The first two are **specialist** operations, not expected of a district hospital."
+     ],
+     "objective": "Bellwethers: section, laparotomy, open fracture.",
+     "ref": "Essential surgery through surgical healthcare delivery platforms, p. 252"
+    },
+    {
+     "id": "16-6-3",
+     "stem": "An assessor finds that a rural hospital regularly performs all the bellwether procedures.",
+     "ask": "What can she reasonably conclude about the hospital?",
+     "options": [
+      "It probably serves everyone within its district",
+      "It can probably do most subspecialty operations",
+      "It probably has a low rate of surgical complications",
+      "It can probably do a broad range of essential operations",
+      "It probably charges its patients affordable fees"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "The bellwethers are a **proxy measure** of how well a surgical system functions. A hospital that can do these three must have a theatre, anaesthesia, sterile supplies, blood and trained staff, so it can do **a broad range of other essential procedures** too."
+      }
+     ],
+     "why": [
+      "Access also depends on **travel time and cost**. A capable hospital can still be out of reach.",
+      "The bellwethers test **essential** surgery. They say nothing about cardiac or neurosurgery.",
+      "They show **ability** to operate, not outcome. Safety is measured by the death rate before discharge.",
+      "Correct.",
+      "**Affordability** is measured separately, by how well households are protected."
+     ],
+     "objective": "Bellwethers done = the whole platform works.",
+     "ref": "Essential surgery through surgical healthcare delivery platforms, p. 252"
+    },
+    {
+     "id": "16-6-4",
+     "stem": "",
+     "ask": "Where specialist surgeons are few, on what basis are surgical patients triaged?",
+     "options": [
+      "How much each procedure costs",
+      "Which specialty each procedure belongs to",
+      "How urgently each procedure is needed",
+      "How complex each procedure is",
+      "When each patient came to hospital"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "The question is \"how long can this wait?\" and not \"whose patient is this?\" The categories are:"
+      },
+      {
+       "table": {
+        "head": [
+         "Category",
+         "How long it can wait"
+        ],
+        "rows": [
+         [
+          "**Must-do**",
+          "Cannot wait 24 hours"
+         ],
+         [
+          "**Should-do**",
+          "Cannot be delayed beyond a week"
+         ],
+         [
+          "**Can-do**",
+          "Can wait more than a week"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Cost affects **access** but should not decide medical priority.",
+      "This is the usual arrangement in **well-staffed** hospitals. With few specialists it leaves patients waiting for someone who is not there.",
+      "Correct.",
+      "Doing easy operations first would leave the **sickest** patients waiting.",
+      "First come, first served ignores **urgency** and is not triage."
+     ],
+     "objective": "Few specialists: sort by urgency, not specialty.",
+     "ref": "Essential surgery through surgical healthcare delivery platforms, p. 252"
+    },
+    {
+     "id": "16-6-5",
+     "stem": "",
+     "ask": "A procedure is classed as \"must-do\" if it cannot wait for how long?",
+     "options": [
+      "2 hours",
+      "6 hours",
+      "24 hours",
+      "72 hours",
+      "1 week"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "**Must-do** procedures cannot wait for 24 hours. Typical examples are caesarean section for obstructed labour, laparotomy for a ruptured spleen, and strangulated hernia (examples added here for understanding)."
+      },
+      {
+       "table": {
+        "head": [
+         "Category",
+         "How long it can wait"
+        ],
+        "rows": [
+         [
+          "**Must-do**",
+          "Cannot wait 24 hours"
+         ],
+         [
+          "**Should-do**",
+          "Cannot be delayed beyond a week"
+         ],
+         [
+          "**Can-do**",
+          "Can wait more than a week"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "This is the **travel-time** standard for reaching a surgical facility.",
+      "The limit usually quoted for **limb ischaemia**. Some must-do cases are this urgent, but it does not define the group.",
+      "Correct.",
+      "A procedure that can wait three days but not beyond a week is **\"should-do\"**.",
+      "This is the limit for **\"should-do\"** procedures."
+     ],
+     "objective": "Must-do = within 24 hours.",
+     "ref": "Essential surgery through surgical healthcare delivery platforms, p. 252",
+     "fixedOrder": true
+    },
+    {
+     "id": "16-6-6",
+     "stem": "A stable patient at a district hospital has a closed fracture that needs fixation. It is safe to wait for a few days, but healing in a poor position will make surgery much harder after a week.",
+     "ask": "Into which triage category does this operation fall?",
+     "options": [
+      "Can-do",
+      "Must-do",
+      "Should-do",
+      "Bellwether",
+      "Palliative"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "**Should-do** procedures **cannot be delayed beyond a week**. They are not emergencies, but putting them on a routine waiting list causes harm."
+      },
+      {
+       "table": {
+        "head": [
+         "Category",
+         "How long it can wait"
+        ],
+        "rows": [
+         [
+          "**Must-do**",
+          "Cannot wait 24 hours"
+         ],
+         [
+          "**Should-do**",
+          "Cannot be delayed beyond a week"
+         ],
+         [
+          "**Can-do**",
+          "Can wait more than a week"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Can-do cases can wait for **more than a week**. Here that delay would do harm.",
+      "Must-do cases cannot wait **24 hours**. This patient is stable and can safely wait longer.",
+      "Correct.",
+      "Bellwether procedures are a **measure of hospital capability**, not a triage category; the fracture in that group is an open one.",
+      "Palliative surgery **relieves symptoms** of incurable disease. This operation restores function."
+     ],
+     "objective": "Should-do = within the week.",
+     "ref": "Essential surgery through surgical healthcare delivery platforms, p. 252"
+    },
+    {
+     "id": "16-6-7",
+     "stem": "",
+     "ask": "How is repair of a small, painless, easily reducible inguinal hernia triaged where specialist surgeons are few?",
+     "options": [
+      "Must-do: unsafe to wait over a week",
+      "Can-do: safe to wait until the next day",
+      "Should-do: unsafe to wait over a week",
+      "Must-do: unsafe to wait 24 hours",
+      "Can-do: safe to wait over a week"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "**Can-do** procedures can wait for **more than a week**. They still matter: a hernia left for years may become incarcerated, at much greater cost to the patient and the nation."
+      },
+      {
+       "table": {
+        "head": [
+         "Category",
+         "How long it can wait"
+        ],
+        "rows": [
+         [
+          "**Must-do**",
+          "Cannot wait 24 hours"
+         ],
+         [
+          "**Should-do**",
+          "Cannot be delayed beyond a week"
+         ],
+         [
+          "**Can-do**",
+          "Can wait more than a week"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "The name and time do not match. **Must-do** is within 24 hours.",
+      "The name is right, but **can-do** means more than a week.",
+      "Correct meaning of should-do, but this hernia has no feature that makes a wait of **over a week** unsafe.",
+      "Correct meaning of must-do, which would apply if the hernia became **strangulated**.",
+      "Correct."
+     ],
+     "objective": "Can-do = safe to wait over a week, not safe to forget.",
+     "ref": "Essential surgery through surgical healthcare delivery platforms, p. 252"
+    },
+    {
+     "id": "16-6-8",
+     "stem": "",
+     "ask": "Which procedure belongs to the basic emergency general surgical package?",
+     "options": [
+      "Diversion colostomy",
+      "Hernia repair",
+      "Wound debridement",
+      "Incision and drainage",
+      "Clubfoot correction"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "The three emergency packages are **trauma, obstetric and emergency general**. The general package covers **laparotomy** and **incision and drainage**. Laparotomy appears twice: for trauma in the trauma package, and for conditions such as a perforated bowel here."
+      },
+      {
+       "table": {
+        "head": [
+         "Type",
+         "Package",
+         "Examples"
+        ],
+        "rows": [
+         [
+          "**Emergency**",
+          "Basic trauma",
+          "Fracture treatment, trauma laparotomy, debridement"
+         ],
+         [
+          "**Emergency**",
+          "Basic obstetric",
+          "Caesarean section"
+         ],
+         [
+          "**Emergency**",
+          "Basic emergency general",
+          "Laparotomy, incision and drainage"
+         ],
+         [
+          "**Planned**",
+          "General surgical",
+          "Hernia repair, bowel resection"
+         ],
+         [
+          "**Planned**",
+          "Obstetric and gynaecological",
+          "Hysterectomy"
+         ],
+         [
+          "**Planned**",
+          "Specialist surgical",
+          "Cataract, clubfoot correction"
+         ],
+         [
+          "**Planned**",
+          "Palliative surgical",
+          "Diversion colostomy, analgesics"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Listed in the **palliative** surgical package, under planned care.",
+      "Part of the **planned** general surgical package.",
+      "An emergency procedure, but listed in the basic **trauma** package with fracture treatment and trauma laparotomy.",
+      "Correct.",
+      "Part of the planned **specialist** surgical package, with cataract surgery."
+     ],
+     "objective": "Emergency general = laparotomy + incision and drainage.",
+     "ref": "Summary box 16.1, p. 253"
+    },
+    {
+     "id": "16-6-9",
+     "stem": "",
+     "ask": "Which set contains only procedures from the emergency packages?",
+     "options": [
+      "Caesarean section, debridement and trauma laparotomy",
+      "Caesarean section, hysterectomy and trauma laparotomy",
+      "Fracture treatment, hernia repair and debridement",
+      "Incision and drainage, cataract surgery and debridement",
+      "Fracture treatment, bowel resection and caesarean section"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Emergency packages deal with conditions that threaten life or limb now: **trauma** (fracture treatment, trauma laparotomy, debridement), **obstetric** (caesarean section) and **emergency general** (laparotomy, incision and drainage). Everything else in the wrong options is **planned care**."
+      },
+      {
+       "fig": "img/b16-1.png",
+       "cap": "Core packages for emergency and essential surgical care and anaesthesia"
+      }
+     ],
+     "why": [
+      "Correct.",
+      "**Hysterectomy** is in the planned obstetric and gynaecological package.",
+      "**Hernia repair** is in the planned general surgical package.",
+      "**Cataract surgery** is in the planned specialist package.",
+      "**Bowel resection** is in the planned general surgical package."
+     ],
+     "objective": "Emergency packages: trauma, obstetric, emergency general.",
+     "ref": "Summary box 16.1, p. 253",
+     "beyond": "Real cases cross the line: a hysterectomy for uncontrolled postpartum bleeding or a resection of gangrenous bowel is an emergency. The packages describe what a hospital should usually be organised to provide."
+    },
+    {
+     "id": "16-6-10",
+     "stem": "",
+     "ask": "Diversion colostomy and the supply of analgesics belong to which core package?",
+     "options": [
+      "Planned general surgical",
+      "Palliative surgical",
+      "Specialist surgical",
+      "Basic trauma",
+      "Basic emergency general"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Many cancers in LMICs present late, so **palliation is a planned part of essential surgery**. Diverting an obstructing, incurable rectal cancer and treating pain are simple measures that relieve much suffering."
+      },
+      {
+       "table": {
+        "head": [
+         "Type",
+         "Package",
+         "Examples"
+        ],
+        "rows": [
+         [
+          "**Emergency**",
+          "Basic trauma",
+          "Fracture treatment, trauma laparotomy, debridement"
+         ],
+         [
+          "**Emergency**",
+          "Basic obstetric",
+          "Caesarean section"
+         ],
+         [
+          "**Emergency**",
+          "Basic emergency general",
+          "Laparotomy, incision and drainage"
+         ],
+         [
+          "**Planned**",
+          "General surgical",
+          "Hernia repair, bowel resection"
+         ],
+         [
+          "**Planned**",
+          "Obstetric and gynaecological",
+          "Hysterectomy"
+         ],
+         [
+          "**Planned**",
+          "Specialist surgical",
+          "Cataract, clubfoot correction"
+         ],
+         [
+          "**Planned**",
+          "Palliative surgical",
+          "Diversion colostomy, analgesics"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "This contains **hernia repair and bowel resection**. A colostomy seems to fit, but it is listed for relief of incurable disease.",
+      "Correct.",
+      "This contains **cataract surgery and clubfoot correction**.",
+      "This contains **fracture treatment, trauma laparotomy and debridement**. Colostomy may be needed after rectal injury but is not listed here.",
+      "This contains **laparotomy and incision and drainage**."
+     ],
+     "objective": "Palliative package = diversion colostomy + analgesics.",
+     "ref": "Summary box 16.1, p. 253",
+     "beyond": "Access to oral morphine is limited in Pakistan and many other LMICs, although it is on the WHO list of essential medicines."
+    },
+    {
+     "id": "16-6-11",
+     "stem": "",
+     "ask": "Which two procedures are examples from the planned specialist surgical package?",
+     "options": [
+      "Cataract surgery and clubfoot correction",
+      "Cataract surgery and hernia repair",
+      "Clubfoot correction and hysterectomy",
+      "Bowel resection and hernia repair",
+      "Open fracture treatment and debridement"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "The specialist package covers conditions that **disable** and can be corrected cheaply and for life. Cataract surgery restores sight, and clubfoot correction lets a child walk normally. Both can be done in high volume by focused teams."
+      },
+      {
+       "table": {
+        "head": [
+         "Type",
+         "Package",
+         "Examples"
+        ],
+        "rows": [
+         [
+          "**Emergency**",
+          "Basic trauma",
+          "Fracture treatment, trauma laparotomy, debridement"
+         ],
+         [
+          "**Emergency**",
+          "Basic obstetric",
+          "Caesarean section"
+         ],
+         [
+          "**Emergency**",
+          "Basic emergency general",
+          "Laparotomy, incision and drainage"
+         ],
+         [
+          "**Planned**",
+          "General surgical",
+          "Hernia repair, bowel resection"
+         ],
+         [
+          "**Planned**",
+          "Obstetric and gynaecological",
+          "Hysterectomy"
+         ],
+         [
+          "**Planned**",
+          "Specialist surgical",
+          "Cataract, clubfoot correction"
+         ],
+         [
+          "**Planned**",
+          "Palliative surgical",
+          "Diversion colostomy, analgesics"
+         ]
+        ]
+       }
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Hernia repair belongs to the planned **general** package.",
+      "Hysterectomy belongs to the planned **obstetric and gynaecological** package.",
+      "Both belong to the planned **general** package.",
+      "Both belong to the emergency **trauma** package."
+     ],
+     "objective": "Specialist planned package = cataract + clubfoot.",
+     "ref": "Summary box 16.1, p. 253"
+    },
+    {
+     "id": "16-6-12",
+     "stem": "",
+     "ask": "On what should a national surgical plan mainly be based?",
+     "options": [
+      "The most profitable operations in its hospitals",
+      "The standard plan of a successful high-income country",
+      "The preferences of the country's leading specialists",
+      "The areas of interest of its major foreign donors",
+      "The country's own disease burden and social context"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "National surgical plans consider the **country-specific** picture: **disease burden, severity of disease, effectiveness of surgery, economic effects and social implications**. These decide how the procedures, packages and platforms are tailored for delivery."
+      }
+     ],
+     "why": [
+      "Essential surgery is often **low-profit**. Following profit would leave out the poor.",
+      "Useful for ideas, but its disease pattern, staff and budget **do not match**.",
+      "This tends to favour **tertiary** care in big cities over essential district surgery.",
+      "Donors may favour **single conditions**, which leaves gaps in basic care.",
+      "Correct."
+     ],
+     "objective": "Plan surgery around the country's own needs.",
+     "ref": "Essential surgery through surgical healthcare delivery platforms, p. 252",
+     "beyond": "These are called **National Surgical, Obstetric and Anaesthesia Plans (NSOAPs)**. Pakistan's version is the National Vision for Surgical Care, launched for 2020–25."
+    },
+    {
+     "id": "16-6-13",
+     "stem": "",
+     "ask": "What do national standard treatment guidelines help to achieve when adapted for poorer countries?",
+     "options": [
+      "Hospitals competing with one another for paying patients",
+      "District hospitals offering the same care as tertiary centres",
+      "Surgeons being replaced by less specialised health workers",
+      "Hospital management and clinicians working to the same goal",
+      "Doctors being freed from responsibility for poor outcomes"
+     ],
+     "answer": 3,
+     "exp": [
+      {
+       "p": "Such guidelines are commonplace in high-income countries and are now being **adapted for LMICs**. They make the incentives of **hospital management and clinical leadership** align with the goal of **efficient, system-wide reductions in the burden of surgical disease**."
+      }
+     ],
+     "why": [
+      "This raises costs. The purpose is a **system-wide** reduction in disease.",
+      "Guidelines set out **suitable care for each level**, including when to refer.",
+      "This is **task-shifting**. Guidelines can support it but do not replace surgeons.",
+      "Correct.",
+      "Guidelines support judgement; the clinician **remains responsible**."
+     ],
+     "objective": "Guidelines align managers and clinicians.",
+     "ref": "Essential surgery through surgical healthcare delivery platforms, p. 252"
+    },
+    {
+     "id": "16-6-14",
+     "stem": "A foreign team visits a district hospital for one week a year. Local surgeons complain that patients now wait for the visitors, theatre supplies run out, and nobody has details of the operations when complications appear later.",
+     "ask": "What do these complaints illustrate?",
+     "options": [
+      "Harm to local services from short-term missions",
+      "Lack of technical skill among visiting surgeons",
+      "Loss of local surgeons through brain drain",
+      "Failure of task-shifting in rural hospitals",
+      "Competition from local private practitioners"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "The criticisms of \"parachute\" surgery are:"
+      },
+      {
+       "list": [
+        "**Lack of follow-up** of patients operated on",
+        "**Resources drawn away** from local providers who give continuous care",
+        "A community belief that **visiting teams give better care**"
+       ]
+      },
+      {
+       "p": "Missions have benefits too. Work on rarer conditions such as cleft lip and palate (Operation Smile, Smile Train) has produced **high-quality protocols of safety and standards**."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Nothing suggests poor operating. Missions have in fact **contributed to high-quality safety protocols**.",
+      "The local surgeons are still there. **Trust and resources** have been drawn away from them.",
+      "No tasks were transferred to **less specialised** workers.",
+      "The problem comes from **visitors**, not private surgeons."
+     ],
+     "objective": "Parachute surgery: no follow-up, drained resources, lost trust.",
+     "ref": "Essential surgery through surgical healthcare delivery platforms, p. 253"
+    },
+    {
+     "id": "16-6-15",
+     "stem": "",
+     "ask": "What is the best basis for work between surgeons in high-income and poorer countries?",
+     "options": [
+      "Donation of advanced equipment to local units",
+      "Yearly visits that clear local waiting lists",
+      "Institutional partnership that builds local capacity",
+      "Transfer of local trainees to posts overseas",
+      "Direction of local research by foreign experts"
+     ],
+     "answer": 2,
+     "exp": [
+      {
+       "p": "The keys to global surgery collaboration are **stronger LMIC institutional partnerships, local capacity building and collegiality**. High-income countries can also help with planned surgery, academic grand rounds, relevant LMIC research and research into the burden of surgical disease."
+      }
+     ],
+     "why": [
+      "Equipment without **training, supplies and maintenance** soon stops working.",
+      "Gives short relief with **no lasting ability** left behind, and follow-up is poor.",
+      "Correct.",
+      "Without a route home this becomes **brain drain**.",
+      "Research should be **relevant to the local country** and led jointly."
+     ],
+     "objective": "Partnership that leaves skills behind.",
+     "ref": "Essential surgery through surgical healthcare delivery platforms, p. 252–253"
+    },
+    {
+     "id": "16-6-16",
+     "stem": "",
+     "ask": "What have high-income countries learned from the Aravind Eye Institute?",
+     "options": [
+      "How to cut costs through high-volume cataract surgery",
+      "How to train nurses to perform cataract surgery alone",
+      "How to screen whole populations for glaucoma",
+      "How to deliver cleft lip surgery through missions",
+      "How to fund eye care through foreign donations"
+     ],
+     "answer": 0,
+     "exp": [
+      {
+       "p": "Learning goes **both ways**. The Aravind Eye Institute achieved **remarkable cost reductions** through **high-volume** cataract surgery, showing rich countries how to make surgery affordable."
+      }
+     ],
+     "why": [
+      "Correct.",
+      "Its trained support staff do many tasks around the operation, but **surgeons operate**. The lesson quoted is about **cost**.",
+      "Eye screening is a separate field. Aravind is known for **cataract** surgery.",
+      "This describes **Operation Smile and Smile Train**.",
+      "The point is **affordable surgery**, made possible by efficiency."
+     ],
+     "objective": "Aravind = high volume, low cost, good cataract surgery.",
+     "ref": "Essential surgery through surgical healthcare delivery platforms, p. 253",
+     "beyond": "Aravind is based in **India**. Fees from patients who can pay help support free or low-cost surgery for the poor. Pakistan has comparable high-volume charitable eye services, such as **LRBT**."
+    },
+    {
+     "id": "16-6-17",
+     "stem": "A charity hospital plans to triple its number of operations with the same building and team.",
+     "ask": "What must it secure first to keep surgery safe?",
+     "options": [
+      "Younger patients, simpler operations and fewer emergency admissions",
+      "Higher fees, private rooms, marketing and faster patient turnover",
+      "Foreign surgeons, imported drugs and the most advanced equipment",
+      "Fewer checks, shorter handovers and less time between operations",
+      "Trained staff, infrastructure, supplies and equipment maintenance"
+     ],
+     "answer": 4,
+     "exp": [
+      {
+       "p": "High volume is valuable, but **surgical safety is paramount**. It depends on **training and upskilling of staff, health infrastructure, the supply chain and equipment maintenance**."
+      }
+     ],
+     "why": [
+      "Selecting easy cases improves the figures but leaves out those **most in need**.",
+      "These increase **income**, not safety, and higher fees reduce access.",
+      "Expensive and hard to sustain. Safety comes from a **reliable local** system.",
+      "Cutting checks to save time is how high volume becomes **unsafe**.",
+      "Correct."
+     ],
+     "objective": "Volume must never outrun safety.",
+     "ref": "Essential surgery through surgical healthcare delivery platforms, p. 253"
+    },
+    {
+     "id": "16-6-18",
+     "stem": "A university hospital's surgeons join with public health colleagues to support several small hospitals. They run regular operating lists there and accept complex cases for referral.",
+     "ask": "What is this model called?",
+     "options": [
+      "Task-shifting",
+      "Hub-and-spoke",
+      "Parachute surgery",
+      "Vertical programme",
+      "Bellwether testing"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "The **hub** is the academic hospital and the **spokes** are the outreach sites. In future, academic surgeons are expected to partner with **public health and community medicine** colleagues to build such models. Better **connectivity, wearables, low-cost simulation and robotics** may bring surgery to people who could not reach it before."
+      }
+     ],
+     "why": [
+      "This transfers tasks to **less specialised** workers. Here the specialists themselves go out.",
+      "Correct.",
+      "This is a **short visit** without follow-up. This arrangement is regular and linked to referral.",
+      "This targets **one disease** with separate staff and funds, such as a polio campaign.",
+      "This uses three operations to judge **capability**. It is not a way of delivering care."
+     ],
+     "objective": "Hub = academic centre; spokes = outreach hospitals.",
+     "ref": "Essential surgery through surgical healthcare delivery platforms, p. 253"
+    },
+    {
+     "id": "16-6-19",
+     "stem": "",
+     "ask": "How is surgical practice expected to change in order to meet the large unmet need?",
+     "options": [
+      "High-volume, high-profit surgery with specialist follow-up",
+      "High-volume, low-profit surgery with community follow-up",
+      "Low-volume, low-profit surgery with community follow-up",
+      "Low-volume, high-profit surgery with specialist follow-up",
+      "High-volume, low-profit surgery with no follow-up needed"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "The expected pattern has three parts: **high-volume, low-profit operations**, **enhanced recovery** in hospital, and **postdischarge follow-up by community health workers**. Shorter stays free beds, and local follow-up finds complications without long journeys."
+      }
+     ],
+     "why": [
+      "Volume is right, but **high profit** keeps out the poor, and specialist follow-up of everyone is not practical.",
+      "Correct.",
+      "**Low** volume could not close a gap of 143 million operations a year.",
+      "This describes **exclusive private practice**, the opposite of what is needed.",
+      "Leaving out follow-up repeats the main fault of **parachute** missions."
+     ],
+     "objective": "High volume, low profit, quick recovery, follow-up at home.",
+     "ref": "Essential surgery through surgical healthcare delivery platforms, p. 253"
+    },
+    {
+     "id": "16-6-20",
+     "stem": "",
+     "ask": "Besides operating well, what wider role are surgeons expected to take on in the future?",
+     "options": [
+      "Managers of the finances of private hospitals",
+      "Advocates for affordable and equitable surgical care",
+      "Specialists in one operation for the whole country",
+      "Inspectors of the work of other health professionals",
+      "Fundraisers for visiting teams from other countries"
+     ],
+     "answer": 1,
+     "exp": [
+      {
+       "p": "Surgeons are expected to go **beyond the technical aspects** of practice and argue for **affordable and equitable surgical care for everyone, without compromising on safety**. This returns to the definition of global surgery: surgical skill plus an understanding of public health."
+      }
+     ],
+     "why": [
+      "Management matters, but the role described is to speak for **patients and access**.",
+      "Correct.",
+      "Global surgery needs **generalists** who meet their community's needs.",
+      "The model is a **team** with collegiality and supportive supervision, not policing.",
+      "The aim is stronger **local** systems, with less dependence on visitors."
+     ],
+     "objective": "The global surgeon operates, plans and advocates.",
+     "ref": "Essential surgery through surgical healthcare delivery platforms, p. 253"
+    }
+   ]
+  }
+ ]
+}
