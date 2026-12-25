@@ -410,11 +410,12 @@ playing lights up; tapping one jumps to its part.
   `FinishBody`; the map controls are `RoutePanel`. So UI changes reach the films by themselves.
   `DialogStill` and the open dropdown share class strings exported from `components/ui/`, because a
   real Radix dialog or select would trap focus and lock the homepage's scroll.
-- **Three pictures do go stale** and need remaking by hand: `public/homepage/map.webp` (the
-  `#hospital-map` SVG on `/Maps`, screenshotted at 2538 × 2454 with a transparent background; block
-  WebGL first, because the SVG is only visible when 3D can't start) and
-  `phone-light.webp` / `phone-dark.webp` (390 × 780 screenshots of `/BookBank/physiology` and, in dark
-  mode, `/BookBank/surgery`).
+- **Some pictures do go stale** and need remaking by hand: `phone-light.webp` / `phone-dark.webp`
+  (390 × 780 screenshots of `/BookBank/physiology` and, in dark mode, `/BookBank/surgery`) and the map
+  film's `map-*.webp`. Those come from the real 3D map (`scripts/map-film.js`, then
+  `scripts/map-film.py`; steps in the first file), so rerun them after changing the map, its labels or
+  floors. They also write `films/mapPicture.json`, the route's place on the picture. The film doesn't
+  run the 3D map itself: that would put three.js and a WebGL scene on the homepage.
 - **Engine:** a script (`PapersFilm.tsx`, …) reads the stage's elements, then draws any time `t`, so
   looping, pausing and jumping are the same operation. `stage.ts` has the camera (`shots`), pointer and
   easing; `player.ts` runs it only while on screen. Scripts rerun on resize, so they mustn't add DOM.
@@ -466,7 +467,7 @@ The notes on Panzoom and `step` below are about the flat map:
 - **Labels are real text** (`labels.ts`: centre, size, lines), never letter outlines, which made the
   page 228 KB compressed instead of 19. They use the visitor's system font, so widths vary: check a new
   label fits its box in DejaVu Sans, one of the widest. Both maps draw from this list. After changing one, remake
-  `public/homepage/map.webp` (see Homepage).
+  the map film's pictures (see Homepage).
 - `RoutePanel` is a bar above the map below `md` and a box in its corner from `md` up. The homepage
   film draws the same component.
 

@@ -12,7 +12,9 @@ const TEXT_SCALE = 7;
 
 type Point = { x: number, y: number };
 
-const lambert = (options: T.MeshLambertMaterialParameters = {}) => new T.MeshLambertMaterial(options);
+// Set back a touch, so the outlines drawn along their edges aren't half buried in them
+const lambert = (options: T.MeshLambertMaterialParameters = {}) =>
+  new T.MeshLambertMaterial({ polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1, ...options });
 
 const canvasTexture = (width: number, height: number, draw: (g: CanvasRenderingContext2D) => void) => {
   const canvas = document.createElement('canvas');
@@ -274,13 +276,14 @@ export const createCampus = (svg: SVGSVGElement) => {
     if (kind === 'garden') addTrees(group, points, labels[0], height, materials);
 
     for (const label of labels) {
-      const mesh = createLabel(label, fontFamily, materials);
-      // The tower stands where its name would be, so that goes on the ground beside it
+      // The tower stands where its name would be, so that goes on the ground beside it, in one line
+      // far enough back that the Admin block doesn't hide it
       if (kind === 'clock tower') {
-        mesh.position.x = bounds(points).right + 26;
-        root.add(mesh);
+        const { right, z } = bounds(points);
+        root.add(createLabel({ ...label, text: label.text.replace('\n', ' '), x: right + 6, y: z - 10, start: true }, fontFamily, materials));
         continue;
       }
+      const mesh = createLabel(label, fontFamily, materials);
       mesh.position.y = height + 0.4;
       if (kind === 'masjid') mesh.position.z += bounds(points).depth * 0.17; // clear of the dome
       group.add(mesh);
