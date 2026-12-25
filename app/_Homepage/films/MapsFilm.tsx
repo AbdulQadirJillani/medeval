@@ -70,8 +70,8 @@ const MapsFilm = () => (
         <path d={routes[ROUTE]} pathLength={1} strokeDasharray="1 1" fill="none" stroke="red" />
       </svg>
     </div>
-    <div data-f="panel-empty"><RoutePanel value="" /></div>
-    <div data-f="panel-chosen"><RoutePanel value={ROUTE} /></div>
+    <div data-f="panel-empty" className="absolute inset-x-0 top-0"><RoutePanel value="" /></div>
+    <div data-f="panel-chosen" className="absolute inset-x-0 top-0"><RoutePanel value={ROUTE} /></div>
     {/* The open dropdown, drawn in place: a real one would lock the homepage's scrolling */}
     <div data-f="list" className={cn(selectContentClass, "absolute flex flex-col w-[193px] h-[300px] overflow-hidden")}>
       <div data-f="list-view" className="relative flex-1 min-h-0 overflow-hidden p-1">

@@ -57,7 +57,7 @@ export const routes: Routes = {
   "Ortho-1": "M 1315.8608,1368.6102 H 969.0751 V 1268.5628 H 668.32963 v -11.7335",
   "Ortho-2": paths.orthoLong,
   "Ortho-OT": paths.orthoLong,
-  "Rehabiliation Center": paths.orthoLong,
+  "Rehabilitation Center": paths.orthoLong,
 
   "Cardiology": paths.pedsLong,
   "Cardiac Surgery": "M 1315.8705,1367.5482 H 968.49077 v -98.84 H 258.77663 v -195.8918 h 72.3642 V 871.20308 h 28.15063",

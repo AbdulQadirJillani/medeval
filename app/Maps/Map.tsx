@@ -10,186 +10,111 @@ interface HospitalMapProps {
   showControls?: boolean;
 }
 
+// Map units kept clear around a route; the clock tower reaches 26 past its start
+const MARGIN = 70;
+
+// Screen pixels per map unit before zooming
+const fit = (svg: SVGSVGElement) =>
+  Math.min(svg.clientWidth / svg.viewBox.baseVal.width, svg.clientHeight / svg.viewBox.baseVal.height);
+
+const focusOnPath = (panzoom: PanzoomObject, svg: SVGSVGElement, path: SVGPathElement) => {
+  const { x, y, width, height } = path.getBBox();
+  const viewBox = svg.viewBox.baseVal;
+  const { clientWidth, clientHeight } = svg;
+  const unit = fit(svg);
+
+  panzoom.zoom(Math.min(
+    clientWidth / ((width + 2 * MARGIN) * unit),
+    clientHeight / ((height + 2 * MARGIN) * unit),
+    2.8,
+  ), { animate: true });
+  panzoom.pan(
+    (viewBox.x + viewBox.width / 2 - x - width / 2) * unit,
+    (viewBox.y + viewBox.height / 2 - y - height / 2) * unit,
+    { animate: true },
+  );
+};
+
 const Map: React.FC<HospitalMapProps> = ({
   children,
   showControls = true
 }) => {
+  const viewportRef = useRef<HTMLDivElement>(null);
   const svgRef = useRef<SVGSVGElement>(null);
-  const contentRef = useRef<SVGGElement>(null);
+  const routeRef = useRef<SVGPathElement>(null);
   const panzoomRef = useRef<PanzoomObject | null>(null);
   const [selectedRoute, setSelectedRoute] = useState<string>('');
-  const [currentRoutePath, setCurrentRoutePath] = useState<SVGPathElement | null>(null);
 
   useEffect(() => {
-    if (!contentRef.current) return;
+    const viewport = viewportRef.current;
+    const svg = svgRef.current;
+    if (!viewport || !svg) return;
 
-    // Initialize Panzoom
-    const panzoom = Panzoom(contentRef.current, {
+    // On the root <svg>, not a <g>: Panzoom counts in screen pixels, and inside the SVG one unit isn't one pixel
+    const panzoom = Panzoom(svg, {
+      canvas: true, // drags can start on the blank space around the map
       maxScale: 50,
       minScale: 0.5,
-      step: 0.2,
-      smoothScroll: false,
-      animate: true,
       duration: 400,
       easing: 'ease-in-out',
     });
-
     panzoomRef.current = panzoom;
 
-    const svg = svgRef.current;
-    if (!svg) return;
+    // Panzoom adds `step` per 80px of pinch; this makes the size follow the distance between the fingers
+    const handleTouch = ({ touches: [a, b] }: TouchEvent) => {
+      if (b) panzoom.setOptions({ step: 80 * panzoom.getScale() / Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY) });
+    };
+    const handleWheel = (e: WheelEvent) => panzoom.zoomWithWheel(e, { step: 0.2 });
 
-    // Event handlers
-    const handleWheel = (e: WheelEvent) => panzoom.zoomWithWheel(e);
-    const handlePointerDown = (e: PointerEvent) => panzoom.handleDown(e);
-    const handleDblClick = (e: MouseEvent) => {
-      e.preventDefault();
-      panzoom.zoomOut();
+    // Two quick clicks rather than `dblclick`, which some phones never send
+    let last = { time: -Infinity, x: 0, y: 0 };
+    const handleClick = (e: MouseEvent) => {
+      const double = e.timeStamp - last.time < 350 && Math.hypot(e.clientX - last.x, e.clientY - last.y) < 30;
+      last = { time: double ? -Infinity : e.timeStamp, x: e.clientX, y: e.clientY };
+      if (double) panzoom.zoomToPoint(panzoom.getScale() * 2, e);
     };
 
-    // Add event listeners
-    svg.addEventListener('wheel', handleWheel, { passive: false });
-    svg.addEventListener('pointerdown', handlePointerDown);
-    svg.addEventListener('dblclick', handleDblClick);
+    viewport.addEventListener('touchstart', handleTouch, { passive: true });
+    viewport.addEventListener('wheel', handleWheel, { passive: false });
+    viewport.addEventListener('click', handleClick);
 
-    // Cleanup
     return () => {
-      svg.removeEventListener('wheel', handleWheel);
-      svg.removeEventListener('pointerdown', handlePointerDown);
-      svg.removeEventListener('dblclick', handleDblClick);
+      viewport.removeEventListener('touchstart', handleTouch);
+      viewport.removeEventListener('wheel', handleWheel);
+      viewport.removeEventListener('click', handleClick);
       panzoom.destroy();
     };
   }, []);
 
-  const focusOnPath = (pathElement: SVGPathElement, padding: number = 0.08) => {
-    if (!pathElement || !svgRef.current || !panzoomRef.current) {
-      console.error('Required elements not found');
-      return;
-    }
-
-    panzoomRef.current.reset({ animate: false });
-
-    // Get the bounding box of the path in SVG coordinates
-    const bbox = pathElement.getBBox();
-
-    // Add padding to the bounding box
-    const paddedWidth = bbox.width * (1 + padding);
-    const paddedHeight = bbox.height * (1 + padding);
-    const paddedX = bbox.x - (paddedWidth - bbox.width) / 2;
-    const paddedY = bbox.y - (paddedHeight - bbox.height) / 2;
-
-    // Calculate the center of the bounding box in SVG coordinates
-    const bboxCenterX = paddedX + paddedWidth / 2;
-    const bboxCenterY = paddedY + paddedHeight / 2;
-
-    // Get viewBox dimensions
-    const viewBox = svgRef.current.viewBox.baseVal;
-    const viewBoxWidth = viewBox.width;
-    const viewBoxHeight = viewBox.height;
-
-    // Calculate center of viewBox
-    const viewBoxCenterX = viewBox.x + viewBoxWidth / 2;
-    const viewBoxCenterY = viewBox.y + viewBoxHeight / 2;
-
-    // Calculate translation needed to center the rectangle
-    const translateX = viewBoxCenterX - bboxCenterX;
-    const translateY = viewBoxCenterY - bboxCenterY;
-
-    // Determine how large the viewBox is compared to padded bbox
-    const scaleX = viewBoxWidth / paddedWidth
-    const scaleY = viewBoxHeight / paddedHeight
-
-    // Choose the smaller of the 2 scales, keeping 2.8 as the limit
-    const targetScale = Math.min(scaleX, scaleY, 2.8)
-
-    // Pan and Zoom
-    if (svgRef.current) {
-      panzoomRef.current.pan(translateX, translateY)
-      svgRef.current.style.transform = `scale(${targetScale})`;
-    }
-  };
+  // Runs when a ward is picked, and again when the map's area changes size (rotating a phone)
+  useEffect(() => {
+    const viewport = viewportRef.current;
+    const svg = svgRef.current;
+    if (!viewport || !svg) return;
+    let unit = fit(svg);
+    const observer = new ResizeObserver(() => {
+      const panzoom = panzoomRef.current;
+      if (!panzoom) return;
+      const before = unit;
+      unit = fit(svg);
+      if (routeRef.current) return focusOnPath(panzoom, svg, routeRef.current);
+      // No route: keep the same spot in the middle
+      const { x, y } = panzoom.getPan();
+      panzoom.pan(x * unit / before, y * unit / before, { animate: false });
+    });
+    observer.observe(viewport);
+    return () => observer.disconnect();
+  }, [selectedRoute]);
 
   const resetView = () => {
-    // Remove current route path if it exists
-    if (currentRoutePath) {
-      currentRoutePath.remove();
-      setCurrentRoutePath(null);
-    }
-
-    // Reset panzoom
-    if (panzoomRef.current) {
-      panzoomRef.current.reset({ animate: false });
-    }
-
-    // Reset SVG transform
-    if (svgRef.current) {
-      svgRef.current.style.transform = 'translate(0px, 0px) scale(1)';
-    }
-
     setSelectedRoute('');
+    panzoomRef.current?.reset();
   };
-
-  const addRoute = (routeKey: string, autoFocus: boolean = true) => {
-    // Remove current route path if it exists
-    if (currentRoutePath) {
-      currentRoutePath.remove();
-      setCurrentRoutePath(null);
-    }
-
-    // Get route data
-    const d = routes[routeKey];
-    if (!d) {
-      console.error(`Route "${routeKey}" not found`);
-      return;
-    }
-
-    // Create new path element
-    const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
-    path.setAttribute('d', d);
-    path.setAttribute('id', routeKey);
-    path.setAttribute('stroke', 'red');
-    path.setAttribute('stroke-width', '5');
-    path.setAttribute('fill', 'none');
-    path.setAttribute('opacity', '0.8');
-
-    // Add animation for visual feedback
-    const animate = document.createElementNS('http://www.w3.org/2000/svg', 'animate');
-    animate.setAttribute('attributeName', 'stroke-width');
-    animate.setAttribute('values', '5;8;5');
-    animate.setAttribute('dur', '2s');
-    animate.setAttribute('repeatCount', 'indefinite');
-    path.appendChild(animate);
-
-    // Add to content group
-    if (contentRef.current) {
-      contentRef.current.appendChild(path);
-      setCurrentRoutePath(path);
-    }
-
-    // Focus on the path if requested
-    if (autoFocus) {
-      setTimeout(() => {
-        focusOnPath(path);
-      }, 100);
-    }
-
-    return path;
-  };
-
-  const handleRouteChange = (value: string) => {
-    setSelectedRoute(value);
-    if (value) {
-      addRoute(value, true);
-    } else {
-      resetView();
-    }
-  };
-
 
   return (
-    <div className="relative w-full h-full">
-      {showControls && <RoutePanel value={selectedRoute} onChange={handleRouteChange} onReset={resetView} />}
-      <div id="viewport" className="w-full h-[calc(100svh-68px)] overflow-hidden touch-none">
+    <div className="relative flex flex-col w-full h-[calc(100svh-68px)]">
+      {showControls && <RoutePanel value={selectedRoute} onChange={setSelectedRoute} onReset={resetView} />}
+      <div id="viewport" ref={viewportRef} className="w-full flex-1 min-h-0 overflow-hidden touch-none">
         <svg
           id="hospital-map"
           viewBox="0 0 1691.6931 1635.8258"
@@ -197,11 +122,15 @@ const Map: React.FC<HospitalMapProps> = ({
           width="100%"
           height="100%"
           xmlns="http://www.w3.org/2000/svg"
-          className="transform transition-transform duration-[600ms] ease-[cubic-bezier(0.4,0,0.2,1)] scale-100"
           ref={svgRef}
         >
-          <g id="map-content" className="[transform-origin:0_0] [transform-box:fill-box] will-change-transform" ref={contentRef}>
+          <g id="map-content">
             {children}
+            {selectedRoute && (
+              <path ref={routeRef} d={routes[selectedRoute]} stroke="red" strokeWidth={5} fill="none" opacity={0.8}>
+                <animate attributeName="stroke-width" values="5;8;5" dur="2s" repeatCount="indefinite" />
+              </path>
+            )}
           </g>
         </svg>
       </div>

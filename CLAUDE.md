@@ -437,8 +437,17 @@ stored `true`. (Setting the ref in the read effect doesn't work: both effects ru
 
 `app/Maps/page.tsx` is 10 lines. The inline SVG hospital map lives in `HospitalMapSVG.tsx` (~2.2k
 lines) and the ward route path data in `routes.ts`, where ~50 wards are deduped onto 9 shared
-corridor paths. `Map.tsx` provides pan/zoom via `@panzoom/panzoom` plus a dropdown that injects an
-animated red `<path>` and fits it to the viewBox.
+corridor paths. `Map.tsx` provides pan/zoom via `@panzoom/panzoom` plus a dropdown that draws an
+animated red `<path>` and fits it to the visible map; a `ResizeObserver` refits it when a phone is
+rotated (with no route, it keeps the same spot in the middle).
+
+- **Panzoom sits on the root `<svg>`, never on a `<g>` inside it.** It counts in screen pixels, and on
+  a phone one map unit is ~0.23px, so on the `<g>` a 100px drag moved the map 23px and zooming drifted.
+  It must also be the only transform: no CSS transform or transition on the `<svg>` or `<g>`.
+- `step` is set from the finger distance when a second finger lands, because Panzoom's pinch adds a
+  fixed amount per pixel whatever the zoom. Double-tap is two quick `click`s; some phones never send `dblclick`.
+- `RoutePanel` is a bar above the map below `md` and a box in its corner from `md` up. The homepage
+  film draws the same component.
 
 ### UI Components
 
