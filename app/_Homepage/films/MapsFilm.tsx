@@ -63,7 +63,7 @@ const script: Script = stage => {
 const MapsFilm = () => (
   <Film script={script} length={14.5} still={12} parts={PARTS} label={`Film: ${ROUTE} is picked from the list and the route to it is drawn on the map`}>
     <div data-f="map" className={styles.sheet} style={{ width: 2600, height: 1720 }}>
-      {/* A picture of HospitalMapSVG, which is too heavy (450 KB) to load here */}
+      {/* A picture of HospitalMapSVG; remake it when the map or its labels change */}
       {/* eslint-disable-next-line @next/next/no-img-element -- pre-converted WebP; next/image would spend the Hobby transform quota */}
       <img src="/homepage/map.webp" alt="" className="absolute max-w-none" style={{ left: LEFT, top: TOP, width: WIDTH }} />
       <svg viewBox="0 0 1691.6931 1635.8258" className="absolute overflow-visible" style={{ left: LEFT, top: TOP, width: WIDTH, height: HEIGHT }}>

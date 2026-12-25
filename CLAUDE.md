@@ -435,8 +435,8 @@ stored `true`. (Setting the ref in the read effect doesn't work: both effects ru
 
 ### Maps
 
-`app/Maps/page.tsx` is 10 lines. The inline SVG hospital map lives in `HospitalMapSVG.tsx` (~2.2k
-lines) and the ward route path data in `routes.ts`, where ~50 wards are deduped onto 9 shared
+`app/Maps/page.tsx` is 10 lines. The inline SVG hospital map lives in `HospitalMapSVG.tsx` (~0.9k
+lines), its names in `labels.ts`, and the ward route path data in `routes.ts`, where ~50 wards are deduped onto 9 shared
 corridor paths. `Map.tsx` provides pan/zoom via `@panzoom/panzoom` plus a dropdown that draws an
 animated red `<path>` and fits it to the visible map; a `ResizeObserver` refits it when a phone is
 rotated (with no route, it keeps the same spot in the middle).
@@ -446,6 +446,10 @@ rotated (with no route, it keeps the same spot in the middle).
   It must also be the only transform: no CSS transform or transition on the `<svg>` or `<g>`.
 - `step` is set from the finger distance when a second finger lands, because Panzoom's pinch adds a
   fixed amount per pixel whatever the zoom. Double-tap is two quick `click`s; some phones never send `dblclick`.
+- **Labels are real text** (`labels.ts`: centre, size, lines), never letter outlines, which made the
+  page 228 KB compressed instead of 19. They use the visitor's system font, so widths vary: check a new
+  label fits its box in DejaVu Sans, one of the widest. After changing one, remake
+  `public/homepage/map.webp` (see Homepage).
 - `RoutePanel` is a bar above the map below `md` and a box in its corner from `md` up. The homepage
   film draws the same component.
 
